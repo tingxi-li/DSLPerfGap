@@ -1,0 +1,251 @@
+ICSE 2027 Paper #1787 Reviews and Comments
+===========================================================================
+Paper #1787 An Empirical Study of GPU Kernel Performance Gaps in Modern
+Domain-Specific Languages
+
+
+Review #1787A
+===========================================================================
+
+Overall merit
+-------------
+2. Weak reject
+
+Novelty
+-------
+2. Incremental - modest extension, adaptation, combination, or improvement
+
+Rigor
+-----
+2. Fair - some weaknesses, but the main claims are at least partially
+   supported
+
+Relevance
+---------
+2. Moderate - relevant and useful, but the expected impact is limited or
+   narrowly scoped
+
+Verifiability and Transparency
+------------------------------
+2. Fair - Some information is provided, but not enough to support
+   independent scrutiny, verification, or replication where appropriate
+
+Presentation
+------------
+3. Good - clear, well organized, and easy to follow
+
+Paper summary
+-------------
+This paper presents 22 Triton and TileLang GPU-kernel case studies across GEMM, attention, convolution, normalization, and element-wise/reduction operators. It measures library-relative efficiency on A100-SXM4 and GH200, uses NCU counters to classify gaps as authoring, compiler/code-generation, tuning, or library-maturity issues, and uses an agentic optimizer to instantiate proposed repairs.
+
+Strengths
+---------
+- The paper demonstrates with concrete timings that numerical correctness alone is not a sufficient deployment criterion for generated or DSL kernels.
+
+Weaknesses
+----------
+- The paper may conflate a correctness gate with a replacement-quality contract. KernelBench and TritonBench already report performance, and users can apply `correct && speedup >= threshold`; the paper does not show that users routinely interpret correctness passing as production suitability or that a new screening method is needed.
+- Twenty-two selected kernels, fifteen of which are element-wise/reduction tasks, cannot support broad claims about “modern DSLs,” benchmark adequacy, or the population prevalence of performance-poor kernels.
+
+Detailed comments for authors
+-----------------------------
+- The central motivation is not yet established. A correctness gate answers whether an implementation matches the tested semantics; it need not certify that the kernel is suitable to replace a production library. TritonBench already reports roofline-anchored efficiency, while KernelBench exposes speedup and fast_p. Developers can therefore reject slow kernels using a simple post-processing policy such as correct && speedup >= 1.
+
+- The paper should provide evidence that this separation causes real misuse, such as published studies treating correctness passes as performant replacements, leaderboard decisions distorted by slow kernels, or kernels reaching deployment despite unacceptable latency. Otherwise, RQ1 mainly demonstrates by construction that a correctness-only predicate accepts a deliberately naive but correct kernel.
+
+- The proposed comparability and roofline checks should also be compared with simpler alternatives. A fixed speedup threshold already rejects many examples. The paper should identify kernels that pass a matched-baseline latency gate but are uniquely caught by its checks, and report false positives, false negatives, profiling cost, and expert effort.
+
+Questions for authors’ response
+-------------------------------
+1. What evidence shows that benchmark users interpret a correctness pass as a performant replacement, despite KernelBench/TritonBench already reporting speedup or efficiency? Please identify affected papers, rankings, or deployments.
+2. Which kernels would pass a simple `correct && speedup >= 1` or matched-baseline latency gate but be uniquely rejected by the proposed comparability/roofline checks? What are their false-positive and false-negative rates?
+
+
+
+Review #1787B
+===========================================================================
+
+Overall merit
+-------------
+2. Weak reject
+
+Novelty
+-------
+2. Incremental - modest extension, adaptation, combination, or improvement
+
+Rigor
+-----
+3. Good - appropriate methods and evidence adequately support the claims
+
+Relevance
+---------
+2. Moderate - relevant and useful, but the expected impact is limited or
+   narrowly scoped
+
+Verifiability and Transparency
+------------------------------
+2. Fair - Some information is provided, but not enough to support
+   independent scrutiny, verification, or replication where appropriate
+
+Presentation
+------------
+2. Fair - understandable, but with noticeable clarity or organization
+   issues
+
+Paper summary
+-------------
+This paper asks the question: if we're using tile DSLs in a context where we're fusing things together, how good is our baseline performance for things that matter? This is important, the authors argue, especially in a world where AI writes our software in a test-directed manner. First, the authors demonstrate deficiency of some common benchmarks, TriotonBench and KernelBench. The authors seek to develop a benchmark that is more truly representative of the needs of deep learning workloads. The authors evaluate their benchmarks on common tile DSLs, and then they use these to understand the root causes
+
+Strengths
+---------
+- The paper analyzes the deficiencies of both (a) existing tile DSL benchmarks and (b) current tile DSL implementations in a way that allows identifying flaws with both. 
+
+- Despite my claims that the focus is rather limited and low level, I think Section VII identifies some nice high-level takeaways to guide future work.
+
+Weaknesses
+----------
+- The paper's "findings", and many of the paper's explorations in general, feel like specific technical deficiencies of current frameworks rather than generalizable knowledge in the research community. These findings are definitely helpful and potentially worth knowing, but it is not clear if ICSE is the right fit for the paper given the current scope and presentation.
+
+- In general, intellectual merit is not especially high, this is mostly an empirical / benchmarking paper. However, this means that there needs to be a strong demand for the paper to tell us something new. Right now, the paper feels rather confined to its specific study and it is unclear to me if the reported results are truly novel enough.
+
+Detailed comments for authors
+-----------------------------
+# Overall comments and score
+
+The paper takes as an assumption that progress in tile languages are dominated by tile DSL benchmarks--this seems a bit unjustified to me, and leads some of the paper's presentation to feel rather contrived and perhaps more limited to reporting on the results of an experiment. I think some of this has to do with the paper's rather limited focus on just two DSLs and a rather small set of examples. I don't know, however, if the paper would be more acceptable to ICSE if it expanded these. A big part of my objection to the paper in its current form is twofold: for a presentation-focused evaluation / benchmark paper, the paper has a very "AI-sounding" tone. The issue is not that AI was used in the paper writing--the issue is that the paper has a rather empty and uninformative structure that focuses on reporting on the results of an experiment rather than communicating generalizable ideas. Thus, as it stands now, this paper feels more suited (with revisions) for a workshop. However, I may be being too harsh--I also think the high-level takeaways in Section VII make sense and are somewhat-justified by the results of the work performed. Thus, my mind is a bit split.
+
+My current vote is weak reject.
+
+# Novelty
+
+For experimental papers, we cannot hold them to the same bar as original research, in terms of intellectual merit. There is instead a different set of bars, which should still be high at ICSE. In this case, the paper's novelty needs to tell us something new and important about SE as a field. I feel that this specific paper misses the mark on that in its current form. This paper reports on some low-level deficiencies in specific implementations of tiling libraries, but the issue is that these are never truly connected to build generalizable knowledge about tile DSLs in general, which is a serious issue with the paper as it stands now. I believe that some of this is the rather limited scope: if we look at Table 2, we see this is really a quite small set of examples that we are generalizing from.
+
+# Relevance
+
+I think the relevance to the ICSE audience is a bit tangential. This does not mean the paper is a horrible fit or anything, but I think the paper feels more intersectional between AI and SE. There should be a demand to make the paper useful to the software engineering audience--not just tile DSL authors. This paper, right now, feels that the scope of contributions is rather confined to authors of tile DSLs and people who care about benchmarking them. Can more be done to improve the paper's relevance in this regard?
+
+# Transparency
+
+The paper is clearly written with a lot of AI-generated content and no disclosure. But overall, the description of the methodology is clear and rather comprehensive. 
+
+# Presentation
+
+Generally I think this text is human-written, but lots of the paper's phrasing has a heavy AI tone:  "Throughout, we compare both DSLs against the vendor libraries they aim to displace" or usages of "-gated" (a Claudeism). This could be cleaned up to aid presentation. The bigger issue is that obviously the paper contains some AI-written text and there is no disclosure.
+
+Table V is referenced but doesn't appear to exist, what is that about?
+
+Questions for authors’ response
+-------------------------------
+- Can you clarify what amount of the paper was *generated* by AI tools? Of course the implementation is fine, and even editing, but I'm asking specifically about whole sentences or paragraphs written by AI--what percentage of the paper was generated by AI?
+
+
+
+Review #1787C
+===========================================================================
+
+Overall merit
+-------------
+1. Reject
+
+Novelty
+-------
+2. Incremental - modest extension, adaptation, combination, or improvement
+
+Rigor
+-----
+2. Fair - some weaknesses, but the main claims are at least partially
+   supported
+
+Relevance
+---------
+2. Moderate - relevant and useful, but the expected impact is limited or
+   narrowly scoped
+
+Verifiability and Transparency
+------------------------------
+1. Weak - Key information is missing; the work or main claims are difficult
+   to verify
+
+Presentation
+------------
+1. Weak - unclear, difficult to follow, or poorly organized
+
+Paper summary
+-------------
+This paper presents an empirical study of the correctness–performance gap in the evaluation of GPU kernels written in modern DSLs. The authors show that existing correctness-oriented benchmarks may admit functionally correct but severely underperforming kernels, and evaluate 22 Triton and TileLang kernels across five operator categories on NVIDIA A100 and GH200 GPUs. Using latency measurements and hardware performance counters, they attribute the observed inefficiencies to kernel authoring choices, compiler code generation, autotuning coverage, and vendor-library maturity. Based on these findings, the paper proposes lightweight evaluation heuristics for identifying underperforming kernels and summarizes recurring optimization patterns for normalization, reduction, convolution, and GEMM workloads.
+
+Strengths
+---------
++ Comprehensive empirical evaluation
++ Detailed hardware-level root-cause analysis with informative cross architecture case studies
++ Practical performance diagnostics and optimization insights for GPU DSL developers
+
+Weaknesses
+----------
+- Limited differentiation from prior performance-analysis work
+- Limited validation of the proposed taxonomy and heuristics
+- Some reproducibility-critical details are missing
+
+Detailed comments for authors
+-----------------------------
+### Novelty
+
+The novelty of the problem formulation and proposed evaluation mechanisms is limited. Prior kernel benchmarks already recognize and measure performance in addition to correctness. For example, KernelBench reports kernel speedup, although it does not use performance as an acceptance criterion, and TritonBench already reports hardware-relative efficiency. The proposed roofline signal therefore builds closely on an existing evaluation idea, and library-relative efficiency is also a conventional benchmarking metric. Similarly, the optimization patterns identified in the study, such as parallel reduction, avoiding unnecessary type conversions, vectorized memory access, broader autotuning, cache-aware tiling, and implicit GEMM, largely rely on established GPU optimization techniques. Thus, the paper’s contribution is stronger as a systematic empirical characterization of how known performance issues manifest across DSLs and architectures than as a source of fundamentally new evaluation or optimization techniques. The generality of the proposed taxonomy and heuristics is also somewhat limited by deriving and validating them largely on the same kernel suite.
+
+### Rigor
+
+The paper follows a reasonable empirical workflow.  However, the paper repeatedly uses the same kernel suite to discover anomalies, infer root causes, derive heuristics, and evaluate the resulting guidance. This design does not clearly separate exploratory analysis from validation. This issue becomes more important as the paper moves from observations to broader causal claims. The correctness experiments clearly show that a correctness gate can admit very slow kernels, but the paper also connects this result to broader claims about benchmark adequacy and performance certification across shapes and architectures without equally direct evidence. 
+
+The root cause analysis provides useful explanations, especially when a targeted modification produces the expected speedup, such as replacing T.serial with T.reduce. However, the paper does not define a systematic attribution procedure for generating candidate causes, excluding alternatives, or deciding when hardware counters confirm a cause. As a result, claims that some remaining gaps are “structural” or represent performance ceilings appear stronger than the evidence supports, especially because the paper itself treats the recovered performance as a lower bound on user space recoverable gain. The same concern applies to the proposed heuristics: the paper derives and evaluates them on largely the same cases, and terms such as “within a small factor,” “near the roof,” and “catastrophic collapse” do not specify reproducible decision rules. A stronger evaluation should validate the taxonomy and heuristics on unseen cases and define clear decision criteria. 
+
+
+### Relevance
+
+The paper addresses a relevant software engineering problem, and the proposed heuristics offer useful practical guidance, but the paper does not yet establish a general performance testing methodology with a clearly defined oracle and an independent evaluation of detection effectiveness. So, I would say the impact is narrowly scoped.
+
+### Verifiability and Transparency
+
+The paper reports useful reproducibility information, including software versions, GPU architectures, correctness tolerances, profiling procedures, and an accompanying artifact. However, the submitted PDF omits several details needed to verify the main results. Section III refers readers to Sections D-A to D-D for kernel selection, baseline construction, timing protocols, counter definitions, and hardware configurations, but these sections do not appear in the PDF. 
+
+Several referenced tables containing supporting measurements are also missing. 
+
+The experimental setup also appears inconsistent: the methodology states that GPU clocks are pinned during measurement whereas Table I reports an “unlocked tuned profile,” and later results mix locked and unlocked measurements.  
+
+
+### Presentation
+The paper has a clear RQ-based structure and uses concrete examples effectively. However, the overall research workflow is not presented clearly enough. Introduction groups performance detection, root cause attribution, and benchmark coverage under the same “evaluation gap” without clearly mapping them to the RQs, while Section III focuses mainly on experimental setup rather than the complete study procedure. A brief overview connecting the research gaps, RQs, and study stages would improve the narrative. 
+
+The paper should also use more cautious and consistent terminology for claims such as “structural,” “fully explains,” and “reliably.”
+
+
+Minor Typo Comments. The manuscript would benefit from addressing a few minor issues in grammar and presentation:
+1. Page 1, line 51 contains an unresolved citation, “[?], [10],” which should be replaced with the intended reference.
+
+
+2. Page 6 contains the phrase “Contrary to the submitted-PDF framing,” which appears to be an editing or revision artifact rather than text intended for the final manuscript.
+
+
+3. Section III repeatedly refers to Sections D-A through D-D for kernel selection criteria, baseline specifications, measurement protocols, and hardware configurations, but Appendix D does not appear in the submitted PDF. These cross references should be corrected, or the missing appendix should be included.
+
+
+4. The manuscript also refers to several tables that do not appear in the submitted PDF, including Tables III, V, IX, and XIII. Some of these tables reportedly contain important supporting information, such as per-kernel efficiencies, root-cause mappings, roofline measurements, and optimization trajectories. The authors should ensure that all referenced tables are included and correctly numbered.
+
+
+5. The caption of Table I describes the reported values as “Median library efficiency,” while several GEMM entries are presented as ranges rather than medians. The terminology and table caption should be made consistent with the reported statistics.
+
+Artifact assessment
+-------------------
+2. Partially Satisfactory, i.e., the artifacts partially contain what is
+   declared in the submission form or the paper.
+
+Comments on artifact assessment
+-------------------------------
+The artifact is available, well organized, and appears sufficiently complete for inspection.  However, although the author provided a link to the open-source repository at the end of the introduction, the official website of ICSE 2027 explicitly states the need for a dedicated section on data availability（ https://conf.researchr.org/track/icse-2027/icse-2027-icse-2027-open-science-policies).
+
+Questions for authors’ response
+-------------------------------
+1. How do the paper’s main contributions differ from prior existing studies on GPU kernel performance analysis and optimization?
+
+2. Why do some experiments use an “unlocked tuned profile” despite the methodology stating that GPU clocks are pinned throughout? 
+
+3.  Were all compared implementations evaluated under consistent clock settings?
