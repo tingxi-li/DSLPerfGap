@@ -1,0 +1,89 @@
+<section id="a100-pilot-selection" lang="zh-CN">
+  <h3>单点选型与留出前向</h3>
+  <div class="viz-controls">
+    <label class="form-label">模型与输入长度
+      <select class="form-select" id="p-run">
+        <option value="qwen128">Qwen 0.5B · 128</option>
+        <option value="qwen512">Qwen 0.5B · 512</option>
+        <option value="qwen2048">Qwen 0.5B · 2048</option>
+        <option value="qwen4096">Qwen 0.5B · 4096</option>
+        <option value="qwen8192" selected>Qwen 0.5B · 8192</option>
+        <option value="tiny128">TinyLlama 1.1B · 128</option>
+        <option value="tiny512">TinyLlama 1.1B · 512</option>
+        <option value="tiny2048">TinyLlama 1.1B · 2048</option>
+      </select>
+    </label>
+    <label class="form-label">最低加速比
+      <select class="form-select" id="p-gate">
+        <option value="1.00">1.00×</option>
+        <option value="1.10" selected>1.10×</option>
+        <option value="1.25">1.25×</option>
+      </select>
+    </label>
+  </div>
+  <div class="text-small text-muted">最快合格项与加速比 · 替换后整模耗时变化（负值更快）</div>
+  <div aria-live="polite" class="tabular-nums">
+    <table class="table table-sm" aria-label="SwiGLU 单点选型">
+      <thead><tr><th class="text-nowrap" scope="col">SwiGLU</th><th class="text-end" scope="col">第 1 轮</th><th class="text-end" scope="col">第 2 轮</th></tr></thead>
+      <tbody id="p-swiglu"></tbody>
+    </table>
+    <table class="table table-sm" aria-label="输入查表单点选型">
+      <thead><tr><th class="text-nowrap" scope="col">输入查表</th><th class="text-end" scope="col">第 1 轮</th><th class="text-end" scope="col">第 2 轮</th></tr></thead>
+      <tbody id="p-gather"></tbody>
+    </table>
+  </div>
+  <script type="application/json" id="p-data">{"qwen128":{"swiglu":{"random":{"0":["tr512",1.42857,0.25918,3],"1":["tr512",1.42857,0.433,3]},"replay":{"0":["tr512",1.42857,0.25918,3],"1":["tr512",1.42857,0.433,3]},"module":{"0":["tr512",1.03846,0.25918,1],"1":["compile",1.04516,0.1732,1]}},"gather":{"random":{"0":["inc",1,0,0],"1":["inc",1,0,0]},"replay":{"0":["inc",1,0,0],"1":["inc",1,0,0]},"module":{"0":["inc",1,0,0],"1":["inc",1,0,0]}}},"qwen512":{"swiglu":{"replay":{"0":["tr1024",1.61905,0.06809,3],"1":["tr1024",1.6,-0.16369,3]},"module":{"0":["tr512",1.04511,-0.11571,1],"1":["tr512",1.03759,0.05455,1]},"random":{"0":["tr512",1.54545,-0.11571,3],"1":["compile",1.6,-0.23857,3]}},"gather":{"random":{"0":["inc",1,0,0],"1":["inc",1,0,0]},"replay":{"0":["inc",1,0,0],"1":["inc",1,0,0]},"module":{"0":["inc",1,0,0],"1":["row8",1.00275,0.4029,1]}}},"qwen2048":{"swiglu":{"replay":{"0":["tr512",1.56,-0.11594,3],"1":["tr512",1.6,-0.12872,3]},"module":{"0":["tr1024",1.07375,-0.14593,1],"1":["compile",1.07375,-0.24239,1]},"random":{"0":["tr512",1.57,-0.11594,3],"1":["tr512",1.59,-0.12872,3]}},"gather":{"module":{"0":["row8",1.00093,-0.01073,1],"1":["inc",1,0,0]},"random":{"0":["inc",1,0,0],"1":["inc",1,0,0]},"replay":{"0":["inc",1,0,0],"1":["inc",1,0,0]}}},"qwen4096":{"swiglu":{"module":{"0":["tr1024",1.07031,-0.08131,1],"1":["tr512",1.0693,-0.14943,1]},"random":{"0":["tr512",1.63978,-0.10758,3],"1":["tr512",1.64516,-0.14943,3]},"replay":{"0":["tr512",1.62766,-0.10758,3],"1":["tr512",1.64516,-0.14943,3]}},"gather":{"module":{"0":["row8",1.00018,-0.04186,1],"1":["liger",1.00125,0.02547,1]},"replay":{"0":["inc",1,0,0],"1":["inc",1,0,0]},"random":{"0":["inc",1,0,0],"1":["inc",1,0,0]}}},"qwen8192":{"swiglu":{"replay":{"0":["tr1024",1.63966,-0.14334,3],"1":["tr1024",1.64246,-0.07047,3]},"module":{"0":["tr1024",1.08168,-0.14334,1],"1":["tr1024",1.08382,-0.07047,1]},"random":{"0":["tr1024",1.64246,-0.14334,3],"1":["tr1024",1.64246,-0.07047,3]}},"gather":{"replay":{"0":["inc",1,0,0],"1":["inc",1,0,0]},"random":{"0":["liger",1.14286,0.00245,2],"1":["liger",1.09524,0.00705,1]},"module":{"0":["row8",1.00065,-0.06125,1],"1":["row8",1.00052,0.01654,1]}}},"tiny128":{"swiglu":{"random":{"0":["tr512",1.42857,0.02679,3],"1":["tr512",1.42857,-0.30327,3]},"replay":{"0":["tr512",1.42857,0.02679,3],"1":["compile",1.42857,-0.3033,3]},"module":{"0":["tr512",1.02586,0.02679,1],"1":["tr512",1.02586,-0.30327,1]}},"gather":{"random":{"0":["row8",1.16667,0.0357,2],"1":["inc",1,0,0]},"replay":{"0":["inc",1,0,0],"1":["inc",1,0,0]},"module":{"0":["row8",1.0099,0.0357,1],"1":["inc",1,0,0]}}},"tiny512":{"swiglu":{"replay":{"0":["tr1024",1.63636,0.06309,3],"1":["tr1024",1.63636,-0.12593,3]},"module":{"0":["tr1024",1.00402,0.06309,1],"1":["tr1024",1.00602,-0.12593,1]},"random":{"0":["tr1024",1.63636,0.06309,3],"1":["tr1024",1.63636,-0.12593,3]}},"gather":{"random":{"0":["inc",1,0,0],"1":["inc",1,0,0]},"replay":{"0":["inc",1,0,0],"1":["inc",1,0,0]},"module":{"0":["liger",1.00088,0.02699,1],"1":["liger",1.00175,-0.009,1]}}},"tiny2048":{"swiglu":{"replay":{"0":["tr1024",1.61739,-0.05034,3],"1":["tr512",1.60345,-0.10766,3]},"module":{"0":["compile",1.03444,-0.0878,1],"1":["compile",1.03509,-0.11934,1]},"random":{"0":["tr1024",1.63158,-0.05034,3],"1":["tr1024",1.60345,-0.11117,3]}},"gather":{"module":{"0":["liger",1.00146,-0.02341,1],"1":["liger",1.00146,0.0082,1]},"random":{"0":["inc",1,0,0],"1":["inc",1,0,0]},"replay":{"0":["inc",1,0,0],"1":["inc",1,0,0]}}}}</script>
+</section>
+<script>
+(() => {
+  const root = document.getElementById("a100-pilot-selection")
+  const shape = root.querySelector("#p-run")
+  const gate = root.querySelector("#p-gate")
+  const data = JSON.parse(root.querySelector("#p-data").textContent)
+  const names = {tr512:"Triton 512",tr1024:"Triton 1024",inc:"原实现",row8:"Triton 8 行",compile:"Inductor",liger:"Liger"}
+  function paint() {
+    for (const site of ["swiglu","gather"]) {
+      const body = root.querySelector("#p-" + site)
+      body.replaceChildren()
+      for (const [phase, title] of [["random","随机单测"],["replay","真实回放"],["module","模块计时"]]) {
+        const row = body.insertRow()
+        const th = document.createElement("th")
+        th.className = "text-nowrap"
+        th.scope = "row"
+        th.textContent = title
+        row.append(th)
+        for (const i of [0,1]) {
+          const [name, speed, change, count] = data[shape.value][site][phase][i]
+          const cell = row.insertCell()
+          cell.className = "text-end"
+          const best = document.createElement("div")
+          best.className = "text-small"
+          best.textContent = names[name] + " · " + speed.toFixed(3) + "×"
+          const result = document.createElement("div")
+          result.textContent = gate.selectedIndex < count
+            ? "前向 " + (change > 0 ? "+" : change < 0 ? "−" : "") + Math.abs(change).toFixed(3) + "%"
+            : "保留原实现"
+          cell.append(best, result)
+        }
+      }
+    }
+  }
+  function restore(state) {
+    const {modelLength, threshold} = state?.modelContent || {}
+    shape.value = Object.hasOwn(data, modelLength) ? modelLength : "qwen8192"
+    gate.value = ["1.00","1.10","1.25"].includes(threshold) ? threshold : "1.10"
+    paint()
+  }
+  function change() {
+    paint()
+    const modelContent = {modelLength:shape.value, threshold:gate.value}
+    window.openai?.setWidgetState?.({modelContent, privateContent:null}).catch(() => {})
+  }
+  for (const field of [shape, gate]) field.addEventListener("change", change)
+  window.addEventListener("openai:set_globals", event => {
+    const globals = event.detail?.globals
+    if (globals && Object.hasOwn(globals,"widgetState")) restore(globals.widgetState)
+  })
+  restore(window.openai?.widgetState)
+})()
+</script>

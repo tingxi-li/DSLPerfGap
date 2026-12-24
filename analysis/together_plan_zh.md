@@ -1,5 +1,7 @@
 # 微基准赢了，这次 GPU 内核优化该合并吗？
 
+> 这份计划依据历史数据拟定。新一轮实测与结论见 [A100 试验报告](a100_pilot_zh.md)。
+
 **建议继续，补一轮有对照的实验并重写主线。** 把 [原稿](../submission.pdf) 的 “Correct but Slow” 缩成背景。新问题是，对已通过数值检查、又在开发环境跑赢旧实现的补丁，维护者在固定 GPU 时间内该补测哪些场景，才能尽早发现真实调用中的性能回归？
 
 ## Together 给出的线索
@@ -10,7 +12,7 @@
 
 ## 仓库里已有的证据
 
-[AKO4ALL 的提示](../AKO4ALL/HINTS.md#L5) 明确优先大输入。用 [A100](../ViperBench/results/profile.A100-SXM4-40GB.csv) 和 [GH200](../ViperBench/results/profile.GH200-480GB.csv) 的已有计时模拟一个决定。每个算子先在大输入上选 PyTorch、Triton、TileLang 中最快的后端。如果它比现用 PyTorch 快到指定门槛，就在小输入沿用该后端。表中的分母是通过门槛的替换数，分子是其中小输入耗时达到 PyTorch 的 1.20 倍或以上的数量。平局保留 PyTorch。
+[外部内核调优工具的提示](../AKO4ALL/HINTS.md#L5) 明确优先大输入。用 [A100](../ViperBench/results/profile.A100-SXM4-40GB.csv) 和 [GH200](../ViperBench/results/profile.GH200-480GB.csv) 的已有计时模拟一个决定。每个算子先在大输入上选 PyTorch、Triton、TileLang 中最快的后端。如果它比现用 PyTorch 快到指定门槛，就在小输入沿用该后端。表中的分母是通过门槛的替换数，分子是其中小输入耗时达到 PyTorch 的 1.20 倍或以上的数量。平局保留 PyTorch。
 
 | GPU | 两个形状的赢家不同 | 门槛 1.00× | 门槛 1.10× | 门槛 1.25× |
 |---|---:|---:|---:|---:|
@@ -21,7 +23,7 @@
 - **错过最快实现也可能仍有收益。** A100 的 `linear_activation` 在大输入选中 TileLang。小输入沿用它要 0.3945 ms，仍快于 PyTorch 的 0.6457 ms，但 Triton 只要 0.1822 ms。若衡量合并风险，前一个例子算回归，后一个例子只算损失了潜在收益。
 - **迁移方向重要。** 反过来按小输入选、在大输入部署，1.10× 门槛下分别是 0/4 和 2/6。两个方向共享测量值，两张卡也复用了算子，不能合并为独立样本。
 
-在仓库根目录运行 `python3 analysis/selection_replay.py` 可复核。按原稿排除 attention，再排除 TileLang 大输入计时为 ERROR 的 embedding。每卡剩 20 个有完整六项计时的算子。这里复用的是后端名称，[SwiGLU 自身还按列数 autotune](../ViperBench/swiglu/triton_impl.py#L13)。这些历史文件缺逐行正确性、实际调优配置和独立重复记录。以上门槛是探索性选择，结果仅供挑选复现实验。没有新跑 GPU、固定补丁或真实模型前向。
+在仓库根目录运行 `python3 analysis/selection_replay.py` 可复核。按原稿排除 attention，再排除 TileLang 大输入计时为 ERROR 的 embedding。每卡剩 20 个有完整六项计时的算子。这里复用的是后端名称，[SwiGLU 自身还按列数 autotune](../ViperBench/swiglu/triton_impl.py#L13)。这些历史文件缺逐行正确性、实际调优配置和独立重复记录。以上门槛是探索性选择，结果仅供挑选复现实验。这部分只用历史计时，未固定补丁，也未测量真实模型前向。
 
 ## 第一轮实验
 
@@ -37,7 +39,7 @@
 
 **两处会影响结论的实现细节**
 
-1. [AKO4ALL](../AKO4ALL/bench/kernelbench/bench.py#L107) 在 CUDA Event 前主动扰动 L2。[ViperBench](../ViperBench/benchmark.py#L26) 预热后用主机计时并同步。单独测试缓存时，统一计时器与汇总方法，再切换是否扰动 L2。另设真实上游算子作为对照。不要直接用两套历史计时之差估算缓存效应。复用 [输入转换](../AKO4ALL/bench/kernelbench/bench.py#L268) 时保留整数索引，为各实现分配独立输出。
+1. [外部评测脚本](../AKO4ALL/bench/kernelbench/bench.py#L107) 在 CUDA Event 前主动扰动 L2。[ViperBench](../ViperBench/benchmark.py#L26) 预热后用主机计时并同步。单独测试缓存时，统一计时器与汇总方法，再切换是否扰动 L2。另设真实上游算子作为对照。不要直接用两套历史计时之差估算缓存效应。复用 [输入转换](../AKO4ALL/bench/kernelbench/bench.py#L268) 时保留整数索引，为各实现分配独立输出。
 2. 原稿图 1 和 §IV-C 把 4.685× 解释为单次启动的融合收益。当前 [TileLang 路径](../ViperBench/linear_activation/tilelang_impl.py#L93) 包含两次权重转置与连续化、两次 GEMM 和 PyTorch 运算。[PyTorch 基线](../ViperBench/linear_activation/pytorch_impl.py#L43) 在矩阵乘前转 FP32，TileLang 的 GEMM 写出 FP16 中间结果。先核对计时版本和实际启动轨迹，并在论文形状上补数值检查。[现有测试](../ViperBench/linear_activation/test.py#L21) 只覆盖宽度 64 和 128。现阶段删除单次启动的归因。
 
 ## 怎样形成独立贡献
@@ -47,6 +49,6 @@
 1. 在现有 22 个算子上设计规则。例如改了索引访存，先回放真实 ID。改了融合边界或分配，先测原模块。改了 tile，先测尺寸边界或另一张卡。用 [已有跨卡反转](project_assessment.md) 检验只测形状的盲点。
 2. 冻结规则，再从 [SWE-KERNEL-BENCH](https://arxiv.org/abs/2612.21630) 筛选能放回原调用方的 Triton 前后版本，按项目留出验证集。它收录已合并的优化，不能据此推断全部 PR 的回归率。若保留跨语言结论，单独补外部 TileLang 改动。
 3. 在同等预算下对比单点门槛、最小加最大形状、随机补测、直接抽样真实前向及按改动选测试。计入编译、调优、采集与回放成本。用未参与选型的请求独立复测。完整前向的回归阈值根据部署容忍度和重复噪声预先确定，报告配对置信区间。不要沿用上表的算子级 20% 门槛。
-4. 按补丁报告漏检、误报、最严重漏检和 GPU 分钟。另报所选实现耗时除以同场景最快候选耗时再减一，表示错失收益。先固定候选验证测量方法，后续再固定模型、初始代码与预算，只改变 AKO4ALL 收到的计时反馈。
+4. 按补丁报告漏检、误报、最严重漏检和 GPU 分钟。另报所选实现耗时除以同场景最快候选耗时再减一，表示错失收益。先固定候选验证测量方法，后续再固定模型、初始代码与预算，只改变调优工具收到的计时反馈。
 
 若简单的大小形状补测已经达到同样效果，就报告其适用范围，撤下新检测方法的主张。若同形状下的误选跨项目复现，且针对性补测在相同成本下稳定减少漏检，再扩成完整的性能回归测试论文。

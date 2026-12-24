@@ -1,0 +1,3 @@
+version,case,sm,blocks,threads,shared,lower_s,cuda_sha,build_s,cubin_sha,stack_frame,spill_stores,spill_loads,registers,LDL,STL,LDS,STS,LDG,STG,BAR
+0.1.11,layout,80,4096,128,1024,0.9334,d38ba6897efbc63a3068c69e5aa2e5e56f61190c04588a6d74ec2e7aafb75d14,3.2683,17b4ffaa41d91094063cf3fa58256f2c4c62526ef0055ec729fe8763481a72b6,0,0,0,71,0,0,8,8,8,1,18
+0.1.11,layout,90a,4096,128,1024,0.7781,68a816bdad4880d381828e26e489cfad1585e70ee4ef21309f0505e167386959,4.7449,faa5e101acdb8cce2e49a68e74d93b877fdeeb8c9d522004768ca0e0bd3cefc2,0,0,0,72,0,0,8,8,8,1,18

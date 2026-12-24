@@ -1,0 +1,13 @@
+run,workload,rows,error_type,message,padded_pass,max_abs_error
+0,b1_h8_kv8_d64_s64,1,AssertionError,"Input shapes should have M >= 16, N >= 16 and K >= 16",True,0.00024414062
+0,b4_h8_kv8_d64_s256,1,AssertionError,"Input shapes should have M >= 16, N >= 16 and K >= 16",True,0.00024414062
+0,b4_h32_kv8_d128_s256,4,AssertionError,"Input shapes should have M >= 16, N >= 16 and K >= 16",True,0.00024414062
+0,b8_h8_kv8_d128_s512,1,AssertionError,"Input shapes should have M >= 16, N >= 16 and K >= 16",True,0.00024414062
+0,b8_h32_kv8_d64_s512,4,AssertionError,"Input shapes should have M >= 16, N >= 16 and K >= 16",True,0.00024414062
+0,b8_h32_kv8_d128_s512,4,AssertionError,"Input shapes should have M >= 16, N >= 16 and K >= 16",True,0.00012207031
+1,b1_h8_kv8_d64_s64,1,AssertionError,"Input shapes should have M >= 16, N >= 16 and K >= 16",True,0.00024414062
+1,b4_h8_kv8_d64_s256,1,AssertionError,"Input shapes should have M >= 16, N >= 16 and K >= 16",True,0.00012207031
+1,b4_h32_kv8_d128_s256,4,AssertionError,"Input shapes should have M >= 16, N >= 16 and K >= 16",True,0.00024414062
+1,b8_h8_kv8_d128_s512,1,AssertionError,"Input shapes should have M >= 16, N >= 16 and K >= 16",True,0.00012207031
+1,b8_h32_kv8_d64_s512,4,AssertionError,"Input shapes should have M >= 16, N >= 16 and K >= 16",True,0.00012207031
+1,b8_h32_kv8_d128_s512,4,AssertionError,"Input shapes should have M >= 16, N >= 16 and K >= 16",True,0.00024414062

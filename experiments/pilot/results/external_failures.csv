@@ -1,0 +1,313 @@
+entry,index,workload,run,arm,reason
+NVIDIA_TensorRT-LLM/12642/e0,5,b8_h32_kv8_d128_s512,0,pair,"CompilationError: at 134:15:
+
+        k = tl.load(
+            kv_cache_ptr + cache_base, mask=page_mask_2d, other=0.0
+        )  # [PAGE_SIZE, HEAD_DIM]
+        v = tl.load(
+            kv_cache_ptr + cache_base + cache_stride_kv,
+            mask=page_mask_2d,
+            other=0.0,
+        )  # [PAGE_SIZE, HEAD_DIM]
+
+        # [HEAD_RATIO_PADDED, HEAD_DIM] @ [HEA"
+NVIDIA_TensorRT-LLM/12642/e0,0,b1_h8_kv8_d64_s64,0,pair,"CompilationError: at 134:15:
+
+        k = tl.load(
+            kv_cache_ptr + cache_base, mask=page_mask_2d, other=0.0
+        )  # [PAGE_SIZE, HEAD_DIM]
+        v = tl.load(
+            kv_cache_ptr + cache_base + cache_stride_kv,
+            mask=page_mask_2d,
+            other=0.0,
+        )  # [PAGE_SIZE, HEAD_DIM]
+
+        # [HEAD_RATIO_PADDED, HEAD_DIM] @ [HEA"
+NVIDIA_TensorRT-LLM/12642/e0,1,b4_h8_kv8_d64_s256,0,pair,"CompilationError: at 134:15:
+
+        k = tl.load(
+            kv_cache_ptr + cache_base, mask=page_mask_2d, other=0.0
+        )  # [PAGE_SIZE, HEAD_DIM]
+        v = tl.load(
+            kv_cache_ptr + cache_base + cache_stride_kv,
+            mask=page_mask_2d,
+            other=0.0,
+        )  # [PAGE_SIZE, HEAD_DIM]
+
+        # [HEAD_RATIO_PADDED, HEAD_DIM] @ [HEA"
+NVIDIA_TensorRT-LLM/12642/e0,2,b4_h32_kv8_d128_s256,0,pair,"CompilationError: at 134:15:
+
+        k = tl.load(
+            kv_cache_ptr + cache_base, mask=page_mask_2d, other=0.0
+        )  # [PAGE_SIZE, HEAD_DIM]
+        v = tl.load(
+            kv_cache_ptr + cache_base + cache_stride_kv,
+            mask=page_mask_2d,
+            other=0.0,
+        )  # [PAGE_SIZE, HEAD_DIM]
+
+        # [HEAD_RATIO_PADDED, HEAD_DIM] @ [HEA"
+NVIDIA_TensorRT-LLM/12642/e0,3,b8_h8_kv8_d128_s512,0,pair,"CompilationError: at 134:15:
+
+        k = tl.load(
+            kv_cache_ptr + cache_base, mask=page_mask_2d, other=0.0
+        )  # [PAGE_SIZE, HEAD_DIM]
+        v = tl.load(
+            kv_cache_ptr + cache_base + cache_stride_kv,
+            mask=page_mask_2d,
+            other=0.0,
+        )  # [PAGE_SIZE, HEAD_DIM]
+
+        # [HEAD_RATIO_PADDED, HEAD_DIM] @ [HEA"
+NVIDIA_TensorRT-LLM/12642/e0,4,b8_h32_kv8_d64_s512,0,pair,"CompilationError: at 134:15:
+
+        k = tl.load(
+            kv_cache_ptr + cache_base, mask=page_mask_2d, other=0.0
+        )  # [PAGE_SIZE, HEAD_DIM]
+        v = tl.load(
+            kv_cache_ptr + cache_base + cache_stride_kv,
+            mask=page_mask_2d,
+            other=0.0,
+        )  # [PAGE_SIZE, HEAD_DIM]
+
+        # [HEAD_RATIO_PADDED, HEAD_DIM] @ [HEA"
+NVIDIA_TensorRT-LLM/12642/e0,5,b8_h32_kv8_d128_s512,1,pair,"CompilationError: at 134:15:
+
+        k = tl.load(
+            kv_cache_ptr + cache_base, mask=page_mask_2d, other=0.0
+        )  # [PAGE_SIZE, HEAD_DIM]
+        v = tl.load(
+            kv_cache_ptr + cache_base + cache_stride_kv,
+            mask=page_mask_2d,
+            other=0.0,
+        )  # [PAGE_SIZE, HEAD_DIM]
+
+        # [HEAD_RATIO_PADDED, HEAD_DIM] @ [HEA"
+NVIDIA_TensorRT-LLM/12642/e0,0,b1_h8_kv8_d64_s64,1,pair,"CompilationError: at 134:15:
+
+        k = tl.load(
+            kv_cache_ptr + cache_base, mask=page_mask_2d, other=0.0
+        )  # [PAGE_SIZE, HEAD_DIM]
+        v = tl.load(
+            kv_cache_ptr + cache_base + cache_stride_kv,
+            mask=page_mask_2d,
+            other=0.0,
+        )  # [PAGE_SIZE, HEAD_DIM]
+
+        # [HEAD_RATIO_PADDED, HEAD_DIM] @ [HEA"
+NVIDIA_TensorRT-LLM/12642/e0,1,b4_h8_kv8_d64_s256,1,pair,"CompilationError: at 134:15:
+
+        k = tl.load(
+            kv_cache_ptr + cache_base, mask=page_mask_2d, other=0.0
+        )  # [PAGE_SIZE, HEAD_DIM]
+        v = tl.load(
+            kv_cache_ptr + cache_base + cache_stride_kv,
+            mask=page_mask_2d,
+            other=0.0,
+        )  # [PAGE_SIZE, HEAD_DIM]
+
+        # [HEAD_RATIO_PADDED, HEAD_DIM] @ [HEA"
+NVIDIA_TensorRT-LLM/12642/e0,2,b4_h32_kv8_d128_s256,1,pair,"CompilationError: at 134:15:
+
+        k = tl.load(
+            kv_cache_ptr + cache_base, mask=page_mask_2d, other=0.0
+        )  # [PAGE_SIZE, HEAD_DIM]
+        v = tl.load(
+            kv_cache_ptr + cache_base + cache_stride_kv,
+            mask=page_mask_2d,
+            other=0.0,
+        )  # [PAGE_SIZE, HEAD_DIM]
+
+        # [HEAD_RATIO_PADDED, HEAD_DIM] @ [HEA"
+NVIDIA_TensorRT-LLM/12642/e0,3,b8_h8_kv8_d128_s512,1,pair,"CompilationError: at 134:15:
+
+        k = tl.load(
+            kv_cache_ptr + cache_base, mask=page_mask_2d, other=0.0
+        )  # [PAGE_SIZE, HEAD_DIM]
+        v = tl.load(
+            kv_cache_ptr + cache_base + cache_stride_kv,
+            mask=page_mask_2d,
+            other=0.0,
+        )  # [PAGE_SIZE, HEAD_DIM]
+
+        # [HEAD_RATIO_PADDED, HEAD_DIM] @ [HEA"
+NVIDIA_TensorRT-LLM/12642/e0,4,b8_h32_kv8_d64_s512,1,pair,"CompilationError: at 134:15:
+
+        k = tl.load(
+            kv_cache_ptr + cache_base, mask=page_mask_2d, other=0.0
+        )  # [PAGE_SIZE, HEAD_DIM]
+        v = tl.load(
+            kv_cache_ptr + cache_base + cache_stride_kv,
+            mask=page_mask_2d,
+            other=0.0,
+        )  # [PAGE_SIZE, HEAD_DIM]
+
+        # [HEAD_RATIO_PADDED, HEAD_DIM] @ [HEA"
+NVIDIA_TensorRT-LLM/12642/e0,5,b8_h32_kv8_d128_s512,2,pair,"CompilationError: at 134:15:
+
+        k = tl.load(
+            kv_cache_ptr + cache_base, mask=page_mask_2d, other=0.0
+        )  # [PAGE_SIZE, HEAD_DIM]
+        v = tl.load(
+            kv_cache_ptr + cache_base + cache_stride_kv,
+            mask=page_mask_2d,
+            other=0.0,
+        )  # [PAGE_SIZE, HEAD_DIM]
+
+        # [HEAD_RATIO_PADDED, HEAD_DIM] @ [HEA"
+NVIDIA_TensorRT-LLM/12642/e0,0,b1_h8_kv8_d64_s64,2,pair,"CompilationError: at 134:15:
+
+        k = tl.load(
+            kv_cache_ptr + cache_base, mask=page_mask_2d, other=0.0
+        )  # [PAGE_SIZE, HEAD_DIM]
+        v = tl.load(
+            kv_cache_ptr + cache_base + cache_stride_kv,
+            mask=page_mask_2d,
+            other=0.0,
+        )  # [PAGE_SIZE, HEAD_DIM]
+
+        # [HEAD_RATIO_PADDED, HEAD_DIM] @ [HEA"
+NVIDIA_TensorRT-LLM/12642/e0,1,b4_h8_kv8_d64_s256,2,pair,"CompilationError: at 134:15:
+
+        k = tl.load(
+            kv_cache_ptr + cache_base, mask=page_mask_2d, other=0.0
+        )  # [PAGE_SIZE, HEAD_DIM]
+        v = tl.load(
+            kv_cache_ptr + cache_base + cache_stride_kv,
+            mask=page_mask_2d,
+            other=0.0,
+        )  # [PAGE_SIZE, HEAD_DIM]
+
+        # [HEAD_RATIO_PADDED, HEAD_DIM] @ [HEA"
+NVIDIA_TensorRT-LLM/12642/e0,2,b4_h32_kv8_d128_s256,2,pair,"CompilationError: at 134:15:
+
+        k = tl.load(
+            kv_cache_ptr + cache_base, mask=page_mask_2d, other=0.0
+        )  # [PAGE_SIZE, HEAD_DIM]
+        v = tl.load(
+            kv_cache_ptr + cache_base + cache_stride_kv,
+            mask=page_mask_2d,
+            other=0.0,
+        )  # [PAGE_SIZE, HEAD_DIM]
+
+        # [HEAD_RATIO_PADDED, HEAD_DIM] @ [HEA"
+NVIDIA_TensorRT-LLM/12642/e0,3,b8_h8_kv8_d128_s512,2,pair,"CompilationError: at 134:15:
+
+        k = tl.load(
+            kv_cache_ptr + cache_base, mask=page_mask_2d, other=0.0
+        )  # [PAGE_SIZE, HEAD_DIM]
+        v = tl.load(
+            kv_cache_ptr + cache_base + cache_stride_kv,
+            mask=page_mask_2d,
+            other=0.0,
+        )  # [PAGE_SIZE, HEAD_DIM]
+
+        # [HEAD_RATIO_PADDED, HEAD_DIM] @ [HEA"
+NVIDIA_TensorRT-LLM/12642/e0,4,b8_h32_kv8_d64_s512,2,pair,"CompilationError: at 134:15:
+
+        k = tl.load(
+            kv_cache_ptr + cache_base, mask=page_mask_2d, other=0.0
+        )  # [PAGE_SIZE, HEAD_DIM]
+        v = tl.load(
+            kv_cache_ptr + cache_base + cache_stride_kv,
+            mask=page_mask_2d,
+            other=0.0,
+        )  # [PAGE_SIZE, HEAD_DIM]
+
+        # [HEAD_RATIO_PADDED, HEAD_DIM] @ [HEA"
+NVIDIA_TensorRT-LLM/14869/e0,3,nemotron_ssm_gens32,0,pair,MemoryError: generator's single FP32 input needs 53687091200 bytes
+NVIDIA_TensorRT-LLM/14869/e0,3,nemotron_ssm_gens32,1,pair,MemoryError: generator's single FP32 input needs 53687091200 bytes
+NVIDIA_TensorRT-LLM/14869/e0,3,nemotron_ssm_gens32,2,pair,MemoryError: generator's single FP32 input needs 53687091200 bytes
+linkedin_Liger-Kernel/384/e0,7,T16384_H8192_qh32_kvh8_bf16,0,compile,numerical check
+linkedin_Liger-Kernel/384/e0,0,H512_T2048_qh32_kvh8_bf16,0,compile,numerical check
+linkedin_Liger-Kernel/384/e0,2,H8192_T2048_qh32_kvh8_bf16,0,compile,numerical check
+linkedin_Liger-Kernel/384/e0,4,T2048_H8192_qh32_kvh8_bf16,0,compile,numerical check
+linkedin_Liger-Kernel/384/e0,5,T4096_H8192_qh32_kvh8_bf16,0,compile,numerical check
+linkedin_Liger-Kernel/384/e0,7,T16384_H8192_qh32_kvh8_bf16,1,compile,numerical check
+linkedin_Liger-Kernel/384/e0,0,H512_T2048_qh32_kvh8_bf16,1,compile,numerical check
+linkedin_Liger-Kernel/384/e0,2,H8192_T2048_qh32_kvh8_bf16,1,compile,numerical check
+linkedin_Liger-Kernel/384/e0,4,T2048_H8192_qh32_kvh8_bf16,1,compile,numerical check
+linkedin_Liger-Kernel/384/e0,5,T4096_H8192_qh32_kvh8_bf16,1,compile,numerical check
+linkedin_Liger-Kernel/384/e0,7,T16384_H8192_qh32_kvh8_bf16,2,compile,numerical check
+linkedin_Liger-Kernel/384/e0,0,H512_T2048_qh32_kvh8_bf16,2,compile,numerical check
+linkedin_Liger-Kernel/384/e0,2,H8192_T2048_qh32_kvh8_bf16,2,compile,numerical check
+linkedin_Liger-Kernel/384/e0,4,T2048_H8192_qh32_kvh8_bf16,2,compile,numerical check
+linkedin_Liger-Kernel/384/e0,5,T4096_H8192_qh32_kvh8_bf16,2,compile,numerical check
+linkedin_Liger-Kernel/618/e0,9,BT16384_H4096_full,0,compile,numerical check
+linkedin_Liger-Kernel/618/e0,9,BT16384_H4096_full,1,compile,numerical check
+linkedin_Liger-Kernel/618/e0,9,BT16384_H4096_full,2,compile,numerical check
+vllm-project_vllm/44340/e0,2,ids4096_b2_channel_bf16,0,compile,"TorchRuntimeError: Dynamo failed to run FX node with fake tensors: call_function <built-in function lshift>(*(1, s78), **{}): got AttributeError(""'LazyExceptionMessage' object has no attribute 'startswith'"")
+
+from user code:
+   File ""/tmp/dslpilot-data/swe-kernel-bench/src/swe_kernel_bench/entries/vllm-project_vllm/44340/e0/source.py"", line 99, in source_impl
+    int"
+vllm-project_vllm/44340/e0,4,ids4096_b4_group256_bf16,0,compile,"TorchRuntimeError: Dynamo failed to run FX node with fake tensors: call_function <built-in function lshift>(*(1, s78), **{}): got AttributeError(""'LazyExceptionMessage' object has no attribute 'startswith'"")
+
+from user code:
+   File ""/tmp/dslpilot-data/swe-kernel-bench/src/swe_kernel_bench/entries/vllm-project_vllm/44340/e0/source.py"", line 99, in source_impl
+    int"
+vllm-project_vllm/44340/e0,5,ids4096_b8_group256_bf16,0,compile,"TorchRuntimeError: Dynamo failed to run FX node with fake tensors: call_function <built-in function lshift>(*(1, s78), **{}): got AttributeError(""'LazyExceptionMessage' object has no attribute 'startswith'"")
+
+from user code:
+   File ""/tmp/dslpilot-data/swe-kernel-bench/src/swe_kernel_bench/entries/vllm-project_vllm/44340/e0/source.py"", line 99, in source_impl
+    int"
+vllm-project_vllm/44340/e0,7,ids17_b4_channel_bf16,0,compile,"TorchRuntimeError: Dynamo failed to run FX node with fake tensors: call_function <built-in function lshift>(*(1, s78), **{}): got AttributeError(""'LazyExceptionMessage' object has no attribute 'startswith'"")
+
+from user code:
+   File ""/tmp/dslpilot-data/swe-kernel-bench/src/swe_kernel_bench/entries/vllm-project_vllm/44340/e0/source.py"", line 99, in source_impl
+    int"
+vllm-project_vllm/44340/e0,9,ids1_b4_channel_bf16,0,compile,"TorchRuntimeError: Dynamo failed to run FX node with fake tensors: call_function <built-in function lshift>(*(1, s78), **{}): got AttributeError(""'LazyExceptionMessage' object has no attribute 'startswith'"")
+
+from user code:
+   File ""/tmp/dslpilot-data/swe-kernel-bench/src/swe_kernel_bench/entries/vllm-project_vllm/44340/e0/source.py"", line 99, in source_impl
+    int"
+vllm-project_vllm/44340/e0,2,ids4096_b2_channel_bf16,1,compile,"TorchRuntimeError: Dynamo failed to run FX node with fake tensors: call_function <built-in function lshift>(*(1, s78), **{}): got AttributeError(""'LazyExceptionMessage' object has no attribute 'startswith'"")
+
+from user code:
+   File ""/tmp/dslpilot-data/swe-kernel-bench/src/swe_kernel_bench/entries/vllm-project_vllm/44340/e0/source.py"", line 99, in source_impl
+    int"
+vllm-project_vllm/44340/e0,4,ids4096_b4_group256_bf16,1,compile,"TorchRuntimeError: Dynamo failed to run FX node with fake tensors: call_function <built-in function lshift>(*(1, s78), **{}): got AttributeError(""'LazyExceptionMessage' object has no attribute 'startswith'"")
+
+from user code:
+   File ""/tmp/dslpilot-data/swe-kernel-bench/src/swe_kernel_bench/entries/vllm-project_vllm/44340/e0/source.py"", line 99, in source_impl
+    int"
+vllm-project_vllm/44340/e0,5,ids4096_b8_group256_bf16,1,compile,"TorchRuntimeError: Dynamo failed to run FX node with fake tensors: call_function <built-in function lshift>(*(1, s78), **{}): got AttributeError(""'LazyExceptionMessage' object has no attribute 'startswith'"")
+
+from user code:
+   File ""/tmp/dslpilot-data/swe-kernel-bench/src/swe_kernel_bench/entries/vllm-project_vllm/44340/e0/source.py"", line 99, in source_impl
+    int"
+vllm-project_vllm/44340/e0,7,ids17_b4_channel_bf16,1,compile,"TorchRuntimeError: Dynamo failed to run FX node with fake tensors: call_function <built-in function lshift>(*(1, s78), **{}): got AttributeError(""'LazyExceptionMessage' object has no attribute 'startswith'"")
+
+from user code:
+   File ""/tmp/dslpilot-data/swe-kernel-bench/src/swe_kernel_bench/entries/vllm-project_vllm/44340/e0/source.py"", line 99, in source_impl
+    int"
+vllm-project_vllm/44340/e0,9,ids1_b4_channel_bf16,1,compile,"TorchRuntimeError: Dynamo failed to run FX node with fake tensors: call_function <built-in function lshift>(*(1, s78), **{}): got AttributeError(""'LazyExceptionMessage' object has no attribute 'startswith'"")
+
+from user code:
+   File ""/tmp/dslpilot-data/swe-kernel-bench/src/swe_kernel_bench/entries/vllm-project_vllm/44340/e0/source.py"", line 99, in source_impl
+    int"
+vllm-project_vllm/44340/e0,2,ids4096_b2_channel_bf16,2,compile,"TorchRuntimeError: Dynamo failed to run FX node with fake tensors: call_function <built-in function lshift>(*(1, s78), **{}): got AttributeError(""'LazyExceptionMessage' object has no attribute 'startswith'"")
+
+from user code:
+   File ""/tmp/dslpilot-data/swe-kernel-bench/src/swe_kernel_bench/entries/vllm-project_vllm/44340/e0/source.py"", line 99, in source_impl
+    int"
+vllm-project_vllm/44340/e0,4,ids4096_b4_group256_bf16,2,compile,"TorchRuntimeError: Dynamo failed to run FX node with fake tensors: call_function <built-in function lshift>(*(1, s78), **{}): got AttributeError(""'LazyExceptionMessage' object has no attribute 'startswith'"")
+
+from user code:
+   File ""/tmp/dslpilot-data/swe-kernel-bench/src/swe_kernel_bench/entries/vllm-project_vllm/44340/e0/source.py"", line 99, in source_impl
+    int"
+vllm-project_vllm/44340/e0,5,ids4096_b8_group256_bf16,2,compile,"TorchRuntimeError: Dynamo failed to run FX node with fake tensors: call_function <built-in function lshift>(*(1, s78), **{}): got AttributeError(""'LazyExceptionMessage' object has no attribute 'startswith'"")
+
+from user code:
+   File ""/tmp/dslpilot-data/swe-kernel-bench/src/swe_kernel_bench/entries/vllm-project_vllm/44340/e0/source.py"", line 99, in source_impl
+    int"
+vllm-project_vllm/44340/e0,7,ids17_b4_channel_bf16,2,compile,"TorchRuntimeError: Dynamo failed to run FX node with fake tensors: call_function <built-in function lshift>(*(1, s78), **{}): got AttributeError(""'LazyExceptionMessage' object has no attribute 'startswith'"")
+
+from user code:
+   File ""/tmp/dslpilot-data/swe-kernel-bench/src/swe_kernel_bench/entries/vllm-project_vllm/44340/e0/source.py"", line 99, in source_impl
+    int"
+vllm-project_vllm/44340/e0,9,ids1_b4_channel_bf16,2,compile,"TorchRuntimeError: Dynamo failed to run FX node with fake tensors: call_function <built-in function lshift>(*(1, s78), **{}): got AttributeError(""'LazyExceptionMessage' object has no attribute 'startswith'"")
+
+from user code:
+   File ""/tmp/dslpilot-data/swe-kernel-bench/src/swe_kernel_bench/entries/vllm-project_vllm/44340/e0/source.py"", line 99, in source_impl
+    int"

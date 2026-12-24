@@ -1,0 +1,58 @@
+[
+  {
+    "tokens": 2048,
+    "vocab": 8192,
+    "width": 256,
+    "ids": "torch.int32",
+    "cfg": {
+      "block_N": 2,
+      "block_D": 256,
+      "threads": 128
+    },
+    "row_tiles": 1024,
+    "exact": true,
+    "offset": 42
+  },
+  {
+    "tokens": 131070,
+    "vocab": 257,
+    "width": 257,
+    "ids": "torch.int64",
+    "cfg": {
+      "block_N": 2,
+      "block_D": 256,
+      "threads": 128
+    },
+    "row_tiles": 65535,
+    "exact": true,
+    "offset": 42
+  },
+  {
+    "tokens": 131071,
+    "vocab": 257,
+    "width": 257,
+    "ids": "torch.int64",
+    "cfg": {
+      "block_N": 2,
+      "block_D": 256,
+      "threads": 128
+    },
+    "row_tiles": 65536,
+    "exact": true,
+    "offset": 42
+  },
+  {
+    "tokens": 131072,
+    "vocab": 131072,
+    "width": 1024,
+    "ids": "torch.int32",
+    "cfg": {
+      "block_N": 2,
+      "block_D": 256,
+      "threads": 128
+    },
+    "row_tiles": 65536,
+    "exact": true,
+    "offset": 0
+  }
+]

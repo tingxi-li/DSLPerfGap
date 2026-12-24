@@ -13,6 +13,13 @@ except Exception:
 
 @tilelang.jit
 def _embedding_kernel(n_size, v_size, d_size, bN=_TUNED.get("block_N", 4), bD=_TUNED.get("block_D", 128)):
+    # The A100 tuning cache picks bN=2. At 131072 tokens grid.y would
+    # exceed the CUDA limit of 65535. Keep the same tiles and swap axes
+    # only when needed, preserving the old launch order for small inputs.
+    rows, cols = (n_size + bN - 1) // bN, (d_size + bD - 1) // bD
+    swap = rows > 65535
+    grid_x, grid_y = (rows, cols) if swap else (cols, rows)
+
     @T.prim_func
     def func(
         ids: T.Tensor((n_size,), "int32"),
@@ -20,7 +27,9 @@ def _embedding_kernel(n_size, v_size, d_size, bN=_TUNED.get("block_N", 4), bD=_T
         W: T.Tensor((v_size, d_size), "float32"),
         Out: T.Tensor((n_size, d_size), "float32"),
     ):
-        with T.Kernel(T.ceildiv(d_size, bD), T.ceildiv(n_size, bN), threads=_TUNED.get("threads", 128)) as (bx, by):
+        with T.Kernel(grid_x, grid_y, threads=_TUNED.get("threads", 128)) as (gx, gy):
+            bx = gy if swap else gx
+            by = gx if swap else gy
             out_local = T.alloc_fragment((bN, bD), "float32")
             T.clear(out_local)
             for i, j in T.Parallel(bN, bD):

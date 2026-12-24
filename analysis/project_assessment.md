@@ -1,5 +1,7 @@
 # Should DSLPerfGap continue?
 
+> This assessment predates the [A100 pilot and revised interpretation](a100_pilot_zh.md). The archived two-device comparisons below also vary the software stack.
+
 **Yes, with a bounded experiment and a substantial rewrite.** For a full software engineering paper, center the study on the decision to merge a GPU kernel optimization. A change can pass numerical checks and win a timing comparison on the developer's GPU, yet hurt users on another supported GPU or input shape. How often does that happen, what changes cause it, and how cheaply can a maintainer catch it?
 
 If new experiments are infeasible, publish a narrower workshop or experience paper on the reproducible cases. I would retire the broad benchmark critique and the claim of a validated screening method now.

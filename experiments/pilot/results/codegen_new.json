@@ -1,0 +1,54 @@
+{
+  "before_80": [],
+  "before_90a": [],
+  "log_softmax_80": [
+    "*(uint4*)(C + ((((((int)blockIdx.x) * 32768) + (t_2 * 4096)) + (i_3 * 2048)) + (((int)threadIdx.x) * 8))) = *(uint4*)(C_local_cast_2 + 0);"
+  ],
+  "log_softmax_90a": [
+    "*(uint4*)(C + ((((((int)blockIdx.x) * 32768) + (t_2 * 4096)) + (i_3 * 2048)) + (((int)threadIdx.x) * 8))) = *(uint4*)(C_local_cast_2 + 0);"
+  ],
+  "softmax_80": [
+    "*(uint4*)(C + ((((((int)blockIdx.x) * 32768) + (t_2 * 4096)) + (i_3 * 2048)) + (((int)threadIdx.x) * 8))) = *(uint4*)(C_local_cast_2 + 0);"
+  ],
+  "softmax_90a": [
+    "*(uint4*)(C + ((((((int)blockIdx.x) * 32768) + (t_2 * 4096)) + (i_3 * 2048)) + (((int)threadIdx.x) * 8))) = *(uint4*)(C_local_cast_2 + 0);"
+  ],
+  "frag512_80": [
+    "for (int rv = 0; rv < 512; ++rv) {",
+    "for (int i_1 = 0; i_1 < 512; ++i_1) {",
+    "for (int rv_1 = 0; rv_1 < 512; ++rv_1) {",
+    "C[((((int)blockIdx.x) * 2) + (((int)threadIdx.x) & 1))] = (run_max[0] + logf(run_sum[0]));"
+  ],
+  "frag512_90a": [
+    "for (int rv = 0; rv < 512; ++rv) {",
+    "for (int i_1 = 0; i_1 < 512; ++i_1) {",
+    "for (int rv_1 = 0; rv_1 < 512; ++rv_1) {",
+    "C[((((int)blockIdx.x) * 2) + (((int)threadIdx.x) & 1))] = (run_max[0] + logf(run_sum[0]));"
+  ],
+  "frag1024_80": [
+    "C[((((int)blockIdx.x) * 2) + (((int)threadIdx.x) & 1))] = (run_max[0] + logf(run_sum[0]));"
+  ],
+  "frag1024_90a": [
+    "C[((((int)blockIdx.x) * 2) + (((int)threadIdx.x) & 1))] = (run_max[0] + logf(run_sum[0]));"
+  ],
+  "frag2048_80": [
+    "for (int i = 0; i < 512; ++i) {",
+    "C[((((int)blockIdx.x) * 2) + (((int)threadIdx.x) & 1))] = (run_max[0] + logf(run_sum[0]));"
+  ],
+  "frag2048_90a": [
+    "for (int i = 0; i < 512; ++i) {",
+    "C[((((int)blockIdx.x) * 2) + (((int)threadIdx.x) & 1))] = (run_max[0] + logf(run_sum[0]));"
+  ],
+  "frag4096_80": [
+    "C[((((int)blockIdx.x) * 2) + (((int)threadIdx.x) & 1))] = (run_max[0] + logf(run_sum[0]));"
+  ],
+  "frag4096_90a": [
+    "C[((((int)blockIdx.x) * 2) + (((int)threadIdx.x) & 1))] = (run_max[0] + logf(run_sum[0]));"
+  ],
+  "frag8192_80": [
+    "C[((((int)blockIdx.x) * 2) + (((int)threadIdx.x) & 1))] = (run_max[0] + logf(run_sum[0]));"
+  ],
+  "frag8192_90a": [
+    "C[((((int)blockIdx.x) * 2) + (((int)threadIdx.x) & 1))] = (run_max[0] + logf(run_sum[0]));"
+  ]
+}

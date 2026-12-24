@@ -1,0 +1,5 @@
+The bN=2 A100 launch on the previous embedding source exceeded grid.y.
+0b32a3f05958b6707b4704fd9fd1e3c457d867a3
+	func_kernel<<<dim3(4, 65536, 1), dim3(128, 1, 1), 0, stream>>>(Out, W, ids, mask);
+{'block_N': 2, 'block_D': 256, 'threads': 128}
+RuntimeError: Kernel call failed: func_kernel: cudaErrorInvalidConfiguration - invalid configuration argument
