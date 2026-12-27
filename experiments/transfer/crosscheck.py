@@ -251,6 +251,48 @@ def compare(table):
         for name in [GOOD,BAD,OPEN,INVALID]:
             assert int(q[name])==verdicts[name]
     print("Reconciled",num_steps,"supplementary effects and the primary exclusion summaries")
+    if not (table/"grid.csv").exists():
+        return
+    def endpoint(k,s,i,name,absolute):
+        lo,hi=bounds[k,s,"joint",i,name,"ratio"]
+        dl,dh=bounds[k,s,"joint",i,name,"delta_us"]
+        if lo>1.20 and (not absolute or dl>2):
+            return "loss"
+        if hi<1/1.10 and (not absolute or dh<-2):
+            return "gain"
+        return "other"
+    grid=read(table/"grid.csv")
+    assert len(grid)==66
+    for t in grid:
+        k=t["case"]
+        ss=("evict","immediate") if t["scope"]=="both" else [t["scope"]]
+        for state,target in (("gain","fast_ids"),("loss","slow_ids")):
+            ids=[z["index"] for z in settings if z["case"]==k and
+                 all(endpoint(k,s,z["index"],"new/base",int(t["absolute"]))==state for s in ss)]
+            assert ids==t[target].split()
+    for t in read(table/"agreement.csv"):
+        if t["subset"] not in {"all","secondary","fresh"}:
+            continue
+        count=Counter()
+        positive=Counter()
+        for v in settings:
+            k,i=v["case"],v["index"]
+            if primary_rows[k]["family"]!="L":
+                continue
+            if t["subset"]=="secondary" and int(i) in pairs[k,"primary"]:
+                continue
+            if t["subset"]=="fresh" and k=="ggml":
+                continue
+            state,w,narrow=[endpoint(k,t["scope"],i,metric,int(t["absolute"]))
+                            for metric in ["new/base","w32/w1","w4/w32"]]
+            if state==t["endpoint"]:
+                count[k]+=1
+                if ((w=="loss" or t["pattern"]=="narrow_gain") and
+                    (narrow=="gain" or t["pattern"]=="wide_loss")):
+                    positive[k]+=1
+        assert (sum(count.values()),sum(positive.values()))==(int(t["n"]),int(t["matches"]))
+        same(mean(positive[k]/n for k,n in count.items()),t["per_pr"])
+    print("Reconciled all PR endpoint sets and study-wide alignment counts")
 
 
 if __name__=="__main__":

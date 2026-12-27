@@ -14,6 +14,7 @@ from .design import (CASES, WIDTH, SPLIT, ROUNDS, SCOPES, BLOCKS, ORDERS, BY_CAS
                      spec, pairs, read, write)
 from .records import TABLES, identity, files, raw, OVERLAP
 from .effects import bounds, CHECKS
+from .layout import unpack
 
 
 def decomposition(k,scope,samples):
@@ -133,6 +134,7 @@ def more(base):
     assert ntails<200000
     write(base/"scope.csv",compare_sources())
     write(base/"launches.csv",launch_ledger(base,TABLES.parent/"build"))
+    write(base/"placement.csv",placement())
     write(base/"steps.csv",extra)
     write(base/"transfer.csv",sense(table))
     write(base/"descriptive_tails.csv",[dict(registered=int(main["tails"]),supplement=ntails-int(main["tails"]),
@@ -167,6 +169,23 @@ def launch_ledger(base,build):
                            **{x:section[x] for x in ("shuffle","atomic","fence","barrier")})
     assert equivalences=={(k,pairs(k)[0]["b"]) for k in ("scx","ggml")} | {
         (k,pairs(k)[0]["a"]) for k in ("sgl","flash","tona")}
+
+
+def placement():
+    """Observed useful blocks per SM over each untimed run, never concurrent occupancy."""
+    for k in SPLIT:
+        for r in (1,2):
+            items=[v for v in files(raw(k,r,RESULTS/"raw")) if v["kind"]=="trace"]
+            for v in sorted(items,key=lambda x:(x["index"],x["arm"])):
+                ids,steps=np.split(unpack(v["raw"]),2)
+                assert np.array_equal(steps>0,ids>0)
+                hist=Counter(map(int,ids[steps>0]))
+                assert len(hist)==v["sms"] and sum(hist.values())==v["blocks"]
+                per_sm=Counter(hist.values())
+                per_sm[0]=108-len(hist)
+                yield dict(**spec(k)[v["index"]],process=r,arm=v["arm"],launched=len(ids),
+                           useful=v["blocks"],sms=len(hist),max_per_sm=max(hist.values()),
+                           counts_to_sm_frequency=" ".join(f"{n}={c}" for n,c in sorted(per_sm.items())))
 
 
 if __name__=="__main__":
