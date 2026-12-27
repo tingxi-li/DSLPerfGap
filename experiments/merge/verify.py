@@ -172,6 +172,7 @@ STAGES = {
     "bags": ["bags_report"],
     "segments": ["segments_report"],
     "sparse_transfer": ["sparse_transfer"],
+    "mapping": ["mapping_report"],
     "triplets": ["triplets_report"],
     "greedy": ["greedy_report"],
     "unflagged": ["unflagged_report"],
@@ -324,7 +325,7 @@ def populate(root, dest):
     for name in ("backend","tuning","mix","mix_decode","clock_preflight",
                  "neighbors_preflight","coat_preflight","mlp_preflight","light_preflight","greedy_preflight",
                  "unit_dispatch_preflight","rms_model_preflight","triplets_preflight","unflagged_preflight",
-                 "light_clock_preflight","bags_preflight","segments_preflight"):
+                 "light_clock_preflight","bags_preflight","segments_preflight","mapping_preflight"):
         archived=root.parent/"attempts"/name
         if archived.is_dir():
             shutil.copytree(archived,output.parent/"attempts"/name)
