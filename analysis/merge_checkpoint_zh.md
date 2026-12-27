@@ -1,5 +1,7 @@
 # A100 阶段结果与暂停记录
 
+> 本页保留提交 `3a603d3` 时的历史快照。之后补完两组 FBGEMM 实验和四份实现的分工对照。最终范围见[收尾报告](merge_rq_zh.md)、[复核说明](../experiments/merge/RQ_EVIDENCE.md)与[最新队列](../experiments/merge/a100_close.csv)。下文的计数与命令按原时点解读。
+
 **When GPU Kernel Optimizations Regress: An Empirical Study of Workload Sensitivity and Model-Level Impact**
 
 2026-12-27 UTC。当前批次于 00:27:21 完成。后续队列已停止，GPU 已释放，没有自动恢复任务。

@@ -14,6 +14,8 @@ SUBSET={"check_dispatch","check_lineage","check_native","check_replication","ci_
         "ci_router","cohort","dispatch","history","initial_native","lineage","native",
         "oracle","preflight","router_checks"}
 PORTABLE=(
+    "analysis/merge_rq_zh.md","work/a100-findings.pdf","work/rq-workloads.html",
+    "work/rq-reversals.pdf","work/rq-mechanisms.pdf",
     "work/consumer-coverage.pdf","work/segment-layout.pdf","analysis/merge_sparse_zh.md","work/sparse-study.pdf",
     "analysis/merge_neighbors_zh.md","work/neighbors-study.pdf","work/merge-review.html","work/published-models.pdf","work/coat-layout.pdf","work/nf4-execution.pdf","work/dispatch-controls.pdf",
     "analysis/merge_digest_zh.md","work/merge-digest.pdf","work/groupnorm-sites.pdf","work/groupnorm-controls.pdf",
@@ -24,7 +26,7 @@ PORTABLE=(
     "analysis/merge_study_zh.md","work/merge-study.pdf","work/merge-explorer.html","work/model-impact.html",
 )
 DEFAULT=ROOT/"work"/"merge-audit.zip"
-A100_SNAPSHOT=ROOT/"work"/"merge-checkpoint.zip"
+A100_SNAPSHOT=ROOT/"work"/"merge-a100.zip"
 TIMINGS=ROOT/"work"/"merge-timing.zip"
 EVIDENCE=ROOT/"work"/"merge-evidence.zip"
 NMS=ROOT/"work"/"nms-evidence.zip"
@@ -756,46 +758,55 @@ def member(name,folder="merge-study"):
 
 def a100_snapshot():
     """Freeze the measured portion of the plan without inventing files for held studies."""
-    from .verify import ordered
-    stages=(HERE/"a100_stages.txt").read_text().split()
-    assert len(stages)==162 and ordered(stages)==stages
-    assert {"integrity","forward_clock","public_chain"}.issubset(stages)
-    assert not set(stages).intersection({"routed","consumer_coverage","bags","segments","mlp_queue"})
-    with (HERE/"a100_pause.csv").open() as f:
+    from .verify import snapshot_stages
+    stages=snapshot_stages()
+    assert len(stages)==168
+    assert {"integrity","forward_clock","public_chain","bags","segments","sparse_transfer",
+            "mapping","mapping_rebuild","rq_evidence"}.issubset(stages)
+    assert not set(stages).intersection({"routed","consumer_coverage","mlp_queue"})
+    with (HERE/"a100_close.csv").open() as f:
         todo=list(csv.DictReader(f))
-    assert sum(r["state"]=="paused" for r in todo)==61
+    with (HERE/"a100_pause.csv").open() as f:
+        previous=list(csv.DictReader(f))
+    assert [r for r in previous if r["group"] not in ("bags","segments")]==[
+        r for r in todo if r["state"]!="completed"]
+    assert sum(r["state"]=="paused" for r in todo)==57
+    assert len({r["group"] for r in todo if r["state"]=="paused"})==13
+    assert sorted((r["group"],r["args"]) for r in todo if r["state"]=="completed")==[
+        (group,arg) for group in ("bags","mapping","segments") for arg in ("","--smoke")]
     for r in todo:
         if r["state"]=="paused" and r["target"]:
             assert not (HERE/r["target"]).exists()
+        if r["state"]=="completed":
+            base=(HERE/"attempts"/(r["group"]+"_preflight") if r["args"] else RESULTS/r["group"])
+            assert sorted(base.glob("*.jsonl.gz"))==[HERE/p for p in r["recorded_files"].split()]
         for name,h in zip(r["recorded_files"].split(),r["sha256"].split(),strict=True):
             assert sha256((HERE/name).read_bytes()).hexdigest()==h
-    assert len(list((RESULTS/"forward_clock").glob("*.jsonl.gz")))==18
-    assert len(list((RESULTS/"author_orders").glob("*.jsonl.gz")))==408
-    held={"work/consumer-coverage.pdf","work/segment-layout.pdf","analysis/merge_sparse_zh.md",
-          "work/sparse-study.pdf","work/dispatch-controls.pdf"}
+    for name,n in {"forward_clock":18,"author_orders":408,"bags":6,"segments":3,"mapping":12}.items():
+        assert len(list((RESULTS/name).glob("*.jsonl.gz")))==n
+    held={"work/consumer-coverage.pdf","work/dispatch-controls.pdf"}
     assert held<=set(PORTABLE)
     docs=[p for p in PORTABLE if p not in held]+["analysis/merge_checkpoint_zh.md"]
-    return sorted(files(False,portable=docs)),"merge-checkpoint", """# A100 study checkpoint, 27 December 2026
+    return sorted(files(False,portable=docs)),"merge-a100", """# A100 study closeout, 27 December 2026
 
-Read [the scope and measured findings](analysis/merge_checkpoint_zh.md),
-[the illustrated overview](work/merge-digest.pdf) or the
-[offline PR explorer](work/merge-review.html). The last measurement is a
-same-clock replication of two NF4 changes. The main study has 174 changes.
-The paired public panel has 17 changes. Consumer evidence in that follow-up
-is limited to the eight initially positive changes and their 552 settings.
+**When GPU Kernel Optimizations Regress**
+*An Empirical Study of Workload Sensitivity and Model-Level Impact*
 
-GPU collection is paused. [The queue ledger](experiments/merge/a100_pause.csv)
-includes two preserved MoE runs and an MLP preflight. No estimate uses these
-as a completed group. Future protocols and test plans are included for
-provenance. They are not observations. No weights or GPU are required to
-check these results. Do not use the unfiltered verifier on this checkpoint.
+Start with the [15-page report](work/a100-findings.pdf), [table links](analysis/merge_rq_zh.md)
+and [offline explorer of 125 admitted PRs](work/rq-workloads.html).
+The [reproduction guide](experiments/merge/RQ_EVIDENCE.md) distinguishes
+the 174 landed changes, the optional FBGEMM diagnostics, and the model
+studies. Raw measurements, code, plans, input definitions, source pins,
+build digests and interpretation limits are included. The [remaining
+queue](experiments/merge/a100_close.csv) is paused. No model weights,
+network or GPU access is necessary for the archived analysis.
 
 From this directory, with Python 3.12 and the versions pinned in
 experiments/merge/audit-requirements.txt, run the following offline checks.
 
 ~~~bash
 sha256sum --quiet -c FILES.sha256
-python -m experiments.merge.verify --stage $(cat experiments/merge/a100_stages.txt) --jobs 4
+python -m experiments.merge.verify --a100 --jobs 4
 python -m experiments.merge.partitions --partial
 python -m unittest discover -t . -s experiments/merge -p 'test_*.py'
 ~~~
@@ -809,6 +820,10 @@ python3 -I -S experiments/merge/check_author_orders.py
 python3 -I -S experiments/merge/check_published.py
 python3 -I -S experiments/merge/check_published_points.py
 python3 -I -S experiments/merge/check_clock.py
+python3 -I -S experiments/merge/check_rq.py
+python3 -I -S experiments/merge/check_bags.py
+python3 -I -S experiments/merge/check_segments.py
+python3 -I -S experiments/merge/check_mapping.py
 ~~~
 
 The snapshot was built with python -m experiments.merge.bundle --a100-snapshot.

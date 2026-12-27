@@ -136,6 +136,11 @@ split
 bnb
 forward_clock
 light
+bags
+segments
+sparse_transfer
+mapping
+mapping_rebuild
 greedy
 device_panels
 wan
@@ -159,4 +164,5 @@ nms_models
 nms_cap
 nms_heap
 nms_offset
+rq_evidence
 integrity

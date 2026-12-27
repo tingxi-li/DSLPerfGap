@@ -1,4 +1,24 @@
-# Correct but Slow — Artifact
+# When GPU Kernel Optimizations Regress
+
+*An Empirical Study of Workload Sensitivity and Model-Level Impact*
+
+The current study follows landed GPU optimizations from held-out inputs
+to controlled implementation changes and inference in models. Of 125
+changes passing the study's development screen, 18 both sped up and
+regressed on different held-out inputs on one A100. These counts describe
+the recorded workloads. They do not estimate a project-wide failure rate.
+
+- [15-page A100 report in Chinese](work/a100-findings.pdf) and [the edition with links to evidence](analysis/merge_rq_zh.md)
+- [Explore 1,533 held-out inputs](work/rq-workloads.html) by saving the HTML and opening it locally
+- [Matched interventions in four implementations](experiments/merge/MAPPING.md) and [the FBGEMM study](work/sparse-study.pdf)
+- [Reproduce the A100 analysis](experiments/merge/RQ_EVIDENCE.md), [inspect the final queue](experiments/merge/a100_close.csv) or [browse earlier reports](analysis/merge/README.md)
+
+The A100 measurements for this paper are closed. Further measurements are
+paused. The compiler stack was fixed throughout the primary comparison.
+
+---
+
+# Original artifact for Correct but Slow
 
 *Supporting artifact for the paper "Correct but Slow: An Empirical Study of the GPU Kernel Evaluation Gap in Modern Domain-Specific Languages."*
 
@@ -9,12 +29,9 @@
 > evaluation problem**: we show where existing benchmarks miss it, why the gap arises, and how to
 > detect it without exhaustive benchmark coverage.
 
-This repository is the supporting artifact for the paper. It reproduces every table and headline
-number, and contains the benchmark suite, the agentic kernel-optimization loop, and all root-cause
-and heuristic experiments. The paper's appendices — threats to validity, the cross-architecture
-generalization study, the per-kernel efficiency table, and full reproducibility details — are
-included inline in the paper itself (see its appendix); every "see the supplementary material"
-pointer in the main text resolves there.
+The following guide describes the earlier submission. Its experiment
+numbers, research questions and Nsight Compute workflow refer to that
+version. The A100 study above can be audited without hardware counters.
 
 ---
 
@@ -44,7 +61,7 @@ The paper's argument spans three coupled subsystems, each with a distinct role:
 - **`experiments/`** — the analysis harness. The **RQ1** benchmark survey + "passes-but-slow"
   demonstration, the **RQ2** Nsight Compute root-cause sweep, and the **RQ3** roofline/comparability
   heuristic validation. GPU-portable: every output is namespaced under `results/<gpu_slug>/`.
-- **`AKO4ALL/`** — the agentic kernel-optimization loop. A coding agent iteratively rewrites a
+- **`AKO4ALL/`** — a third-party optimization framework adapted for the original experiments. A coding agent iteratively rewrites a
   single kernel for speed under a strict, anti-reward-hacking protocol. Source of the **RQ3**
   optimization-pattern evidence (the recovered kernels).
 

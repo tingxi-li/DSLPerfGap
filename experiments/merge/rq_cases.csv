@@ -1,0 +1,19 @@
+frame,pr,case,anchor,contrast,limit
+A,6818,MoE routing,transport,Compare the benchmark extraction with the historical CUDA path,No original slow point replicated in the Git build
+A,2752,Top-P,air-blocks,Vary probabilities and force blocks per row,Changed input values and top-p semantics require separate checks
+A,1112,GroupNorm,gn-tile,Separate tile size from compile-time extent,Both boundaries do not respond to the same change
+A,13321,INT4 MoE,moe-clear,Move output clearing outside the timed region,This alternative does not explain the losses and the isolated projection is not a layer
+A,16828,Paged Attention,kv-design,Switch the prefill computation and change V layout separately,The trigger and the extra cost at decode answer different questions
+A,20331,INT8,int8-lanes,Compare contiguous and striped reads with inactive-path controls,The memory transaction count was not measured
+B,952,Argmax,reduce-recover,Change columns per tile at a fixed row configuration,Grid count and memory behavior can both change
+B,12859,Any,any-steps,Move the first true value and partition the reduction,Work on the longest task and the total work can differ
+I,28713,Top-K,ggml-topk,Restore dispatch thresholds and check which kernel executes,Graph capture also changes the parent algorithm
+J,4012,OneHot,evidence-chain,Force dense writes with and without the extra initialization,The original loss does not clear the simultaneous replication test
+J,4989,GatherElements,gather-work,Change the number of items processed per thread,Fewer losses can also mean fewer gains
+J,11053,Tile,tile-switch,Force input or output scheduling and compare actual repair,The separate split control changes input rereads
+K,46170,GroupNorm,joint-reverse,Fix the block size on the moments node,Same input does not imply the same slow case in Liger
+K,122970,Softmax,soft-evidence,Restore block geometry and shared-memory dispatch,One original loss is missing from the matched grid
+K,144679,Softmax,soft-retention,Restore the warp cutoff and register dispatch separately and jointly,Removing a loss can remove an existing gain
+L,43354,Repeat,packing-block,Assign threads to rows and vary the placement of counts,New width experiment uses separate inputs and changes addresses across lanes
+L,151917,Gather,lanes-matched,Compare explicit arguments and layouts,No matched code intervention on the original slow cases
+M,4529,Expert indexing,dispatch-data,Compare allocation and index construction on routed inputs,Joint sensitivity loses the case and the operator does not include the experts

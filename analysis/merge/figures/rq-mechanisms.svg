@@ -1,0 +1,101 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 776 478" font-family="Lato, Noto Sans CJK SC, sans-serif" role="img"><title>Changing work assignment at two endpoints per implementation</title>
+<rect x="0.000" y="0.000" width="776.000" height="478.000" fill="#ffffff" opacity="1"/>
+<text x="4.00" y="18.00" font-size="16" fill="#122b3b" font-weight="700" text-anchor="start">Controlled time ratio at A and B</text>
+<rect x="327.000" y="9.000" width="8.000" height="8.000" fill="#325a91" opacity="1"/>
+<text x="341.00" y="18.00" font-size="14" fill="#325a91" font-weight="700" text-anchor="start">A</text>
+<circle cx="378.000" cy="13.000" r="4" fill="#00746c"/>
+<text x="388.00" y="18.00" font-size="14" fill="#00746c" font-weight="700" text-anchor="start">B</text>
+<text x="562.00" y="18.00" font-size="13" fill="#122b3b" font-weight="700" text-anchor="end">ΔA (µs)</text>
+<text x="660.00" y="18.00" font-size="13" fill="#122b3b" font-weight="700" text-anchor="end">ΔB (µs)</text>
+<text x="766.00" y="18.00" font-size="13" fill="#122b3b" font-weight="700" text-anchor="end">Q</text>
+<rect x="2.000" y="35.000" width="772.000" height="47.000" fill="#eaf1f5" opacity="1"/>
+<text x="9.00" y="52.00" font-size="14" fill="#122b3b" font-weight="700" text-anchor="start">L   ·   Assign 4 instead of 32 threads per list</text>
+<text x="9.00" y="71.00" font-size="13" fill="#516b7b" font-weight="400" text-anchor="start">131,072 lists. A has 32 items per list. B has one. All 512 blocks do useful work.</text>
+<line x1="174.000" y1="86.000" x2="174.000" y2="182.000" stroke="#b8c9d0" stroke-width="0.8"/>
+<text x="174.00" y="202.00" font-size="13" fill="#516b7b" font-weight="400" text-anchor="middle">1/16</text>
+<line x1="248.000" y1="86.000" x2="248.000" y2="182.000" stroke="#b8c9d0" stroke-width="0.8"/>
+<text x="248.00" y="202.00" font-size="13" fill="#516b7b" font-weight="400" text-anchor="middle">1/8</text>
+<line x1="322.000" y1="86.000" x2="322.000" y2="182.000" stroke="#b8c9d0" stroke-width="0.8"/>
+<text x="322.00" y="202.00" font-size="13" fill="#516b7b" font-weight="400" text-anchor="middle">1/4</text>
+<line x1="396.000" y1="86.000" x2="396.000" y2="182.000" stroke="#b8c9d0" stroke-width="0.8"/>
+<text x="396.00" y="202.00" font-size="13" fill="#516b7b" font-weight="400" text-anchor="middle">1/2</text>
+<line x1="470.000" y1="86.000" x2="470.000" y2="182.000" stroke="#516b7b" stroke-width="1.4"/>
+<text x="470.00" y="202.00" font-size="13" fill="#122b3b" font-weight="700" text-anchor="middle">1</text>
+<line x1="459.825" y1="86.000" x2="459.825" y2="182.000" stroke="#516b7b" stroke-width="0.8" stroke-dasharray="3 3"/>
+<text x="5.00" y="108.00" font-size="14" fill="#122b3b" font-weight="700" text-anchor="start">Repeat</text>
+<text x="5.00" y="124.00" font-size="12" fill="#516b7b" font-weight="400" text-anchor="start">#43354  ·  source</text>
+<line x1="464.524" y1="104.000" x2="362.002" y2="116.000" stroke="#b8c9d0" stroke-width="1.1"/>
+<line x1="459.041" y1="104.000" x2="467.297" y2="104.000" stroke="#325a91" stroke-width="2.3"/>
+<line x1="459.041" y1="101.000" x2="459.041" y2="107.000" stroke="#325a91" stroke-width="1.3"/>
+<line x1="467.297" y1="101.000" x2="467.297" y2="107.000" stroke="#325a91" stroke-width="1.3"/>
+<rect x="460.624" y="100.100" width="7.800" height="7.800" fill="#325a91" opacity="1"/>
+<text x="562.00" y="114.00" font-size="14" fill="#122b3b" font-weight="600" text-anchor="end">−2.05</text>
+<line x1="352.713" y1="116.000" x2="365.287" y2="116.000" stroke="#00746c" stroke-width="2.3"/>
+<line x1="352.713" y1="113.000" x2="352.713" y2="119.000" stroke="#00746c" stroke-width="1.3"/>
+<line x1="365.287" y1="113.000" x2="365.287" y2="119.000" stroke="#00746c" stroke-width="1.3"/>
+<circle cx="362.002" cy="116.000" r="3.9" fill="#00746c"/>
+<text x="660.00" y="114.00" font-size="14" fill="#122b3b" font-weight="600" text-anchor="end">−21.50</text>
+<text x="766.00" y="114.00" font-size="14" fill="#00746c" font-weight="700" text-anchor="end">0.382</text>
+<text x="5.00" y="156.00" font-size="14" fill="#122b3b" font-weight="700" text-anchor="start">Bounds check</text>
+<text x="5.00" y="172.00" font-size="12" fill="#516b7b" font-weight="400" text-anchor="start">#6835  ·  transfer</text>
+<line x1="3.000" y1="134.000" x2="773.000" y2="134.000" stroke="#b8c9d0" stroke-width="0.7"/>
+<line x1="446.572" y1="152.000" x2="343.621" y2="164.000" stroke="#b8c9d0" stroke-width="1.1"/>
+<line x1="443.831" y1="152.000" x2="449.272" y2="152.000" stroke="#325a91" stroke-width="2.3"/>
+<line x1="443.831" y1="149.000" x2="443.831" y2="155.000" stroke="#325a91" stroke-width="1.3"/>
+<line x1="449.272" y1="149.000" x2="449.272" y2="155.000" stroke="#325a91" stroke-width="1.3"/>
+<rect x="442.672" y="148.100" width="7.800" height="7.800" fill="#325a91" opacity="1"/>
+<text x="562.00" y="162.00" font-size="14" fill="#122b3b" font-weight="600" text-anchor="end">−13.82</text>
+<line x1="341.465" y1="164.000" x2="350.511" y2="164.000" stroke="#00746c" stroke-width="2.3"/>
+<line x1="341.465" y1="161.000" x2="341.465" y2="167.000" stroke="#00746c" stroke-width="1.3"/>
+<line x1="350.511" y1="161.000" x2="350.511" y2="167.000" stroke="#00746c" stroke-width="1.3"/>
+<circle cx="343.621" cy="164.000" r="3.9" fill="#00746c"/>
+<text x="660.00" y="162.00" font-size="14" fill="#122b3b" font-weight="600" text-anchor="end">−34.82</text>
+<text x="766.00" y="162.00" font-size="14" fill="#00746c" font-weight="700" text-anchor="end">0.387</text>
+<rect x="2.000" y="222.000" width="772.000" height="47.000" fill="#eaf1f5" opacity="1"/>
+<text x="9.00" y="239.00" font-size="14" fill="#122b3b" font-weight="700" text-anchor="start">G   ·   Use 32 instead of 2 working blocks per task</text>
+<text x="9.00" y="258.00" font-size="13" fill="#516b7b" font-weight="400" text-anchor="start">Fixed total payload. A has 256 tasks with 32 steps. B has 4 with 2,048 steps.</text>
+<line x1="174.000" y1="273.000" x2="174.000" y2="369.000" stroke="#b8c9d0" stroke-width="0.8"/>
+<text x="174.00" y="389.00" font-size="13" fill="#516b7b" font-weight="400" text-anchor="middle">1/16</text>
+<line x1="248.000" y1="273.000" x2="248.000" y2="369.000" stroke="#b8c9d0" stroke-width="0.8"/>
+<text x="248.00" y="389.00" font-size="13" fill="#516b7b" font-weight="400" text-anchor="middle">1/8</text>
+<line x1="322.000" y1="273.000" x2="322.000" y2="369.000" stroke="#b8c9d0" stroke-width="0.8"/>
+<text x="322.00" y="389.00" font-size="13" fill="#516b7b" font-weight="400" text-anchor="middle">1/4</text>
+<line x1="396.000" y1="273.000" x2="396.000" y2="369.000" stroke="#b8c9d0" stroke-width="0.8"/>
+<text x="396.00" y="389.00" font-size="13" fill="#516b7b" font-weight="400" text-anchor="middle">1/2</text>
+<line x1="470.000" y1="273.000" x2="470.000" y2="369.000" stroke="#516b7b" stroke-width="1.4"/>
+<text x="470.00" y="389.00" font-size="13" fill="#122b3b" font-weight="700" text-anchor="middle">1</text>
+<line x1="459.825" y1="273.000" x2="459.825" y2="369.000" stroke="#516b7b" stroke-width="0.8" stroke-dasharray="3 3"/>
+<text x="5.00" y="295.00" font-size="14" fill="#122b3b" font-weight="700" text-anchor="start">Tile</text>
+<text x="5.00" y="311.00" font-size="12" fill="#516b7b" font-weight="400" text-anchor="start">#11053  ·  source</text>
+<line x1="466.381" y1="291.000" x2="339.541" y2="303.000" stroke="#b8c9d0" stroke-width="1.1"/>
+<line x1="459.134" y1="291.000" x2="470.000" y2="291.000" stroke="#325a91" stroke-width="2.3"/>
+<line x1="459.134" y1="288.000" x2="459.134" y2="294.000" stroke="#325a91" stroke-width="1.3"/>
+<line x1="470.000" y1="288.000" x2="470.000" y2="294.000" stroke="#325a91" stroke-width="1.3"/>
+<rect x="462.481" y="287.100" width="7.800" height="7.800" fill="#325a91" opacity="1"/>
+<text x="562.00" y="301.00" font-size="14" fill="#122b3b" font-weight="600" text-anchor="end">−1.02</text>
+<line x1="336.256" y1="303.000" x2="342.728" y2="303.000" stroke="#00746c" stroke-width="2.3"/>
+<line x1="336.256" y1="300.000" x2="336.256" y2="306.000" stroke="#00746c" stroke-width="1.3"/>
+<line x1="342.728" y1="300.000" x2="342.728" y2="306.000" stroke="#00746c" stroke-width="1.3"/>
+<circle cx="339.541" cy="303.000" r="3.9" fill="#00746c"/>
+<text x="660.00" y="301.00" font-size="14" fill="#122b3b" font-weight="600" text-anchor="end">−80.90</text>
+<text x="766.00" y="301.00" font-size="14" fill="#00746c" font-weight="700" text-anchor="end">0.305</text>
+<text x="5.00" y="343.00" font-size="14" fill="#122b3b" font-weight="700" text-anchor="start">Segment sum</text>
+<text x="5.00" y="359.00" font-size="12" fill="#516b7b" font-weight="400" text-anchor="start">#6998  ·  transfer</text>
+<line x1="3.000" y1="321.000" x2="773.000" y2="321.000" stroke="#b8c9d0" stroke-width="0.7"/>
+<line x1="483.089" y1="339.000" x2="216.933" y2="351.000" stroke="#b8c9d0" stroke-width="1.1"/>
+<line x1="478.902" y1="339.000" x2="491.864" y2="339.000" stroke="#325a91" stroke-width="2.3"/>
+<line x1="478.902" y1="336.000" x2="478.902" y2="342.000" stroke="#325a91" stroke-width="1.3"/>
+<line x1="491.864" y1="336.000" x2="491.864" y2="342.000" stroke="#325a91" stroke-width="1.3"/>
+<rect x="479.189" y="335.100" width="7.800" height="7.800" fill="#325a91" opacity="1"/>
+<text x="562.00" y="349.00" font-size="14" fill="#b44218" font-weight="600" text-anchor="end">+3.07</text>
+<line x1="214.637" y1="351.000" x2="219.393" y2="351.000" stroke="#00746c" stroke-width="2.3"/>
+<line x1="214.637" y1="348.000" x2="214.637" y2="354.000" stroke="#00746c" stroke-width="1.3"/>
+<line x1="219.393" y1="348.000" x2="219.393" y2="354.000" stroke="#00746c" stroke-width="1.3"/>
+<circle cx="216.933" cy="351.000" r="3.9" fill="#00746c"/>
+<text x="660.00" y="349.00" font-size="14" fill="#122b3b" font-weight="600" text-anchor="end">−465.92</text>
+<text x="766.00" y="349.00" font-size="14" fill="#00746c" font-weight="700" text-anchor="end">0.081</text>
+<line x1="3.000" y1="403.000" x2="773.000" y2="403.000" stroke="#122b3b" stroke-width="1"/>
+<text x="4.00" y="423.00" font-size="13" fill="#516b7b" font-weight="400" text-anchor="start">Lower ratios mean a faster intervention. The dashed line marks 1/1.10. Whiskers show simultaneous bounds.</text>
+<text x="4.00" y="444.00" font-size="13" fill="#516b7b" font-weight="400" text-anchor="start">Q compares the intervention ratio at B with that at A within each timing block. Δ is the paired time change.</text>
+<text x="4.00" y="465.00" font-size="13" fill="#516b7b" font-weight="400" text-anchor="start">The controlled variants share one binary per operator. The historical PR comparisons are separate.</text>
+</svg>

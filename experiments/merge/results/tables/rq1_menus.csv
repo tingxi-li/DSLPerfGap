@@ -1,0 +1,18 @@
+sample,pr,url,public,public_max,held,held_alarm,held_loss,held_max,different,valid,stable,loss,strict2,indices,all_perturbations
+later,10441,https://github.com/ggml-org/llama.cpp/pull/10441,3,0.6,16,0,0,1.125,27,27,27,0,0,,30
+later,4233,https://github.com/microsoft/onnxruntime/pull/4233,3,0.9032258364293384,16,0,0,1.0,48,48,48,0,0,,48
+later,10891,https://github.com/microsoft/onnxruntime/pull/10891,2,0.828737265525929,16,0,0,1.0,30,30,30,0,0,,30
+later,11053,https://github.com/microsoft/onnxruntime/pull/11053,18,0.9265092359195146,16,4,4,67.09090669389204,246,246,246,13,10,148 152 160 164 192 196 204 208 215 219 228 246 256,246
+later,46170,https://github.com/pytorch/pytorch/pull/46170,3,0.9573771059946934,16,2,2,1.5333333984375002,31,31,31,0,0,,31
+later,122970,https://github.com/pytorch/pytorch/pull/122970,10,1.0,16,3,3,1.8965516602723713,69,69,69,0,0,,72
+later,103314,https://github.com/pytorch/pytorch/pull/103314,12,1.0,16,0,0,1.0,122,122,122,0,0,,123
+later,115013,https://github.com/pytorch/pytorch/pull/115013,28,1.0,16,0,0,1.0,400,400,400,0,0,,404
+later,125362,https://github.com/pytorch/pytorch/pull/125362,28,1.1168156699564233,16,0,0,1.0555555766541278,624,624,624,0,0,,624
+framework,32396,https://github.com/PaddlePaddle/Paddle/pull/32396,2,0.33047943879176056,16,0,0,1.1818181522253788,27,27,27,0,0,,27
+framework,38602,https://github.com/PaddlePaddle/Paddle/pull/38602,4,0.7857142637914547,16,1,1,1.98809533096279,54,54,50,1,1,43,54
+framework,40941,https://github.com/PaddlePaddle/Paddle/pull/40941,3,0.04024221572924379,16,2,2,1.8860759836351852,37,37,37,3,3,13 26 36,37
+framework,45312,https://github.com/PaddlePaddle/Paddle/pull/45312,8,0.98684219470249,16,2,2,1.5454545454545456,100,100,100,14,14,11 13 14 15 45 48 49 57 59 60 61 103 106 107,100
+framework,51131,https://github.com/PaddlePaddle/Paddle/pull/51131,4,0.7075472053155735,16,0,0,1.0,60,60,60,0,0,,60
+framework,72225,https://github.com/PaddlePaddle/Paddle/pull/72225,9,0.9724999858357755,16,8,8,1.5555555555555558,109,109,109,7,4,41 54 67 76 87 91 117,109
+framework,77098,https://github.com/PaddlePaddle/Paddle/pull/77098,24,0.5882352822907656,16,0,0,1.0759493936894133,179,179,179,15,12,29 45 55 64 100 101 103 104 106 134 135 146 147 149 151,181
+framework,78409,https://github.com/PaddlePaddle/Paddle/pull/78409,10,0.6433120794668081,16,3,3,1.542168692843664,108,108,108,4,4,20 31 43 55,108

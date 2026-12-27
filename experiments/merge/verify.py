@@ -173,6 +173,7 @@ STAGES = {
     "segments": ["segments_report"],
     "sparse_transfer": ["sparse_transfer"],
     "mapping": ["mapping_report"],
+    "mapping_rebuild": ["mapping_rebuild"],
     "triplets": ["triplets_report"],
     "greedy": ["greedy_report"],
     "unflagged": ["unflagged_report"],
@@ -208,6 +209,7 @@ STAGES = {
     "nms_cap": ["nms_cap_report","nms_peak --replication"],
     "nms_heap": ["nms_heap_report"],
     "nms_offset": ["nms_offset_report"],
+    "rq_evidence": ["rq_evidence"],
     "integrity": ["audit --sm 1215 --mem 1215"],
 }
 PARENTS = {
@@ -307,6 +309,7 @@ PARENTS = {
     "pilot_overlap": ["bridge","index"],
     "width": ["retention"],
     "nms_spread": ["nms"],
+    "rq_evidence": ["retention", "interventions", "core", "replica", "augment", "neighbors"],
 }
 
 
@@ -353,6 +356,12 @@ def ordered(stages):
                 needed.add(parent)
                 queue.append(parent)
     return [name for name in STAGES if name in needed]
+
+
+def snapshot_stages():
+    names = Path(__file__).with_name("a100_stages.txt").read_text().split()
+    assert names and names == ordered(names), "A100 stage list must be complete and topologically sorted"
+    return names
 
 
 def commands(stages):
@@ -450,7 +459,7 @@ def main(args):
     with TemporaryDirectory(prefix="merge-recompute-") as folder:
         root = Path(folder)
         found = populate(args.root, root)
-        rebuild(root, args.stage or STAGES, args.verbose, args.jobs)
+        rebuild(root, snapshot_stages() if args.a100 else args.stage or STAGES, args.verbose, args.jobs)
         expected = args.root/"tables"
         if args.publish:
             # Never copy any raw logs or remove existing files.
@@ -463,7 +472,9 @@ def main(args):
 
 if __name__ == "__main__":
     p = argparse.ArgumentParser(description=__doc__)
-    p.add_argument("--stage", nargs="+", choices=STAGES)
+    mode = p.add_mutually_exclusive_group()
+    mode.add_argument("--stage", nargs="+", choices=STAGES)
+    mode.add_argument("--a100", action="store_true", help="Compare every table of the completed A100 archive in both directions")
     p.add_argument("--root", type=Path, default=RESULTS)
     p.add_argument("--jobs", type=int, default=1, help="Maximum CPU analysis subprocesses, default 1")
     p.add_argument("--verbose", action="store_true")

@@ -8,6 +8,32 @@ from .verify import commands,PARENTS,STAGES
 
 
 class StageTests(TestCase):
+    def test_completed_snapshot_preserves_dependencies(self):
+        snapshot = verify.snapshot_stages()
+        self.assertEqual(len(snapshot), 168)
+        self.assertEqual(snapshot, verify.ordered(snapshot))
+        self.assertTrue({"mapping", "mapping_rebuild", "rq_evidence", "bags",
+                         "segments", "sparse_transfer", "integrity"} <= set(snapshot))
+        self.assertFalse({"routed", "consumer_coverage", "mlp_queue"} & set(snapshot))
+        for invalid in ([], snapshot + ["mapping"], list(reversed(snapshot)),
+                        [s for s in snapshot if s != "segments"]):
+            with patch.object(Path, "read_text", return_value="\n".join(invalid)):
+                with self.assertRaisesRegex(AssertionError, "topologically sorted"):
+                    verify.snapshot_stages()
+
+    def test_exact_snapshot_rejects_missing_and_extra_files(self):
+        with TemporaryDirectory() as name:
+            computed = Path(name) / "computed"
+            archive = Path(name) / "archive"
+            for folder in (computed, archive):
+                folder.mkdir()
+                (folder / "joint.csv").write_text("x\n1\n")
+            (archive / "extra.csv").write_text("y\n2\n")
+            with self.assertRaisesRegex(ValueError, "extra.csv absent from computation"):
+                verify.compare(computed, archive, False)
+            with self.assertRaisesRegex(ValueError, "extra.csv absent from archive"):
+                verify.compare(archive, computed, False)
+
     def test_transitive(self):
         self.assertEqual(list(commands(["submit"])),[["ggml_report"],["topk_report"],["submit_report"]])
         self.assertEqual(list(commands(["topk","submit","ggml"])),list(commands(["submit"])))

@@ -7,3 +7,12 @@ trajectory/
 scripts/
 _bench_output.txt
 .DS_Store
+
+# Local exports generated from tracked measurements and analysis
+/work/framework-evidence.zip
+/work/merge-a100.zip
+/work/merge-checkpoint.zip
+/work/merge-evidence.zip
+/work/merge-timing.zip
+/work/nms-evidence.zip
+/work/topk-evidence.zip

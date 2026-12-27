@@ -1,0 +1,190 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>A100 · 125 项改动的留出输入</title>
+<style>
+:root{--navy:#132f3e;--ink:#19394a;--mute:#516979;--line:#d4e1e4;--cool:#006e63;--warm:#af3814;--pale:#eff5f6;--blue:#2c5290}
+*{box-sizing:border-box}body{margin:0;color:var(--ink);background:#f4f7f7;font:15px/1.55 system-ui,"Noto Sans CJK SC",sans-serif;font-variant-numeric:tabular-nums}
+main{max-width:1450px;margin:0 auto;padding:26px 3vw 38px}
+header{display:flex;align-items:center;justify-content:space-between;gap:24px;margin-bottom:18px}
+h1,h2,h3,p{margin:0}h1{font-size:26px;line-height:1.35;letter-spacing:.01em}h2{font-size:22px;overflow-wrap:anywhere}h3{font-size:16px}
+a{color:var(--blue)}a:hover{color:var(--cool)}small,.hint{color:var(--mute);font-size:13px}
+.kicker{font-size:12px;font-weight:750;letter-spacing:.14em;color:var(--cool);margin-bottom:4px}
+.strap{font-size:14px;text-align:right}.strap b{color:var(--warm)}
+.layout{display:grid;grid-template-columns:minmax(245px,25%) minmax(0,1fr);gap:18px;align-items:start}
+aside,article{background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden}
+aside{position:sticky;top:8px}.filters{padding:15px;display:grid;gap:9px}
+.sidehead{display:flex;align-items:center;justify-content:space-between;gap:8px}
+input,button,select{font:inherit;color:inherit;background:#fff;cursor:pointer}
+input:focus-visible,button:focus-visible,select:focus-visible,summary:focus-visible,a:focus-visible{outline:3px solid #207ba1;outline-offset:-3px}
+input,select{border:1px solid #b4c7cf;border-radius:6px;padding:7px 9px;width:100%;min-width:0;font-size:14px}input{cursor:text}
+button{border:0;text-align:left;padding:0}button:hover,.data:hover{background:var(--pale)}
+#clear{font-size:13px;color:var(--blue);text-decoration:underline}
+#changes{overflow:auto;max-height:calc(100vh - 325px);min-height:260px;border-top:1px solid var(--line)}
+.item{display:block;width:100%;padding:10px 14px 11px;border-left:4px solid transparent;border-bottom:1px solid var(--line)}
+.item[aria-pressed=true]{background:#e7f3f0;border-left-color:var(--cool)}
+.item>span{display:flex;align-items:baseline;justify-content:space-between;gap:6px}
+.item strong{font-size:14px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.item small{display:block;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.item i{font-size:12px;font-weight:650;font-style:normal;white-space:nowrap}.loss{color:var(--warm)}.gain{color:var(--cool)}
+.not_loss{color:#526878}.unresolved{color:var(--blue)}
+article{padding:21px 23px}#meta{font-size:13px;color:var(--mute);overflow-wrap:anywhere}.head{display:flex;justify-content:space-between;gap:8px;align-items:baseline;flex-wrap:wrap}
+.metrics{margin:18px 0 14px;padding:13px 0;display:grid;grid-template-columns:repeat(4,1fr);gap:10px;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.metric strong{font-size:21px;display:block}.decision{padding:11px 14px;border-left:3px solid var(--warm);background:#fff4ef;margin:0 0 17px;font-size:14px}
+.decision.other{background:var(--pale);border-color:#8babb8}
+.tools{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-bottom:4px;justify-content:space-between}
+.tools select{width:auto;font-size:13px;padding:4px 6px}
+.legend{display:flex;gap:14px;align-items:center;flex-wrap:wrap;font-size:13px;margin:4px 0 8px}
+.scroll{overflow:auto}table{border-collapse:collapse;width:100%;font-size:13px;white-space:nowrap}
+thead{color:var(--mute)}td,th{text-align:right;padding:5px 8px;border-bottom:1px solid #e1eaec}
+th{font-weight:500}th:first-child,td:first-child{text-align:left;padding-left:1px}
+td.chart,th.chart{width:38%;padding:0 4px;min-width:198px}svg{display:block;width:100%;height:25px}
+td:last-child{font-weight:650}.data{cursor:pointer}.data.selected{background:#eaf2fa}
+.linklike{display:block;width:100%;padding:3px 0;font-weight:650;text-decoration:underline;color:var(--blue)}
+#detail{margin:16px 0 10px;padding:13px 16px;background:#f1f7f7;border:1px solid var(--line);border-radius:8px;scroll-margin-top:20px}
+#detail table{margin-top:7px}#detail p{font-size:13px}#detail td,#detail th{padding-top:3px;padding-bottom:3px}
+.params{font:13px/1.7 ui-monospace,monospace;white-space:pre-wrap;overflow-wrap:anywhere;color:#153b4f;margin:6px 0}
+details{margin-top:14px;border-top:1px solid var(--line);padding-top:12px;font-size:14px}
+details p{margin:8px 0}summary{font-weight:600;cursor:pointer}.blank{padding:18px;color:var(--mute)}
+@media(max-width:960px){.layout{grid-template-columns:1fr}aside{position:static}#changes{min-height:0;max-height:178px;display:grid;grid-template-columns:repeat(2,minmax(0,1fr))}.filters{grid-template-columns:1fr 1fr}.sidehead{grid-column:1/-1}header{display:block}.strap{text-align:left;margin-top:6px}.item{padding:8px 10px}article{padding:14px}}
+@media(max-width:620px){h1{font-size:22px}.metrics{grid-template-columns:repeat(2,1fr)}.filters{grid-template-columns:1fr;padding:10px;gap:6px}#changes{grid-template-columns:1fr;max-height:141px}.layout{gap:12px}main{padding:16px 10px}.legend{gap:8px}.metric strong{font-size:18px}.strap{font-size:13px}th.chart,td.chart{min-width:150px}#detail{padding:10px}article{padding:12px}}
+button.linklike{background:transparent}
+@media(max-width:620px){
+article>.scroll table :is(td,th):nth-child(2),article>.scroll table :is(td,th):nth-child(5){display:none}
+article>.scroll table :is(td,th){padding-inline:4px;font-size:12px}
+article>.scroll table .chart{min-width:112px}
+#detail table tr:first-child{display:none}
+#detail table tr{display:grid;grid-template-columns:1fr 1fr;gap:2px 4px;margin-top:8px;padding:7px 0;border-top:1px solid var(--line)}
+#detail td{border:0;text-align:left;padding:0;white-space:normal;overflow-wrap:anywhere;font-size:12px}
+#detail td:first-child{font-weight:700;grid-column:1/-1}
+#detail td:nth-child(2):before{content:"旧版 µs  "}
+#detail td:nth-child(3):before{content:"新版 µs  "}
+#detail td:nth-child(4):before{content:"配对比  "}
+#detail td:nth-child(5){grid-column:1/-1;order:1}
+#detail td:nth-child(5):before{content:"比值区间  "}
+#detail td:nth-child(6):before{content:"增时 µs  "}
+}
+@media print{body{background:white}.layout{display:block}aside,.tools select{display:none}article{border:none;padding:0}main{padding:0}.scroll{overflow:visible}tr,#detail{break-inside:avoid}*{print-color-adjust:exact}}
+</style></head>
+<body><main>
+<header><div><div class="kicker">A100　 /　 RQ1　 /　 FORWARD INFERENCE</div>
+<h1>同一项优化，换个输入还快吗？</h1></div>
+<p class="strap">125 项改动　·　1,533 个留出输入<br><b>18 项出现反转</b>　其中 7 项通过首轮平均门槛</p></header>
+<div class="layout"><aside><div class="filters">
+<div class="sidehead"><strong id="count" aria-live="polite">选择改动</strong><button type="button" id="clear">重置</button></div>
+<input type="search" id="query" aria-label="搜索仓库、编号、算子" placeholder="仓库、PR 编号或算子">
+<select id="filter" aria-label="按类别过滤">
+<option value="all">全部改动</option><option value="loss">有确认回归</option><option value="mean">被平均值遗漏</option>
+<option value="gain">每项都确认加速</option><option value="unknown">无确认回归但仍有未定项</option>
+<option value="safe">全部能排除增时逾 20%</option><option value="extra">首轮报警但复测未确认</option></select>
+<small>确认回归数 / 留出数　* 均值漏报</small>
+</div><div id="changes" aria-label="改动列表"></div></aside>
+<article id="card">
+<div class="head"><h2 id="title"></h2><a id="upstream" rel="noopener noreferrer" target="_blank">查看上游 PR ↗</a></div>
+<div id="meta"></div><div class="metrics" id="metrics"></div>
+<p id="decision" class="decision"></p>
+<div class="tools"><h3>两轮确认中的新旧耗时比</h3>
+<select id="sort" aria-label="输入排序"><option value="ratio">按相对耗时从大到小</option><option value="delta">按绝对增时从大到小</option><option value="index">按输入编号</option></select></div>
+<div class="legend"><span class="gain">● 确认加速</span><span class="loss">◆ 确认回归</span><span class="not_loss">■ 其余可排除回归</span><span class="unresolved">× 未定</span></div>
+<div class="scroll"><table aria-label="逐输入性能"><thead><tr><th>输入</th><th>首轮比</th><th class="chart" id="axis"></th><th>确认比</th><th>增时 µs</th><th>判定</th></tr></thead>
+<tbody id="body"></tbody></table></div>
+<p class="hint">横轴为对数刻度，按所选 PR 调整范围。灰线为 1，虚线为 1/1.10 和 1.20。横段覆盖两轮区间。点输入编号可看原始参数和分轮计时。</p>
+<div id="detail" aria-live="polite"></div>
+<details><summary>如何解读这些结果</summary>
+<p>开发加速比为旧耗时除以新耗时，其余时间比均为新除以旧。每轮先在 31 个随机配对计时块中算比值和差，再取各自的中位数。展示的确认值为第 1、2 轮中位数的均值。不要用两列绝对时间相除替代配对结果。</p>
+<p>初筛单看第 0 轮。每个留出输入等权，时间比的几何均值不高于 1/1.10 即通过平均门槛。有一个时间比严格超过 1.20 就逐项报警。后两轮均在原输入上重测，不代表另一批全新输入。</p>
+<p>两轮配对区间的上界均不超过 1/1.10 才确认加速，下界均超过 1.20 才确认回归。其余输入中，两轮上界都不超过 1.20 时可按该标准排除大幅回归。其余情况未定。未确认回归不能保证其他输入安全。</p>
+<p>筛选反映研究者的模拟开发门槛。A 组使用公开提取的实现。全表按 PR 去重，vLLM #20331 保留 A 组。原项目的评估、作者公开数据和本机复测分别记录。完整证据见实验目录中的 change_index、workload_index 与 rq1_points 三张表。</p>
+</details></article></div></main>
+<script id="data" type="application/json">__PAYLOAD__</script>
+<script>
+"use strict";
+const $=id=>document.getElementById(id);
+const data=JSON.parse($("data").textContent);
+const classes={gain:"加速",loss:"回归",not_loss:"可排除",unresolved:"未定"};
+const colors={gain:"#006e63",loss:"#af3814",not_loss:"#70818c",unresolved:"#2c5290"};
+const num=v=>Math.abs(+v)>0&&Math.abs(+v)<.01?Number(v).toPrecision(3):Number(v).toLocaleString("en-US",{minimumFractionDigits:2,maximumFractionDigits:3});
+const signed=v=>(+v>0?"+":"")+num(v);
+function el(type,str,klass){const q=document.createElement(type);if(str!==undefined)q.textContent=str;if(klass)q.className=klass;return q}
+function svg(tag,attrs,text){const node=document.createElementNS("http://www.w3.org/2000/svg",tag);for(const k in attrs)node.setAttribute(k,attrs[k]);if(text)node.textContent=text;return node}
+let current=data.some(v=>v.pr===location.hash.slice(1))?location.hash.slice(1):"144679", selected="", list=[];
+const rules={all:q=>true,loss:q=>q.losses>0,mean:q=>q.losses>0&&q.screen_mean_pass==1,gain:q=>q.gains==q.held,unknown:q=>q.resolvable==0,safe:q=>q.losses==0&&q.resolvable==1,extra:q=>q.screen_guard==1&&!+q.losses};
+function menu(scroll){
+ const term=$("query").value.trim().toLowerCase().replace(/^#/,"");
+ list=data.filter(q=>rules[$("filter").value](q)&&(q.pr+" "+q.repository+" "+q.op).toLowerCase().includes(term));
+ $("count").textContent="改动　"+list.length+" / "+data.length;
+ if(!list.some(q=>q.pr===current)){current=list.length?list[0].pr:"";selected=""}
+ const targets=$("changes");targets.replaceChildren();$("card").hidden=!list.length;
+ if(!list.length){targets.append(el("div","没有匹配的改动。试试另一个编号。","blank"));return}
+ let active;
+ for(const q of list){
+  const b=el("button",undefined,"item");b.type="button";b.setAttribute("aria-pressed",q.pr===current);
+  const head=el("span");head.append(el("strong",q.repository.split("/").pop()+" #"+q.pr),
+    el("i",q.losses+" / "+q.held+(q.losses>0&&q.screen_mean_pass==1?" *":""),q.losses>0?"loss":"not_loss"));
+  b.append(head,el("small",q.op));b.title=q.repository+"  ·  回归数 / 留出数。* 表示通过平均门槛。";
+  b.onclick=()=>{current=q.pr;selected="";targets.querySelectorAll("button").forEach(t=>t.setAttribute("aria-pressed",t===b));show()};targets.append(b);
+  if(q.pr===current)active=b;
+ }
+ if(scroll&&active)targets.scrollTop=active.offsetTop-targets.offsetTop-80;
+ show()
+}
+function show(){
+ const q=list.find(x=>x.pr===current);if(!q)return;
+ $("title").textContent=q.repository.split("/").pop()+" #"+q.pr+"　"+q.op;
+ $("upstream").href=q.url;
+ $("meta").textContent=q.repository+"　·　"+q.frame+" 组　·　"+(q.frame==="A"?"公开提取实现":"历史前向实现")+"　·　"+q.phase;
+ $("metrics").replaceChildren();
+ for(const [key,value] of [["开发加速比",num(q.dev_speed)+"×"],["首轮几何平均比",num(q.screen_mean)],["确认加速 / 留出",q.gains+" / "+q.held],["确认回归 / 留出",q.losses+" / "+q.held]]){
+  const box=el("div",undefined,"metric");box.append(el("small",key),el("strong",value));$("metrics").append(box)
+ }
+ $("decision").className="decision"+(q.losses>0||+q.screen_guard?"":" other");
+ $("decision").textContent=(q.screen_mean_pass==1?"通过":"未通过")+"首轮平均加速门槛，最慢输入为旧版的 "+num(q.screen_worst)+" 倍，逐项规则"+(+q.screen_guard?"报警。":"未报警。")+
+ (q.losses>0?(+q.screen_mean_pass?"只看均值会漏掉回归。":"复测确认存在回归。"):(+q.resolvable?"全部留出输入都能按该口径排除增时逾 20%。":"有 "+q.unresolved+" 个输入未定。"));
+ const items=q.points.slice(), mode=$("sort").value;
+ items.sort((a,b)=>mode==="index"?a.index-b.index:b[mode]-a[mode]||a.index-b.index);
+ if(!items.some(t=>String(t.index)===selected))selected=String(items[0].index);
+ const left=Math.floor(Math.log2(Math.min(.75,...items.map(t=>t.lo)))),right=Math.ceil(Math.log2(Math.max(1.4,...items.map(t=>t.hi))));
+ const X=v=>15+220*(Math.log2(v)-left)/(right-left);
+ const chart=(t)=>{
+ const s=svg("svg",{viewBox:"0 0 250 25","aria-hidden":"true",preserveAspectRatio:"none"});
+ if(!t){
+  let span=right-left, step=Math.max(1,Math.ceil(span/4));
+  for(let j=left;j<=right;j++)if(j%step===0){
+   let label=j<0?"1/"+2**(-j):String(2**j);
+   s.append(svg("text",{x:X(2**j),y:17,"font-size":12,"text-anchor":j===left&&label.length>4?"start":"middle",fill:"#415869"},label))}
+  return s
+ }
+ for(let v of [1/1.10,1,1.2])s.append(svg("line",{x1:X(v),x2:X(v),y1:0,y2:25,stroke:v===1?"#7c939e":v>1?"#c57658":"#71a89c","stroke-dasharray":v===1?"none":"3,3"}));
+ let col=colors[t.label], p=X(t.ratio);
+ s.append(svg("line",{x1:X(t.lo),x2:X(t.hi),y1:12.5,y2:12.5,stroke:col,"stroke-width":2.4}));
+ for(const end of [t.lo,t.hi])s.append(svg("line",{x1:X(end),x2:X(end),y1:8.5,y2:16.5,stroke:col}));
+ if(t.label==="loss")s.append(svg("path",{d:"M"+p+" 7 l5.5 5.5 -5.5 5.5 -5.5 -5.5Z",fill:col}));
+ else if(t.label==="gain")s.append(svg("circle",{cx:p,cy:12.5,r:4,fill:col}));
+ else if(t.label==="not_loss")s.append(svg("rect",{x:p-3.5,y:9,width:7,height:7,fill:col}));
+ else s.append(svg("path",{d:"M"+(p-4)+" 8.5l8 8m0 -8l-8 8",stroke:col,"stroke-width":2}));
+ return s
+ };
+ $("axis").replaceChildren(chart());$("body").replaceChildren();
+ for(const t of items){
+  const row=el("tr",undefined,"data");row.id="v"+t.index;
+  const button=el("button","#"+t.index,"linklike");button.setAttribute("aria-label","查看输入 "+t.index+" 的参数");
+  const first=el("td");first.append(button);const fig=el("td",undefined,"chart");fig.append(chart(t));
+  row.append(first,el("td",num(t.screen_ratio)),fig,el("td",num(t.ratio)),el("td",signed(t.delta)),el("td",classes[t.label],t.label));
+  row.onclick=()=>{selected=String(t.index);details(t);if($("detail").getBoundingClientRect().bottom>innerHeight)$("detail").scrollIntoView({block:"nearest"})};
+  $("body").append(row)
+ }
+ details(items.find(t=>String(t.index)===selected))
+}
+function details(t){
+ for(const row of $("body").children){const yes=row.id==="v"+selected;row.classList.toggle("selected",yes);row.querySelector("button").setAttribute("aria-pressed",yes)}
+ const box=$("detail");box.replaceChildren(el("h3","输入 #"+t.index+"　·　"+classes[t.label]));
+ box.append(el("div",Object.entries(JSON.parse(t.parameters)).map(([k,v])=>k+"="+JSON.stringify(v)).join("   "),"params"));
+ const holder=el("div",undefined,"scroll"), table=el("table");table.setAttribute("aria-label","分轮计时");
+ const h=el("tr");for(const key of ["进程","旧版 µs","新版 µs","配对比","比值区间","增时 µs"])h.append(el("th",key));
+ table.append(h);t.samples.forEach((v,i)=>{const r=el("tr");for(const val of [i===0?"初筛":"确认 "+i,num(v[0]),num(v[1]),num(v[2]),"["+num(v[3])+", "+num(v[4])+"]",signed(v[5])])r.append(el("td",val));table.append(r)});
+ holder.append(table);box.append(holder);
+ if(t.label==="loss")box.append(el("p",+t.joint?"同时校正后仍确认回归。":"同时校正后未确认回归。"))
+}
+$("query").oninput=()=>menu(true);$("filter").onchange=()=>menu(true);$("sort").onchange=show;
+$("clear").onclick=()=>{$("filter").value="all";$("query").value="";$("sort").value="ratio";selected="";current="144679";menu(true)};
+menu(true)
+</script></body></html>

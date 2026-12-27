@@ -1,0 +1,4 @@
+lower_rank,upper_rank,iid_continuous_coverage,regressions,gains,prs_with_loss,prs_with_both,prs_missed,prs_other,alarms,detected,excluded,undetermined
+11,21,0.9292444540187716,38,910,18,18,0,1,43,38,1,4
+10,22,0.9705506265163422,38,902,18,18,0,1,43,38,0,5
+4,28,0.9999953508377075,37,870,17,17,0,2,43,37,0,6

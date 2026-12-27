@@ -222,7 +222,7 @@ class Book:
 
     def save(self, dest=MD):
         self.paginate()
-        content = self.markdown()
+        content = self.markdown().rstrip("\n") + "\n"
         for anchor in re.findall(r"\]\(#(.*?)\)", content):
             assert anchor in self.seen, anchor
         for href in re.findall(r"\]\(([^)]+)\)", content):

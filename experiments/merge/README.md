@@ -5,14 +5,19 @@ A100 forward-inference experiments. Each primary observation is a **change**.
 A PR can have many workloads, two source extractions, multiple devices or many
 deployment sites. Those repetitions do not give more independent PRs.
 
-## A100 checkpoint on 27 December 2026
+## A100 closeout on 27 December 2026
 
-Further A100 collection is paused. [The status note](../../analysis/merge_checkpoint_zh.md)
-distinguishes completed results from protocols still waiting for data.
-Use the [completed stage list](a100_stages.txt) for this snapshot. Running the
-full verification plan requires the later experiments. The 17-PR interactive
-page uses 552 measured settings for eight PRs. The nine remaining PRs
-have no model results in this follow-up.
+Read the [15-page report](../../work/a100-findings.pdf) or its [edition with
+table links](../../analysis/merge_rq_zh.md). The [reproduction guide](RQ_EVIDENCE.md)
+distinguishes the completed study from [experiments still paused](a100_close.csv).
+Use **python -m experiments.merge.verify --a100 --jobs 4** to re-create
+the [completed stages](a100_stages.txt) and check the full set of outputs.
+The unrestricted verification plan also includes unmeasured proposals.
+
+The [offline input explorer](../../work/rq-workloads.html) covers the
+125 admitted PRs and all 1,533 held-out workloads. The separate
+[17-PR interactive page](../../work/merge-review.html) uses 552 measured
+settings for eight PRs. The other nine have no model results in this follow-up.
 
 ## Start here
 
@@ -584,7 +589,7 @@ point while the first device event was still pending.
 python3 -I -S experiments/merge/check_clock.py
 ~~~
 
-### Paused FBGEMM experiments on segment boundaries
+### Completed FBGEMM experiments on segment boundaries
 
 The [index check](BAGS.md) tests two related FBGEMM landings with an
 opt-in thread-per-bag path. The [integer reduction](SEGMENTS.md) tests
@@ -611,9 +616,10 @@ bash experiments/merge/locked.sh python -m experiments.merge.measure --group bag
 ~~~
 
 The offline check uses **python -m experiments.merge.verify --stage sparse_transfer**.
-To distribute the two small readers with all twelve process logs,
-use **python -m experiments.merge.bundle --sparse**. The resulting
-sparse archive is deferred until all logs are available.
+The [matched intervention protocol](MAPPING.md) and [build and run guide](RQ_EVIDENCE.md)
+cover the additional control panels for two of these changes, Repeat and Tile.
+To distribute the two small readers with the nine measurements and three
+preflights for the original FBGEMM panels, use **python -m experiments.merge.bundle --sparse**.
 
 ~~~bash
 sha256sum --quiet -c FILES.sha256
@@ -621,8 +627,8 @@ python3 -I -S experiments/merge/check_bags.py
 python3 -I -S experiments/merge/check_segments.py
 ~~~
 
-The planned case study would include the original example shapes,
-interventions, graph measurements and an English figure.
+The [case study](../../work/sparse-study.pdf) covers the original example
+shapes, interventions, graph measurements and an [English figure](../../work/segment-layout.pdf).
 Verification stage **device_extra** writes the additional cross-device
 keys, including FBGEMM, CoaT, the additional consumers and LightLLM
 timers. They contain the A100 results. Leave the other devices empty
@@ -648,9 +654,9 @@ measurement on this host cannot by itself establish a production incident.
 
 ## CPU-only verification
 
-The command for this A100 snapshot uses **--stage** and the list in
-**a100_stages.txt**. The remaining examples describe replication of
-individual studies and the complete plan.
+The **--a100** command checks the list in **a100_stages.txt** and rejects
+extra tables as well as missing ones. The remaining examples describe
+replication of individual studies and the complete plan.
 
 For an independent raw-to-count check requiring just Python 3.12, run
 
@@ -721,7 +727,7 @@ python3.12 -m venv .venv-audit
 . .venv-audit/bin/activate
 python -m pip install -r experiments/merge/audit-requirements.txt
 python -m unittest discover -t . -s experiments/merge -p 'test_*.py'
-python -m experiments.merge.verify --stage $(cat experiments/merge/a100_stages.txt) --jobs 4
+python -m experiments.merge.verify --a100 --jobs 4
 ~~~
 
 In the distributed archive, running the following command **before editing

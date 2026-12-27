@@ -2,7 +2,9 @@
 
 *An Empirical Study of Workload Sensitivity and Model-Level Impact*
 
-**A100 实验已暂停。** [阶段结果与暂停位置](../merge_checkpoint_zh.md)列出了每个样本的分母、最后完成的计时实验和未测项目。[交互页](../../work/merge-review.html)可逐项查看 17 个 PR 在 408 次实测中的报警，以及其中 8 项已有的 552 个模型设置。[18 页补测报告](../../work/neighbors-study.pdf)列出相同次数和相同时间预算下的结果。
+**本篇的 A100 采样已结束。** 先读[15 页结论与意见回应](../../work/a100-findings.pdf)或[带数据表的版本](../merge_rq_zh.md)。[输入交互页](../../work/rq-workloads.html)可离线查询 125 项改动的 1,533 个留出输入。[分工预测](../../experiments/merge/MAPPING.md)和[分段算子实验](../../work/sparse-study.pdf)记录了最后一轮验证。[复核说明](../../experiments/merge/RQ_EVIDENCE.md)列出如何从计时数据重算全表。其余[待执行项目](../../experiments/merge/a100_close.csv)保持暂停。
+
+[早期暂停点](../merge_checkpoint_zh.md)保留当时的分母和计划。[模型交互页](../../work/merge-review.html)可逐项查看 17 个 PR 在 408 次实测中的报警，以及其中 8 项已有的 552 个模型设置。[18 页补测报告](../../work/neighbors-study.pdf)列出相同次数和相同时间预算下的结果。
 
 [中文导读](../../work/merge-digest.pdf)　[导读与数据](../merge_digest_zh.md)　[4 页英文摘要](../../work/merge-findings.pdf)　[英文数据出处](../merge_findings_en.md)　[简报 PDF](../../work/merge-brief.pdf)　[简报文字版](../merge_brief_zh.md)　[逐项实验与方法](../merge_study_zh.md)　[审计报告 PDF](../../work/merge-study.pdf)
 
@@ -238,9 +240,9 @@ Torchvision [#8766](https://github.com/pytorch/vision/pull/8766) 把后续筛选
 
 在仓库根目录运行 `python3 -I -S experiments/merge/recheck.py`。这个[独立脚本](../../experiments/merge/recheck.py)读取原始日志中的 206,088 对计时，按已有的名单、数值资格和输入分组重新计算开发门槛与确认结论。它用解析分布复核每组中位数的区间端点。另运行 `python3 -I -S experiments/merge/check_retention.py`，可以直接用整数乘积核对几何平均加速的放行判断。在完整目录或精简复核包中运行 `python3 -I -S experiments/merge/check_width.py`，可以从输入记录独立枚举后批全部等大子集，核对 48 个门槛上界。选样、源码和数值资格仍由[完整离线流程](../../experiments/merge/README.md)复核。
 
-[精简复核包](../../work/merge-evidence.zip) 包含 535 份压缩日志、四页英文摘要、Tile 与补测汇总图、三张交互页及八个只需 Python 标准库的脚本。[第八个脚本](../../experiments/merge/CHECK_CORE.md)复核了 GroupNorm、分页注意力及 Qwen2.5‑3B 两个改动的全部 12 个模型设置。[各脚本的范围](../../experiments/merge/SMALL.md)和[补测汇总独立复核](../../experiments/merge/CHECK_AUGMENT.md)列出了输入与限制。除上述三个脚本，还可以运行 `check_grid.py` 从原始输入恢复 82 个补测组合与单参数对照，运行 `check_trajectory.py` 从日志复算 412 个 Git 替换范围，运行 [check_tile.py](../../experiments/merge/CHECK_TILE.md) 从原始计时重算上方 Tile 图的三个面板。运行 `check_augment.py` 可从 443 个输入的计时核实两批 17 项改动的补测汇总。脚本都在 `experiments/merge/` 中。
+运行 `python -m experiments.merge.bundle --evidence` 可在本机生成精简复核包。包内包含 535 份压缩日志、四页英文摘要、Tile 与补测汇总图、三张交互页及八个只需 Python 标准库的脚本。[第八个脚本](../../experiments/merge/CHECK_CORE.md)复核了 GroupNorm、分页注意力及 Qwen2.5‑3B 两个改动的全部 12 个模型设置。[各脚本的范围](../../experiments/merge/SMALL.md)和[补测汇总独立复核](../../experiments/merge/CHECK_AUGMENT.md)列出了输入与限制。除上述三个脚本，还可以运行 `check_grid.py` 从原始输入恢复 82 个补测组合与单参数对照，运行 `check_trajectory.py` 从日志复算 412 个 Git 替换范围，运行 [check_tile.py](../../experiments/merge/CHECK_TILE.md) 从原始计时重算上方 Tile 图的三个面板。运行 `check_augment.py` 可从 443 个输入的计时核实两批 17 项改动的补测汇总。脚本都在 `experiments/merge/` 中。
 
-另有 [NMS 复核包](../../work/nms-evidence.zip)，含两张图、44 份日志及[独立说明](../../experiments/merge/CHECK_NMS.md)。运行 `python3 -I -S experiments/merge/check_nms.py` 可复算图中每条线、分配门槛实验和 98 次两框诊断。合成对照里有两次必须考虑计算交并比的舍入，精确计算的结果略高于阈值，逐步舍入后恰好等于阈值。两次来自同一对框。
+运行 `python -m experiments.merge.bundle --nms` 可在本机生成 NMS 复核包。包内有两张图、44 份日志及[独立说明](../../experiments/merge/CHECK_NMS.md)。运行 `python3 -I -S experiments/merge/check_nms.py` 可复算图中每条线、分配门槛实验和 98 次两框诊断。合成对照里有两次必须考虑计算交并比的舍入，精确计算的结果略高于阈值，逐步舍入后恰好等于阈值。两次来自同一对框。
 
 ## 合并前怎么花测试预算
 
