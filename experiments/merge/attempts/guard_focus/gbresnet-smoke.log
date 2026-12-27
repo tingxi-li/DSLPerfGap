@@ -1,0 +1,44 @@
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "/home/ubuntu/DSLPerfGap/experiments/merge/guard.py", line 149, in <module>
+    main(p.parse_args())
+  File "/tmp/dslpilot/lib/python3.12/site-packages/torch/utils/_contextlib.py", line 120, in decorate_context
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ubuntu/DSLPerfGap/experiments/merge/guard.py", line 134, in main
+    setting(run,Trial(k,net,q,pt,ops,tags),batch,ledger,r,args.smoke)
+  File "/home/ubuntu/DSLPerfGap/experiments/merge/guard.py", line 80, in setting
+    native=trial.trace(x)
+           ^^^^^^^^^^^^^^
+  File "/home/ubuntu/DSLPerfGap/experiments/merge/guard_call.py", line 134, in trace
+    result=self.forward(x)
+           ^^^^^^^^^^^^^^^
+  File "/home/ubuntu/DSLPerfGap/experiments/merge/guard_call.py", line 115, in forward
+    return self.net(x)
+           ^^^^^^^^^^^
+  File "/tmp/dslpilot/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1773, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/tmp/dslpilot/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1784, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/tmp/dslpilot-data/vision/deps/timm/models/resnet.py", line 724, in forward
+    x = self.forward_features(x)
+        ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/tmp/dslpilot-data/vision/deps/timm/models/resnet.py", line 694, in forward_features
+    x = self.bn1(x)
+        ^^^^^^^^^^^
+  File "/tmp/dslpilot/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1773, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/tmp/dslpilot/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1879, in _call_impl
+    return inner()
+           ^^^^^^^
+  File "/tmp/dslpilot/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1816, in inner
+    args_result = hook(self, args)
+                  ^^^^^^^^^^^^^^^^
+  File "/home/ubuntu/DSLPerfGap/experiments/merge/guard_call.py", line 123, in keep
+    key=(s["shape"],tuple(v.stride()),s["eps"],s["groups"],s["focus"],s["pin"],s["control"])
+                                                           ~^^^^^^^^^
+KeyError: 'focus'

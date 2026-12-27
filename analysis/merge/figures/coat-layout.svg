@@ -1,0 +1,126 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 776 566" font-family="Lato, Noto Sans CJK SC, sans-serif" role="img"><title>Paddle #38602 on CoaT-Lite. In the Tiny model at batch one, all heads together lose time and split heads gain time. At batch eight the larger relative gain comes from packing all heads together, yet the split model finishes sooner. The matrix covers all five checkpoints, batch sizes and precisions.</title>
+<rect x="0.000" y="0.000" width="776.000" height="566.000" fill="#ffffff" opacity="1"/>
+<text x="4.00" y="19.00" font-size="18" fill="#122b3b" font-weight="700" text-anchor="start">A    CoaT-Lite Tiny  ·  FP16  ·  A100</text>
+<rect x="475.000" y="9.000" width="10.000" height="10.000" fill="#325a91" opacity="1"/>
+<text x="493.00" y="19.00" font-size="15" fill="#325a91" font-weight="700" text-anchor="start">Parent</text>
+<circle cx="577.000" cy="14.000" r="5" fill="#122b3b"/>
+<text x="590.00" y="19.00" font-size="15" fill="#122b3b" font-weight="700" text-anchor="start">Merged</text>
+<text x="771.00" y="19.00" font-size="15" fill="#516b7b" font-weight="400" text-anchor="end">Paddle #38602</text>
+<text x="4.00" y="50.00" font-size="14" fill="#516b7b" font-weight="700" text-anchor="start">Batch</text>
+<text x="61.00" y="50.00" font-size="14" fill="#516b7b" font-weight="700" text-anchor="start">Packing</text>
+<text x="273.00" y="50.00" font-size="14" fill="#516b7b" font-weight="700" text-anchor="middle">Full forward (ms)</text>
+<text x="466.00" y="50.00" font-size="14" fill="#325a91" font-weight="700" text-anchor="end">Parent</text>
+<text x="531.00" y="50.00" font-size="14" fill="#122b3b" font-weight="700" text-anchor="end">Merged</text>
+<text x="617.00" y="50.00" font-size="14" fill="#516b7b" font-weight="700" text-anchor="end">Change</text>
+<text x="771.00" y="50.00" font-size="14" fill="#516b7b" font-weight="700" text-anchor="end">Paired limits (%)</text>
+<line x1="4.000" y1="59.000" x2="771.000" y2="59.000" stroke="#122b3b" stroke-width="1"/>
+<line x1="148.000" y1="63.000" x2="148.000" y2="200.000" stroke="#b8c9d0" stroke-width="0.8"/>
+<text x="148.00" y="216.00" font-size="14" fill="#516b7b" font-weight="400" text-anchor="middle">0</text>
+<line x1="218.857" y1="63.000" x2="218.857" y2="200.000" stroke="#b8c9d0" stroke-width="0.8"/>
+<text x="218.86" y="216.00" font-size="14" fill="#516b7b" font-weight="400" text-anchor="middle">2</text>
+<line x1="289.714" y1="63.000" x2="289.714" y2="200.000" stroke="#b8c9d0" stroke-width="0.8"/>
+<text x="289.71" y="216.00" font-size="14" fill="#516b7b" font-weight="400" text-anchor="middle">4</text>
+<line x1="360.571" y1="63.000" x2="360.571" y2="200.000" stroke="#b8c9d0" stroke-width="0.8"/>
+<text x="360.57" y="216.00" font-size="14" fill="#516b7b" font-weight="400" text-anchor="middle">6</text>
+<text x="22.00" y="84.00" font-size="15" fill="#122b3b" font-weight="700" text-anchor="middle">1</text>
+<text x="61.00" y="84.00" font-size="15" fill="#122b3b" font-weight="400" text-anchor="start">Together</text>
+<line x1="201.947" y1="73.300" x2="203.144" y2="84.700" stroke="#b44218" stroke-width="2.5"/>
+<rect x="197.447" y="68.800" width="9.000" height="9.000" fill="#325a91" opacity="1"/>
+<circle cx="203.144" cy="84.700" r="4.8" fill="#122b3b"/>
+<text x="466.00" y="84.00" font-size="15" fill="#325a91" font-weight="700" text-anchor="end">1.523</text>
+<text x="531.00" y="84.00" font-size="15" fill="#122b3b" font-weight="700" text-anchor="end">1.556</text>
+<text x="617.00" y="84.00" font-size="15" fill="#b44218" font-weight="700" text-anchor="end">+2.25%</text>
+<text x="771.00" y="84.00" font-size="14" fill="#516b7b" font-weight="400" text-anchor="end">[+1.95, +2.42]</text>
+<text x="61.00" y="118.00" font-size="15" fill="#122b3b" font-weight="400" text-anchor="start">Split</text>
+<line x1="242.271" y1="113.000" x2="196.160" y2="113.000" stroke="#00746c" stroke-width="2.5"/>
+<rect x="237.771" y="108.500" width="9.000" height="9.000" fill="#325a91" opacity="1"/>
+<circle cx="196.160" cy="113.000" r="4.8" fill="#122b3b"/>
+<text x="466.00" y="118.00" font-size="15" fill="#325a91" font-weight="700" text-anchor="end">2.661</text>
+<text x="531.00" y="118.00" font-size="15" fill="#122b3b" font-weight="700" text-anchor="end">1.359</text>
+<text x="617.00" y="118.00" font-size="15" fill="#00746c" font-weight="700" text-anchor="end">−48.91%</text>
+<text x="771.00" y="118.00" font-size="14" fill="#516b7b" font-weight="400" text-anchor="end">[−48.96, −48.86]</text>
+<text x="22.00" y="152.00" font-size="15" fill="#122b3b" font-weight="700" text-anchor="middle">8</text>
+<line x1="4.000" y1="130.000" x2="771.000" y2="130.000" stroke="#b8c9d0" stroke-width="1"/>
+<text x="61.00" y="152.00" font-size="15" fill="#122b3b" font-weight="400" text-anchor="start">Together</text>
+<line x1="389.164" y1="147.000" x2="255.458" y2="147.000" stroke="#00746c" stroke-width="2.5"/>
+<rect x="384.664" y="142.500" width="9.000" height="9.000" fill="#325a91" opacity="1"/>
+<circle cx="255.458" cy="147.000" r="4.8" fill="#122b3b"/>
+<text x="466.00" y="152.00" font-size="15" fill="#325a91" font-weight="700" text-anchor="end">6.807</text>
+<text x="531.00" y="152.00" font-size="15" fill="#122b3b" font-weight="700" text-anchor="end">3.033</text>
+<text x="617.00" y="152.00" font-size="15" fill="#00746c" font-weight="700" text-anchor="end">−55.44%</text>
+<text x="771.00" y="152.00" font-size="14" fill="#516b7b" font-weight="400" text-anchor="end">[−55.50, −55.43]</text>
+<text x="61.00" y="186.00" font-size="15" fill="#122b3b" font-weight="400" text-anchor="start">Split</text>
+<line x1="294.349" y1="181.000" x2="247.531" y2="181.000" stroke="#00746c" stroke-width="2.5"/>
+<rect x="289.849" y="176.500" width="9.000" height="9.000" fill="#325a91" opacity="1"/>
+<circle cx="247.531" cy="181.000" r="4.8" fill="#122b3b"/>
+<text x="466.00" y="186.00" font-size="15" fill="#325a91" font-weight="700" text-anchor="end">4.131</text>
+<text x="531.00" y="186.00" font-size="15" fill="#122b3b" font-weight="700" text-anchor="end">2.809</text>
+<text x="617.00" y="186.00" font-size="15" fill="#00746c" font-weight="700" text-anchor="end">−31.98%</text>
+<text x="771.00" y="186.00" font-size="14" fill="#516b7b" font-weight="400" text-anchor="end">[−32.02, −31.94]</text>
+<line x1="4.000" y1="229.000" x2="771.000" y2="229.000" stroke="#122b3b" stroke-width="1"/>
+<text x="4.00" y="254.00" font-size="18" fill="#122b3b" font-weight="700" text-anchor="start">B    Does the larger speedup identify the faster merged model?</text>
+<text x="317.50" y="283.00" font-size="15" fill="#325a91" font-weight="700" text-anchor="middle">Batch 1   ·   selected split</text>
+<line x1="178.500" y1="291.000" x2="456.500" y2="291.000" stroke="#325a91" stroke-width="1"/>
+<text x="623.50" y="283.00" font-size="15" fill="#325a91" font-weight="700" text-anchor="middle">Batch 8   ·   selected together</text>
+<line x1="484.500" y1="291.000" x2="762.500" y2="291.000" stroke="#325a91" stroke-width="1"/>
+<text x="4.00" y="312.00" font-size="15" fill="#122b3b" font-weight="700" text-anchor="start">CoaT-Lite</text>
+<text x="246.00" y="312.00" font-size="14" fill="#516b7b" font-weight="700" text-anchor="middle">FP16</text>
+<text x="389.00" y="312.00" font-size="14" fill="#516b7b" font-weight="700" text-anchor="middle">FP32</text>
+<text x="552.00" y="312.00" font-size="14" fill="#516b7b" font-weight="700" text-anchor="middle">FP16</text>
+<text x="695.00" y="312.00" font-size="14" fill="#516b7b" font-weight="700" text-anchor="middle">FP32</text>
+<text x="4.00" y="339.00" font-size="15" fill="#122b3b" font-weight="400" text-anchor="start">Tiny</text>
+<rect x="177.000" y="321.000" width="138.000" height="26.000" fill="#edf7f4" opacity="1"/>
+<text x="246.00" y="339.00" font-size="15" fill="#00746c" font-weight="700" text-anchor="middle">−12.69%</text>
+<rect x="320.000" y="321.000" width="138.000" height="26.000" fill="#edf7f4" opacity="1"/>
+<text x="389.00" y="339.00" font-size="15" fill="#00746c" font-weight="700" text-anchor="middle">−5.01%</text>
+<rect x="483.000" y="321.000" width="138.000" height="26.000" fill="#fff2ed" opacity="1"/>
+<text x="552.00" y="339.00" font-size="15" fill="#b44218" font-weight="700" text-anchor="middle">−7.35%</text>
+<rect x="626.000" y="321.000" width="138.000" height="26.000" fill="#fff2ed" opacity="1"/>
+<text x="695.00" y="339.00" font-size="15" fill="#b44218" font-weight="700" text-anchor="middle">−3.83%</text>
+<text x="4.00" y="369.00" font-size="15" fill="#122b3b" font-weight="400" text-anchor="start">Mini</text>
+<rect x="177.000" y="351.000" width="138.000" height="26.000" fill="#edf7f4" opacity="1"/>
+<text x="246.00" y="369.00" font-size="15" fill="#00746c" font-weight="700" text-anchor="middle">−12.28%</text>
+<rect x="320.000" y="351.000" width="138.000" height="26.000" fill="#edf7f4" opacity="1"/>
+<text x="389.00" y="369.00" font-size="15" fill="#00746c" font-weight="700" text-anchor="middle">−4.69%</text>
+<rect x="483.000" y="351.000" width="138.000" height="26.000" fill="#fff2ed" opacity="1"/>
+<text x="552.00" y="369.00" font-size="15" fill="#b44218" font-weight="700" text-anchor="middle">−7.08% *</text>
+<rect x="626.000" y="351.000" width="138.000" height="26.000" fill="#e8eff3" opacity="1"/>
+<text x="695.00" y="369.00" font-size="15" fill="#516b7b" font-weight="700" text-anchor="middle">Unstable</text>
+<text x="4.00" y="399.00" font-size="15" fill="#122b3b" font-weight="400" text-anchor="start">Small</text>
+<rect x="177.000" y="381.000" width="138.000" height="26.000" fill="#edf7f4" opacity="1"/>
+<text x="246.00" y="399.00" font-size="15" fill="#00746c" font-weight="700" text-anchor="middle">−10.63%</text>
+<rect x="320.000" y="381.000" width="138.000" height="26.000" fill="#edf7f4" opacity="1"/>
+<text x="389.00" y="399.00" font-size="15" fill="#00746c" font-weight="700" text-anchor="middle">−3.92%</text>
+<rect x="483.000" y="381.000" width="138.000" height="26.000" fill="#fff2ed" opacity="1"/>
+<text x="552.00" y="399.00" font-size="15" fill="#b44218" font-weight="700" text-anchor="middle">−5.99%</text>
+<rect x="626.000" y="381.000" width="138.000" height="26.000" fill="#fff2ed" opacity="1"/>
+<text x="695.00" y="399.00" font-size="15" fill="#b44218" font-weight="700" text-anchor="middle">−2.83%</text>
+<text x="4.00" y="429.00" font-size="15" fill="#122b3b" font-weight="400" text-anchor="start">Medium</text>
+<rect x="177.000" y="411.000" width="138.000" height="26.000" fill="#edf7f4" opacity="1"/>
+<text x="246.00" y="429.00" font-size="15" fill="#00746c" font-weight="700" text-anchor="middle">−5.22%</text>
+<rect x="320.000" y="411.000" width="138.000" height="26.000" fill="#edf7f4" opacity="1"/>
+<text x="389.00" y="429.00" font-size="15" fill="#00746c" font-weight="700" text-anchor="middle">−1.43%</text>
+<rect x="483.000" y="411.000" width="138.000" height="26.000" fill="#fff2ed" opacity="1"/>
+<text x="552.00" y="429.00" font-size="15" fill="#b44218" font-weight="700" text-anchor="middle">−3.28%</text>
+<rect x="626.000" y="411.000" width="138.000" height="26.000" fill="#e8eff3" opacity="1"/>
+<text x="695.00" y="429.00" font-size="15" fill="#516b7b" font-weight="700" text-anchor="middle">Unstable</text>
+<text x="4.00" y="459.00" font-size="15" fill="#122b3b" font-weight="400" text-anchor="start">Medium 384</text>
+<rect x="177.000" y="441.000" width="138.000" height="26.000" fill="#edf7f4" opacity="1"/>
+<text x="246.00" y="459.00" font-size="15" fill="#00746c" font-weight="700" text-anchor="middle">−7.92%</text>
+<rect x="320.000" y="441.000" width="138.000" height="26.000" fill="#edf7f4" opacity="1"/>
+<text x="389.00" y="459.00" font-size="15" fill="#00746c" font-weight="700" text-anchor="middle">−2.35%</text>
+<rect x="483.000" y="441.000" width="138.000" height="26.000" fill="#fff2ed" opacity="1"/>
+<text x="552.00" y="459.00" font-size="15" fill="#b44218" font-weight="700" text-anchor="middle">−5.23%</text>
+<rect x="626.000" y="441.000" width="138.000" height="26.000" fill="#fff2ed" opacity="1"/>
+<text x="695.00" y="459.00" font-size="15" fill="#b44218" font-weight="700" text-anchor="middle">−1.83%</text>
+<rect x="4.000" y="480.000" width="17.000" height="16.000" fill="#edf7f4" opacity="1"/>
+<text x="28.00" y="494.00" font-size="14" fill="#00746c" font-weight="700" text-anchor="start">Picked faster</text>
+<rect x="180.000" y="480.000" width="17.000" height="16.000" fill="#fff2ed" opacity="1"/>
+<text x="204.00" y="494.00" font-size="14" fill="#b44218" font-weight="700" text-anchor="start">Picked slower</text>
+<rect x="359.000" y="480.000" width="17.000" height="16.000" fill="#e8eff3" opacity="1"/>
+<text x="383.00" y="494.00" font-size="14" fill="#516b7b" font-weight="700" text-anchor="start">Unstable control</text>
+<text x="771.00" y="494.00" font-size="14" fill="#516b7b" font-weight="400" text-anchor="end">* Native top-1 mismatch</text>
+<text x="4.00" y="520.00" font-size="14" fill="#122b3b" font-weight="400" text-anchor="start">Cells show the merged model’s latency change for split versus together. Negative values favor split.</text>
+<text x="4.00" y="540.00" font-size="14" fill="#516b7b" font-weight="400" text-anchor="start">Color evaluates the packing chosen by relative speedup on the first run. Two later runs test that choice.</text>
+<text x="4.00" y="559.00" font-size="14" fill="#516b7b" font-weight="400" text-anchor="start">This exploratory comparison uses the same 20 settings for one PR. Model decisions use a ±1% margin.</text>
+</svg>

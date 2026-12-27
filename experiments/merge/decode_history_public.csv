@@ -1,0 +1,15 @@
+source,reported_device,cache,batch,cap,forced,parent,landed,prior,fix
+https://github.com/sgl-project/sglang/issues/56817,GB200,fp8,1,8,0,44.3,62.8,48.0,46.9
+https://github.com/sgl-project/sglang/issues/56817,GB200,fp8,4,8,0,63.3,115.3,115.3,63.4
+https://github.com/sgl-project/sglang/issues/56817,GB200,fp8,16,8,0,71.7,121.4,121.4,71.7
+https://github.com/sgl-project/sglang/issues/56817,GB200,fp8,64,8,0,159.1,251.8,251.7,159.0
+https://github.com/sgl-project/sglang/issues/56817,GB200,fp8,256,8,0,596.8,941.9,941.8,596.8
+https://github.com/sgl-project/sglang/issues/56817,GB200,bf16,4,8,0,151.7,160.3,160.3,151.6
+https://github.com/sgl-project/sglang/issues/56817,GB200,bf16,64,8,0,179.2,308.6,308.6,179.2
+https://github.com/sgl-project/sglang/issues/56817,GB200,bf16,256,8,0,755.2,799.1,799.1,755.2
+https://github.com/sgl-project/sglang/pull/56818,GB200,fp8,4,128,36,,,27.6,27.6
+https://github.com/sgl-project/sglang/pull/56818,GB200,fp8,16,128,36,,,57.4,57.4
+https://github.com/sgl-project/sglang/pull/56818,GB200,fp8,64,128,36,,,220.2,220.2
+https://github.com/sgl-project/sglang/pull/56818,GB200,bf16,4,128,36,,,37.1,37.1
+https://github.com/sgl-project/sglang/pull/56818,GB200,bf16,16,128,36,,,80.0,80.0
+https://github.com/sgl-project/sglang/pull/56818,GB200,bf16,64,128,36,,,198.0,198.0

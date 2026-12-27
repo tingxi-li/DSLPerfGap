@@ -1,0 +1,7 @@
+pr,project,url,merged,before,after,api
+19233,vllm,https://github.com/vllm-project/vllm/pull/19233,2025-06-12T13:51:41Z,1129e2b1abc50edd5038cafb185b7c2456e07e65,b6efafd9e43fb2ecc18e7789206f11754a50c7d1,dynamic
+20331,vllm,https://github.com/vllm-project/vllm/pull/20331,2025-07-04T07:06:25Z,4a98edff1fa5d0fb8f492d0ed899f6c9e347c1ad,783921d889f942d6ec121e84d8eaa4704e5e0f27,dynamic
+56478,vllm,https://github.com/vllm-project/vllm/pull/56478,2026-09-13T03:27:09Z,533dbe424b9bdde6a7ffe100d507a69a24dfee1a,c2ea9f1a5f10caec36eac91c461fcec6564f5394,group
+55330,vllm,https://github.com/vllm-project/vllm/pull/55330,2026-09-25T15:11:43Z,bb35e2587bb5ca3f149b718744949fd10210e124,f550ad8bf7a3983a16aafd25ad18d8b48f4d5218,group
+63590,vllm,https://github.com/vllm-project/vllm/pull/63590,2026-11-23T22:48:02Z,6cbea92cb2f17d49e0a35e52313413a0f45dbd46,5a215c27fd761158ba3120415eafe04a2ee5841a,awq
+25775,sglang,https://github.com/sgl-project/sglang/pull/25775,2026-05-25T08:08:21Z,b0cf01eb85c41dd1c14a1a1973a6ae575852bf98,e27d4fb70f33d6a86533a5dc3e14114c480b4d2f,routing

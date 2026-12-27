@@ -1,0 +1,13 @@
+source,id,shape,k,dtype,ordered,before,after,reported_delta
+60314,1,128x1024x512,32,unspecified,unspecified,79.84,83.08,
+60314,2,64x512x2048,32,unspecified,unspecified,63.06,49.56,
+60314,3,256x256x1024,32,unspecified,unspecified,81.62,58.95,
+60314,4,32x512x1024,32,unspecified,unspecified,19.99,14.42,
+60314,5,61x2011x1029,32,unspecified,unspecified,191.49,131.83,
+60314,6,67x901x1210,32,unspecified,unspecified,99.29,68.64,
+60314,7,101x1192x300,32,unspecified,unspecified,58.85,65.98,
+60314,8,22x1412x799,32,unspecified,unspecified,35.14,28.39,
+63431,1,60x201600,2000,16,1,,,0.63
+63431,2,120000,12000,32,0,,,0.55
+63431,3,5x201600,2000,16,1,,,0.55
+63431,4,1x10000,1000,32,0,,,0.33

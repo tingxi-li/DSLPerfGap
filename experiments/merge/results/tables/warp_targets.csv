@@ -1,0 +1,7 @@
+pr,url,cells,good,target,operator,valid,speedup,admitted,target_gain,harm,streaming,resident,adjusted
+11279,https://github.com/NVIDIA/cccl/pull/11279,46,46,23,xor,1,3.789156771097947,1,1,0,0,0,0
+11623,https://github.com/NVIDIA/cccl/pull/11623,46,46,23,sum,1,2.3580246603489528,1,1,2,0,2,2
+11827,https://github.com/NVIDIA/cccl/pull/11827,46,46,23,imin,1,3.327586104034291,1,1,0,0,0,0
+11974,https://github.com/NVIDIA/cccl/pull/11974,184,184,23,f32,1,2.3599998208333415,1,1,2,0,2,2
+12665,https://github.com/NVIDIA/cccl/pull/12665,46,46,33,f32,1,2.0599251127973592,1,1,0,0,0,0
+13406,https://github.com/NVIDIA/cccl/pull/13406,184,184,43,f32,1,0.7878787746517018,0,0,8,0,8,8

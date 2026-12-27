@@ -1,0 +1,5 @@
+maxvit 3 f16 1 1 / 1 seconds 3.1 {'ready': 18}
+maxvit 3 f32 1 1 / 1 seconds 0.26 {'ready': 36}
+maxvit 3 f16 16 1 / 1 seconds 2.42 {'ready': 54}
+maxvit 3 f32 16 1 / 1 seconds 0.2 {'ready': 72}
+complete maxvit 3 {'ready': 72}

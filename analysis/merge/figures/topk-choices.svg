@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 776 282" font-family="Lato, Noto Sans CJK SC, sans-serif" role="img"><title>同样的反转可以通过加速两个顺序或拖慢两个顺序消除</title>
+<rect x="0.000" y="0.000" width="776.000" height="282.000" fill="#ffffff" opacity="1"/>
+<text x="3.00" y="18.00" font-size="15" fill="#122b3b" font-weight="700" text-anchor="start">#45312   ·   与父版的耗时比</text>
+<circle cx="403.000" cy="12.000" r="5" fill="#325a91"/>
+<text x="415.00" y="17.00" font-size="15" fill="#325a91" font-weight="700" text-anchor="start">升序</text>
+<path fill="#b44218" d="M508.00 7.00l5 5l-5 5l-5 -5z"/>
+<text x="520.00" y="17.00" font-size="15" fill="#b44218" font-weight="700" text-anchor="start">降序</text>
+<text x="768.00" y="17.00" font-size="14" fill="#516b7b" font-weight="400" text-anchor="end">右侧列的是 μs</text>
+<rect x="266.785" y="36.000" width="39.129" height="211.000" fill="#fff2ed" opacity="1"/>
+<line x1="211.760" y1="36.000" x2="211.760" y2="247.000" stroke="#b8c9d0" stroke-width="1"/>
+<text x="211.76" y="267.00" font-size="14" fill="#516b7b" font-weight="400" text-anchor="middle">0.5</text>
+<line x1="279.013" y1="36.000" x2="279.013" y2="247.000" stroke="#122b3b" stroke-width="1"/>
+<text x="279.01" y="267.00" font-size="14" fill="#516b7b" font-weight="400" text-anchor="middle">1.0</text>
+<line x1="346.265" y1="36.000" x2="346.265" y2="247.000" stroke="#b8c9d0" stroke-width="1"/>
+<text x="346.27" y="267.00" font-size="14" fill="#516b7b" font-weight="400" text-anchor="middle">1.5</text>
+<line x1="413.518" y1="36.000" x2="413.518" y2="247.000" stroke="#b8c9d0" stroke-width="1"/>
+<text x="413.52" y="267.00" font-size="14" fill="#516b7b" font-weight="400" text-anchor="middle">2.0</text>
+<line x1="480.770" y1="36.000" x2="480.770" y2="247.000" stroke="#b8c9d0" stroke-width="1"/>
+<text x="480.77" y="267.00" font-size="14" fill="#516b7b" font-weight="400" text-anchor="middle">2.5</text>
+<line x1="548.022" y1="36.000" x2="548.022" y2="247.000" stroke="#b8c9d0" stroke-width="1"/>
+<text x="548.02" y="267.00" font-size="14" fill="#516b7b" font-weight="400" text-anchor="middle">3.0</text>
+<line x1="615.275" y1="36.000" x2="615.275" y2="247.000" stroke="#b8c9d0" stroke-width="1"/>
+<text x="615.27" y="267.00" font-size="14" fill="#516b7b" font-weight="400" text-anchor="middle">3.5</text>
+<text x="768.00" y="43.00" font-size="14" fill="#516b7b" font-weight="400" text-anchor="end">升序    /    降序</text>
+<text x="3.00" y="62.00" font-size="16" fill="#122b3b" font-weight="700" text-anchor="start">合并版</text>
+<text x="3.00" y="81.00" font-size="14" fill="#516b7b" font-weight="400" text-anchor="start">512 线程，容量 1</text>
+<line x1="279.013" y1="57.000" x2="251.379" y2="57.000" stroke="#325a91" stroke-width="2.5"/>
+<circle cx="251.379" cy="57.000" r="5" fill="#325a91"/>
+<line x1="279.013" y1="71.000" x2="359.911" y2="71.000" stroke="#b44218" stroke-width="2.5"/>
+<path fill="#b44218" d="M359.91 66.00l5 5l-5 5l-5 -5z"/>
+<text x="768.00" y="69.00" font-size="15" fill="#122b3b" font-weight="700" text-anchor="end">299.0  /  226.3</text>
+<text x="3.00" y="113.00" font-size="16" fill="#122b3b" font-weight="700" text-anchor="start">只恢复线程数</text>
+<text x="3.00" y="132.00" font-size="14" fill="#516b7b" font-weight="400" text-anchor="start">256 线程，容量 1</text>
+<line x1="279.013" y1="108.000" x2="361.176" y2="108.000" stroke="#325a91" stroke-width="2.5"/>
+<circle cx="361.176" cy="108.000" r="5" fill="#325a91"/>
+<line x1="279.013" y1="122.000" x2="587.009" y2="122.000" stroke="#b44218" stroke-width="2.5"/>
+<path fill="#b44218" d="M587.01 117.00l5 5l-5 5l-5 -5z"/>
+<text x="768.00" y="120.00" font-size="15" fill="#122b3b" font-weight="700" text-anchor="end">606.2  /  465.4</text>
+<text x="3.00" y="164.00" font-size="16" fill="#122b3b" font-weight="700" text-anchor="start">只恢复容量</text>
+<text x="3.00" y="183.00" font-size="14" fill="#516b7b" font-weight="400" text-anchor="start">512 线程，容量 5</text>
+<line x1="279.013" y1="159.000" x2="224.005" y2="159.000" stroke="#325a91" stroke-width="2.5"/>
+<circle cx="224.005" cy="159.000" r="5" fill="#325a91"/>
+<line x1="279.013" y1="173.000" x2="218.096" y2="173.000" stroke="#b44218" stroke-width="2.5"/>
+<path fill="#b44218" d="M218.10 168.00l5 5l-5 5l-5 -5z"/>
+<text x="768.00" y="171.00" font-size="15" fill="#122b3b" font-weight="700" text-anchor="end">222.7  /  77.8</text>
+<text x="3.00" y="215.00" font-size="16" fill="#122b3b" font-weight="700" text-anchor="start">两项均恢复</text>
+<text x="3.00" y="234.00" font-size="14" fill="#516b7b" font-weight="400" text-anchor="start">256 线程，容量 5</text>
+<line x1="279.013" y1="210.000" x2="281.575" y2="210.000" stroke="#325a91" stroke-width="2.5"/>
+<circle cx="281.575" cy="210.000" r="5" fill="#325a91"/>
+<line x1="279.013" y1="224.000" x2="276.078" y2="224.000" stroke="#b44218" stroke-width="2.5"/>
+<path fill="#b44218" d="M276.08 219.00l5 5l-5 5l-5 -5z"/>
+<text x="768.00" y="222.00" font-size="15" fill="#122b3b" font-weight="700" text-anchor="end">384.0  /  138.2</text>
+</svg>

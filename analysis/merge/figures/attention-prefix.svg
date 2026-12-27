@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 776 303" font-family="Lato, Noto Sans CJK SC, sans-serif" role="img"><title>同一模型、同一总长度、三种后缀的整模耗时变化</title>
+<rect x="0.000" y="0.000" width="776.000" height="303.000" fill="#ffffff" opacity="1"/>
+<text x="53.00" y="245.52" font-size="15" fill="#516b7b" font-weight="400" text-anchor="end">−80%</text>
+<line x1="65.000" y1="240.517" x2="610.000" y2="240.517" stroke="#b8c9d0" stroke-width="0.8"/>
+<text x="53.00" y="212.55" font-size="15" fill="#516b7b" font-weight="400" text-anchor="end">−60%</text>
+<line x1="65.000" y1="207.552" x2="610.000" y2="207.552" stroke="#b8c9d0" stroke-width="0.8"/>
+<text x="53.00" y="179.59" font-size="15" fill="#516b7b" font-weight="400" text-anchor="end">−40%</text>
+<line x1="65.000" y1="174.586" x2="610.000" y2="174.586" stroke="#b8c9d0" stroke-width="0.8"/>
+<text x="53.00" y="146.62" font-size="15" fill="#516b7b" font-weight="400" text-anchor="end">−20%</text>
+<line x1="65.000" y1="141.621" x2="610.000" y2="141.621" stroke="#b8c9d0" stroke-width="0.8"/>
+<text x="53.00" y="113.66" font-size="15" fill="#516b7b" font-weight="400" text-anchor="end">0%</text>
+<line x1="65.000" y1="108.655" x2="610.000" y2="108.655" stroke="#516b7b" stroke-width="1.5"/>
+<text x="53.00" y="80.69" font-size="15" fill="#516b7b" font-weight="400" text-anchor="end">+20%</text>
+<line x1="65.000" y1="75.690" x2="610.000" y2="75.690" stroke="#b8c9d0" stroke-width="0.8"/>
+<text x="53.00" y="47.72" font-size="15" fill="#516b7b" font-weight="400" text-anchor="end">+40%</text>
+<line x1="65.000" y1="42.724" x2="610.000" y2="42.724" stroke="#b8c9d0" stroke-width="0.8"/>
+<line x1="65.000" y1="13.000" x2="65.000" y2="257.000" stroke="#b8c9d0" stroke-width="1" stroke-dasharray="4 4"/>
+<text x="65.00" y="274.00" font-size="15" fill="#516b7b" font-weight="400" text-anchor="middle">0</text>
+<line x1="125.556" y1="13.000" x2="125.556" y2="257.000" stroke="#b8c9d0" stroke-width="1" stroke-dasharray="4 4"/>
+<text x="125.56" y="274.00" font-size="15" fill="#516b7b" font-weight="400" text-anchor="middle">4</text>
+<line x1="186.111" y1="13.000" x2="186.111" y2="257.000" stroke="#b8c9d0" stroke-width="1" stroke-dasharray="4 4"/>
+<text x="186.11" y="274.00" font-size="15" fill="#516b7b" font-weight="400" text-anchor="middle">8</text>
+<line x1="337.500" y1="13.000" x2="337.500" y2="257.000" stroke="#b8c9d0" stroke-width="1" stroke-dasharray="4 4"/>
+<text x="337.50" y="274.00" font-size="15" fill="#516b7b" font-weight="400" text-anchor="middle">18</text>
+<line x1="473.750" y1="13.000" x2="473.750" y2="257.000" stroke="#b8c9d0" stroke-width="1" stroke-dasharray="4 4"/>
+<text x="473.75" y="274.00" font-size="15" fill="#516b7b" font-weight="400" text-anchor="middle">27</text>
+<line x1="610.000" y1="13.000" x2="610.000" y2="257.000" stroke="#b8c9d0" stroke-width="1" stroke-dasharray="4 4"/>
+<text x="610.00" y="274.00" font-size="15" fill="#516b7b" font-weight="400" text-anchor="middle">36</text>
+<text x="348.00" y="293.00" font-size="15" fill="#516b7b" font-weight="400" text-anchor="middle">从首层开始切换的层数</text>
+<line x1="65.000" y1="108.655" x2="80.139" y2="106.521" stroke="#b44218" stroke-width="2.7"/>
+<circle cx="80.139" cy="106.521" r="4.7" fill="#b44218"/>
+<line x1="80.139" y1="106.521" x2="95.278" y2="104.642" stroke="#b44218" stroke-width="2.7"/>
+<circle cx="95.278" cy="104.642" r="4.7" fill="#b44218"/>
+<line x1="95.278" y1="104.642" x2="125.556" y2="100.059" stroke="#b44218" stroke-width="2.7"/>
+<circle cx="125.556" cy="100.059" r="4.7" fill="#b44218"/>
+<line x1="125.556" y1="100.059" x2="186.111" y2="91.817" stroke="#b44218" stroke-width="2.7"/>
+<circle cx="186.111" cy="91.817" r="4.7" fill="#b44218"/>
+<line x1="186.111" y1="91.817" x2="337.500" y2="69.674" stroke="#b44218" stroke-width="2.7"/>
+<circle cx="337.500" cy="69.674" r="4.7" fill="#b44218"/>
+<line x1="337.500" y1="69.674" x2="473.750" y2="50.570" stroke="#b44218" stroke-width="2.7"/>
+<circle cx="473.750" cy="50.570" r="4.7" fill="#b44218"/>
+<line x1="473.750" y1="50.570" x2="610.000" y2="30.819" stroke="#b44218" stroke-width="2.7"/>
+<circle cx="610.000" cy="30.819" r="4.7" fill="#b44218"/>
+<text x="626.00" y="35.82" font-size="16" fill="#b44218" font-weight="700" text-anchor="start">1 个</text>
+<text x="770.00" y="35.82" font-size="18" fill="#b44218" font-weight="700" text-anchor="end">+47.22%</text>
+<line x1="65.000" y1="108.655" x2="80.139" y2="112.404" stroke="#00746c" stroke-width="2.7"/>
+<rect x="75.439" y="107.704" width="9.400" height="9.400" fill="#00746c" opacity="1"/>
+<line x1="80.139" y1="112.404" x2="95.278" y2="116.131" stroke="#00746c" stroke-width="2.7"/>
+<rect x="90.578" y="111.431" width="9.400" height="9.400" fill="#00746c" opacity="1"/>
+<line x1="95.278" y1="116.131" x2="125.556" y2="123.632" stroke="#00746c" stroke-width="2.7"/>
+<rect x="120.856" y="118.932" width="9.400" height="9.400" fill="#00746c" opacity="1"/>
+<line x1="125.556" y1="123.632" x2="186.111" y2="138.569" stroke="#00746c" stroke-width="2.7"/>
+<rect x="181.411" y="133.869" width="9.400" height="9.400" fill="#00746c" opacity="1"/>
+<line x1="186.111" y1="138.569" x2="337.500" y2="176.011" stroke="#00746c" stroke-width="2.7"/>
+<rect x="332.800" y="171.311" width="9.400" height="9.400" fill="#00746c" opacity="1"/>
+<line x1="337.500" y1="176.011" x2="473.750" y2="209.727" stroke="#00746c" stroke-width="2.7"/>
+<rect x="469.050" y="205.027" width="9.400" height="9.400" fill="#00746c" opacity="1"/>
+<line x1="473.750" y1="209.727" x2="610.000" y2="243.364" stroke="#00746c" stroke-width="2.7"/>
+<rect x="605.300" y="238.664" width="9.400" height="9.400" fill="#00746c" opacity="1"/>
+<text x="626.00" y="253.36" font-size="16" fill="#00746c" font-weight="700" text-anchor="start">2 个</text>
+<text x="770.00" y="253.36" font-size="18" fill="#00746c" font-weight="700" text-anchor="end">−81.73%</text>
+<line x1="65.000" y1="108.655" x2="80.139" y2="111.916" stroke="#325a91" stroke-width="2.7"/>
+<path fill="#325a91" d="M80.14 107.22l4.7 4.7l-4.7 4.7l-4.7 -4.7z"/>
+<line x1="80.139" y1="111.916" x2="95.278" y2="115.200" stroke="#325a91" stroke-width="2.7"/>
+<path fill="#325a91" d="M95.28 110.50l4.7 4.7l-4.7 4.7l-4.7 -4.7z"/>
+<line x1="95.278" y1="115.200" x2="125.556" y2="121.766" stroke="#325a91" stroke-width="2.7"/>
+<path fill="#325a91" d="M125.56 117.07l4.7 4.7l-4.7 4.7l-4.7 -4.7z"/>
+<line x1="125.556" y1="121.766" x2="186.111" y2="134.841" stroke="#325a91" stroke-width="2.7"/>
+<path fill="#325a91" d="M186.11 130.14l4.7 4.7l-4.7 4.7l-4.7 -4.7z"/>
+<line x1="186.111" y1="134.841" x2="337.500" y2="167.590" stroke="#325a91" stroke-width="2.7"/>
+<path fill="#325a91" d="M337.50 162.89l4.7 4.7l-4.7 4.7l-4.7 -4.7z"/>
+<line x1="337.500" y1="167.590" x2="473.750" y2="197.092" stroke="#325a91" stroke-width="2.7"/>
+<path fill="#325a91" d="M473.75 192.39l4.7 4.7l-4.7 4.7l-4.7 -4.7z"/>
+<line x1="473.750" y1="197.092" x2="610.000" y2="226.527" stroke="#325a91" stroke-width="2.7"/>
+<path fill="#325a91" d="M610.00 221.83l4.7 4.7l-4.7 4.7l-4.7 -4.7z"/>
+<text x="626.00" y="225.53" font-size="16" fill="#325a91" font-weight="700" text-anchor="start">128 个</text>
+<text x="770.00" y="225.53" font-size="18" fill="#325a91" font-weight="700" text-anchor="end">−71.51%</text>
+</svg>

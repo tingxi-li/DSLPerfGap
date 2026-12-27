@@ -1,0 +1,18 @@
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "/home/ubuntu/DSLPerfGap/experiments/merge/residency.py", line 126, in <module>
+    main(a.group,a.run,a.smoke,a.out)
+  File "/tmp/dslpilot/lib/python3.12/site-packages/torch/utils/_contextlib.py", line 120, in decorate_context
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ubuntu/DSLPerfGap/experiments/merge/residency.py", line 104, in main
+    d,meta=commission(base[:5],dict(k=32,ordered=0))
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ubuntu/DSLPerfGap/experiments/merge/residency.py", line 35, in commission
+    guard=Pair(x,c,"cap")
+          ^^^^^^^^^^^^^^^
+  File "/home/ubuntu/DSLPerfGap/experiments/merge/bounds_call.py", line 47, in __init__
+    self.out=torch.empty(c["m"]*c["k"]+256,device="cuda",dtype=x.dtype)
+                         ~^^^^^
+KeyError: 'm'

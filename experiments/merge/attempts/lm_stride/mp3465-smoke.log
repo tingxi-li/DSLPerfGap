@@ -1,0 +1,355 @@
+Start 3465 0 0 0 anchor
+/tmp/merge_study/cache/mlm/lm_3465_old/kernel.py:221: UserWarning: Logical operators 'and' and 'or' are deprecated for non-scalar tensors; please use '&' or '|' instead
+  q = tl.load(q_ptrs, mask=(offs_m[:, None] < q_seqlen and mask_dk[None, :]))
+UserWarning: Enable tracemalloc to get the object allocation traceback
+/tmp/merge_study/cache/mlm/lm_3465_old/kernel.py:221: UserWarning: Logical operators 'and' and 'or' are deprecated for non-scalar tensors; please use '&' or '|' instead
+  q = tl.load(q_ptrs, mask=(offs_m[:, None] < q_seqlen and mask_dk[None, :]))
+UserWarning: Enable tracemalloc to get the object allocation traceback
+/tmp/merge_study/cache/mlm/lm_3465_new/kernel.py:221: UserWarning: Logical operators 'and' and 'or' are deprecated for non-scalar tensors; please use '&' or '|' instead
+  q = tl.load(q_ptrs, mask=(offs_m[:, None] < q_seqlen and mask_dk[None, :]))
+UserWarning: Enable tracemalloc to get the object allocation traceback
+/tmp/merge_study/cache/mlm/lm_3465_new/kernel.py:221: UserWarning: Logical operators 'and' and 'or' are deprecated for non-scalar tensors; please use '&' or '|' instead
+  q = tl.load(q_ptrs, mask=(offs_m[:, None] < q_seqlen and mask_dk[None, :]))
+UserWarning: Enable tracemalloc to get the object allocation traceback
+Start 3465 0 1 2 query
+Start 3465 0 2 77 prefix
+Start 3465 0 3 43 packed
+/tmp/merge_study/cache/mlm/lm_3465_old/kernel.py:221: UserWarning: Logical operators 'and' and 'or' are deprecated for non-scalar tensors; please use '&' or '|' instead
+  q = tl.load(q_ptrs, mask=(offs_m[:, None] < q_seqlen and mask_dk[None, :]))
+UserWarning: Enable tracemalloc to get the object allocation traceback
+/tmp/merge_study/cache/mlm/lm_3465_old/kernel.py:221: UserWarning: Logical operators 'and' and 'or' are deprecated for non-scalar tensors; please use '&' or '|' instead
+  q = tl.load(q_ptrs, mask=(offs_m[:, None] < q_seqlen and mask_dk[None, :]))
+UserWarning: Enable tracemalloc to get the object allocation traceback
+/tmp/merge_study/cache/mlm/lm_3465_new/kernel.py:221: UserWarning: Logical operators 'and' and 'or' are deprecated for non-scalar tensors; please use '&' or '|' instead
+  q = tl.load(q_ptrs, mask=(offs_m[:, None] < q_seqlen and mask_dk[None, :]))
+UserWarning: Enable tracemalloc to get the object allocation traceback
+/tmp/merge_study/cache/mlm/lm_3465_new/kernel.py:221: UserWarning: Logical operators 'and' and 'or' are deprecated for non-scalar tensors; please use '&' or '|' instead
+  q = tl.load(q_ptrs, mask=(offs_m[:, None] < q_seqlen and mask_dk[None, :]))
+UserWarning: Enable tracemalloc to get the object allocation traceback
+Start 3465 0 4 30 packed
+Start 3465 0 5 51 packed
+/tmp/merge_study/cache/mlm/lm_3465_new/kernel.py:221: UserWarning: Logical operators 'and' and 'or' are deprecated for non-scalar tensors; please use '&' or '|' instead
+  q = tl.load(q_ptrs, mask=(offs_m[:, None] < q_seqlen and mask_dk[None, :]))
+UserWarning: Enable tracemalloc to get the object allocation traceback
+/tmp/merge_study/cache/mlm/lm_3465_new/kernel.py:221: UserWarning: Logical operators 'and' and 'or' are deprecated for non-scalar tensors; please use '&' or '|' instead
+  q = tl.load(q_ptrs, mask=(offs_m[:, None] < q_seqlen and mask_dk[None, :]))
+UserWarning: Enable tracemalloc to get the object allocation traceback
+/tmp/merge_study/cache/mlm/lm_3465_old/kernel.py:221: UserWarning: Logical operators 'and' and 'or' are deprecated for non-scalar tensors; please use '&' or '|' instead
+  q = tl.load(q_ptrs, mask=(offs_m[:, None] < q_seqlen and mask_dk[None, :]))
+UserWarning: Enable tracemalloc to get the object allocation traceback
+/tmp/merge_study/cache/mlm/lm_3465_old/kernel.py:221: UserWarning: Logical operators 'and' and 'or' are deprecated for non-scalar tensors; please use '&' or '|' instead
+  q = tl.load(q_ptrs, mask=(offs_m[:, None] < q_seqlen and mask_dk[None, :]))
+UserWarning: Enable tracemalloc to get the object allocation traceback
+Start 3465 0 6 39 packed
+/tmp/merge_study/cache/mlm/lm_3465_old/kernel.py:221: UserWarning: Logical operators 'and' and 'or' are deprecated for non-scalar tensors; please use '&' or '|' instead
+  q = tl.load(q_ptrs, mask=(offs_m[:, None] < q_seqlen and mask_dk[None, :]))
+UserWarning: Enable tracemalloc to get the object allocation traceback
+/tmp/merge_study/cache/mlm/lm_3465_old/kernel.py:221: UserWarning: Logical operators 'and' and 'or' are deprecated for non-scalar tensors; please use '&' or '|' instead
+  q = tl.load(q_ptrs, mask=(offs_m[:, None] < q_seqlen and mask_dk[None, :]))
+UserWarning: Enable tracemalloc to get the object allocation traceback
+/tmp/merge_study/cache/mlm/lm_3465_new/kernel.py:221: UserWarning: Logical operators 'and' and 'or' are deprecated for non-scalar tensors; please use '&' or '|' instead
+  q = tl.load(q_ptrs, mask=(offs_m[:, None] < q_seqlen and mask_dk[None, :]))
+UserWarning: Enable tracemalloc to get the object allocation traceback
+/tmp/merge_study/cache/mlm/lm_3465_new/kernel.py:221: UserWarning: Logical operators 'and' and 'or' are deprecated for non-scalar tensors; please use '&' or '|' instead
+  q = tl.load(q_ptrs, mask=(offs_m[:, None] < q_seqlen and mask_dk[None, :]))
+UserWarning: Enable tracemalloc to get the object allocation traceback
+Start 3465 0 7 53 packed
+/tmp/merge_study/cache/mlm/lm_3465_old/kernel.py:221: UserWarning: Logical operators 'and' and 'or' are deprecated for non-scalar tensors; please use '&' or '|' instead
+  q = tl.load(q_ptrs, mask=(offs_m[:, None] < q_seqlen and mask_dk[None, :]))
+UserWarning: Enable tracemalloc to get the object allocation traceback
+/tmp/merge_study/cache/mlm/lm_3465_old/kernel.py:221: UserWarning: Logical operators 'and' and 'or' are deprecated for non-scalar tensors; please use '&' or '|' instead
+  q = tl.load(q_ptrs, mask=(offs_m[:, None] < q_seqlen and mask_dk[None, :]))
+UserWarning: Enable tracemalloc to get the object allocation traceback
+/tmp/merge_study/cache/mlm/lm_3465_new/kernel.py:221: UserWarning: Logical operators 'and' and 'or' are deprecated for non-scalar tensors; please use '&' or '|' instead
+  q = tl.load(q_ptrs, mask=(offs_m[:, None] < q_seqlen and mask_dk[None, :]))
+UserWarning: Enable tracemalloc to get the object allocation traceback
+/tmp/merge_study/cache/mlm/lm_3465_new/kernel.py:221: UserWarning: Logical operators 'and' and 'or' are deprecated for non-scalar tensors; please use '&' or '|' instead
+  q = tl.load(q_ptrs, mask=(offs_m[:, None] < q_seqlen and mask_dk[None, :]))
+UserWarning: Enable tracemalloc to get the object allocation traceback
+Start 3465 0 8 48 packed
+/tmp/merge_study/cache/mlm/lm_3465_new/kernel.py:221: UserWarning: Logical operators 'and' and 'or' are deprecated for non-scalar tensors; please use '&' or '|' instead
+  q = tl.load(q_ptrs, mask=(offs_m[:, None] < q_seqlen and mask_dk[None, :]))
+UserWarning: Enable tracemalloc to get the object allocation traceback
+/tmp/merge_study/cache/mlm/lm_3465_new/kernel.py:221: UserWarning: Logical operators 'and' and 'or' are deprecated for non-scalar tensors; please use '&' or '|' instead
+  q = tl.load(q_ptrs, mask=(offs_m[:, None] < q_seqlen and mask_dk[None, :]))
+UserWarning: Enable tracemalloc to get the object allocation traceback
+/tmp/merge_study/cache/mlm/lm_3465_old/kernel.py:221: UserWarning: Logical operators 'and' and 'or' are deprecated for non-scalar tensors; please use '&' or '|' instead
+  q = tl.load(q_ptrs, mask=(offs_m[:, None] < q_seqlen and mask_dk[None, :]))
+UserWarning: Enable tracemalloc to get the object allocation traceback
+/tmp/merge_study/cache/mlm/lm_3465_old/kernel.py:221: UserWarning: Logical operators 'and' and 'or' are deprecated for non-scalar tensors; please use '&' or '|' instead
+  q = tl.load(q_ptrs, mask=(offs_m[:, None] < q_seqlen and mask_dk[None, :]))
+UserWarning: Enable tracemalloc to get the object allocation traceback
+Start 3465 0 9 79 prefix
+Start 3465 0 10 3 query
+Start 3465 0 11 8 query
+Start 3465 0 12 78 prefix
+Start 3465 0 13 36 packed
+/tmp/merge_study/cache/mlm/lm_3465_old/kernel.py:221: UserWarning: Logical operators 'and' and 'or' are deprecated for non-scalar tensors; please use '&' or '|' instead
+  q = tl.load(q_ptrs, mask=(offs_m[:, None] < q_seqlen and mask_dk[None, :]))
+UserWarning: Enable tracemalloc to get the object allocation traceback
+/tmp/merge_study/cache/mlm/lm_3465_old/kernel.py:221: UserWarning: Logical operators 'and' and 'or' are deprecated for non-scalar tensors; please use '&' or '|' instead
+  q = tl.load(q_ptrs, mask=(offs_m[:, None] < q_seqlen and mask_dk[None, :]))
+UserWarning: Enable tracemalloc to get the object allocation traceback
+/tmp/merge_study/cache/mlm/lm_3465_new/kernel.py:221: UserWarning: Logical operators 'and' and 'or' are deprecated for non-scalar tensors; please use '&' or '|' instead
+  q = tl.load(q_ptrs, mask=(offs_m[:, None] < q_seqlen and mask_dk[None, :]))
+UserWarning: Enable tracemalloc to get the object allocation traceback
+/tmp/merge_study/cache/mlm/lm_3465_new/kernel.py:221: UserWarning: Logical operators 'and' and 'or' are deprecated for non-scalar tensors; please use '&' or '|' instead
+  q = tl.load(q_ptrs, mask=(offs_m[:, None] < q_seqlen and mask_dk[None, :]))
+UserWarning: Enable tracemalloc to get the object allocation traceback
+Start 3465 0 14 20 fixture
+/tmp/merge_study/cache/mlm/lm_3465_old/kernel.py:221: UserWarning: Logical operators 'and' and 'or' are deprecated for non-scalar tensors; please use '&' or '|' instead
+  q = tl.load(q_ptrs, mask=(offs_m[:, None] < q_seqlen and mask_dk[None, :]))
+UserWarning: Enable tracemalloc to get the object allocation traceback
+/tmp/merge_study/cache/mlm/lm_3465_old/kernel.py:221: UserWarning: Logical operators 'and' and 'or' are deprecated for non-scalar tensors; please use '&' or '|' instead
+  q = tl.load(q_ptrs, mask=(offs_m[:, None] < q_seqlen and mask_dk[None, :]))
+UserWarning: Enable tracemalloc to get the object allocation traceback
+/tmp/merge_study/cache/mlm/lm_3465_new/kernel.py:221: UserWarning: Logical operators 'and' and 'or' are deprecated for non-scalar tensors; please use '&' or '|' instead
+  q = tl.load(q_ptrs, mask=(offs_m[:, None] < q_seqlen and mask_dk[None, :]))
+UserWarning: Enable tracemalloc to get the object allocation traceback
+/tmp/merge_study/cache/mlm/lm_3465_new/kernel.py:221: UserWarning: Logical operators 'and' and 'or' are deprecated for non-scalar tensors; please use '&' or '|' instead
+  q = tl.load(q_ptrs, mask=(offs_m[:, None] < q_seqlen and mask_dk[None, :]))
+UserWarning: Enable tracemalloc to get the object allocation traceback
+Start 3465 0 15 63 packed
+Start 3465 0 16 50 packed
+Start 3465 0 17 65 packed
+Start 3465 0 18 55 packed
+Start 3465 0 19 73 prefix
+Start 3465 0 20 4 query
+Start 3465 0 21 81 prefix
+Start 3465 0 22 89 dimension
+/tmp/merge_study/cache/mlm/lm_3465_old/kernel.py:221: UserWarning: Logical operators 'and' and 'or' are deprecated for non-scalar tensors; please use '&' or '|' instead
+  q = tl.load(q_ptrs, mask=(offs_m[:, None] < q_seqlen and mask_dk[None, :]))
+UserWarning: Enable tracemalloc to get the object allocation traceback
+/tmp/merge_study/cache/mlm/lm_3465_old/kernel.py:221: UserWarning: Logical operators 'and' and 'or' are deprecated for non-scalar tensors; please use '&' or '|' instead
+  q = tl.load(q_ptrs, mask=(offs_m[:, None] < q_seqlen and mask_dk[None, :]))
+UserWarning: Enable tracemalloc to get the object allocation traceback
+/tmp/merge_study/cache/mlm/lm_3465_new/kernel.py:221: UserWarning: Logical operators 'and' and 'or' are deprecated for non-scalar tensors; please use '&' or '|' instead
+  q = tl.load(q_ptrs, mask=(offs_m[:, None] < q_seqlen and mask_dk[None, :]))
+UserWarning: Enable tracemalloc to get the object allocation traceback
+/tmp/merge_study/cache/mlm/lm_3465_new/kernel.py:221: UserWarning: Logical operators 'and' and 'or' are deprecated for non-scalar tensors; please use '&' or '|' instead
+  q = tl.load(q_ptrs, mask=(offs_m[:, None] < q_seqlen and mask_dk[None, :]))
+UserWarning: Enable tracemalloc to get the object allocation traceback
+Start 3465 0 23 7 query
+Start 3465 0 24 37 packed
+Start 3465 0 25 56 packed
+Start 3465 0 26 17 fixture
+/tmp/merge_study/cache/mlm/lm_3465_new/kernel.py:221: UserWarning: Logical operators 'and' and 'or' are deprecated for non-scalar tensors; please use '&' or '|' instead
+  q = tl.load(q_ptrs, mask=(offs_m[:, None] < q_seqlen and mask_dk[None, :]))
+UserWarning: Enable tracemalloc to get the object allocation traceback
+/tmp/merge_study/cache/mlm/lm_3465_new/kernel.py:221: UserWarning: Logical operators 'and' and 'or' are deprecated for non-scalar tensors; please use '&' or '|' instead
+  q = tl.load(q_ptrs, mask=(offs_m[:, None] < q_seqlen and mask_dk[None, :]))
+UserWarning: Enable tracemalloc to get the object allocation traceback
+/tmp/merge_study/cache/mlm/lm_3465_old/kernel.py:221: UserWarning: Logical operators 'and' and 'or' are deprecated for non-scalar tensors; please use '&' or '|' instead
+  q = tl.load(q_ptrs, mask=(offs_m[:, None] < q_seqlen and mask_dk[None, :]))
+UserWarning: Enable tracemalloc to get the object allocation traceback
+/tmp/merge_study/cache/mlm/lm_3465_old/kernel.py:221: UserWarning: Logical operators 'and' and 'or' are deprecated for non-scalar tensors; please use '&' or '|' instead
+  q = tl.load(q_ptrs, mask=(offs_m[:, None] < q_seqlen and mask_dk[None, :]))
+UserWarning: Enable tracemalloc to get the object allocation traceback
+Start 3465 0 27 40 packed
+/tmp/merge_study/cache/mlm/lm_3465_old/kernel.py:221: UserWarning: Logical operators 'and' and 'or' are deprecated for non-scalar tensors; please use '&' or '|' instead
+  q = tl.load(q_ptrs, mask=(offs_m[:, None] < q_seqlen and mask_dk[None, :]))
+UserWarning: Enable tracemalloc to get the object allocation traceback
+/tmp/merge_study/cache/mlm/lm_3465_old/kernel.py:221: UserWarning: Logical operators 'and' and 'or' are deprecated for non-scalar tensors; please use '&' or '|' instead
+  q = tl.load(q_ptrs, mask=(offs_m[:, None] < q_seqlen and mask_dk[None, :]))
+UserWarning: Enable tracemalloc to get the object allocation traceback
+/tmp/merge_study/cache/mlm/lm_3465_new/kernel.py:221: UserWarning: Logical operators 'and' and 'or' are deprecated for non-scalar tensors; please use '&' or '|' instead
+  q = tl.load(q_ptrs, mask=(offs_m[:, None] < q_seqlen and mask_dk[None, :]))
+UserWarning: Enable tracemalloc to get the object allocation traceback
+/tmp/merge_study/cache/mlm/lm_3465_new/kernel.py:221: UserWarning: Logical operators 'and' and 'or' are deprecated for non-scalar tensors; please use '&' or '|' instead
+  q = tl.load(q_ptrs, mask=(offs_m[:, None] < q_seqlen and mask_dk[None, :]))
+UserWarning: Enable tracemalloc to get the object allocation traceback
+Start 3465 0 28 75 prefix
+Start 3465 0 29 9 query
+Start 3465 0 30 26 packed
+Start 3465 0 31 67 prefix
+Start 3465 0 32 80 prefix
+Start 3465 0 33 13 query
+/tmp/merge_study/cache/mlm/lm_3465_new/kernel.py:221: UserWarning: Logical operators 'and' and 'or' are deprecated for non-scalar tensors; please use '&' or '|' instead
+  q = tl.load(q_ptrs, mask=(offs_m[:, None] < q_seqlen and mask_dk[None, :]))
+UserWarning: Enable tracemalloc to get the object allocation traceback
+/tmp/merge_study/cache/mlm/lm_3465_new/kernel.py:221: UserWarning: Logical operators 'and' and 'or' are deprecated for non-scalar tensors; please use '&' or '|' instead
+  q = tl.load(q_ptrs, mask=(offs_m[:, None] < q_seqlen and mask_dk[None, :]))
+UserWarning: Enable tracemalloc to get the object allocation traceback
+/tmp/merge_study/cache/mlm/lm_3465_old/kernel.py:221: UserWarning: Logical operators 'and' and 'or' are deprecated for non-scalar tensors; please use '&' or '|' instead
+  q = tl.load(q_ptrs, mask=(offs_m[:, None] < q_seqlen and mask_dk[None, :]))
+UserWarning: Enable tracemalloc to get the object allocation traceback
+/tmp/merge_study/cache/mlm/lm_3465_old/kernel.py:221: UserWarning: Logical operators 'and' and 'or' are deprecated for non-scalar tensors; please use '&' or '|' instead
+  q = tl.load(q_ptrs, mask=(offs_m[:, None] < q_seqlen and mask_dk[None, :]))
+UserWarning: Enable tracemalloc to get the object allocation traceback
+Start 3465 0 34 52 packed
+Start 3465 0 35 54 packed
+Start 3465 0 36 64 packed
+Start 3465 0 37 84 prefix
+Start 3465 0 38 49 packed
+Start 3465 0 39 28 packed
+Start 3465 0 40 5 query
+Start 3465 0 41 70 prefix
+Start 3465 0 42 47 packed
+Start 3465 0 43 25 packed
+Start 3465 0 44 12 query
+Start 3465 0 45 44 packed
+Start 3465 0 46 24 fixture
+/tmp/merge_study/cache/mlm/lm_3465_old/kernel.py:221: UserWarning: Logical operators 'and' and 'or' are deprecated for non-scalar tensors; please use '&' or '|' instead
+  q = tl.load(q_ptrs, mask=(offs_m[:, None] < q_seqlen and mask_dk[None, :]))
+UserWarning: Enable tracemalloc to get the object allocation traceback
+/tmp/merge_study/cache/mlm/lm_3465_old/kernel.py:221: UserWarning: Logical operators 'and' and 'or' are deprecated for non-scalar tensors; please use '&' or '|' instead
+  q = tl.load(q_ptrs, mask=(offs_m[:, None] < q_seqlen and mask_dk[None, :]))
+UserWarning: Enable tracemalloc to get the object allocation traceback
+/tmp/merge_study/cache/mlm/lm_3465_old/kernel.py:255: UserWarning: Logical operators 'and' and 'or' are deprecated for non-scalar tensors; please use '&' or '|' instead
+  q1 = tl.load(q1_ptrs, mask=(offs_m[:, None] < q_seqlen and mask_dk1[None, :]))
+UserWarning: Enable tracemalloc to get the object allocation traceback
+/tmp/merge_study/cache/mlm/lm_3465_old/kernel.py:255: UserWarning: Logical operators 'and' and 'or' are deprecated for non-scalar tensors; please use '&' or '|' instead
+  q1 = tl.load(q1_ptrs, mask=(offs_m[:, None] < q_seqlen and mask_dk1[None, :]))
+UserWarning: Enable tracemalloc to get the object allocation traceback
+/tmp/merge_study/cache/mlm/lm_3465_new/kernel.py:221: UserWarning: Logical operators 'and' and 'or' are deprecated for non-scalar tensors; please use '&' or '|' instead
+  q = tl.load(q_ptrs, mask=(offs_m[:, None] < q_seqlen and mask_dk[None, :]))
+UserWarning: Enable tracemalloc to get the object allocation traceback
+/tmp/merge_study/cache/mlm/lm_3465_new/kernel.py:221: UserWarning: Logical operators 'and' and 'or' are deprecated for non-scalar tensors; please use '&' or '|' instead
+  q = tl.load(q_ptrs, mask=(offs_m[:, None] < q_seqlen and mask_dk[None, :]))
+UserWarning: Enable tracemalloc to get the object allocation traceback
+/tmp/merge_study/cache/mlm/lm_3465_new/kernel.py:255: UserWarning: Logical operators 'and' and 'or' are deprecated for non-scalar tensors; please use '&' or '|' instead
+  q1 = tl.load(q1_ptrs, mask=(offs_m[:, None] < q_seqlen and mask_dk1[None, :]))
+UserWarning: Enable tracemalloc to get the object allocation traceback
+/tmp/merge_study/cache/mlm/lm_3465_new/kernel.py:255: UserWarning: Logical operators 'and' and 'or' are deprecated for non-scalar tensors; please use '&' or '|' instead
+  q1 = tl.load(q1_ptrs, mask=(offs_m[:, None] < q_seqlen and mask_dk1[None, :]))
+UserWarning: Enable tracemalloc to get the object allocation traceback
+Start 3465 0 47 14 query
+Start 3465 0 48 76 prefix
+Start 3465 0 49 35 packed
+Start 3465 0 50 18 fixture
+/tmp/merge_study/cache/mlm/lm_3465_old/kernel.py:221: UserWarning: Logical operators 'and' and 'or' are deprecated for non-scalar tensors; please use '&' or '|' instead
+  q = tl.load(q_ptrs, mask=(offs_m[:, None] < q_seqlen and mask_dk[None, :]))
+UserWarning: Enable tracemalloc to get the object allocation traceback
+/tmp/merge_study/cache/mlm/lm_3465_old/kernel.py:221: UserWarning: Logical operators 'and' and 'or' are deprecated for non-scalar tensors; please use '&' or '|' instead
+  q = tl.load(q_ptrs, mask=(offs_m[:, None] < q_seqlen and mask_dk[None, :]))
+UserWarning: Enable tracemalloc to get the object allocation traceback
+/tmp/merge_study/cache/mlm/lm_3465_new/kernel.py:221: UserWarning: Logical operators 'and' and 'or' are deprecated for non-scalar tensors; please use '&' or '|' instead
+  q = tl.load(q_ptrs, mask=(offs_m[:, None] < q_seqlen and mask_dk[None, :]))
+UserWarning: Enable tracemalloc to get the object allocation traceback
+/tmp/merge_study/cache/mlm/lm_3465_new/kernel.py:221: UserWarning: Logical operators 'and' and 'or' are deprecated for non-scalar tensors; please use '&' or '|' instead
+  q = tl.load(q_ptrs, mask=(offs_m[:, None] < q_seqlen and mask_dk[None, :]))
+UserWarning: Enable tracemalloc to get the object allocation traceback
+Start 3465 0 51 66 prefix
+Start 3465 0 52 19 fixture
+/tmp/merge_study/cache/mlm/lm_3465_old/kernel.py:221: UserWarning: Logical operators 'and' and 'or' are deprecated for non-scalar tensors; please use '&' or '|' instead
+  q = tl.load(q_ptrs, mask=(offs_m[:, None] < q_seqlen and mask_dk[None, :]))
+UserWarning: Enable tracemalloc to get the object allocation traceback
+/tmp/merge_study/cache/mlm/lm_3465_old/kernel.py:221: UserWarning: Logical operators 'and' and 'or' are deprecated for non-scalar tensors; please use '&' or '|' instead
+  q = tl.load(q_ptrs, mask=(offs_m[:, None] < q_seqlen and mask_dk[None, :]))
+UserWarning: Enable tracemalloc to get the object allocation traceback
+/tmp/merge_study/cache/mlm/lm_3465_new/kernel.py:221: UserWarning: Logical operators 'and' and 'or' are deprecated for non-scalar tensors; please use '&' or '|' instead
+  q = tl.load(q_ptrs, mask=(offs_m[:, None] < q_seqlen and mask_dk[None, :]))
+UserWarning: Enable tracemalloc to get the object allocation traceback
+/tmp/merge_study/cache/mlm/lm_3465_new/kernel.py:221: UserWarning: Logical operators 'and' and 'or' are deprecated for non-scalar tensors; please use '&' or '|' instead
+  q = tl.load(q_ptrs, mask=(offs_m[:, None] < q_seqlen and mask_dk[None, :]))
+UserWarning: Enable tracemalloc to get the object allocation traceback
+Start 3465 0 53 27 packed
+Start 3465 0 54 33 packed
+Start 3465 0 55 74 prefix
+Start 3465 0 56 11 query
+Start 3465 0 57 1 query
+Start 3465 0 58 61 packed
+Start 3465 0 59 38 packed
+Start 3465 0 60 57 packed
+Start 3465 0 61 58 packed
+Start 3465 0 62 42 packed
+Start 3465 0 63 88 dimension
+Start 3465 0 64 60 packed
+Start 3465 0 65 72 prefix
+Start 3465 0 66 10 query
+Start 3465 0 67 15 query
+Start 3465 0 68 22 fixture
+/tmp/merge_study/cache/mlm/lm_3465_new/kernel.py:221: UserWarning: Logical operators 'and' and 'or' are deprecated for non-scalar tensors; please use '&' or '|' instead
+  q = tl.load(q_ptrs, mask=(offs_m[:, None] < q_seqlen and mask_dk[None, :]))
+UserWarning: Enable tracemalloc to get the object allocation traceback
+/tmp/merge_study/cache/mlm/lm_3465_new/kernel.py:221: UserWarning: Logical operators 'and' and 'or' are deprecated for non-scalar tensors; please use '&' or '|' instead
+  q = tl.load(q_ptrs, mask=(offs_m[:, None] < q_seqlen and mask_dk[None, :]))
+UserWarning: Enable tracemalloc to get the object allocation traceback
+/tmp/merge_study/cache/mlm/lm_3465_new/kernel.py:255: UserWarning: Logical operators 'and' and 'or' are deprecated for non-scalar tensors; please use '&' or '|' instead
+  q1 = tl.load(q1_ptrs, mask=(offs_m[:, None] < q_seqlen and mask_dk1[None, :]))
+UserWarning: Enable tracemalloc to get the object allocation traceback
+/tmp/merge_study/cache/mlm/lm_3465_new/kernel.py:255: UserWarning: Logical operators 'and' and 'or' are deprecated for non-scalar tensors; please use '&' or '|' instead
+  q1 = tl.load(q1_ptrs, mask=(offs_m[:, None] < q_seqlen and mask_dk1[None, :]))
+UserWarning: Enable tracemalloc to get the object allocation traceback
+/tmp/merge_study/cache/mlm/lm_3465_old/kernel.py:221: UserWarning: Logical operators 'and' and 'or' are deprecated for non-scalar tensors; please use '&' or '|' instead
+  q = tl.load(q_ptrs, mask=(offs_m[:, None] < q_seqlen and mask_dk[None, :]))
+UserWarning: Enable tracemalloc to get the object allocation traceback
+/tmp/merge_study/cache/mlm/lm_3465_old/kernel.py:221: UserWarning: Logical operators 'and' and 'or' are deprecated for non-scalar tensors; please use '&' or '|' instead
+  q = tl.load(q_ptrs, mask=(offs_m[:, None] < q_seqlen and mask_dk[None, :]))
+UserWarning: Enable tracemalloc to get the object allocation traceback
+/tmp/merge_study/cache/mlm/lm_3465_old/kernel.py:255: UserWarning: Logical operators 'and' and 'or' are deprecated for non-scalar tensors; please use '&' or '|' instead
+  q1 = tl.load(q1_ptrs, mask=(offs_m[:, None] < q_seqlen and mask_dk1[None, :]))
+UserWarning: Enable tracemalloc to get the object allocation traceback
+/tmp/merge_study/cache/mlm/lm_3465_old/kernel.py:255: UserWarning: Logical operators 'and' and 'or' are deprecated for non-scalar tensors; please use '&' or '|' instead
+  q1 = tl.load(q1_ptrs, mask=(offs_m[:, None] < q_seqlen and mask_dk1[None, :]))
+UserWarning: Enable tracemalloc to get the object allocation traceback
+Start 3465 0 69 59 packed
+Start 3465 0 70 82 prefix
+Start 3465 0 71 23 fixture
+/tmp/merge_study/cache/mlm/lm_3465_new/kernel.py:221: UserWarning: Logical operators 'and' and 'or' are deprecated for non-scalar tensors; please use '&' or '|' instead
+  q = tl.load(q_ptrs, mask=(offs_m[:, None] < q_seqlen and mask_dk[None, :]))
+UserWarning: Enable tracemalloc to get the object allocation traceback
+/tmp/merge_study/cache/mlm/lm_3465_new/kernel.py:221: UserWarning: Logical operators 'and' and 'or' are deprecated for non-scalar tensors; please use '&' or '|' instead
+  q = tl.load(q_ptrs, mask=(offs_m[:, None] < q_seqlen and mask_dk[None, :]))
+UserWarning: Enable tracemalloc to get the object allocation traceback
+/tmp/merge_study/cache/mlm/lm_3465_new/kernel.py:255: UserWarning: Logical operators 'and' and 'or' are deprecated for non-scalar tensors; please use '&' or '|' instead
+  q1 = tl.load(q1_ptrs, mask=(offs_m[:, None] < q_seqlen and mask_dk1[None, :]))
+UserWarning: Enable tracemalloc to get the object allocation traceback
+/tmp/merge_study/cache/mlm/lm_3465_new/kernel.py:255: UserWarning: Logical operators 'and' and 'or' are deprecated for non-scalar tensors; please use '&' or '|' instead
+  q1 = tl.load(q1_ptrs, mask=(offs_m[:, None] < q_seqlen and mask_dk1[None, :]))
+UserWarning: Enable tracemalloc to get the object allocation traceback
+/tmp/merge_study/cache/mlm/lm_3465_old/kernel.py:221: UserWarning: Logical operators 'and' and 'or' are deprecated for non-scalar tensors; please use '&' or '|' instead
+  q = tl.load(q_ptrs, mask=(offs_m[:, None] < q_seqlen and mask_dk[None, :]))
+UserWarning: Enable tracemalloc to get the object allocation traceback
+/tmp/merge_study/cache/mlm/lm_3465_old/kernel.py:221: UserWarning: Logical operators 'and' and 'or' are deprecated for non-scalar tensors; please use '&' or '|' instead
+  q = tl.load(q_ptrs, mask=(offs_m[:, None] < q_seqlen and mask_dk[None, :]))
+UserWarning: Enable tracemalloc to get the object allocation traceback
+/tmp/merge_study/cache/mlm/lm_3465_old/kernel.py:255: UserWarning: Logical operators 'and' and 'or' are deprecated for non-scalar tensors; please use '&' or '|' instead
+  q1 = tl.load(q1_ptrs, mask=(offs_m[:, None] < q_seqlen and mask_dk1[None, :]))
+UserWarning: Enable tracemalloc to get the object allocation traceback
+/tmp/merge_study/cache/mlm/lm_3465_old/kernel.py:255: UserWarning: Logical operators 'and' and 'or' are deprecated for non-scalar tensors; please use '&' or '|' instead
+  q1 = tl.load(q1_ptrs, mask=(offs_m[:, None] < q_seqlen and mask_dk1[None, :]))
+UserWarning: Enable tracemalloc to get the object allocation traceback
+Start 3465 0 72 83 prefix
+Start 3465 0 73 71 prefix
+Start 3465 0 74 6 query
+Start 3465 0 75 21 fixture
+/tmp/merge_study/cache/mlm/lm_3465_new/kernel.py:221: UserWarning: Logical operators 'and' and 'or' are deprecated for non-scalar tensors; please use '&' or '|' instead
+  q = tl.load(q_ptrs, mask=(offs_m[:, None] < q_seqlen and mask_dk[None, :]))
+UserWarning: Enable tracemalloc to get the object allocation traceback
+/tmp/merge_study/cache/mlm/lm_3465_new/kernel.py:221: UserWarning: Logical operators 'and' and 'or' are deprecated for non-scalar tensors; please use '&' or '|' instead
+  q = tl.load(q_ptrs, mask=(offs_m[:, None] < q_seqlen and mask_dk[None, :]))
+UserWarning: Enable tracemalloc to get the object allocation traceback
+/tmp/merge_study/cache/mlm/lm_3465_new/kernel.py:255: UserWarning: Logical operators 'and' and 'or' are deprecated for non-scalar tensors; please use '&' or '|' instead
+  q1 = tl.load(q1_ptrs, mask=(offs_m[:, None] < q_seqlen and mask_dk1[None, :]))
+UserWarning: Enable tracemalloc to get the object allocation traceback
+/tmp/merge_study/cache/mlm/lm_3465_new/kernel.py:255: UserWarning: Logical operators 'and' and 'or' are deprecated for non-scalar tensors; please use '&' or '|' instead
+  q1 = tl.load(q1_ptrs, mask=(offs_m[:, None] < q_seqlen and mask_dk1[None, :]))
+UserWarning: Enable tracemalloc to get the object allocation traceback
+/tmp/merge_study/cache/mlm/lm_3465_old/kernel.py:221: UserWarning: Logical operators 'and' and 'or' are deprecated for non-scalar tensors; please use '&' or '|' instead
+  q = tl.load(q_ptrs, mask=(offs_m[:, None] < q_seqlen and mask_dk[None, :]))
+UserWarning: Enable tracemalloc to get the object allocation traceback
+/tmp/merge_study/cache/mlm/lm_3465_old/kernel.py:221: UserWarning: Logical operators 'and' and 'or' are deprecated for non-scalar tensors; please use '&' or '|' instead
+  q = tl.load(q_ptrs, mask=(offs_m[:, None] < q_seqlen and mask_dk[None, :]))
+UserWarning: Enable tracemalloc to get the object allocation traceback
+/tmp/merge_study/cache/mlm/lm_3465_old/kernel.py:255: UserWarning: Logical operators 'and' and 'or' are deprecated for non-scalar tensors; please use '&' or '|' instead
+  q1 = tl.load(q1_ptrs, mask=(offs_m[:, None] < q_seqlen and mask_dk1[None, :]))
+UserWarning: Enable tracemalloc to get the object allocation traceback
+/tmp/merge_study/cache/mlm/lm_3465_old/kernel.py:255: UserWarning: Logical operators 'and' and 'or' are deprecated for non-scalar tensors; please use '&' or '|' instead
+  q1 = tl.load(q1_ptrs, mask=(offs_m[:, None] < q_seqlen and mask_dk1[None, :]))
+UserWarning: Enable tracemalloc to get the object allocation traceback
+Start 3465 0 76 85 prefix
+Start 3465 0 77 34 packed
+Start 3465 0 78 31 packed
+Start 3465 0 79 46 packed
+Start 3465 0 80 87 dimension
+Start 3465 0 81 45 packed
+Start 3465 0 82 41 packed
+Start 3465 0 83 62 packed
+Start 3465 0 84 86 dimension
+Start 3465 0 85 29 packed
+Start 3465 0 86 68 prefix
+Start 3465 0 87 69 prefix
+Start 3465 0 88 16 query
+Start 3465 0 89 32 packed
+Complete 3465 0 90 []

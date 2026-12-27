@@ -1,0 +1,212 @@
+dataset,study,pr,field,scalar,a,b,a_original,b_original,added,valid,invert,strict,a_status,b_status,losses
+cohort_8,cohort,6818,num_tokens,1,0,1,0,,1,1,1,1,loss,gain,0
+cohort_8,cohort,6818,num_experts,1,0,2,0,,1,1,0,0,loss,unresolved,0
+cohort_8,cohort,6818,dtype,1,0,4,0,,1,1,0,0,loss,loss,0
+cohort_8,cohort,6818,num_experts,1,1,3,,,2,1,0,0,gain,gain,0
+cohort_8,cohort,6818,dtype,1,1,5,,,2,1,0,0,gain,gain,0
+cohort_8,cohort,6818,num_tokens,1,2,3,,,2,1,0,0,unresolved,gain,0
+cohort_8,cohort,6818,dtype,1,2,6,,,2,1,0,0,unresolved,unresolved,0
+cohort_8,cohort,6818,dtype,1,3,7,,5,1,1,0,0,gain,gain,0
+cohort_8,cohort,6818,num_tokens,1,4,5,,,2,1,1,1,loss,gain,0
+cohort_8,cohort,6818,num_experts,1,4,6,,,2,1,0,0,loss,unresolved,0
+cohort_8,cohort,6818,num_experts,1,5,7,,5,1,1,0,0,gain,gain,0
+cohort_8,cohort,6818,num_tokens,1,6,7,,5,1,1,0,0,unresolved,gain,0 1
+cohort_8,cohort,6818,num_tokens,1,8,9,1,,1,1,1,1,loss,gain,1
+cohort_8,cohort,6818,num_experts,1,6,8,,1,1,1,0,0,unresolved,loss,1
+cohort_8,cohort,6818,num_experts,1,7,9,5,,1,1,0,0,gain,gain,1
+cohort_8,cohort,6818,num_tokens,1,10,11,6,10,0,1,1,1,loss,gain,6
+cohort_41,cohort,2752,top_p,1,0,1,9,,1,1,0,0,loss,loss,9
+cohort_41,cohort,2752,batch_size,1,0,2,9,,1,1,1,1,loss,gain,9
+cohort_41,cohort,2752,batch_size,1,1,3,,8,1,1,1,1,loss,gain,9
+cohort_41,cohort,2752,top_p,1,2,3,,8,1,1,0,0,gain,gain,9
+cohort_56,cohort,1112,num_groups,1,0,1,8,,1,1,1,1,loss,gain,8
+cohort_56,cohort,1112,hidden_size,1,0,3,8,,1,1,0,0,loss,unresolved,8
+cohort_56,cohort,1112,num_channels,1,1,2,,,2,1,0,0,gain,gain,8
+cohort_56,cohort,1112,hidden_size,1,1,4,,,2,1,0,0,gain,gain,8
+cohort_56,cohort,1112,hidden_size,1,2,5,,6,1,1,0,0,gain,gain,8
+cohort_56,cohort,1112,num_groups,1,3,4,,,2,1,0,0,unresolved,gain,8
+cohort_56,cohort,1112,num_channels,1,4,5,,6,1,1,0,0,gain,gain,8
+cohort_106,cohort,13321,n,1,0,1,0,,1,1,0,0,loss,unresolved,0
+cohort_106,cohort,13321,k,1,0,2,0,,1,1,1,1,loss,gain,0
+cohort_106,cohort,13321,e,1,0,4,0,,1,1,0,0,loss,loss,0
+cohort_106,cohort,13321,k,1,1,3,,,2,1,1,0,unresolved,unresolved,0
+cohort_106,cohort,13321,e,1,1,5,,,2,1,0,0,unresolved,unresolved,0
+cohort_106,cohort,13321,n,1,2,3,,,2,1,0,0,gain,unresolved,0
+cohort_106,cohort,13321,e,1,2,8,,,2,1,0,0,gain,gain,0
+cohort_106,cohort,13321,e,1,3,9,,,2,1,0,0,unresolved,unresolved,0
+cohort_106,cohort,13321,n,1,4,5,,,2,1,0,0,loss,unresolved,0
+cohort_106,cohort,13321,m,1,4,6,,,2,1,0,0,loss,loss,0
+cohort_106,cohort,13321,k,1,4,8,,,2,1,1,1,loss,gain,0
+cohort_106,cohort,13321,m,1,5,7,,,2,1,1,0,unresolved,gain,0
+cohort_106,cohort,13321,k,1,5,9,,,2,1,0,0,unresolved,unresolved,0
+cohort_106,cohort,13321,n,1,6,7,,,2,1,1,1,loss,gain,0
+cohort_106,cohort,13321,k,1,6,10,,,2,1,0,0,loss,unresolved,0
+cohort_106,cohort,13321,k,1,7,11,,3,1,1,0,0,gain,gain,0
+cohort_106,cohort,13321,n,1,8,9,,,2,1,0,0,gain,unresolved,0
+cohort_106,cohort,13321,m,1,8,10,,,2,1,0,0,gain,unresolved,0
+cohort_106,cohort,13321,m,1,9,11,,3,1,1,0,0,unresolved,gain,0
+cohort_106,cohort,13321,n,1,10,11,,3,1,1,0,0,unresolved,gain,0
+cohort_111,cohort,16828,query_2,1,0,1,5,,1,1,1,1,loss,gain,5
+cohort_111,cohort,16828,query_1,1,0,2,5,,1,1,1,1,loss,gain,5
+cohort_111,cohort,16828,num_query_heads,1,0,4,5,,1,1,0,0,loss,loss,5
+cohort_111,cohort,16828,kv_vector,0,0,8,5,,1,1,0,0,loss,loss,5
+cohort_111,cohort,16828,query_1,1,1,3,,,2,1,0,0,gain,gain,5
+cohort_111,cohort,16828,num_query_heads,1,1,5,,,2,1,0,0,gain,gain,5
+cohort_111,cohort,16828,kv_vector,0,1,9,,,2,1,0,0,gain,gain,5
+cohort_111,cohort,16828,query_2,1,2,3,,,2,1,0,0,gain,gain,5
+cohort_111,cohort,16828,num_query_heads,1,2,6,,,2,1,0,0,gain,gain,5
+cohort_111,cohort,16828,kv_vector,0,2,10,,,2,1,0,0,gain,gain,5
+cohort_111,cohort,16828,num_query_heads,1,3,7,,,2,1,0,0,gain,gain,5
+cohort_111,cohort,16828,kv_vector,0,3,11,,,2,1,0,0,gain,gain,5
+cohort_111,cohort,16828,query_2,1,4,5,,,2,1,1,1,loss,gain,5
+cohort_111,cohort,16828,query_1,1,4,6,,,2,1,1,1,loss,gain,5
+cohort_111,cohort,16828,kv_vector,0,4,12,,,2,1,0,0,loss,loss,5
+cohort_111,cohort,16828,query_1,1,5,7,,,2,1,0,0,gain,gain,5
+cohort_111,cohort,16828,kv_vector,0,5,13,,,2,1,0,0,gain,gain,5
+cohort_111,cohort,16828,query_2,1,6,7,,,2,1,0,0,gain,gain,5
+cohort_111,cohort,16828,kv_vector,0,6,14,,,2,1,0,0,gain,gain,5
+cohort_111,cohort,16828,kv_vector,0,7,15,,1,1,1,0,0,gain,gain,5
+cohort_111,cohort,16828,query_2,1,8,9,,,2,1,1,1,loss,gain,5
+cohort_111,cohort,16828,query_1,1,8,10,,,2,1,1,1,loss,gain,5
+cohort_111,cohort,16828,num_query_heads,1,8,12,,,2,1,0,0,loss,loss,5
+cohort_111,cohort,16828,query_1,1,9,11,,,2,1,0,0,gain,gain,5
+cohort_111,cohort,16828,num_query_heads,1,9,13,,,2,1,0,0,gain,gain,5
+cohort_111,cohort,16828,query_2,1,10,11,,,2,1,0,0,gain,gain,5
+cohort_111,cohort,16828,num_query_heads,1,10,14,,,2,1,0,0,gain,gain,5
+cohort_111,cohort,16828,num_query_heads,1,11,15,,1,1,1,0,0,gain,gain,5
+cohort_111,cohort,16828,query_2,1,12,13,,,2,1,1,1,loss,gain,5
+cohort_111,cohort,16828,query_1,1,12,14,,,2,1,1,1,loss,gain,5
+cohort_111,cohort,16828,query_1,1,13,15,,1,1,1,0,0,gain,gain,5
+cohort_111,cohort,16828,query_2,1,14,15,,1,1,1,0,0,gain,gain,5
+cohort_111,cohort,16828,query_2,1,16,17,6,,1,1,1,1,loss,gain,6
+cohort_111,cohort,16828,query_1,1,16,18,6,,1,1,1,1,loss,gain,6
+cohort_111,cohort,16828,num_query_heads,1,16,20,6,,1,1,0,0,loss,loss,6
+cohort_111,cohort,16828,kv_vector,0,16,24,6,,1,1,0,0,loss,loss,6
+cohort_111,cohort,16828,query_1,1,17,19,,,2,1,0,0,gain,gain,6
+cohort_111,cohort,16828,num_query_heads,1,17,21,,,2,1,0,0,gain,gain,6
+cohort_111,cohort,16828,kv_vector,0,17,25,,,2,1,0,0,gain,gain,6
+cohort_111,cohort,16828,query_2,1,18,19,,,2,1,0,0,gain,gain,6
+cohort_111,cohort,16828,num_query_heads,1,18,22,,,2,1,0,0,gain,gain,6
+cohort_111,cohort,16828,kv_vector,0,18,26,,,2,1,0,0,gain,gain,6
+cohort_111,cohort,16828,num_query_heads,1,19,23,,,2,1,0,0,gain,gain,6
+cohort_111,cohort,16828,kv_vector,0,19,27,,,2,1,0,0,gain,gain,6
+cohort_111,cohort,16828,query_2,1,20,21,,,2,1,1,1,loss,gain,6 7
+cohort_111,cohort,16828,query_1,1,20,22,,,2,1,1,1,loss,gain,6 7
+cohort_111,cohort,16828,kv_vector,0,20,28,,,2,1,0,0,loss,loss,6 7
+cohort_111,cohort,16828,query_1,1,21,23,,,2,1,0,0,gain,gain,6 7
+cohort_111,cohort,16828,kv_vector,0,21,29,,,2,1,0,0,gain,gain,6 7
+cohort_111,cohort,16828,query_2,1,22,23,,,2,1,0,0,gain,gain,6 7
+cohort_111,cohort,16828,kv_vector,0,22,30,,,2,1,0,0,gain,gain,6 7
+cohort_111,cohort,16828,kv_vector,0,23,31,,2,1,1,0,0,gain,gain,6 7
+cohort_111,cohort,16828,query_2,1,24,25,,,2,1,1,1,loss,gain,6
+cohort_111,cohort,16828,query_1,1,24,26,,,2,1,1,1,loss,gain,6
+cohort_111,cohort,16828,num_query_heads,1,24,28,,,2,1,0,0,loss,loss,6
+cohort_111,cohort,16828,query_1,1,25,27,,,2,1,0,0,gain,gain,6
+cohort_111,cohort,16828,num_query_heads,1,25,29,,,2,1,0,0,gain,gain,6
+cohort_111,cohort,16828,query_2,1,26,27,,,2,1,0,0,gain,gain,6
+cohort_111,cohort,16828,num_query_heads,1,26,30,,,2,1,0,0,gain,gain,6
+cohort_111,cohort,16828,num_query_heads,1,27,31,,2,1,1,0,0,gain,gain,6
+cohort_111,cohort,16828,query_2,1,28,29,,,2,1,1,1,loss,gain,6 7
+cohort_111,cohort,16828,query_1,1,28,30,,,2,1,1,1,loss,gain,6 7
+cohort_111,cohort,16828,query_1,1,29,31,,2,1,1,0,0,gain,gain,6 7
+cohort_111,cohort,16828,query_2,1,30,31,,2,1,1,0,0,gain,gain,6 7
+cohort_111,cohort,16828,query_2,1,32,33,7,,1,1,1,1,loss,gain,7
+cohort_111,cohort,16828,query_1,1,32,34,7,,1,1,1,1,loss,gain,7
+cohort_111,cohort,16828,kv_vector,0,32,36,7,,1,1,0,0,loss,loss,7
+cohort_111,cohort,16828,head_size,1,20,32,,7,1,1,0,0,loss,loss,7
+cohort_111,cohort,16828,query_1,1,33,35,,,2,1,0,0,gain,gain,7
+cohort_111,cohort,16828,kv_vector,0,33,37,,,2,1,0,0,gain,gain,7
+cohort_111,cohort,16828,head_size,1,21,33,,,2,1,0,0,gain,gain,7
+cohort_111,cohort,16828,query_2,1,34,35,,,2,1,0,0,gain,gain,7
+cohort_111,cohort,16828,kv_vector,0,34,38,,,2,1,0,0,gain,gain,7
+cohort_111,cohort,16828,head_size,1,22,34,,,2,1,0,0,gain,gain,7
+cohort_111,cohort,16828,kv_vector,0,35,39,,,2,1,0,0,gain,gain,7
+cohort_111,cohort,16828,head_size,1,23,35,,,2,1,0,0,gain,gain,7
+cohort_111,cohort,16828,query_2,1,36,37,,,2,1,1,1,loss,gain,7
+cohort_111,cohort,16828,query_1,1,36,38,,,2,1,1,1,loss,gain,7
+cohort_111,cohort,16828,head_size,1,28,36,,,2,1,0,0,loss,loss,7
+cohort_111,cohort,16828,query_1,1,37,39,,,2,1,0,0,gain,gain,7
+cohort_111,cohort,16828,head_size,1,29,37,,,2,1,0,0,gain,gain,7
+cohort_111,cohort,16828,query_2,1,38,39,,,2,1,0,0,gain,gain,7
+cohort_111,cohort,16828,head_size,1,30,38,,,2,1,0,0,gain,gain,7
+cohort_111,cohort,16828,head_size,1,31,39,2,,1,1,0,0,gain,gain,7
+cohort_111,cohort,16828,query_2,1,40,41,8,,1,1,1,1,loss,gain,8
+cohort_111,cohort,16828,query_1,1,40,42,8,,1,1,1,1,loss,gain,8
+cohort_111,cohort,16828,kv_vector,0,40,44,8,,1,1,0,0,loss,loss,8
+cohort_111,cohort,16828,query_1,1,41,43,,,2,1,0,0,gain,gain,8
+cohort_111,cohort,16828,kv_vector,0,41,45,,,2,1,0,0,gain,gain,8
+cohort_111,cohort,16828,query_2,1,42,43,,,2,1,0,0,gain,gain,8
+cohort_111,cohort,16828,kv_vector,0,42,46,,,2,1,0,0,gain,gain,8
+cohort_111,cohort,16828,kv_vector,0,43,47,,4,1,1,0,0,gain,gain,8
+cohort_111,cohort,16828,query_2,1,44,45,,,2,1,1,1,loss,gain,8
+cohort_111,cohort,16828,query_1,1,44,46,,,2,1,1,1,loss,gain,8
+cohort_111,cohort,16828,query_1,1,45,47,,4,1,1,0,0,gain,gain,8
+cohort_111,cohort,16828,query_2,1,46,47,,4,1,1,0,0,gain,gain,8
+cohort_116,cohort,20331,hidden_size,1,0,1,8,,1,1,0,0,loss,loss,8
+cohort_116,cohort,20331,dtype,1,0,2,8,,1,1,0,0,loss,unresolved,8
+cohort_116,cohort,20331,dtype,1,1,3,,0,1,1,1,1,loss,gain,8
+cohort_116,cohort,20331,hidden_size,1,2,3,,0,1,1,0,0,unresolved,gain,8
+history_952,history,952,extent_1,1,0,1,8,,1,1,1,1,loss,gain,8
+history_952,history,952,extent_0,1,0,2,8,,1,1,0,0,loss,loss,8
+history_952,history,952,axis,1,0,4,8,,1,1,0,0,loss,unresolved,8
+history_952,history,952,extent_0,1,1,3,,,2,1,0,0,gain,gain,8
+history_952,history,952,axis,1,1,5,,,2,1,0,0,gain,unresolved,8
+history_952,history,952,extent_1,1,2,3,,,2,1,1,1,loss,gain,8 9
+history_952,history,952,axis,1,2,6,,,2,1,0,0,loss,unresolved,8 9
+history_952,history,952,axis,1,3,7,,0,1,1,0,0,gain,gain,8 9
+history_952,history,952,extent_1,1,4,5,,,2,1,0,0,unresolved,unresolved,8
+history_952,history,952,extent_0,1,4,6,,,2,1,0,0,unresolved,unresolved,8
+history_952,history,952,extent_0,1,5,7,,0,1,1,0,0,unresolved,gain,8
+history_952,history,952,extent_1,1,6,7,,0,1,1,0,0,unresolved,gain,8 9
+history_952,history,952,extent_1,1,8,9,9,,1,1,1,1,loss,gain,9
+history_952,history,952,extent_0,1,2,8,,9,1,1,0,0,loss,loss,9
+history_952,history,952,axis,1,8,10,9,,1,1,0,0,loss,unresolved,9
+history_952,history,952,extent_0,1,3,9,,,2,1,0,0,gain,gain,9
+history_952,history,952,axis,1,9,11,,,2,1,0,0,gain,gain,9
+history_952,history,952,extent_1,1,10,11,,,2,1,0,0,unresolved,gain,9
+history_952,history,952,extent_0,1,6,10,,,2,1,0,0,unresolved,unresolved,9
+history_952,history,952,extent_0,1,7,11,0,,1,1,0,0,gain,gain,9
+history_12859,history,12859,extent_1,1,0,1,8,,1,1,0,0,loss,loss,8
+history_12859,history,12859,extent_0,1,0,2,8,,1,1,0,0,loss,loss,8
+history_12859,history,12859,axis,1,0,4,8,,1,1,1,1,loss,gain,8
+history_12859,history,12859,extent_0,1,1,3,,,2,1,0,0,loss,loss,8
+history_12859,history,12859,axis,1,1,5,,,2,1,1,1,loss,gain,8
+history_12859,history,12859,extent_1,1,2,3,,,2,1,0,0,loss,loss,8 9
+history_12859,history,12859,axis,1,2,6,,,2,1,1,1,loss,gain,8 9
+history_12859,history,12859,axis,1,3,7,,0,1,1,1,1,loss,gain,8 9
+history_12859,history,12859,extent_1,1,4,5,,,2,1,0,0,gain,gain,8
+history_12859,history,12859,extent_0,1,4,6,,,2,1,0,0,gain,gain,8
+history_12859,history,12859,extent_0,1,5,7,,0,1,1,0,0,gain,gain,8
+history_12859,history,12859,extent_1,1,6,7,,0,1,1,0,0,gain,gain,8 9
+history_12859,history,12859,extent_1,1,8,9,9,,1,1,0,0,loss,loss,9
+history_12859,history,12859,extent_0,1,2,8,,9,1,1,0,0,loss,loss,9
+history_12859,history,12859,axis,1,8,10,9,,1,1,1,1,loss,gain,9
+history_12859,history,12859,extent_0,1,3,9,,,2,1,0,0,loss,loss,9
+history_12859,history,12859,axis,1,9,11,,,2,1,1,1,loss,gain,9
+history_12859,history,12859,extent_1,1,10,11,,,2,1,0,0,gain,gain,9
+history_12859,history,12859,extent_0,1,6,10,,,2,1,0,0,gain,gain,9
+history_12859,history,12859,extent_0,1,7,11,0,,1,1,0,0,gain,gain,9
+history_12859,history,12859,extent_2,1,12,13,11,,1,1,0,0,loss,unresolved,11
+history_12859,history,12859,extent_1,1,12,14,11,,1,1,0,0,loss,loss,11
+history_12859,history,12859,extent_0,1,12,16,11,,1,1,1,1,loss,gain,11
+history_12859,history,12859,extent_1,1,13,15,,,2,1,0,0,unresolved,loss,11
+history_12859,history,12859,extent_0,1,13,17,,,2,1,0,0,unresolved,gain,11
+history_12859,history,12859,extent_2,1,14,15,,,2,1,0,0,loss,loss,11
+history_12859,history,12859,extent_0,1,14,18,,,2,1,1,1,loss,gain,11
+history_12859,history,12859,extent_0,1,15,19,,10,1,1,1,1,loss,gain,11
+history_12859,history,12859,extent_2,1,16,17,,,2,1,0,0,gain,gain,11
+history_12859,history,12859,extent_1,1,16,18,,,2,1,0,0,gain,gain,11
+history_12859,history,12859,extent_1,1,17,19,,10,1,1,0,0,gain,gain,11
+history_12859,history,12859,extent_2,1,18,19,,10,1,1,0,0,gain,gain,11
+native_19233,native,19233,n,1,0,1,1,10,0,1,0,0,loss,unresolved,1
+native_19233,native,19233,d,1,0,2,1,,1,1,0,0,loss,unresolved,1
+native_19233,native,19233,d,1,1,3,10,9,0,1,0,0,unresolved,gain,1 2
+native_19233,native,19233,n,1,2,3,,9,1,1,0,0,unresolved,gain,1
+native_19233,native,19233,n,1,1,4,10,2,0,1,0,0,unresolved,loss,2
+native_19233,native,19233,d,1,4,5,2,,1,1,0,0,loss,unresolved,2
+native_19233,native,19233,n,1,3,5,9,,1,1,0,0,gain,unresolved,2
+native_20331,native,20331,dtype,1,0,1,4,7,0,1,1,0,loss,unresolved,4 5
+native_20331,native,20331,dtype,1,2,3,5,,1,1,0,0,unresolved,unresolved,5
+native_20331,native,20331,d,1,0,2,4,5,0,1,0,0,loss,unresolved,5
+native_20331,native,20331,d,1,1,3,7,,1,1,0,0,unresolved,unresolved,5
+native_20331,native,20331,dtype,1,4,5,6,8,0,1,1,1,loss,gain,6

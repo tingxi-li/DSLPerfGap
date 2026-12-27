@@ -1,0 +1,142 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<title>合并前的 GPU 性能回归测试 · A100</title>
+<style>%%style%%</style>
+</head>
+<body>
+<main>
+  <header>
+    <div class="eyebrow">A100 &nbsp; / &nbsp; KERNEL REGRESSION STUDY &nbsp; / &nbsp; RQ1</div>
+    <h1>合并前，哪些性能回归会被漏掉？</h1>
+    <button type="button" id="go-all">比较整组与逐项判定</button>
+    <button type="button" id="goCost" hidden>按秒复核 I–M 组</button>
+    <p>在固定的 A100 测量记录上重放合并门槛和补测顺序。每个 PR 只计一次，全部结果可离线查看。</p>
+  </header>
+  <form id="filters" autocomplete="off">
+    <label class="wide">样本组<select id="sample"></select></label>
+    <label>开发加速比 ≥<select id="gain"></select></label>
+    <label>回归幅度 &gt;<select id="cut"></select></label>
+    <label id="quota">额外测试预算<select id="budget"></select></label>
+    <label class="toggle"><input type="checkbox" id="floor">另设 2 µs 门槛</label>
+    <button id="reset" type="button">恢复主设置</button>
+  </form>
+  <p class="note" id="origin"></p>
+  <section id="counters" aria-live="polite"></section>
+  <section>
+    <div class="section-head"><h2>补测效果</h2><span class="note">首轮报警即停 · 选择行查看具体输入</span></div>
+    <div id="strategies"></div>
+    <div class="legend"><span><i class="mark located"></i>定位到复现输入</span>
+        <span><i class="mark flagged"></i>仅命中 PR</span><span><i class="mark missed"></i>漏检</span></div>
+    <p class="note" id="reading"></p>
+    <p id="threshold" class="note"></p>
+    <details>
+      <summary>如何判断报警、定位和成本</summary>
+      <p>第 0 轮用开发输入的配对中位数筛选 PR，额外测试的耗时比超过所选回归幅度就报警。同一输入在第 1、2 轮的 95% 配对 bootstrap 区间下端都超过门槛才确认回归。勾选绝对门槛后，补测报警还需要配对差中位数大于 2 µs，确认同时要求两轮的差值区间下端都超过 2 µs。开发门槛保持不变。</p>
+      <p>命中指收到报警的 PR 确有回归。定位还要求触发报警的输入本身得到确认。误报表示报警 PR 在全部留出输入上没有任何确认回归。仅通过开发测试的完整 PR 进入策略比较。</p>
+      <p>门槛对照固定当前已放行的 PR，按开发加速比从低到高成组排除所有同分 PR。误拦指在留出列表中没有确认回归却被挡下的 PR。对所有截点和两两混用方式取最有利结果。按相同误拦上限比较，额外测试的耗时另列。</p>
+      <p>随机行是无放回抽样的精确期望，允许小数。为各策略累计首轮已测得的输入开销，含生成、预热、正确性检查和计时，不含开发输入、进程启动和预构建。实际顺序和缓存状态会改变成本。切换门槛属于事后敏感性分析。</p>
+      <p>首选最小或最大工作量，也可轮流取两端。边界优先根据宽度与幂次、整除关系排序。路径优先访问其他语义分层。工作量、边界和路径标签来自源代码与输入参数。A 组也可选择 QUICK 配额，从第三方发布的短列表删去开发输入，以余下的条数作为每个 PR 的预算。QUICK 顺序来自该列表，不能当作原项目的 CI 测试。</p>
+    </details>
+  </section>
+  <section id="cost" hidden>
+    <div class="section-head">
+      <h2>复核也要花时间</h2>
+      <label>复核分析用的每项预算
+        <select id="deadline">
+          <option value="q">沿用上方输入数</option>
+          <option value="0.25">0.25 秒</option>
+          <option value="1">1 秒</option>
+          <option value="5">5 秒</option>
+        </select>
+      </label>
+    </div>
+    <p id="costbasis"></p>
+    <div class="table-wrap" id="fees" aria-live="polite"></div>
+    <p class="note" id="surcharge"></p>
+    <details>
+      <summary>复测时间如何计入结果</summary>
+      <p>只计初筛时，定位指按时报警且这个输入事后能复现。计入复核时，定位要求两次确认都及时完成。复核首报即停意味着完成首个报警的两次复核就结束。未复现就继续意味着按原顺序测试余下输入，直至确认回归或用完预算。待定表示按时报警但预算内没有完成两次复核。</p>
+      <p>输入数限额下，复测不占新名额。秒数限额下，到点即停，已开始的测试完整收费，超时结果不计。合计秒涵盖所有放行 PR。按轮次使用每次测量的实耗，包含准备输入、检查和两种计时方式，不含程序启动或初始开发测试。调整顺序可能改变实际花费。</p>
+      <p>随机列按 16 个输入无放回顺序精确求期望。换算使用首轮和验证轮现有记录。复核与事后标签共用结果，未额外抽取新轮次。下方输入表格和 CSV 记录的是主分析中的首轮补测顺序。这项复核分析仅适用于 I 至 M 组、1.10× 开发门槛和 20% 回归门槛。</p>
+    </details>
+  </section>
+  <section id="aggregation">
+    <details id="full-screen">
+      <summary>整组达标，会漏掉哪些回归？</summary>
+      <div class="section-head">
+        <label>比较范围<select id="agg-scope"></select></label>
+        <span class="note">第 0 轮整组筛查，另两轮复核同一清单</span>
+      </div>
+      <p id="agg-info" aria-live="polite"></p>
+      <div class="agg-line" aria-hidden="true"><span>汇总条件</span><span>放行占比</span><span>放行</span><span>漏报</span><span>误拦</span></div>
+      <div id="agg-rules"></div>
+      <p><span class="agg-guide">条形是补测后仍放行的比例，红段表示漏报。</span>漏报指放行但至少一个输入确认回归，误拦指被筛下却未确认回归。放行条件与回归幅度可在页面顶部调整。</p>
+      <p>几何平均让每个输入的加速比占相同权重。耗时求和把各项旧版中位数之和除以新版之和。两者都沿用开发加速门槛。逐项达标要求每个输入都过这个门槛。逐项无报警只检查首轮有无超过回归门槛的输入。</p>
+      <div class="section-head">
+        <h3 id="agg-chosen" aria-live="polite"></h3>
+        <label>核对改动
+          <select id="agg-list">
+            <option value="miss">放行却有回归</option>
+            <option value="other">拦下但未确认回归</option>
+            <option value="all">全部通过开发门槛的改动</option>
+          </select>
+        </label>
+      </div>
+      <p id="agg-blank" hidden></p>
+      <div id="agg-grid">
+        <p>点击规则改变筛选，再点 PR 打开首轮耗时比最大的输入。该输入未通过复核时，仍可能有其他输入确认回归。下方另按选定预算列出补测顺序。</p>
+        <div class="table-wrap" tabindex="0" aria-label="逐个改动的汇总方式与确认结果">
+          <table><thead><tr><th>PR</th><th>输入数</th><th>几何平均</th><th>耗时求和</th><th>最大新旧比</th><th>此处确认</th><th>补测决定</th><th>整组有回归</th></tr></thead>
+          <tbody id="agg-values"></tbody></table>
+        </div>
+      </div>
+    </details>
+  </section>
+  %%widthview%%
+  <section id="inspect">
+    <div class="section-head">
+      <h2>核对单个改动</h2>
+      <button id="save" type="button">导出本组明细 CSV</button>
+    </div>
+    <div class="line">
+      <label>PR 与算子<select id="change"></select></label>
+      <a id="link" rel="noopener noreferrer" target="_blank">查看原始 PR ↗</a>
+    </div>
+    <div id="model-bridge" hidden><a id="model-link" rel="noopener noreferrer" target="_blank"></a><span class="note" id="model-note"></span></div>
+    <div id="shortcuts"></div>
+    <div id="meta" class="note" aria-live="polite"></div>
+    <div id="warning"></div>
+    <details id="evidence">
+      <summary id="trail"></summary>
+      <div id="provenance"></div>
+    </details>
+    <div id="steps" hidden></div>
+    <div id="jump"><a href="#detail">跳至选中输入的计时 ↓</a></div>
+    <div id="casegrid"></div>
+    <p class="note">耗时比 = 新 / 旧。每格显示配对中位数，括号内为条件于该轮的 95% 区间。红色标签显示超过确认门槛的留出输入。按输入名可查两轮耗时及配对差。显示值经舍入，判断使用原值。</p>
+    <div id="detail" aria-live="polite"></div>
+    <a id="case-href" class="note" hidden>此输入的链接（使用主分析门槛）</a>
+  </section>
+  <section id="mixture" hidden>
+    <div class="section-head"><h2>两种输入混合时的收支平衡</h2>
+      <output for="mix" id="mixlabel"></output></div>
+    <input id="mix" aria-label="回归输入的调用占比" type="range" min="0" max="1000" value="500" step="1">
+    <div id="answer" aria-live="polite"></div>
+    <p class="note">假设只有所选回归输入和开发输入，按调用次数线性加权每个输入的配对耗时差中位数。负值代表节省。该示例没有生产流量信息，也不代表混合延迟分布的中位数。</p>
+  </section>
+  <footer>
+    <b>一张 A100-SXM4-40GB</b> · PyTorch 2.8.0+cu126 · Triton 3.4.0 · NVCC 12.8.93
+    <p>本页支持 RQ1 的逐项核对。数据来自实验包内的输入表、逐轮测量、门槛记录与 QUICK 列表。独立确认指重新启动进程并单独测量，所有计数均限于选定列表。</p>
+    <a href="https://github.com/IBM/swe-kernel-bench/tree/d3c2fb0179f9de8ab242b6b83eeb4da96a1797b1" target="_blank" rel="noreferrer">A 组输入元数据改编自 IBM SWE-Kernel-Bench</a>
+    · <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noreferrer">CC BY 4.0</a>
+  </footer>
+</main>
+<noscript>请在浏览器中启用 JavaScript 以重放测试结果。</noscript>
+<script type="application/json" id="dataset">%%rows%%</script>
+<script>%%script%%</script>
+</body>
+</html>

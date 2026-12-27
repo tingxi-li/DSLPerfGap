@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; img-src data:; base-uri 'none'; form-action 'none'">
+<title>往公开基准里加一项 · A100 复测</title>
+<style>%%css%%</style>
+</head>
+<body>
+<main>
+  <header>
+    <div class="dateline"><b>GPU PERFORMANCE TESTING</b> &nbsp; / &nbsp; 01 &nbsp; RQ1 <span>A100 · 前向 · 离线数据</span></div>
+    <h1>补上最慢的输入，优化还会通过吗？</h1>
+    <p>保留能在 A100 上重放的公开尺寸，从 16 个额外输入中任意补测。三种判据共用同一组计时。</p>
+    <div class="bar">
+      <label>历史改动 <select id="which" aria-label="选择优化 PR"></select></label>
+      <a id="upstream" href="#" target="_blank" rel="noreferrer">阅读原始 PR ↗</a>
+    </div>
+    <div id="docket"></div>
+  </header>
+  <div class="grid">
+    <section id="scores" aria-live="polite">
+      <div class="overline">01 &nbsp; 判定结果</div>
+      <h2 id="size"></h2>
+      <div class="metrics">
+        <div id="mean"><div><b>几何平均加速</b><strong></strong></div><p></p></div>
+        <div id="sum"><div><b>总耗时加速</b><strong></strong></div><p></p></div>
+        <div id="cap"><div><b>最慢一项耗时比</b><strong></strong></div><p></p></div>
+      </div>
+      <p id="verdict"></p>
+      <div class="plot">
+        <h3>固定补测数量，最低能降到多少？</h3>
+        <div class="switches" role="group" aria-label="图表指标">
+          <button id="g" type="button" aria-pressed="true">几何平均</button>
+          <button id="t" type="button" aria-pressed="false">总耗时</button>
+        </div>
+        <svg id="curve" viewBox="0 0 362 196" role="img" aria-label="补测数与最低加速"></svg>
+        <div class="key"><span>● 最低加速</span><span>◇ 当前选择</span><span>┄ 1.10× 门槛</span></div>
+        <label for="quota" id="sliderText"></label>
+        <input id="quota" type="range" min="0" max="16" value="1" step="1" aria-label="选取达到最低加速的补测组合">
+        <p id="rangeHint"></p>
+        <button id="apply">应用当前数量的最低组合</button>
+      </div>
+    </section>
+    <section id="pick">
+      <div class="overline">02 &nbsp; 选择补测输入</div>
+      <h2>同一改动的 16 个留出输入</h2>
+      <p class="sub">按首轮新旧耗时比降序。点选任意组合，展开每一行可看两次复测。</p>
+      <div class="tools">
+        <button data-mode="slow">最慢一项</button>
+        <button data-mode="loss">所有确认回归</button>
+        <button data-mode="least">最低平均加速</button>
+        <button data-mode="total">最低总耗时加速</button>
+        <button data-mode="all">全选</button>
+        <button data-mode="empty">清空</button>
+      </div>
+      <aside id="added" hidden>
+        <h3>保留慢点，再加一行会怎样？</h3>
+        <p id="scenario" class="sub"></p>
+        <div class="tools">
+          <button id="fewer" type="button">加测前</button>
+          <button id="more" type="button">加测后</button>
+        </div>
+      </aside>
+      <div id="mini" hidden><b id="smallCount"></b><span id="smallMean"></span><span id="smallTotal"></span><span id="smallRisk"></span></div>
+      <div id="candidates"></div>
+    </section>
+  </div>
+  <details id="original">
+    <summary id="originalTitle">原始面板</summary>
+    <p>公开列为原文显示数字所对应的加速。每个本机输入只参与一次汇总。同一尺寸有多个公开设备时分开列出。仅用本机计时计算三个判据。</p>
+    <div id="base"></div>
+  </details>
+  <section class="method">
+    <h2>读这组结果时</h2>
+    <p><b>如何选到这些 PR</b>　后续样本有 9 项、框架扩样有 8 项，公开报告与本机整组几何平均均至少加速 1.10 倍，无一项耗时增加超过 20%。它们分别有 3 和 5 项在额外输入上确认回归。这里只看能配对的案例，不能估计所有开源 PR 的发生率。</p>
+    <p><b>怎样计算</b>　一个工作负载对应 31 个交错计时块。每行耗时比取块内新版除以父版的中位数。对这些比值取几何平均再求倒数，得到第一种加速。第二种用父版各行中位耗时之和除以新版之和。第三种只检查有没有一行慢逾 20%。各项只计一次，没有放大某行的频率。</p>
+    <p><b>报警和确认分开</b>　首轮耗时比超过 1.20 触发报警。只有同一输入在两个独立复测进程中的配对区间下端都超过 1.20，才记为回归。未确认包含结果未定。显示值会舍入，判定依据未舍入记录。</p>
+    <p id="floors"></p>
+    <p><b>这项事后分析能说明什么</b>　每种补测数都枚举全部组合。利用已知结果选最差组合，是为了检验汇总的能力上限。维护者事先不知道哪一项最慢。这些是假设的判据，无法据此认定当时的 CI 实际跑过这些输入。计时只涵盖固定软件栈和这张 A100。</p>
+    <p class="small">结果来自 augment_inputs、augment_sum_inputs、augment_curves、augment_sum_curves。打开本地文件即能重放，地址末尾记录 PR 和所选输入。访问原始 PR 需联网。</p>
+  </section>
+</main>
+<script id="archive" type="application/json">%%data%%</script>
+<script>%%script%%</script>
+</body>
+</html>

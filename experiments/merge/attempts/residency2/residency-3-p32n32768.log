@@ -1,0 +1,21 @@
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "/home/ubuntu/DSLPerfGap/experiments/merge/residency.py", line 126, in <module>
+    main(a.group,a.run,a.smoke,a.out)
+  File "/tmp/dslpilot/lib/python3.12/site-packages/torch/utils/_contextlib.py", line 120, in decorate_context
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ubuntu/DSLPerfGap/experiments/merge/residency.py", line 104, in main
+    d,meta=commission(base[:5],dict(m=5,k=32,ordered=0))
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ubuntu/DSLPerfGap/experiments/merge/residency.py", line 40, in commission
+    meta=edit(g,limit)
+         ^^^^^^^^^^^^^
+  File "/home/ubuntu/DSLPerfGap/experiments/merge/residency_driver.py", line 125, in edit
+    contents=parameters(p)
+             ^^^^^^^^^^^^^
+  File "/home/ubuntu/DSLPerfGap/experiments/merge/residency_driver.py", line 116, in parameters
+    return [C.string_at(p.args[j],k) for j,k in enumerate(sizes(function(p)))]
+                        ~~~~~~^^^
+TypeError: 'int' object is not subscriptable

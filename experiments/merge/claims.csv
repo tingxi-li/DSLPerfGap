@@ -1,0 +1,123 @@
+url,pr,body_sha,lines,level,basis,note
+https://github.com/NVIDIA/TensorRT-LLM/pull/4955,4955,e964b55bf46d1e7fabc2b128542e4b82247d9d9050b242bfbbd837df4985f6fd,11-19,-,-,New unit test and invocation
+https://github.com/NVIDIA/TensorRT-LLM/pull/6818,6818,5d5fe65593f20ad2d5c8453379760dab1fb97fb2aa1367600109932d547f3e64,39-41,other,-,"Single TRT latency, PyTorch path described separately"
+https://github.com/NVIDIA/TensorRT-LLM/pull/7068,7068,bc804bb260981a61a21c0c34514b28db0e754ba3f9dd09b337c03213a0b9844a,48-49,-,-,Described as a release cherry-pick of #6818
+https://github.com/NVIDIA/TensorRT-LLM/pull/7126,7126,114727c8a287244a9a6844af6c62cfddb111bd74a70531de7652b3cb7d5a4a98,40-50,-,-,Template description and tests
+https://github.com/NVIDIA/TransformerEngine/pull/166,166,e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855,.,-,-,Empty
+https://github.com/NVIDIA/TransformerEngine/pull/2019,2019,84390c248a1c16117bd832de609e29a7ac76446b0a93b0fe21b96611da009a74,6-12,op,gain,Main vs branch host/device profile on eight experts
+https://github.com/flashinfer-ai/flashinfer/pull/1843,1843,bfcc1bae59279693a9a38fb88f755f697ae15854b461c9e8b1cc0224e259d247,3-9,-,-,Persistent QK design rationale
+https://github.com/flashinfer-ai/flashinfer/pull/2119,2119,a007e09a9b49c92ea96c9a846f94b9ceab78a4dd386ed2a8577a0afe286decd8,"26-34,69-70",op,pair,"Version 0.5.2, H100 summary and Ada durations"
+https://github.com/flashinfer-ai/flashinfer/pull/2752,2752,9afe289bc1918d75fae66b6e51dce1f1231ecd7fa26a6e45113a42734a72e6b9,"23-31,41-44,58,84",op,pair,H20 top-p with Gaussian logits and softmax
+https://github.com/flashinfer-ai/flashinfer/pull/588,588,7a39f2689fff1632a01a3878485c373b7ec8bcddf56b082f0cc99510e851cb74,10-30,other,-,"After times, refers to #583 for comparison"
+https://github.com/flashinfer-ai/flashinfer/pull/592,592,7d427f2fabd430759ea589b0ea0357fc6ea53891daa7142970b5cc33a27cb16a,1,-,-,Shared memory operations
+https://github.com/flashinfer-ai/flashinfer/pull/609,609,af86e9bf2366635a3af44ca57b3b64d449b4bffbc31ae54d2c02f94db7c4087e,1-3,display,-,Faster decode
+https://github.com/flashinfer-ai/flashinfer/pull/844,844,78cfc126960d0d66b85020fae35e4d9792ed1b39bca190b5a266f7088146f1c6,4-10,display,-,FA2 and other comparisons via images
+https://github.com/NVIDIA/cuml/pull/5187,5187,b2a7a64af9f7e76851805d8bd2d5af2e5daaede4b10617647779d0541cdc308a,1-6,op,pair,Sampled and exact rows on named branches
+https://github.com/sgl-project/sglang/pull/16273,16273,552fe3dcc577dcd438f8e5f1a3afee0ef1025b9f2716ccf30d60a27240b879da,"23-28,105",both,pair,"B200 JIT vs two streams, Llama 3.1 throughput"
+https://github.com/sgl-project/sglang/pull/17305,17305,8eed82834bef16e09d627df0c9d5ae71de393b116d4ef1ce763ccfdd199a8903,"10-22,31-44,138-148",model,pair,"FLUX.2 gain, Qwen unchanged, separate RMS micro sweep has delayed callbacks"
+https://github.com/sgl-project/sglang/pull/18844,18844,a3a00055232ce3025d9b5ce72a111f01643954ea0872938709e8cddd94d60253,"6-12,25,31-36",op,pair,"FlashInfer vs RoPE variants, integration still listed as TODO"
+https://github.com/sgl-project/sglang/pull/20976,20976,6d3aa2686daff131f43840a02cebc62f776801f731c73c7da30416e937a1b3e0,"4,8-15",op,pair,H100 vs compiled implementation
+https://github.com/sgl-project/sglang/pull/24756,24756,c9b3a544d40caa5de807146f439eefe85859f37056018c589a83d2f070a84512,31-38,op,pair,H200 general vs decode path
+https://github.com/sgl-project/sglang/pull/29281,29281,2a19f0a6541188a5c45c2c92b4b32e38fba1fbf877b11c570b966187d6cbcede,"72-78,106-113",both,pair,Triton vs CUDA including Cosmos3 request time
+https://github.com/sgl-project/sglang/pull/4639,4639,a47ac4673e98f9f80004b7b2c68c35ae15718a890678f1a16d01f0eab60c9632,"13-22,46-52",op,pair,Original and write-once per-token quantization
+https://github.com/sgl-project/sglang/pull/6699,6699,30be8332374c002bdcfc419dafaf383200138e974b2716b3e75d67be6aa00ce3,5-7,op,gain,Speedup range over Triton reorder
+https://github.com/vllm-project/vllm/pull/12185,12185,8f8f45cf9fdcf577625285d4e154e4e197b0c2acb62e7671d2ddf273229b1cf4,1-10,model,pair,DeepSeek-V3 on eight A100s vs Marlin
+https://github.com/vllm-project/vllm/pull/13321,13321,cd101e81a5ebc697a7c31b0bff04cd2afc5f35cce34029e4f78ef7b22504cf9a,1-12,model,pair,DeepSeek-V3 on eight A100s vs main Triton
+https://github.com/vllm-project/vllm/pull/14568,14568,04a5ca4b1f48bee7eced98b3c47694eaee62c4e855c86c0f6fabbe35e07282ad,1-6,-,-,Permute and unpermute description
+https://github.com/vllm-project/vllm/pull/20331,20331,e0ae0c5fff5bf15dd24bfee272d34a5be5e6510f7f8723b9b367d4d65fd104fd,"7-18,24-35",model,pair,"H100 throughput with dummy weights, also GSM8K check"
+https://github.com/vllm-project/vllm/pull/20839,20839,eb9006642bf76a62adaf1f59c3316df92111d8c737f44f670feb07f04773aef8,"22-31,52-56",model,pair,Bamba latency with H100 and baseline revision
+https://github.com/vllm-project/vllm/pull/2566,2566,942490018ad91ee580167fddc329076686489793642bad5ad97abb70305c0793,6-17,model,pair,Single A100 throughput at different thresholds
+https://github.com/vllm-project/vllm/pull/26234,26234,8ebe734b2715388d649cbbd31ade9cbfc0b4d5443bc84156976e1e009f09cece,51-62,op,pair,Old/new RMS norm including losses
+https://github.com/vllm-project/vllm/pull/27931,27931,b31716cae9c9aaf8b8267cf0961a45d3aa705447361fe713ae7a31033446ce1f,"22-36,74-84",op,pair,H200 RMS norm benchmark
+https://github.com/vllm-project/vllm/pull/29512,29512,8d702a44a46c6db18363b59f4606f04b5bf546a7bea3de1720c56241fbad8bd2,"16-38,58-74",op,pair,Activation timings include losses
+https://github.com/vllm-project/vllm/pull/29703,29703,676efcbe249ec95fd629178d0f650b47a7084d22c435bb1957fc3553b44f7a3c,1,display,-,Prior path described as slow
+https://github.com/vllm-project/vllm/pull/3,3,8a0c1da220572664094417c8d688c397e6559523f3abe4faf51707de7f1f239e,7-16,-,-,Tested models on A100
+https://github.com/vllm-project/vllm/pull/44173,44173,f5c30cf8aa1b81b99e76ca7878a3d5cd6473636e7bba50b83338ddd4166998f2,"35-37,49-57",op,pair,H200 baseline vs fused quantization
+https://github.com/vllm-project/vllm/pull/46643,46643,da5fbaeb918a9bd9fa7a8d423beed2232f6f284127f3bfe19cbbad62fa809025,"3,19-26",op,pair,Reduction vs at::sum_out fallback
+https://github.com/linkedin/Liger-Kernel/pull/1112,1112,51d929531140c9a61257c9057352c221132812d49119a7b1779d07f41e3642e5,15-17,op,gain,Relative to previous forward kernel
+https://github.com/linkedin/Liger-Kernel/pull/1208,1208,6801893ea0eb078c7e82380ddb5d827bba7749ae37a1d3f8553407147ffeb451,20-27,op,pair,Main vs autotuned operation for model widths
+https://github.com/linkedin/Liger-Kernel/pull/673,673,eeef5562522477fe348751e096d919cda9922559da24f05085d89f98c5329481,13-18,op,pair,Element-wise Triton variant vs Liger
+https://github.com/linkedin/Liger-Kernel/pull/731,731,49fff8a99470327baf68cad8a22cf0564c82fb786cb6e1c38daa267fe6523ae8,13-24,display,-,Benchmark plots for several head dimensions
+https://github.com/sgl-project/sglang/pull/16397,16397,17f56e8956ec0e0fb3b7c8567cf41e58aaca4bf2be4089d1208eb52a4bd1d34f,"11-12,80,128,165,233-235",both,pair,"Qwen3-Next latency, check direction of total throughput independently"
+https://github.com/sgl-project/sglang/pull/21387,21387,df93e8dd01d7b934ab43e9749906811b85abb06aa6bb4777323979174cd4ec2d,"12-17,36-38",both,pair,Rotary time and denoise request stages
+https://github.com/sgl-project/sglang/pull/23938,23938,ce2fed128b138e33e8458172c4cc5252d60ad695bfda62c91f6c5c4878d5d834,"9,15-20",op,pair,Compare fused main to fused branch on H200
+https://github.com/sgl-project/sglang/pull/24728,24728,473db123b86010227836de2322b07d65b5c1feedcf5e74ed89c8503d130abc65,"5-11,21-23",-,-,"Integration and switch, blank speed section"
+https://github.com/sgl-project/sglang/pull/24732,24732,336ea65eebe8b991cc5c2a5e92e355177d7ba11d13ff57ba30d15b598817a673,"14-21,35-40",op,pair,"Split rotary kernel vs main, one pipeline smoke"
+https://github.com/sgl-project/sglang/pull/26733,26733,19111d156421f898fce129ae600e3a0a9a1ba3eb01c9a9352e5eea43206cfe50,"24-27,37-47,58",model,pair,Nemotron successive changes and tokens per second
+https://github.com/sgl-project/sglang/pull/9477,9477,bc27fd48cd5576bd7cbff660c09f5dd96c72b606d13751103111a4dede50b2b9,"8-9,19-24,82-97",both,pair,Reduction and DeepSeek-V3 throughput
+https://github.com/vllm-project/vllm/pull/14431,14431,4fdd48ceb8d5883695b2d82738d0fd72b448bc9f822bb2fdb34c177c8fafb0f0,"31-40,55-64",model,pair,Main and PR ROCm backend on H100
+https://github.com/vllm-project/vllm/pull/14930,14930,2f23c517b126c84edd266f934552d738b8617a21938657e5dfc0827be00e0b8d,"9,15-21",model,pair,Llama request throughput vs main
+https://github.com/vllm-project/vllm/pull/16828,16828,ffec9af1dfc2b217bde24131808cfc33841f928f3e7246983fbedfb6236b8be1,"37,62-68",display,-,Serving results shown in image
+https://github.com/vllm-project/vllm/pull/20308,20308,3a6f41b5788633a0f3490f696384438cf87a3c6ae7bd0dad413b793ecf163fe7,"21-34,49-61",model,pair,"Serving throughput, additional graph"
+https://github.com/vllm-project/vllm/pull/22375,22375,6e85b491ec5801712b576902909efaee36e48de96c28199e99b41d9da70ac755,"23,75-82",both,pair,Torch to Triton kernel and service
+https://github.com/vllm-project/vllm/pull/26207,26207,7324bce4731882c23bc793a3ab3f4212b89cfbc5fb1eeaa64bb3ba529d80bbc2,"24-34,366-369",both,pair,Gated norm latency and tokens per second
+https://github.com/vllm-project/vllm/pull/29210,29210,6fb6d0f455baef6617b6fdb19235f506e01b2c0d060080bca866efe81edf1386,1-3,display,-,Two-stage reduction efficiency
+https://github.com/vllm-project/vllm/pull/29345,29345,c36b24079ce4004ea576b7c2ff1f3a8546d0cc782dae74c09d8fdf9b6c9e4618,"22-33,48-59",model,pair,Batch invariant service throughput
+https://github.com/vllm-project/vllm/pull/34854,34854,ef1d11ab2eef070554707e9ab06496d3795917bcd2f8df96b74a6e7a0d565d77,"1-5,23-28",other,-,"Relative gain without explicit comparator, timer for a single version"
+https://github.com/vllm-project/vllm/pull/36596,36596,2706d60566a4d6f8806c9248656cdddc4a056aecffbb42419e3abeacff12261a,"25,52-56,86-90",model,pair,Decode throughput vs main
+https://github.com/vllm-project/vllm/pull/39458,39458,eff2751a84f7e6b7c18cb627185f7d304e5d92722d98ad48407a5b87b398263a,"22-28,35-37",model,pair,Main and PR inter-token latency
+https://github.com/vllm-project/vllm/pull/42290,42290,9dd58566542ae39237e3ed1ce1477d784a6751b82c5d4e5406c5683e93d779b7,4-8,-,-,"Linked change, blank test section"
+https://github.com/vllm-project/vllm/pull/42527,42527,85d1ca7077ab17e8656d2c22ff2f1e8a8c32e81063b77801c04a07232e8aa263,4-8,-,-,Blank test section
+https://github.com/vllm-project/vllm/pull/8248,8248,f847dc4af5efe442a92d0eec4ddaab679497c0a57abfa95aa2d031bbcac887d0,3-17,model,pair,AWQ throughput with and without optimization
+https://github.com/flagos-ai/FlagGems/pull/952,952,053c291935f0b6534925b32b2b6ffd5d15d3cb121ba5f444d2f3338895757a29,24-26,display,-,Performance image
+https://github.com/flagos-ai/FlagGems/pull/1046,1046,d2f82e5401ad1e287e86690f9d90ad3a550a9a199fbad9934e3d3d08cfaf40cd,"7-8,17",-,-,Graph overhead and empty performance section
+https://github.com/flagos-ai/FlagGems/pull/1174,1174,b900939f6f958025501709495688143f14b49d6eeb42f5521da5c38b59147f83,19-25,other,-,"Torch reference, no previous revision timings used"
+https://github.com/flagos-ai/FlagGems/pull/1175,1175,33283dc8311556eadd0613872d5feca9111b44ecc74cfe2a959c9141f37a529f,20-25,other,-,Torch reference for core shapes
+https://github.com/flagos-ai/FlagGems/pull/1205,1205,7e3496800ba322b81bdca5e56eac0f2425b7e2195c6d78a8771499bb20525daa,18-26,other,-,Torch reference on H100
+https://github.com/flagos-ai/FlagGems/pull/1485,1485,be5d773fe9a4a9345c39a0ea0056f1cd3c984d0716c379d3ca67e589e4e19108,24-25,display,-,Performance image
+https://github.com/flagos-ai/FlagGems/pull/1571,1571,bf07dfa0ab6ac4d2147e3def496958a01205b0e29150985d55cde1fdd14b87b9,28-35,display,-,Before and after images
+https://github.com/flagos-ai/FlagGems/pull/1972,1972,cc3ac1b1e7a7bdfc38e5494d6d2285a6de6622efc4902219a5b0c39d6cfe0e7c,24-30,other,-,Torch reference
+https://github.com/flagos-ai/FlagGems/pull/2084,2084,8345238f4b0574c546a0a3369d1e621f8ae5fceeccef503e878267abccc5ad17,24-31,other,-,Torch reference
+https://github.com/flagos-ai/FlagGems/pull/2087,2087,20e5f297945115bd9b57a53c763da30a2e9c4e580d1c7d6e0c72b6a142de1021,"26-34,48-56,70,114",op,pair,Unique and sort on both revisions
+https://github.com/flagos-ai/FlagGems/pull/2179,2179,cc9570759b253e6a44fba50f4c4b806934fbb40778a024e85e89622969731c04,24-31,other,-,Torch reference
+https://github.com/flagos-ai/FlagGems/pull/2308,2308,001b8ee05af7423b707552dee0b9c69d7829149bcbb0e86ff1f12db3e446a6ce,"43-50,85-93",op,pair,Original and optimized RMS norm
+https://github.com/flagos-ai/FlagGems/pull/2985,2985,d461a5a167c6ba109f7d092a757dd558d3d5ecc5c8c32a10608bd4832f8be3f5,4-17,-,-,Error table
+https://github.com/flagos-ai/FlagGems/pull/3079,3079,b43910c9a5f849230f5497b213cee114e6edf95151a33d83038a42cf2cc802ae,"3,7-8,11-17",other,-,Compares to vLLM TileLang
+https://github.com/flagos-ai/FlagGems/pull/3564,3564,7b5d40a356a67ea8901d0118f430abe1f860d4ef4b9c8aa4ddf2187e878e54d7,32-33,op,pair,Noncontiguous view before and after
+https://github.com/flagos-ai/FlagGems/pull/3686,3686,469b034f7caa10b10663cccf4ac4daf8a06121fc4960df580d631ab0b21bcfdd,39-48,other,-,vLLM custom CUDA baseline
+https://github.com/flagos-ai/FlagGems/pull/3688,3688,afa7696e58f42d048a195134170ca70919805e0cefd8575d532c71ad48c55550,41-52,other,-,vLLM custom CUDA baseline
+https://github.com/flagos-ai/FlagGems/pull/4113,4113,e21ba4768133530b97f3b8d02f5b2651c77d8e90627d717e7b7a9ca55d9686ca,"21-25,50-52",other,-,vLLM on H20
+https://github.com/flagos-ai/FlagGems/pull/4130,4130,2b63cbecfe95426e2c8a4640d6223bac4c6916b8ff1dd4e95cb097a7996ced75,"26-37,70-72",op,normalized,Two revisions of mean speedup
+https://github.com/flagos-ai/FlagGems/pull/4267,4267,8f17c6599e352914661ab0da2935023a197acc917ea1c2b769853292e447450c,"24-28,45-46",op,normalized,Change in speedup between revisions
+https://github.com/flagos-ai/FlagGems/pull/4304,4304,08784a051faf6f91e51161066f6470cf15d855fd0a6444fe4b2e3924c0a9e251,"24,34-43",op,pair,Previous and new standard deviation
+https://github.com/flagos-ai/FlagGems/pull/4319,4319,dfc641d3223d63cbaaa10c1fe2036b8769be8ee76190b84f50cf1e6321f2fc08,"3,24-29,55-56",op,pair,Unrolled vs vectorized quantization
+https://github.com/flagos-ai/FlagGems/pull/4511,4511,4670cc0ea6c68ffd81464fcd0360e9aab26f8bc0d57ba7553636ae7e09ee54b9,25-36,op,normalized,Change in average speedup
+https://github.com/flagos-ai/FlagGems/pull/4579,4579,49318e3dbfb1859c06da22d05845741415b87687a7957227491a51dfa5025e3f,93-110,op,gain,Speedups vs official implementation
+https://github.com/flagos-ai/FlagGems/pull/4618,4618,17d964879e84ac737c55bf8474428f47df75f7388e890ffcee1c6bfd241fbff1,21-30,op,normalized,Two revisions expressed in torch units
+https://github.com/flagos-ai/FlagGems/pull/5067,5067,1fbdfe9654859902a22a8a415d13d7cedb2c78b4c8bafdb99d53f1920cf922dd,35-37,display,-,Omission of raw timings stated
+https://github.com/flagos-ai/FlagGems/pull/5496,5496,344761ac34bf5ba08f982794102b0f2b9c7b1e1ae33646bec8cdcb35090f3897,79-87,op,normalized,Index copy ratios relative to PyTorch
+https://github.com/flagos-ai/FlagGems/pull/6432,6432,57ac9c73a883a846572e1049643ac62a4b94dd3076699f8b3e4cd2539ac29c1f,"21-30,83-86",op,pair,Int4 timings including reference and both revisions
+https://github.com/flagos-ai/FlagGems/pull/6692,6692,1689ca9f2658b8a239437c58bef861bf6122a749bf6c4b6f19606d6d64aab03a,"54-55,61-72",other,-,Native torch argsort
+https://github.com/flagos-ai/FlagGems/pull/10926,10926,9c7d5ec71f496b9e6424721834c4bef6fbd4d6d601cf030f1837b775d35b1003,24-26,other,-,"Allocation, no latency comparison counted"
+https://github.com/flagos-ai/FlagGems/pull/11370,11370,3e3595e40f93127f49cf02bdc2e770a604f284b7909c6dcea5b9abbb3f6bcbb7,"11-15,49-56",op,pair,Explicit compaction then norm vs pitched read
+https://github.com/flagos-ai/FlagGems/pull/12858,12858,d42a6c7fd2690fa93766482701fc6bf2e5af342a14b60fcdf4f0e4c9d24dfa9a,9-18,other,-,Torch and Gems
+https://github.com/flagos-ai/FlagGems/pull/12859,12859,4e06c6811e7340bf959638913a43ae8c48d025556681fade0f4143516e7a33a7,6-18,other,-,"A100, Torch and Gems"
+https://github.com/flagos-ai/FlagGems/pull/12861,12861,473677a3739ad2ede9f0f0ea92d18bb6489080d66352ec30933a74d658ed52ef,8-18,other,-,Torch and Gems
+https://github.com/flashinfer-ai/flashinfer/pull/974,974,c2127fef6df817be0ebe0e0386f2dc161ec7f07c95cc6138694296ac4d6deecf,1,display,-,External spreadsheet
+https://github.com/flashinfer-ai/flashinfer/pull/1483,1483,1aa033e36fed51e708f6fb5f16b319982f0ef1cf2f294ea82e1b14898783acdc,"51-55,84-88,121",op,pair,Top-p before and after
+https://github.com/flashinfer-ai/flashinfer/pull/4733,4733,bdcaa5ba76047668320c811ce91de75b4988d60c88a15d37739be1e6d3d02f5e,"3-4,37-42",op,pair,Two B200 activations at width 8192
+https://github.com/flashinfer-ai/flashinfer/pull/5614,5614,b9f20152180eb0f7036d55775baf712fdc3e6548c552f157ebeefe5b1e971df0,"13-22,28,39-41",op,pair,Cold L2 vs main
+https://github.com/flashinfer-ai/flashinfer/pull/6794,6794,95f278ac22707b82247a1bfbb21a4e1454e65bcebe994d42fea3b18eb016bbe4,22-30,op,gain,Speedup only vs main
+https://github.com/flashinfer-ai/flashinfer/pull/8935,8935,ceaa48d01609d5901f8d431727dbb60aadcfdbcca8c98f9d202fbd5e9e517422,"13-17,26-28",op,pair,"Three versions, mixed changes"
+https://github.com/vllm-project/vllm/pull/24390,24390,75ce245ae725a06e7bf033e93a21c37e102c217cf5975fcdd0c9500cdcb9e4c7,4-9,display,-,GPT-OSS timeline images
+https://github.com/vllm-project/vllm/pull/31984,31984,1bc79fb619957ab85da68e8e5d6ab99d904903518f1be35fd00a1ad4290f1e8c,8-23,model,gain,Latency at two output lengths
+https://github.com/vllm-project/vllm/pull/61646,61646,8b3dbebe14c2dc6bfb01338450e36205f243ddbdc3bd2531e1b89a5d3f605ed6,"14-23,42-49,84-89",both,pair,"Kernel time and end-to-end, distinct base revisions"
+https://github.com/vllm-project/vllm/pull/69170,69170,ea33a7f879ae49db6444006aebc7b49c736eefbbf4f1e444476d7ee9ab72c851,"9-14,22",model,pair,"Qwen3 serving, tested build differs from head"
+https://github.com/vllm-project/vllm/pull/69538,69538,c1e80732d0b44e9020637387e848d3e670ae38200fcd819c8559550bf7cddbf9,"53-58,64-69",both,pair,Windowed kernel and Gemma decode
+https://github.com/vllm-project/vllm/pull/60317,60317,352dcccb44f74cc7585401081aed31e42f09c995e9f3e86b459c4392d337789b,"21-28,74-83,187-192",both,pair,"Attention and model measurements, older revision"
+https://github.com/sgl-project/sglang/pull/1138,1138,39ecd59252c3124c7467bc6c095bce91d606ab2843376a1817cf9dd448669e96,5-9,-,-,Grouped query description
+https://github.com/sgl-project/sglang/pull/2394,2394,28101c74808fd7bb92fdbf3572017d9d2510d6db5114826f2a39066493020b40,"10-16,21-27,30-36",model,pair,Decode generation at two split counts and main
+https://github.com/sgl-project/sglang/pull/4553,4553,e8ab0d242e912f775e866f63be3239e183e80b903defe77e021afaf3916a9c85,"19-30,33-44",model,pair,Throughput on dynamic workloads
+https://github.com/sgl-project/sglang/pull/47410,47410,252bddb9ce2f8c5dbcd3a1fe858206ed7a9a433350b76aa0cea7ce018053169f,"54-61,67-71",both,pair,Deterministic grouped decode and GPT-OSS
+https://github.com/sgl-project/sglang/pull/56818,56818,751b0fdebac747f6f72ed2487814368755bcddd6145f5a06082f8851e3b71a22,19-24,both,pair,"Looping control reports no measurable change, primary speed tables in issue"
+https://github.com/sgl-project/sglang/pull/3731,3731,42818cd315d7b167afa40a221ad8eab8b3517248c5106b4df5e9be9dec0df697,11-21,model,pair,Output throughput vs main
+https://github.com/sgl-project/sglang/pull/8860,8860,f65d5e3a8c6502fcd41fe3b531ee1a24ee7be8105d19434426c385388ea0ece7,"31-39,55-59",op,pair,Triton results for a sliding window
+https://github.com/sgl-project/sglang/pull/32109,32109,93eebc5d8cc6538cced3506205a69a49c56c4c77bd343e38bcd35cb927c474cf,"4-12,33-35",op,pair,Multiple kernels and ragged requests
+https://github.com/vllm-project/vllm/pull/19233,19233,3f8ca9464551bdb56bdbca8ed6901040e9a4fac1446f14024f6b54edc64acdea,"54-63,65-72,83-88",both,pair,Model throughput and GEMM pipeline FLOPs test
+https://github.com/vllm-project/vllm/pull/56478,56478,ada1c85af55ee7385980d73111ec96e6fdbf17f33e2aad943252f9a4ad4e5698,"19-29,32-34",op,pair,Hot and cold quantization
+https://github.com/vllm-project/vllm/pull/55330,55330,69c48ee10815710dc89f0f393c7a5cd1d7c4830b2ea3b3880818ea7f80675a03,"56-60,68-73,80-84",op,pair,Shared memory vs register
+https://github.com/vllm-project/vllm/pull/63590,63590,231cb2cb969c1a2f7ab9e1dd970c436b799b3a6ff2d86a6b6bf962f6152d845e,"15-17,29-33,64-70",both,pair,H100 layer and service
+https://github.com/sgl-project/sglang/pull/25775,25775,d3d8b16434555261e7b4e03ecdf2cbf984df7fd86846bb5d5ad2fba4438641bb,"16-21,32,48-51",both,pair,Softmax latency and inference time
+https://github.com/fla-org/flash-linear-attention/pull/368,368,f66bf593964269481fe7f89f09e67920954f962ba70d96d1cfb8f20c54dc7a13,3-8,-,-,Summary mentions benchmark script
+https://github.com/fla-org/flash-linear-attention/pull/371,371,f90c5ab4e77487ebff2a06ad2fda43808f62a13366ed5e0efe6beb88622ac933,3-11,-,-,Automated release note
+https://github.com/bitsandbytes-foundation/bitsandbytes/pull/1746,1746,1dfc187f8727abcaf206994dd4026ad598acdd401df31164835b80fc6da1d6bd,"1-5,9-15,21-23,27-34",both,gain,"Replacing branching, Llama throughput and kernel-level latency changes"

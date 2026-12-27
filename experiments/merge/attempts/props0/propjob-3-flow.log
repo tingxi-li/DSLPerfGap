@@ -1,0 +1,16 @@
+case flow 3 0 9373 0
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "/home/ubuntu/DSLPerfGap/experiments/merge/properties.py", line 132, in <module>
+    main(a.group,a.run,a.smoke,a.out)
+  File "/tmp/dslpilot/lib/python3.12/site-packages/torch/utils/_contextlib.py", line 120, in decorate_context
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ubuntu/DSLPerfGap/experiments/merge/properties.py", line 118, in main
+    if not evaluate(run,c,stream,handle,smoke):
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ubuntu/DSLPerfGap/experiments/merge/properties.py", line 76, in evaluate
+    assert full.setdefault(a,signature(ns,True))==signature(ns,True)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError

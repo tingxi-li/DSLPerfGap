@@ -1,0 +1,18 @@
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "experiments/merge/backend.py", line 158, in <module>
+    main(cli.parse_args())
+  File "/tmp/dslpilot/lib/python3.12/site-packages/torch/utils/_contextlib.py", line 120, in decorate_context
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "experiments/merge/backend.py", line 144, in main
+    failed=setting(run,k,r,net,q,modules,docs,pos,args.smoke)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "experiments/merge/backend.py", line 116, in setting
+    failures+=prove(run,obj,ph,baseline,graphs[ph],outputs[ph],smoke)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "experiments/merge/backend.py", line 64, in prove
+    assert all(torch.equal(x,direct["old"]) for a,x in direct.items() if a!="stock")
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError

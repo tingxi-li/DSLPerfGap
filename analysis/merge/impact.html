@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<title>调用位置与整模开销 · A100</title>
+<style>%%style%%</style>
+</head>
+<body>
+<main>
+  <header>
+    <div class="cap">A100 &nbsp; / &nbsp; KERNEL REGRESSION STUDY &nbsp; / &nbsp; RQ3</div>
+    <h1>换一处、换全网，再换一批输入</h1>
+    <p>在相同的全旧模型上改变替换位置。查看两轮确认结果，核对局部收益、实际分支和混合请求下的合计耗时。</p>
+  </header>
+  <nav id="views" aria-label="分析视角">
+    <button id="view-pos" type="button" aria-pressed="true" aria-controls="position-study">逐个位置 · 首批</button>
+    <button id="view-grid" type="button" aria-pressed="false" aria-controls="cross-study">跨 PR 对照 · 两批</button>
+    <button id="view-mix" type="button" aria-pressed="false" aria-controls="mix-study">混合请求 · 8 次前向</button>
+    <button id="view-warning" type="button" aria-pressed="false" aria-controls="warning-study">报警与部署</button>
+    <button id="view-prefix" type="button" aria-pressed="false" aria-controls="prefix-study" hidden>GroupNorm · 逐处替换</button>
+  </nav>
+  %%prefix%%
+  %%warning%%
+  %%mix%%
+  %%cross%%
+  <div id="position-study">
+  <nav aria-label="案例入口" id="examples"></nav>
+  <form autocomplete="off" id="choice">
+    <label>优化改动<select id="change"></select></label>
+    <label>模型<select id="model"></select></label>
+    <label>工作负载<select id="setting"></select></label>
+  </form>
+  <article id="primary">
+    <div class="bar">
+      <h2 id="heading"></h2>
+      <a id="origin" target="_blank" rel="noopener noreferrer"></a>
+    </div>
+    <div id="intro" aria-live="polite"></div>
+    <div id="decision">
+      <label>判定范围<select id="margin"><option value="half">±0.5%</option><option value="material" selected>±1%</option><option value="double">±2%</option></select></label>
+      <label>参考时间<select id="reference"><option value="both">两份旧基线均须满足</option><option value="main">仅主基线</option></select></label>
+      <div class="key"><i class="pin"></i>主基线点估计 &nbsp; <i class="whisker"></i>区间包络 &nbsp; <i class="band"></i>判定范围</div>
+    </div>
+    <div id="status" role="status"></div>
+    <div id="plot"></div>
+    <p class="caption" id="scale-note"></p>
+    <p class="caption" id="model-note"></p>
+    <p id="quality-note"></p>
+    <details id="quality">
+      <summary>核对旧版、新版和参考输出</summary>
+      <div id="accuracy"></div>
+    </details>
+    <details id="numbers">
+      <summary>核对确认轮、基线和区间</summary>
+      <div id="details"></div>
+    </details>
+  </article>
+  <section id="chain">
+    <div class="bar"><h2>沿着同一调用位置核对</h2><span>固定研究判据 · 不随上方选择变化</span></div>
+    <p id="source-note"></p>
+    <div id="matched"></div>
+    <p id="relative"></p>
+    <p class="caption" id="chain-note"></p>
+    <details id="adopt">
+      <summary>从模型原生实现出发，改用这套实现值得吗？</summary>
+      <div id="stock"></div>
+      <p class="caption">每个计时块直接与原生前向配对，重算两轮区间。原生只有一次捕获。特化同时固定组大小和每组通道数。特化与宽度规则均为额外干预。</p>
+    </details>
+  </section>
+  <section>
+    <div class="bar"><h2>从局部到全网</h2><span id="op-label"></span></div>
+    <p id="op-note"></p>
+    <div id="local"></div>
+  </section>
+  <section id="forecasting">
+    <h2>用部分替换推算全部替换</h2>
+    <p>把筛查轮的整模百分比变化乘以总位置数和已替换数之比。误差与另两轮的实测全换结果比较。重复旧模型的一行模拟把计时噪声乘以总位置数。</p>
+    <div id="forecast"></div>
+    <p class="caption">两份旧基线下分别计算三个进程的变化，取预测与任一确认轮的最大偏差。全换筛查已经实际测量了全网，供比较重复性。无效或不稳定时记作缺失。线性外推可以超过 100% 的降幅，这种估计没有实际可行性。</p>
+  </section>
+  <section>
+    <div class="bar">
+      <h2>同一改动的全部模型设置</h2>
+      <button type="button" id="csv">导出本组 CSV</button>
+    </div>
+    <p id="pool" aria-live="polite"></p>
+    <div id="matrix"></div>
+  </section>
+  <footer>
+    <h2>证据范围</h2>
+    <p id="coverage"></p>
+    <p>主点估计是两个确认进程的结果均值。各进程先取每条请求 11 个配对计时比值的中位数，再跨 6 条请求取中位数。重采样以整条请求或批次为单位。区间针对这些输入，部分批次可能共享源文档。组合包络取所选进程和基线的最小下界、最大上界。</p>
+    <p>主旧基线与重复捕获的旧基线必须在两轮各自相差不到 1%。两轮都通过数值门槛且区间完全越过所选范围时才判定快或慢。跨线记作不确定。基于 CUDA Graph 的稳态测量不含加载、捕获、排队和网络。模型侧结论限于测试的推理路径。</p>
+    <p>数据取自 model_baselines.csv、position_forecasts.csv、fidelity.csv、transfer_settings.csv、stock_effects.csv、各实验的 summary 表与原始调用记录。导出保留全部替换范围的未舍入结果和固定判据列，matched_ 各列属于整个设置。所选判定范围只用于整模结果，判定使用未舍入数值。</p>
+  </footer>
+  </div>
+</main>
+<script type="application/json" id="warning-set">%%warnings%%</script>
+<script type="application/json" id="mixset">%%mixset%%</script>
+<script type="application/json" id="gridset">%%gridset%%</script>
+<script type="application/json" id="dataset">%%data%%</script>
+<script>%%script%%</script>
+</body>
+</html>

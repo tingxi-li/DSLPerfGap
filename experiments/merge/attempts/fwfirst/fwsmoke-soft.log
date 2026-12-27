@@ -1,0 +1,20 @@
+begin 3 0 38992 0 logsoftmax 16000
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "/home/ubuntu/DSLPerfGap/experiments/merge/framework.py", line 242, in <module>
+    main(p.parse_args())
+  File "/tmp/dslpilot/lib/python3.12/site-packages/torch/utils/_contextlib.py", line 120, in decorate_context
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ubuntu/DSLPerfGap/experiments/merge/framework.py", line 226, in main
+    if not evaluate(run,c,stream,handle,a.smoke):
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ubuntu/DSLPerfGap/experiments/merge/framework.py", line 181, in evaluate
+    nodes[name]=launches(g)
+                ^^^^^^^^^^^
+  File "/home/ubuntu/DSLPerfGap/experiments/merge/ggml.py", line 57, in launches
+    checked(cd.cudaGraphKernelNodeGetParams(node,ct.byref(params)))
+  File "/home/ubuntu/DSLPerfGap/experiments/merge/graph_nodes.py", line 16, in checked
+    raise RuntimeError("CUDA runtime return code "+str(status))
+RuntimeError: CUDA runtime return code 98

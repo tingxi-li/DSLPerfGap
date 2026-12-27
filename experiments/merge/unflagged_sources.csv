@@ -1,0 +1,5 @@
+module,sha256,version
+torchvision.models.detection.ssd,997913443d1742e549279140b7f38335c2d3cb1857f8e78367a2317660638979,0.23.0+cu126
+torchvision.models.detection.ssdlite,f69f0d6883c80a2d80f9d6c3e286b5c99c8a3b7d31e54486cf65cd6ff974f597,0.23.0+cu126
+torchvision.models.mobilenetv2,7d8a74ebeaf80e2ecfc6a48c2d07921e268cd5dd97b5994dba5ef701b46d3b24,0.23.0+cu126
+transformers.generation.logits_process,ece55d442ab45e6c53d6245005cd163c7221ad1f9c90fc35ecfb3d5e4c59633f,4.55.4

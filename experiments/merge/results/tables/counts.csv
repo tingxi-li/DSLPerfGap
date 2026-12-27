@@ -1,0 +1,13 @@
+subset,attempted,complete,admitted,harms,harm2,adjusted_pr,adjusted_family,repeat,repeat_harm,strict,strict_harm,all_reversal,n_held,n_harm_held
+new,35,35,30,4,4,4,4,29,4,29,4,4,301,6
+new_table,15,15,12,1,1,1,1,11,1,11,1,1,145,1
+new_documented,27,27,23,3,3,3,3,22,3,22,3,3,243,3
+pilot,17,17,14,2,2,2,2,14,2,14,2,2,158,5
+short,8,8,6,0,0,0,0,6,0,6,0,0,18,0
+released,60,60,50,6,6,6,6,49,6,49,6,6,477,11
+dispatch,6,6,3,0,0,0,0,3,0,3,0,0,36,0
+lineage,14,14,9,0,0,0,0,9,0,9,0,0,108,0
+lineage_dims,8,8,4,0,0,0,0,4,0,4,0,0,48,0
+history,34,26,20,2,2,2,2,20,2,18,2,2,240,5
+history_direct,30,23,19,2,2,2,2,19,2,17,2,2,228,5
+history_dims,24,17,14,1,1,1,1,14,1,13,1,1,168,3

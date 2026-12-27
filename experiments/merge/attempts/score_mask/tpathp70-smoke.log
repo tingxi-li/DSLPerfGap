@@ -1,0 +1,77 @@
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "/home/ubuntu/DSLPerfGap/experiments/merge/score_path.py", line 187, in <module>
+    main(parser.parse_args())
+  File "/tmp/dslpilot/lib/python3.12/site-packages/torch/utils/_contextlib.py", line 120, in decorate_context
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ubuntu/DSLPerfGap/experiments/merge/score_path.py", line 174, in main
+    bad=setting(run,nets[q["dtype"]],q,ops,docs,r,i,args.smoke)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ubuntu/DSLPerfGap/experiments/merge/score_path.py", line 141, in setting
+    plans,held=graphs(run,runner)
+               ^^^^^^^^^^^^^^^^^^
+  File "/home/ubuntu/DSLPerfGap/experiments/merge/score_path.py", line 47, in graphs
+    replay,y,meta=capture(fn)
+                  ^^^^^^^^^^^
+  File "/home/ubuntu/DSLPerfGap/experiments/merge/score_path.py", line 31, in capture
+    out=fn()
+        ^^^^
+  File "/home/ubuntu/DSLPerfGap/experiments/merge/score_path_call.py", line 137, in full
+    output=self.network()
+           ^^^^^^^^^^^^^^
+  File "/home/ubuntu/DSLPerfGap/experiments/merge/score_path_call.py", line 94, in network
+    return self.net(input_ids=self.ids,use_cache=True,past_key_values=prefix,logits_to_keep=1).logits
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/tmp/dslpilot/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1773, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/tmp/dslpilot/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1784, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/tmp/dslpilot/lib/python3.12/site-packages/transformers/utils/generic.py", line 959, in wrapper
+    output = func(self, *args, **kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/tmp/dslpilot/lib/python3.12/site-packages/transformers/models/gpt_neox/modeling_gpt_neox.py", line 577, in forward
+    outputs: BaseModelOutputWithPast = self.gpt_neox(
+                                       ^^^^^^^^^^^^^^
+  File "/tmp/dslpilot/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1773, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/tmp/dslpilot/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1784, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/tmp/dslpilot/lib/python3.12/site-packages/transformers/utils/generic.py", line 1083, in wrapper
+    outputs = func(self, *args, **kwargs)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/tmp/dslpilot/lib/python3.12/site-packages/transformers/models/gpt_neox/modeling_gpt_neox.py", line 443, in forward
+    causal_mask = create_causal_mask(
+                  ^^^^^^^^^^^^^^^^^^^
+  File "/tmp/dslpilot/lib/python3.12/site-packages/transformers/masking_utils.py", line 805, in create_causal_mask
+    causal_mask = mask_interface(
+                  ^^^^^^^^^^^^^^^
+  File "/tmp/dslpilot/lib/python3.12/site-packages/transformers/masking_utils.py", line 504, in eager_mask
+    mask = torch.where(mask, torch.tensor(0.0, device=mask.device, dtype=dtype), min_dtype)
+                             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+torch.AcceleratorError: CUDA error: operation not permitted when stream is capturing
+CUDA kernel errors might be asynchronously reported at some other API call, so the stacktrace below might be incorrect.
+For debugging consider passing CUDA_LAUNCH_BLOCKING=1
+Compile with `TORCH_USE_CUDA_DSA` to enable device-side assertions.
+
+[W1225 08:33:48.872114817 CUDAGraph.cpp:286] Warning: CUDA warning: operation not permitted when stream is capturing (function reset)
+[W1225 08:33:48.872160218 CUDAGraph.cpp:286] Warning: CUDA warning: operation not permitted when stream is capturing (function reset)
+[W1225 08:33:48.872189468 CUDAGraph.cpp:286] Warning: CUDA warning: operation not permitted when stream is capturing (function reset)
+[W1225 08:33:48.872199188 CUDAGraph.cpp:286] Warning: CUDA warning: operation not permitted when stream is capturing (function reset)
+[W1225 08:33:48.872208649 CUDAGraph.cpp:286] Warning: CUDA warning: operation not permitted when stream is capturing (function reset)
+[W1225 08:33:48.872217229 CUDAGraph.cpp:286] Warning: CUDA warning: operation not permitted when stream is capturing (function reset)
+[W1225 08:33:48.872227009 CUDAGraph.cpp:286] Warning: CUDA warning: operation not permitted when stream is capturing (function reset)
+[W1225 08:33:48.872235889 CUDAGraph.cpp:286] Warning: CUDA warning: operation not permitted when stream is capturing (function reset)
+[W1225 08:33:48.872296300 CUDAGraph.cpp:286] Warning: CUDA warning: operation not permitted when stream is capturing (function reset)
+[W1225 08:33:48.872307792 CUDAGraph.cpp:286] Warning: CUDA warning: operation not permitted when stream is capturing (function reset)
+[W1225 08:33:48.872317801 CUDAGraph.cpp:286] Warning: CUDA warning: operation not permitted when stream is capturing (function reset)
+[W1225 08:33:48.872326832 CUDAGraph.cpp:286] Warning: CUDA warning: operation not permitted when stream is capturing (function reset)
+[W1225 08:33:48.872336601 CUDAGraph.cpp:286] Warning: CUDA warning: operation not permitted when stream is capturing (function reset)
+[W1225 08:33:48.872345921 CUDAGraph.cpp:286] Warning: CUDA warning: operation not permitted when stream is capturing (function reset)
+[W1225 08:33:48.872355273 CUDAGraph.cpp:286] Warning: CUDA warning: operation not permitted when stream is capturing (function reset)
+[W1225 08:33:48.872397553 CUDAGraph.cpp:286] Warning: CUDA warning: operation not permitted when stream is capturing (function reset)

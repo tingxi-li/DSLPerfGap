@@ -1,0 +1,5 @@
+Begin {'model': 'bit', 'pr': 1112, 'run': 0, 'size': 448, 'batch': 1}
+Request bit 448 1 0 23.83
+Begin {'model': 'bit', 'pr': 1112, 'run': 0, 'size': 448, 'batch': 4}
+Request bit 448 4 0 22.36
+Complete bit 0

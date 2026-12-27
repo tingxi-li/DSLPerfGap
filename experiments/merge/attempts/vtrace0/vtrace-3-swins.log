@@ -1,0 +1,3 @@
+swins 3 f32 1 76 / 76 seconds 2.86 {'ready': 660}
+swins 3 f16 1 76 / 76 seconds 2.67 {'ready': 1320}
+complete swins 3 {'ready': 1320}

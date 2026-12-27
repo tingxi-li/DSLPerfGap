@@ -1,0 +1,19 @@
+frame,pr,url,repository,op,source_level,review_basis,speed0,held,losses,joint,git_restored,public_admitted,model_panel,models_tested,models_eligible,model_slower,model_faster,model_inside,model_unresolved,one_change,matched,ordinary_replicated,ordinary_union,ordinary_saved2,ordinary_single,ordinary_complete,ordinary_tested,joint_replicated,joint_union,joint_saved2,joint_single,joint_complete,joint_tested
+A,6818,https://github.com/NVIDIA/TensorRT-LLM/pull/6818,NVIDIA/TensorRT-LLM,custom_moe_routing_softmax_before_topk,other,proxy,1.7647059352923165,11,3,1,0,,,0,0,,,,,,,,,,,,,,,,,,
+A,2752,https://github.com/flashinfer-ai/flashinfer/pull/2752,flashinfer-ai/flashinfer,air_top_p_renorm,op,table,1.1517435799695637,11,1,1,1,,first,24,21,7,1,8,5,,,,,,,,,,,,,,
+A,1112,https://github.com/linkedin/Liger-Kernel/pull/1112,linkedin/Liger-Kernel,group_norm_forward_flat_affine_loop,op,pilot,1.2219451592085775,8,1,1,1,,first,8,8,1,7,0,0,,,,,,,,,,,,,,
+A,13321,https://github.com/vllm-project/vllm/pull/13321,vllm-project/vllm,moe_wna16_gemm,model,model,2.157718149996455,10,1,1,1,,,0,0,,,,,,,,,,,,,,,,,,
+A,16828,https://github.com/vllm-project/vllm/pull/16828,vllm-project/vllm,kernel_unified_attention_2d,display,pilot,3.3105802951211967,10,4,1,4,,first,24,23,12,11,0,0,,,,,,,,,,,,,,
+A,20331,https://github.com/vllm-project/vllm/pull/20331,vllm-project/vllm,vectorize_read_with_alignment,model,model,1.2439024300197983,15,1,1,1,,first,7,7,4,0,2,1,,,,,,,,,,,,,,
+B,952,https://github.com/flagos-ai/FlagGems/pull/952,flagos-ai/FlagGems,ops.argmax,display,proxy,1.1857142386798483,12,2,1,,,,0,0,,,,,,,,,,,,,,,,,,
+B,12859,https://github.com/flagos-ai/FlagGems/pull/12859,flagos-ai/FlagGems,ops.any,other,dimensions,2.7317074297758057,12,3,1,,,,0,0,,,,,,,,,,,,,,,,,,
+I,28713,https://github.com/ggml-org/llama.cpp/pull/28713,ggml-org/llama.cpp,top-k,both,repository,1.3928571939273764,16,3,1,,,,0,0,,,,,1,3,2,2,2,,,2,2,1,1,,,2
+J,4012,https://github.com/microsoft/onnxruntime/pull/4012,microsoft/onnxruntime,onehot,other,proxy,2.1363636792395724,16,1,1,,,,0,0,,,,,0,1,1,1,1,dense,,2,0,0,0,,,2
+J,4989,https://github.com/microsoft/onnxruntime/pull/4989,microsoft/onnxruntime,gather_elements,both,proxy,3.829787216801297,16,1,1,,,,0,0,,,,,0,1,1,1,1,w1,,2,1,1,1,w1,,2
+J,11053,https://github.com/microsoft/onnxruntime/pull/11053,microsoft/onnxruntime,tile,op,public,1.1820988084571868,16,4,1,,1,later,32,32,4,0,28,0,3,4,4,4,4,fix|from_output,fix|from_output,3,4,4,4,fix|from_output,fix,3
+K,46170,https://github.com/pytorch/pytorch/pull/46170,pytorch/pytorch,group,op,body,2.5238095238095237,16,2,1,,1,later,20,20,0,1,14,5,2,2,2,2,2,b256|b512,,5,2,2,2,b512,,5
+K,122970,https://github.com/pytorch/pytorch/pull/122970,pytorch/pytorch,softmax,op,linked,1.448844834239768,16,3,1,,1,later,76,53,25,2,24,2,0,2,2,2,2,,,3,2,2,2,,,3
+K,144679,https://github.com/pytorch/pytorch/pull/144679,pytorch/pytorch,softmax,-,linked,2.83783766164286,16,2,1,,,later,76,59,7,27,22,3,2,2,2,2,2,both|no_reg,,3,2,2,2,both|no_reg,,3
+L,43354,https://github.com/pytorch/pytorch/pull/43354,pytorch/pytorch,repeat,-,proxy,16.84615339543269,16,3,1,,,later,4,4,0,0,4,0,3,0,,,,,,0,,,,,,0
+L,151917,https://github.com/pytorch/pytorch/pull/151917,pytorch/pytorch,gather,-,proxy,1.5000000610351563,16,2,1,,,,0,0,,,,,2,0,,,,,,0,,,,,,0
+M,4529,https://github.com/InternLM/lmdeploy/pull/4529,InternLM/lmdeploy,expert,other,intent proxy,4.083333045111773,16,1,0,,,,0,0,,,,,1,0,,,,,,0,,,,,,0

@@ -1,0 +1,17 @@
+frame,pr,op,url,inputs,exact,alternatives,eligible,admitted,repeat,harm,held,plus2,inside,anchor,anchor_repeat,public_pass,low,high
+I,33137,norm,https://github.com/ggml-org/llama.cpp/pull/33137,6,1,0,1,0,0,0,0,0,0,0,0,1,1.0,1.1923076923076925
+I,18930,argsort,https://github.com/ggml-org/llama.cpp/pull/18930,3,1,0,0,0,0,,,,,,,,,
+I,18362,cumsum,https://github.com/ggml-org/llama.cpp/pull/18362,4,1,0,0,0,0,,,,,,,,,
+I,10441,argmax,https://github.com/ggml-org/llama.cpp/pull/10441,3,1,0,1,1,1,0,0,0,0,1,1,1,1.6666666666666667,171.0108647458631
+J,4233,transpose,https://github.com/microsoft/onnxruntime/pull/4233,3,1,0,1,1,1,0,0,0,0,1,1,1,1.1071428203972025,1.7164179291566881
+J,9648,tile,https://github.com/microsoft/onnxruntime/pull/9648,1,0,0,1,1,1,0,0,0,0,1,1,,16.714286202566964,16.714286202566964
+J,10891,transpose,https://github.com/microsoft/onnxruntime/pull/10891,2,1,0,1,1,1,0,0,0,0,1,1,1,1.2066550420722124,1.9102990888837132
+J,11053,tile,https://github.com/microsoft/onnxruntime/pull/11053,18,1,0,1,1,1,1,4,4,0,1,1,1,1.079320055571329,2.2135923223906313
+J,13641,slice,https://github.com/microsoft/onnxruntime/pull/13641,2,1,0,1,0,0,0,0,0,0,0,0,1,1.0616739643043855,1.0960548189307777
+K,46170,group,https://github.com/pytorch/pytorch/pull/46170,3,1,0,1,1,1,1,2,2,0,1,1,1,1.0445204859594197,2.5238095238095237
+K,67977,layer,https://github.com/pytorch/pytorch/pull/67977,2,0,0,1,1,1,0,0,0,0,1,1,,2.3076922946907357,2.789473801884961
+K,122970,softmax,https://github.com/pytorch/pytorch/pull/122970,10,1,0,1,1,1,1,3,3,0,1,1,1,1.0,1.4834834015638676
+L,97090,histc,https://github.com/pytorch/pytorch/pull/97090,12,1,1,1,0,0,1,5,5,2,0,0,1,0.7027026616856527,28.438442318394294
+L,103314,cumsum,https://github.com/pytorch/pytorch/pull/103314,12,1,1,1,1,1,0,0,0,0,1,1,1,1.0,1.3979562432013062
+L,115013,triangle,https://github.com/pytorch/pytorch/pull/115013,28,1,1,1,1,1,0,0,0,0,1,1,1,1.0,4.240000126562505
+L,125362,depthwise,https://github.com/pytorch/pytorch/pull/125362,28,1,0,1,1,1,0,0,0,0,1,1,1,0.8954029092724126,1.9457370242619958

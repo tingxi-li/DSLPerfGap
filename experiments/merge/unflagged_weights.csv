@@ -1,0 +1,3 @@
+model,url,file,bytes,sha256
+mobile2,https://download.pytorch.org/models/mobilenet_v2-7ebf99e0.pth,mobilenet_v2-7ebf99e0.pth,14258573,7ebf99e03e254b273379b23edca7ec0da9f48273b23a332b93c1c99d49e86e8f
+srvgg,https://github.com/xinntao/Real-ESRGAN/releases/download/v0.2.5.0/realesr-general-x4v3.pth,realesr-general-x4v3.pth,4885111,8dc7edb9ac80ccdc30c3a5dca6616509367f05fbc184ad95b731f05bece96292

@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 776 293" font-family="Lato, Noto Sans CJK SC, sans-serif" role="img"><title>单个设置的作用取决于另一个设置。图中 r 为新旧耗时比。</title>
+<rect x="0.000" y="0.000" width="776.000" height="293.000" fill="#ffffff" opacity="1"/>
+<text x="141.00" y="18.00" font-size="16" fill="#122b3b" font-weight="700" text-anchor="middle">#952　argmax</text>
+<line x1="40.000" y1="232.000" x2="242.000" y2="232.000" stroke="#b8c9d0" stroke-width="0.7" stroke-dasharray="3 3"/>
+<text x="32.00" y="237.00" font-size="15" fill="#516b7b" font-weight="400" text-anchor="end">0.25</text>
+<line x1="40.000" y1="189.606" x2="242.000" y2="189.606" stroke="#b8c9d0" stroke-width="0.7" stroke-dasharray="3 3"/>
+<text x="32.00" y="194.61" font-size="15" fill="#516b7b" font-weight="400" text-anchor="end">0.5</text>
+<line x1="40.000" y1="147.212" x2="242.000" y2="147.212" stroke="#516b7b" stroke-width="1.5" stroke-dasharray="3 3"/>
+<text x="32.00" y="152.21" font-size="15" fill="#516b7b" font-weight="400" text-anchor="end">1</text>
+<line x1="40.000" y1="104.817" x2="242.000" y2="104.817" stroke="#b8c9d0" stroke-width="0.7" stroke-dasharray="3 3"/>
+<text x="32.00" y="109.82" font-size="15" fill="#516b7b" font-weight="400" text-anchor="end">2</text>
+<line x1="40.000" y1="62.423" x2="242.000" y2="62.423" stroke="#b8c9d0" stroke-width="0.7" stroke-dasharray="3 3"/>
+<text x="32.00" y="67.42" font-size="15" fill="#516b7b" font-weight="400" text-anchor="end">4</text>
+<circle cx="45.000" cy="40.000" r="5" fill="#00746c"/>
+<text x="55.00" y="45.00" font-size="15" fill="#00746c" font-weight="600" text-anchor="start">首轴</text>
+<line x1="88.000" y1="109.713" x2="194.000" y2="194.349" stroke="#00746c" stroke-width="2"/>
+<circle cx="88.000" cy="109.713" r="5.7" fill="#00746c"/>
+<circle cx="194.000" cy="194.349" r="5.7" fill="#00746c"/>
+<text x="79.00" y="114.71" font-size="14" fill="#00746c" font-weight="700" text-anchor="end">1.85</text>
+<text x="202.00" y="199.35" font-size="14" fill="#00746c" font-weight="700" text-anchor="start">0.46</text>
+<path fill="#b44218" d="M147.00 35.00l5 5l-5 5l-5 -5z"/>
+<text x="157.00" y="45.00" font-size="15" fill="#b44218" font-weight="600" text-anchor="start">末轴</text>
+<line x1="88.000" y1="147.212" x2="194.000" y2="147.212" stroke="#b44218" stroke-width="2"/>
+<path fill="#b44218" d="M88.00 141.51l5.7 5.7l-5.7 5.7l-5.7 -5.7z"/>
+<path fill="#b44218" d="M194.00 141.51l5.7 5.7l-5.7 5.7l-5.7 -5.7z"/>
+<text x="79.00" y="152.21" font-size="14" fill="#b44218" font-weight="700" text-anchor="end">1.00</text>
+<text x="202.00" y="152.21" font-size="14" fill="#b44218" font-weight="700" text-anchor="start">1.00</text>
+<text x="88.00" y="255.00" font-size="15" fill="#122b3b" font-weight="400" text-anchor="middle">列 256</text>
+<text x="194.00" y="255.00" font-size="15" fill="#122b3b" font-weight="400" text-anchor="middle">列 4096</text>
+<text x="141.00" y="282.00" font-size="15" fill="#122b3b" font-weight="600" text-anchor="middle">交互倍数　3.93</text>
+<text x="395.00" y="18.00" font-size="16" fill="#122b3b" font-weight="700" text-anchor="middle">#13321　INT4</text>
+<line x1="294.000" y1="232.000" x2="496.000" y2="232.000" stroke="#b8c9d0" stroke-width="0.7" stroke-dasharray="3 3"/>
+<line x1="294.000" y1="189.606" x2="496.000" y2="189.606" stroke="#b8c9d0" stroke-width="0.7" stroke-dasharray="3 3"/>
+<line x1="294.000" y1="147.212" x2="496.000" y2="147.212" stroke="#516b7b" stroke-width="1.5" stroke-dasharray="3 3"/>
+<line x1="294.000" y1="104.817" x2="496.000" y2="104.817" stroke="#b8c9d0" stroke-width="0.7" stroke-dasharray="3 3"/>
+<line x1="294.000" y1="62.423" x2="496.000" y2="62.423" stroke="#b8c9d0" stroke-width="0.7" stroke-dasharray="3 3"/>
+<circle cx="299.000" cy="40.000" r="5" fill="#00746c"/>
+<text x="309.00" y="45.00" font-size="15" fill="#00746c" font-weight="600" text-anchor="start">N = 128</text>
+<line x1="342.000" y1="159.737" x2="448.000" y2="138.583" stroke="#00746c" stroke-width="2"/>
+<circle cx="342.000" cy="159.737" r="5.7" fill="#00746c"/>
+<circle cx="448.000" cy="138.583" r="5.7" fill="#00746c"/>
+<text x="333.00" y="171.74" font-size="14" fill="#00746c" font-weight="700" text-anchor="end">0.81</text>
+<text x="456.00" y="143.58" font-size="14" fill="#00746c" font-weight="700" text-anchor="start">1.15</text>
+<path fill="#b44218" d="M401.00 35.00l5 5l-5 5l-5 -5z"/>
+<text x="411.00" y="45.00" font-size="15" fill="#b44218" font-weight="600" text-anchor="start">N = 2048</text>
+<line x1="342.000" y1="153.041" x2="448.000" y2="192.414" stroke="#b44218" stroke-width="2"/>
+<path fill="#b44218" d="M342.00 147.34l5.7 5.7l-5.7 5.7l-5.7 -5.7z"/>
+<path fill="#b44218" d="M448.00 186.71l5.7 5.7l-5.7 5.7l-5.7 -5.7z"/>
+<text x="333.00" y="152.04" font-size="14" fill="#b44218" font-weight="700" text-anchor="end">0.91</text>
+<text x="456.00" y="197.41" font-size="14" fill="#b44218" font-weight="700" text-anchor="start">0.48</text>
+<text x="342.00" y="255.00" font-size="15" fill="#122b3b" font-weight="400" text-anchor="middle">M = 1</text>
+<text x="448.00" y="255.00" font-size="15" fill="#122b3b" font-weight="400" text-anchor="middle">M = 32</text>
+<text x="395.00" y="282.00" font-size="15" fill="#122b3b" font-weight="600" text-anchor="middle">交互倍数　0.37</text>
+<text x="649.00" y="18.00" font-size="16" fill="#122b3b" font-weight="700" text-anchor="middle">#1112　GroupNorm</text>
+<line x1="548.000" y1="232.000" x2="750.000" y2="232.000" stroke="#b8c9d0" stroke-width="0.7" stroke-dasharray="3 3"/>
+<line x1="548.000" y1="189.606" x2="750.000" y2="189.606" stroke="#b8c9d0" stroke-width="0.7" stroke-dasharray="3 3"/>
+<line x1="548.000" y1="147.212" x2="750.000" y2="147.212" stroke="#516b7b" stroke-width="1.5" stroke-dasharray="3 3"/>
+<line x1="548.000" y1="104.817" x2="750.000" y2="104.817" stroke="#b8c9d0" stroke-width="0.7" stroke-dasharray="3 3"/>
+<line x1="548.000" y1="62.423" x2="750.000" y2="62.423" stroke="#b8c9d0" stroke-width="0.7" stroke-dasharray="3 3"/>
+<circle cx="553.000" cy="40.000" r="5" fill="#00746c"/>
+<text x="563.00" y="45.00" font-size="15" fill="#00746c" font-weight="600" text-anchor="start">1 组</text>
+<line x1="596.000" y1="211.010" x2="702.000" y2="180.267" stroke="#00746c" stroke-width="2"/>
+<circle cx="596.000" cy="211.010" r="5.7" fill="#00746c"/>
+<circle cx="702.000" cy="180.267" r="5.7" fill="#00746c"/>
+<text x="587.00" y="216.01" font-size="14" fill="#00746c" font-weight="700" text-anchor="end">0.35</text>
+<text x="710.00" y="185.27" font-size="14" fill="#00746c" font-weight="700" text-anchor="start">0.58</text>
+<path fill="#b44218" d="M655.00 35.00l5 5l-5 5l-5 -5z"/>
+<text x="665.00" y="45.00" font-size="15" fill="#b44218" font-weight="600" text-anchor="start">12 组</text>
+<line x1="596.000" y1="150.996" x2="702.000" y2="62.588" stroke="#b44218" stroke-width="2"/>
+<path fill="#b44218" d="M596.00 145.30l5.7 5.7l-5.7 5.7l-5.7 -5.7z"/>
+<path fill="#b44218" d="M702.00 56.89l5.7 5.7l-5.7 5.7l-5.7 -5.7z"/>
+<text x="587.00" y="156.00" font-size="14" fill="#b44218" font-weight="700" text-anchor="end">0.94</text>
+<text x="710.00" y="67.59" font-size="14" fill="#b44218" font-weight="700" text-anchor="start">3.99</text>
+<text x="596.00" y="255.00" font-size="15" fill="#122b3b" font-weight="400" text-anchor="middle">长 4096</text>
+<text x="702.00" y="255.00" font-size="15" fill="#122b3b" font-weight="400" text-anchor="middle">长 8192</text>
+<text x="649.00" y="282.00" font-size="15" fill="#122b3b" font-weight="600" text-anchor="middle">交互倍数　2.57</text>
+</svg>

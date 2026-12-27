@@ -1,0 +1,31 @@
+# K3c amendment before formal timing
+
+The first [FP32 preflight](attempts/score_memory) ran out of device
+memory while capturing independent Qwen3 graphs for 128 new tokens at
+9,217 keys on the 40 GB card. No timed observations came from that
+attempt. Retain the original code in [provenance](provenance/score_memory).
+The grid, eligibility, estimator, inputs, order and number of arms stand.
+
+For Qwen3 FP32 with a prefix of at least 8,000 tokens (five settings)
+preallocate one output per K/V tensor per layer and pass it as the out
+argument to the ordinary two concatenations on dimension −2. Each full
+graph overwrites every entry. No other graph reads these destinations.
+Replays are serial on one stream with the original random permutation.
+Every graph has its own private memory pool, independent first-layer
+scores and separate logits. Live inputs, including the prefix, remain
+disjoint from append destinations. No global graph pool is shared.
+
+For every affected full arm at the first request, capture the original
+graph independently and compare every appended K and V tensor and every
+last logit after poisoning the new destinations and replaying. Also check
+the shapes, strides and signatures of the kernel launches, including
+the dispatch histogram and digest of other commands. Release the original
+graph. Retain the direct unchanged references before and after timing on
+every request. Abort on any discrepancy. Require new preflight on all
+four FP32 series. No replacement or relaxation of failed logit checks.
+
+Allocation of K/V outputs differs across precision for these five
+settings. Mark them in the matched tables. Do not interpret a timing
+difference between these precisions as the effect of arithmetic alone.
+The baseline and intervention in each contrast always use the same
+placement. The feature does not alter the primary K3b runs.

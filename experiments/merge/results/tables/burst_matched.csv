@@ -1,0 +1,11 @@
+phase,subset,n,primary,selected,valid,original,labelled,matched,intersection,original_pr,harm,gain,floor,robust,floor_pr,robust_pr,gain_to_loss,loss_to_gain,retained,lost
+cold,original,22,22,22,352,24,23,22,7,8,7,140,23,19,7,7,0,0,7,31821
+cold,complete,37,22,23,592,44,43,42,12,13,12,180,43,39,12,12,0,0,12,31821
+direct,original,22,22,19,352,24,53,15,7,8,8,106,53,43,8,7,27,3,7,78409
+direct,complete,37,22,19,592,44,102,34,12,13,14,134,102,90,14,13,37,3,12,78409
+eight,original,22,22,21,352,24,31,24,8,8,10,152,17,15,7,5,0,0,8,
+eight,complete,37,22,24,592,44,54,44,13,13,15,203,38,35,12,10,0,0,13,
+graph,original,22,22,22,352,24,24,24,8,8,8,139,24,17,8,6,0,0,8,
+graph,complete,37,22,22,592,44,44,44,13,13,13,182,44,36,13,11,0,0,13,
+repeat,original,22,22,20,352,24,21,18,7,8,7,141,21,12,7,4,0,0,7,6869
+repeat,complete,37,22,23,592,44,38,35,11,13,11,181,38,26,11,8,0,0,11,6869|45312

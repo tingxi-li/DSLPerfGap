@@ -1,0 +1,99 @@
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "/home/ubuntu/DSLPerfGap/experiments/merge/score_fp.py", line 53, in <module>
+    main(parser.parse_args())
+  File "/tmp/dslpilot/lib/python3.12/site-packages/torch/utils/_contextlib.py", line 120, in decorate_context
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ubuntu/DSLPerfGap/experiments/merge/score_fp.py", line 40, in main
+    bad=setting(run,net,q,ops,docs,r,i,args.smoke)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ubuntu/DSLPerfGap/experiments/merge/score_path.py", line 141, in setting
+    plans,held=graphs(run,runner)
+               ^^^^^^^^^^^^^^^^^^
+  File "/home/ubuntu/DSLPerfGap/experiments/merge/score_path.py", line 47, in graphs
+    replay,y,meta=capture(fn)
+                  ^^^^^^^^^^^
+  File "/home/ubuntu/DSLPerfGap/experiments/merge/score_path.py", line 31, in capture
+    out=fn()
+        ^^^^
+  File "/home/ubuntu/DSLPerfGap/experiments/merge/score_path_call.py", line 148, in full
+    output=self.network()
+           ^^^^^^^^^^^^^^
+  File "/home/ubuntu/DSLPerfGap/experiments/merge/score_path_call.py", line 104, in network
+    return self.net(input_ids=self.ids,use_cache=True,past_key_values=prefix,logits_to_keep=1).logits
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/tmp/dslpilot/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1773, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/tmp/dslpilot/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1784, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/tmp/dslpilot/lib/python3.12/site-packages/transformers/utils/generic.py", line 959, in wrapper
+    output = func(self, *args, **kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/tmp/dslpilot/lib/python3.12/site-packages/transformers/models/qwen3/modeling_qwen3.py", line 481, in forward
+    outputs: BaseModelOutputWithPast = self.model(
+                                       ^^^^^^^^^^^
+  File "/tmp/dslpilot/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1773, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/tmp/dslpilot/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1784, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/tmp/dslpilot/lib/python3.12/site-packages/transformers/utils/generic.py", line 1083, in wrapper
+    outputs = func(self, *args, **kwargs)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/tmp/dslpilot/lib/python3.12/site-packages/transformers/models/qwen3/modeling_qwen3.py", line 405, in forward
+    hidden_states = decoder_layer(
+                    ^^^^^^^^^^^^^^
+  File "/tmp/dslpilot/lib/python3.12/site-packages/transformers/modeling_layers.py", line 93, in __call__
+    return super().__call__(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/tmp/dslpilot/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1773, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/tmp/dslpilot/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1784, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/tmp/dslpilot/lib/python3.12/site-packages/transformers/models/qwen3/modeling_qwen3.py", line 257, in forward
+    hidden_states, _ = self.self_attn(
+                       ^^^^^^^^^^^^^^^
+  File "/tmp/dslpilot/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1773, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/tmp/dslpilot/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1784, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/tmp/dslpilot/lib/python3.12/site-packages/transformers/models/qwen3/modeling_qwen3.py", line 214, in forward
+    attn_output, attn_weights = attention_interface(
+                                ^^^^^^^^^^^^^^^^^^^^
+  File "/tmp/dslpilot/lib/python3.12/site-packages/transformers/models/qwen3/modeling_qwen3.py", line 144, in eager_attention_forward
+    attn_weights = torch.matmul(query, key_states.transpose(2, 3)) * scaling
+                   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~
+torch.OutOfMemoryError: CUDA out of memory. Tried to allocate 74.00 MiB. GPU 0 has a total capacity of 39.49 GiB of which 20.56 MiB is free. Including non-PyTorch memory, this process has 39.46 GiB memory in use. Of the allocated memory 26.22 GiB is allocated by PyTorch, with 18.69 GiB allocated in private pools (e.g., CUDA Graphs), and 12.64 GiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://pytorch.org/docs/stable/notes/cuda.html#environment-variables)
+[W1225 09:18:20.338195937 CUDAGraph.cpp:286] Warning: CUDA warning: operation not permitted when stream is capturing (function reset)
+[W1225 09:18:20.338236577 CUDAGraph.cpp:286] Warning: CUDA warning: operation not permitted when stream is capturing (function reset)
+[W1225 09:18:20.338248277 CUDAGraph.cpp:286] Warning: CUDA warning: operation not permitted when stream is capturing (function reset)
+[W1225 09:18:20.338258768 CUDAGraph.cpp:286] Warning: CUDA warning: operation not permitted when stream is capturing (function reset)
+[W1225 09:18:20.338268558 CUDAGraph.cpp:286] Warning: CUDA warning: operation not permitted when stream is capturing (function reset)
+[W1225 09:18:20.338278318 CUDAGraph.cpp:286] Warning: CUDA warning: operation not permitted when stream is capturing (function reset)
+[W1225 09:18:20.338287428 CUDAGraph.cpp:286] Warning: CUDA warning: operation not permitted when stream is capturing (function reset)
+[W1225 09:18:20.338295809 CUDAGraph.cpp:286] Warning: CUDA warning: operation not permitted when stream is capturing (function reset)
+[W1225 09:18:20.338369360 CUDAGraph.cpp:286] Warning: CUDA warning: operation not permitted when stream is capturing (function reset)
+[W1225 09:18:20.338379520 CUDAGraph.cpp:286] Warning: CUDA warning: operation not permitted when stream is capturing (function reset)
+[W1225 09:18:20.338388200 CUDAGraph.cpp:286] Warning: CUDA warning: operation not permitted when stream is capturing (function reset)
+[W1225 09:18:20.338396671 CUDAGraph.cpp:286] Warning: CUDA warning: operation not permitted when stream is capturing (function reset)
+[W1225 09:18:20.338405141 CUDAGraph.cpp:286] Warning: CUDA warning: operation not permitted when stream is capturing (function reset)
+[W1225 09:18:20.338413521 CUDAGraph.cpp:286] Warning: CUDA warning: operation not permitted when stream is capturing (function reset)
+[W1225 09:18:20.338421591 CUDAGraph.cpp:286] Warning: CUDA warning: operation not permitted when stream is capturing (function reset)
+[W1225 09:18:20.338430641 CUDAGraph.cpp:286] Warning: CUDA warning: operation not permitted when stream is capturing (function reset)
+[W1225 09:18:20.339094564 CUDAGraph.cpp:286] Warning: CUDA warning: operation not permitted when stream is capturing (function reset)
+[W1225 09:18:20.339764449 CUDAGraph.cpp:286] Warning: CUDA warning: operation not permitted when stream is capturing (function reset)
+[W1225 09:18:20.340445632 CUDAGraph.cpp:286] Warning: CUDA warning: operation not permitted when stream is capturing (function reset)
+[W1225 09:18:20.341118336 CUDAGraph.cpp:286] Warning: CUDA warning: operation not permitted when stream is capturing (function reset)
+[W1225 09:18:20.342061346 CUDAGraph.cpp:286] Warning: CUDA warning: operation not permitted when stream is capturing (function reset)
+[W1225 09:18:20.342720889 CUDAGraph.cpp:286] Warning: CUDA warning: operation not permitted when stream is capturing (function reset)
+[W1225 09:18:20.343408864 CUDAGraph.cpp:286] Warning: CUDA warning: operation not permitted when stream is capturing (function reset)
+[W1225 09:18:20.344132198 CUDAGraph.cpp:286] Warning: CUDA warning: operation not permitted when stream is capturing (function reset)

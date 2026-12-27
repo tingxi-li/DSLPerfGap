@@ -1,0 +1,61 @@
+g01p 3 f32 16 2 / 2 seconds 0.65 {'ready': 32}
+g01p 3 f32 1 12 / 12 seconds 0.36 {'ready': 144}
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "/home/ubuntu/DSLPerfGap/experiments/merge/vtrace.py", line 130, in <module>
+    main(a.model,a.run,a.smoke,a.out)
+  File "/tmp/dslpilot/lib/python3.12/site-packages/torch/utils/_contextlib.py", line 120, in decorate_context
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ubuntu/DSLPerfGap/experiments/merge/vtrace.py", line 116, in main
+    observe_settings(run,model,r,dt,b,net,xs[0],smoke,stream,handle,statuses)
+  File "/home/ubuntu/DSLPerfGap/experiments/merge/vtrace.py", line 85, in observe_settings
+    result,observed=observe(net,image,model,dt,b)
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ubuntu/DSLPerfGap/experiments/merge/vtrace_observe.py", line 80, in observe
+    ref=net(x)
+        ^^^^^^
+  File "/tmp/dslpilot/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1773, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/tmp/dslpilot/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1784, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/tmp/dslpilot-data/vision/deps/timm/models/convit.py", line 377, in forward
+    x = self.forward_features(x)
+        ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/tmp/dslpilot-data/vision/deps/timm/models/convit.py", line 366, in forward_features
+    x = blk(x)
+        ^^^^^^
+  File "/tmp/dslpilot/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1773, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/tmp/dslpilot/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1784, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/tmp/dslpilot-data/vision/deps/timm/models/convit.py", line 233, in forward
+    x = x + self.drop_path(self.attn(self.norm1(x)))
+                           ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/tmp/dslpilot/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1773, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/tmp/dslpilot/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1784, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/tmp/dslpilot-data/vision/deps/timm/models/convit.py", line 71, in forward
+    attn = self.get_attention(x)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "/tmp/dslpilot-data/vision/deps/timm/models/convit.py", line 83, in get_attention
+    pos_score = self.pos_proj(pos_score).permute(0, 3, 1, 2)
+                ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/tmp/dslpilot/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1773, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/tmp/dslpilot/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1784, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/tmp/dslpilot/lib/python3.12/site-packages/torch/nn/modules/linear.py", line 125, in forward
+    return F.linear(input, self.weight, self.bias)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: expected scalar type Float but found Half

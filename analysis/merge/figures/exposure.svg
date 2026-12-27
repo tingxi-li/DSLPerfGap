@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 776 339" font-family="Lato, Noto Sans CJK SC, sans-serif" role="img"><title>同一改动在两种输入混合下的盈亏平衡点</title>
+<rect x="0.000" y="0.000" width="776.000" height="339.000" fill="#ffffff" opacity="1"/>
+<text x="4.00" y="20.00" font-size="15" fill="#122b3b" font-weight="700" text-anchor="start">项目和 PR</text>
+<circle cx="176.000" cy="14.000" r="5" fill="#325a91"/>
+<text x="189.00" y="20.00" font-size="15" fill="#325a91" font-weight="700" text-anchor="start">调用次数占比</text>
+<path fill="#b44218" d="M339.00 8.00l6 6l-6 6l-6 -6z"/>
+<text x="353.00" y="20.00" font-size="15" fill="#b44218" font-weight="700" text-anchor="start">旧实现耗时占比</text>
+<text x="675.00" y="20.00" font-size="15" fill="#325a91" font-weight="700" text-anchor="end">调用占比</text>
+<text x="770.00" y="20.00" font-size="15" fill="#b44218" font-weight="700" text-anchor="end">时间占比</text>
+<line x1="164.000" y1="34.000" x2="164.000" y2="306.000" stroke="#b8c9d0" stroke-width="0.8"/>
+<text x="164.00" y="326.00" font-size="14" fill="#516b7b" font-weight="400" text-anchor="middle">0%</text>
+<line x1="266.500" y1="34.000" x2="266.500" y2="306.000" stroke="#b8c9d0" stroke-width="0.8"/>
+<text x="266.50" y="326.00" font-size="14" fill="#516b7b" font-weight="400" text-anchor="middle">25%</text>
+<line x1="369.000" y1="34.000" x2="369.000" y2="306.000" stroke="#516b7b" stroke-width="1.4"/>
+<text x="369.00" y="326.00" font-size="14" fill="#122b3b" font-weight="700" text-anchor="middle">50%</text>
+<line x1="471.500" y1="34.000" x2="471.500" y2="306.000" stroke="#b8c9d0" stroke-width="0.8"/>
+<text x="471.50" y="326.00" font-size="14" fill="#516b7b" font-weight="400" text-anchor="middle">75%</text>
+<line x1="574.000" y1="34.000" x2="574.000" y2="306.000" stroke="#b8c9d0" stroke-width="0.8"/>
+<text x="574.00" y="326.00" font-size="14" fill="#516b7b" font-weight="400" text-anchor="middle">100%</text>
+<text x="4.00" y="55.00" font-size="16" fill="#122b3b" font-weight="700" text-anchor="start">Liger #1112</text>
+<line x1="323.294" y1="50.000" x2="187.456" y2="50.000" stroke="#516b7b" stroke-width="1.5"/>
+<circle cx="323.294" cy="50.000" r="5.5" fill="#325a91"/>
+<path fill="#b44218" d="M187.46 43.50l6.5 6.5l-6.5 6.5l-6.5 -6.5z"/>
+<text x="675.00" y="55.00" font-size="16" fill="#325a91" font-weight="700" text-anchor="end">38.9%</text>
+<text x="770.00" y="55.00" font-size="16" fill="#b44218" font-weight="700" text-anchor="end">5.7%</text>
+<text x="4.00" y="89.00" font-size="16" fill="#122b3b" font-weight="700" text-anchor="start">vLLM #16828</text>
+<line x1="485.854" y1="84.000" x2="321.387" y2="84.000" stroke="#516b7b" stroke-width="1.5"/>
+<circle cx="485.854" cy="84.000" r="5.5" fill="#325a91"/>
+<path fill="#b44218" d="M321.39 77.50l6.5 6.5l-6.5 6.5l-6.5 -6.5z"/>
+<text x="675.00" y="89.00" font-size="16" fill="#325a91" font-weight="700" text-anchor="end">78.5%</text>
+<text x="770.00" y="89.00" font-size="16" fill="#b44218" font-weight="700" text-anchor="end">38.4%</text>
+<text x="4.00" y="123.00" font-size="16" fill="#122b3b" font-weight="700" text-anchor="start">TRT-LLM #6818</text>
+<line x1="492.000" y1="118.000" x2="400.465" y2="118.000" stroke="#516b7b" stroke-width="1.5"/>
+<circle cx="492.000" cy="118.000" r="5.5" fill="#325a91"/>
+<path fill="#b44218" d="M400.47 111.50l6.5 6.5l-6.5 6.5l-6.5 -6.5z"/>
+<text x="675.00" y="123.00" font-size="16" fill="#325a91" font-weight="700" text-anchor="end">80.0%</text>
+<text x="770.00" y="123.00" font-size="16" fill="#b44218" font-weight="700" text-anchor="end">57.7%</text>
+<text x="4.00" y="157.00" font-size="16" fill="#122b3b" font-weight="700" text-anchor="start">FlashInfer #2752</text>
+<line x1="483.462" y1="152.000" x2="280.759" y2="152.000" stroke="#516b7b" stroke-width="1.5"/>
+<circle cx="483.462" cy="152.000" r="5.5" fill="#325a91"/>
+<path fill="#b44218" d="M280.76 145.50l6.5 6.5l-6.5 6.5l-6.5 -6.5z"/>
+<text x="675.00" y="157.00" font-size="16" fill="#325a91" font-weight="700" text-anchor="end">77.9%</text>
+<text x="770.00" y="157.00" font-size="16" fill="#b44218" font-weight="700" text-anchor="end">28.5%</text>
+<text x="4.00" y="191.00" font-size="16" fill="#122b3b" font-weight="700" text-anchor="start">vLLM #13321</text>
+<line x1="572.685" y1="186.000" x2="413.847" y2="186.000" stroke="#516b7b" stroke-width="1.5"/>
+<circle cx="572.685" cy="186.000" r="5.5" fill="#325a91"/>
+<path fill="#b44218" d="M413.85 179.50l6.5 6.5l-6.5 6.5l-6.5 -6.5z"/>
+<text x="675.00" y="191.00" font-size="16" fill="#325a91" font-weight="700" text-anchor="end">99.7%</text>
+<text x="770.00" y="191.00" font-size="16" fill="#b44218" font-weight="700" text-anchor="end">60.9%</text>
+<text x="4.00" y="225.00" font-size="16" fill="#122b3b" font-weight="700" text-anchor="start">vLLM #20331</text>
+<line x1="430.789" y1="220.000" x2="326.174" y2="220.000" stroke="#516b7b" stroke-width="1.5"/>
+<circle cx="430.789" cy="220.000" r="5.5" fill="#325a91"/>
+<path fill="#b44218" d="M326.17 213.50l6.5 6.5l-6.5 6.5l-6.5 -6.5z"/>
+<text x="675.00" y="225.00" font-size="16" fill="#325a91" font-weight="700" text-anchor="end">65.1%</text>
+<text x="770.00" y="225.00" font-size="16" fill="#b44218" font-weight="700" text-anchor="end">39.6%</text>
+<text x="4.00" y="259.00" font-size="16" fill="#122b3b" font-weight="700" text-anchor="start">FlagGems #952</text>
+<line x1="258.592" y1="254.000" x2="203.673" y2="254.000" stroke="#516b7b" stroke-width="1.5"/>
+<circle cx="258.592" cy="254.000" r="5.5" fill="#325a91"/>
+<path fill="#b44218" d="M203.67 247.50l6.5 6.5l-6.5 6.5l-6.5 -6.5z"/>
+<text x="675.00" y="259.00" font-size="16" fill="#325a91" font-weight="700" text-anchor="end">23.1%</text>
+<text x="770.00" y="259.00" font-size="16" fill="#b44218" font-weight="700" text-anchor="end">9.7%</text>
+<text x="4.00" y="293.00" font-size="16" fill="#122b3b" font-weight="700" text-anchor="start">FlagGems #12859</text>
+<line x1="214.635" y1="288.000" x2="182.548" y2="288.000" stroke="#516b7b" stroke-width="1.5"/>
+<circle cx="214.635" cy="288.000" r="5.5" fill="#325a91"/>
+<path fill="#b44218" d="M182.55 281.50l6.5 6.5l-6.5 6.5l-6.5 -6.5z"/>
+<text x="675.00" y="293.00" font-size="16" fill="#325a91" font-weight="700" text-anchor="end">12.3%</text>
+<text x="770.00" y="293.00" font-size="16" fill="#b44218" font-weight="700" text-anchor="end">4.5%</text>
+</svg>

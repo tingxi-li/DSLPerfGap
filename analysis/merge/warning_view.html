@@ -1,0 +1,74 @@
+<div id="warning-study" hidden>
+  <div class="bar">
+    <h2>一项报警，哪些部署会受影响？</h2>
+    <button id="warn-export" type="button">导出所选设置 CSV</button>
+  </div>
+  <p>仅看通过开发门槛的 PR。对每个工作负载，首轮测试会不会建议复核？再与两轮确认的整模全换结果比较。报警允许进一步调查，不能当作拒绝合并的依据。</p>
+  <form id="warn-options" autocomplete="off">
+    <label>模型样本<select id="warn-series"></select></label>
+    <label>可比范围<select id="warn-scope">
+      <option value="all">所有调用方式</option>
+      <option value="multiple">至少两个活跃位置</option>
+      <option value="source">两阶段实现来源同类</option>
+      <option value="clocks">局部与整模均用设备事件</option>
+    </select></label>
+    <label>优化改动<select id="warn-pr"></select></label>
+    <label>整模界线<select id="warn-band">
+      <option value="primary">±1%</option><option value="double">±2%</option>
+    </select></label>
+  </form>
+  <article>
+    <div class="warn-controls">
+      <label>按 PR 统一报警<select id="warn-review">
+        <option value="review_all">全部额外输入</option>
+        <option value="review_uniform">随机两项 · 期望</option>
+        <option value="review_minimum">两项 · 最小优先</option>
+        <option value="review_maximum">两项 · 最大优先</option>
+        <option value="review_extremes">两项 · 交替极值</option>
+        <option value="review_boundary">两项 · 分块边界</option>
+        <option value="review_path">两项 · 执行路径</option>
+      </select></label>
+      <label>按工作负载单独报警<select id="warn-model">
+        <option value="local20">实际调用慢 20% 以上</option>
+        <option value="local20us">慢 20% 且多于 2 μs</option>
+        <option value="local_band">实际调用超过整模界线</option>
+        <option value="projected">单次增量 × 活跃位置数</option>
+        <option value="single_site">整模只换一处</option>
+        <option value="complete">整模全换复测</option>
+      </select></label>
+      <label>计错范围<select id="warn-opposed">
+        <option value="0">快、慢、界线内</option>
+        <option value="1">只计快和慢</option>
+      </select></label>
+    </div>
+    <div id="warn-score" aria-live="polite"></div>
+    <div id="warn-plot"></div>
+    <p class="caption" id="warn-explain"></p>
+    <details>
+      <summary>最少错多少，怎么算？</summary>
+      <p>某项改动如果有 H 个设置会变慢，另有 B 个设置变快或处于界线内，统一报警会连带标记 B 个，统一不报会漏掉 H 个。对每项改动取二者中较小值再相加。若只计快和慢，B 只包括变快。两种错误按相同权重处理。下界用到全部结果，仅供事后对照。</p>
+      <p>统一报警只看该 PR 原算子测试中的第 0 轮，有一个额外输入慢 20% 以上即触发。随机表示同一 PR 共用一次无放回抽样，显示其边际概率和期望数量。每种部署测试也只看第 0 轮，所需请求、计时开销和信息量与原测试不同。</p>
+      <p>按次数外推需要全旧模型时间，默认用活跃位置数乘以一次配对耗时变化，再除以全旧前向。只有在局部与模型都用设备事件时才比较。实测一次调用可能与其他位置的工作量不同。命中不等于每个调用都慢了，未报也无法保证其他负载安全。</p>
+    </details>
+  </article>
+  <section>
+    <div class="bar">
+      <h2>核对工作负载</h2>
+      <label>查看行<select id="warn-limit">
+        <option value="any">全部设置</option>
+        <option value="loss">确认变慢</option>
+        <option value="gain">确认变快</option>
+        <option value="miss">单独报警漏掉的变慢设置</option>
+        <option value="marked">单独报警标记的加速设置</option>
+        <option value="excluded">未决或排除</option>
+      </select></label>
+    </div>
+    <p id="warn-record"></p>
+    <div id="warn-table"></div>
+    <div class="bar">
+      <span id="warn-number"></span>
+      <div><button id="warn-back" type="button">上一页</button> <button id="warn-next" type="button">下一页</button></div>
+    </div>
+    <p class="caption">“统一”与“单独”均为筛查轮判断，点击工作负载可核对计时和原始 PR。表格筛选仅影响下方列表，导出保留上方所选范围内所有设置，包括排除项。</p>
+  </section>
+</div>

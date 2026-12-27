@@ -1,0 +1,34 @@
+ordinal,pr,author,new,url,files,include,reason
+5,151727,3,72fee137dd9b96c8d42f8637c2cc48a9d1a170c5,https://github.com/pytorch/pytorch/pull/151727,DilatedMaxPool2d.cu,0,other platform
+6,151727,2,6ef1cbc191077a2434be8297ba91a1bc8c4aa4f4,https://github.com/pytorch/pytorch/pull/151727,DilatedMaxPool2d.cu,0,revert
+7,152267,3,4015166e5d51bc39d5a81aa59ad49720ec2a23fe,https://github.com/pytorch/pytorch/pull/152267,DilatedMaxPool2d.cu,0,other platform
+8,151727,3,e6a90672601ad3d636145dd8a68952281a6d1199,https://github.com/pytorch/pytorch/pull/151727,DilatedMaxPool2d.cu,0,other platform
+9,151727,2,daca611465c93ac6b8147e6b7070ce2b4254cfc5,https://github.com/pytorch/pytorch/pull/151727,DilatedMaxPool2d.cu,0,revert
+10,151727,3,5683965f02c4091a864484917f74e3a42c9c56ae,https://github.com/pytorch/pytorch/pull/151727,DilatedMaxPool2d.cu,0,other platform
+12,152380,5,d36b09ca5879caac9296e8cf1f41307a91563d0b,https://github.com/pytorch/pytorch/pull/152380,Indexing.cu,1,forward implementation
+13,151917,6,99ae7d4069ac2621df8b52866496e9aaa50d698f,https://github.com/pytorch/pytorch/pull/151917,IndexKernel.cu ScatterGatherKernel.cu,1,forward implementation
+14,151490,2,f072bf27a75e090cac72a10579dcf98bfdc9e2df,https://github.com/pytorch/pytorch/pull/151490,ScatterGatherKernel.cu,0,revert
+15,151753,2,0ff302e8e059cdfda64be6733ded301bcd18d4e2,https://github.com/pytorch/pytorch/pull/151753,IndexKernel.cu ScatterGatherKernel.cu,0,revert
+16,151753,6,4d78e19365c4e2189693c7a81b665d4ec2d2cf53,https://github.com/pytorch/pytorch/pull/151753,IndexKernel.cu ScatterGatherKernel.cu,0,withdrawn then replaced by 151917
+17,151490,6,541f8cd34cbccfcaf04a377f747390f83658d6ec,https://github.com/pytorch/pytorch/pull/151490,ScatterGatherKernel.cu,0,withdrawn then replaced by 151917
+29,147630,11,a1cb67b69eb83a5552feb2c48ba704c31982a717,https://github.com/pytorch/pytorch/pull/147630,Indexing.cu,0,other platform
+30,146420,11,96acb566260ffe3d1565a8bd82b452379063b453,https://github.com/pytorch/pytorch/pull/146420,Indexing.cu,0,other platform
+44,138259,14,046f02d2dea0c3c562eb63dc717017736a5e74af,https://github.com/pytorch/pytorch/pull/138259,Indexing.cu,0,other platform
+45,136136,15,b7be4b1e4803351d05d5ed5b219532f7dc5daaa7,https://github.com/pytorch/pytorch/pull/136136,Indexing.cu,0,other platform
+50,131713,20,c85088b1f9ea49262409e2a42fcb83b0eceaa875,https://github.com/pytorch/pytorch/pull/131713,Indexing.cu,0,other platform
+56,125362,25,8bf9e99cead36db15fb7c09455f2b3fb4f6015f3,https://github.com/pytorch/pytorch/pull/125362,DepthwiseConv2d.cu,1,forward implementation
+71,115013,28,1462d72904cb81917b9355d6a58916f389e9084c,https://github.com/pytorch/pytorch/pull/115013,TriangularOps.cu,1,forward implementation
+78,103314,30,8a744c31d3c5194b4850869a112d94912c1e08b4,https://github.com/pytorch/pytorch/pull/103314,ScanUtils.cuh,1,forward implementation
+80,100505,25,9bc68fcd25798553e311d8562fe3a1c5a450feb3,https://github.com/pytorch/pytorch/pull/100505,Indexing.cu,0,derivative only
+81,99441,2,1114673c9035964647ba21f34fd9f8ab95c90ce3,https://github.com/pytorch/pytorch/pull/99441,Indexing.cu,0,revert
+82,99441,32,97afbcbc8007857a51c85e9c61fe6d80564ef1f9,https://github.com/pytorch/pytorch/pull/99441,Indexing.cu,0,derivative only
+85,97090,28,63e1f12b49908ac729ad74ad1690317ea67179d1,https://github.com/pytorch/pytorch/pull/97090,SummaryOps.cu,1,forward implementation
+86,96586,33,1716709d46a91c9184fe6a7947c5e1cd2abd0a83,https://github.com/pytorch/pytorch/pull/96586,GridSampler.cu,0,numerical accuracy
+93,91726,35,3d1772857e58ff15f4f6d4159f936e1f6b0d3a9c,https://github.com/pytorch/pytorch/pull/91726,GridSampler.cu,0,tooling or API changes
+94,90427,33,670efb974af056fc3f46b48225581351b047eb4d,https://github.com/pytorch/pytorch/pull/90427,GridSampler.cu,0,numerical accuracy
+121,71759,45,1dd3f950baae8de4964eec37be233ea031f08447,https://github.com/pytorch/pytorch/pull/71759,GridSampler.cu,0,derivative only
+148,51745,51,594a66d778a660faed0b0fbbe1dd8c2c318707ff,https://github.com/pytorch/pytorch/pull/51745,Indexing.cu,0,tooling or API changes
+159,43354,61,f8e9e7ad4a73f25c4744063682e51cf8e2a5064b,https://github.com/pytorch/pytorch/pull/43354,Repeat.cu,1,forward implementation
+162,42182,33,fe4f19e16434b4e39ca1bec364800e26a0df94a0,https://github.com/pytorch/pytorch/pull/42182,DilatedMaxPool2d.cu,0,derivative only
+163,41174,33,2cf31fb5777e735ff34371a37670d17ff44fd4bd,https://github.com/pytorch/pytorch/pull/41174,DilatedMaxPool2d.cu,0,derivative only
+197,31974,42,5bc44fb6ea65c711c818ea82dc66afee9ad48f78,https://github.com/pytorch/pytorch/pull/31974,IndexKernel.cu,0,shared infrastructure rather than targeted operator

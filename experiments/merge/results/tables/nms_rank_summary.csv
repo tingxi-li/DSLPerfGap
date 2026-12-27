@@ -1,0 +1,9 @@
+phase,edge,planned,usable,reversals,strict,to_loss,increasing,decreasing
+one,score_below,18,18,8,8,8,15,0
+one,score_equal,18,18,0,0,0,0,0
+one,threshold_big,18,18,8,8,8,18,0
+one,threshold_small,18,18,0,0,0,3,0
+suffix,score_below,18,18,11,11,11,15,0
+suffix,score_equal,18,18,0,0,0,0,0
+suffix,threshold_big,18,18,11,11,11,18,0
+suffix,threshold_small,18,18,0,0,0,3,0

@@ -1,0 +1,16 @@
+2026-12-26T07:40:57+00:00 Queue pid 475132 After job 858256 b'experiments.merge.functional'
+2026-12-26T07:40:57+00:00 Prior worker exited, no processes
+BEGIN propjob-3-flow 07:40:57
+OK propjob-3-flow 07:41:06
+complete flow 3 223 failed []
+BEGIN propjob-3-soft 07:41:06
+OK propjob-3-soft 07:41:11
+complete soft 3 160 failed []
+BEGIN propjob-3-norm 07:41:11
+2026-12-26T07:41:13+00:00 Regular queue continuing
+Traceback (most recent call last):
+  File "/tmp/merge_study/interlude.py", line 37, in <module>
+    subprocess.run(['bash',sys.argv[1]],check=True)
+  File "/usr/lib/python3.12/subprocess.py", line 571, in run
+    raise CalledProcessError(retcode, process.args,
+subprocess.CalledProcessError: Command '['bash', '/tmp/merge_study/propjob.sh']' returned non-zero exit status 1.

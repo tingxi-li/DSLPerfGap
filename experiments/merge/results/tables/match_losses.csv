@@ -1,0 +1,22 @@
+study,pr,project,url,operation,series,id,n,unique,repeated_dev,admitted,independent,index,dev,name,gains,fields_to_gain,nearest,single,coordinate
+cohort,6818,TensorRT-LLM,https://github.com/NVIDIA/TensorRT-LLM/pull/6818,custom_moe_routing_softmax_before_topk,new,8,12,12,0,1,1,0,0,t8_e3_k2_fp16,3,3,5,0,
+cohort,6818,TensorRT-LLM,https://github.com/NVIDIA/TensorRT-LLM/pull/6818,custom_moe_routing_softmax_before_topk,new,8,12,12,0,1,1,1,0,t8_e8_k2_bf16,3,2,5,0,
+cohort,6818,TensorRT-LLM,https://github.com/NVIDIA/TensorRT-LLM/pull/6818,custom_moe_routing_softmax_before_topk,new,8,12,12,0,1,1,6,0,t128_e72_k6_bf16,3,1,10 11,1,num_tokens num_tokens
+cohort,2752,flashinfer,https://github.com/flashinfer-ai/flashinfer/pull/2752,air_top_p_renorm,new,41,12,12,0,1,1,9,0,bs99_vocab32000_p0.5,9,2,8 11,0,
+cohort,1112,Liger-Kernel,https://github.com/linkedin/Liger-Kernel/pull/1112,group_norm_forward_flat_affine_loop,pilot,56,9,9,0,1,1,8,0,test_large_hidden_b16_c48_g12_h8192,5,3,6,0,
+cohort,13321,vllm,https://github.com/vllm-project/vllm/pull/13321,moe_wna16_gemm,new,106,11,11,0,1,1,0,0,m1_n128_k128_e8_top2_g128_zp_fp16,8,4,3 6,0,
+cohort,16828,vllm,https://github.com/vllm-project/vllm/pull/16828,kernel_unified_attention_2d,pilot,111,11,11,0,1,1,5,0,decode_h16_2_d128_bs16_fp16,6,2,1 9,0,
+cohort,16828,vllm,https://github.com/vllm-project/vllm/pull/16828,kernel_unified_attention_2d,pilot,111,11,11,0,1,1,6,0,decode_h8_2_d128_bs32_bf16,6,2,2,0,
+cohort,16828,vllm,https://github.com/vllm-project/vllm/pull/16828,kernel_unified_attention_2d,pilot,111,11,11,0,1,1,7,0,decode_h16_2_d256_bs32_bf16,6,2,2,0,
+cohort,16828,vllm,https://github.com/vllm-project/vllm/pull/16828,kernel_unified_attention_2d,pilot,111,11,11,0,1,1,8,0,decode_h8_2_d128_bs16_swa256_fp16,6,1,4,0,
+cohort,20331,vllm,https://github.com/vllm-project/vllm/pull/20331,vectorize_read_with_alignment,new,116,16,16,0,1,1,8,0,t4096_h1024_float32_sym,8,2,0 1 4 6,0,
+history,952,FlagGems,https://github.com/flagos-ai/FlagGems/pull/952,ops.argmax,history,952,13,13,0,1,1,8,0,1024x256_0_f32,4,2,0 7 10 11,0,
+history,952,FlagGems,https://github.com/flagos-ai/FlagGems/pull/952,ops.argmax,history,952,13,13,0,1,1,9,0,4097x256_0_f32,4,2,0 7 10 11,0,
+history,12859,FlagGems,https://github.com/flagos-ai/FlagGems/pull/12859,ops.any,history,12859,13,13,0,1,1,8,0,1024x256_0_f16,9,2,0 1 2 3 4 5 6 7 10,0,
+history,12859,FlagGems,https://github.com/flagos-ai/FlagGems/pull/12859,ops.any,history,12859,13,13,0,1,1,9,0,4097x256_0_f16,9,2,0 1 2 3 4 5 6 7 10,0,
+history,12859,FlagGems,https://github.com/flagos-ai/FlagGems/pull/12859,ops.any,history,12859,13,13,0,1,1,11,0,32x511x128_1_f16,9,1,0 1 2 3 4 5 6 7 10,0,
+native,19233,vllm,https://github.com/vllm-project/vllm/pull/19233,dynamic,native,19233,13,13,0,0,1,1,0,1_4096_bf16,6,2,9,0,
+native,19233,vllm,https://github.com/vllm-project/vllm/pull/19233,dynamic,native,19233,13,13,0,0,1,2,0,16_4096_bf16,6,2,9,0,
+native,20331,vllm,https://github.com/vllm-project/vllm/pull/20331,dynamic,native,20331,13,13,0,1,0,4,0,4096_1024_f32,8,1,7 9,1,dtype dtype
+native,20331,vllm,https://github.com/vllm-project/vllm/pull/20331,dynamic,native,20331,13,13,0,1,0,5,0,4096_1025_f32,8,2,7 8 9 10 11,0,
+native,20331,vllm,https://github.com/vllm-project/vllm/pull/20331,dynamic,native,20331,13,13,0,1,0,6,0,4096_4096_f32,8,1,8 10,1,dtype dtype

@@ -1,0 +1,20 @@
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "/home/ubuntu/DSLPerfGap/experiments/merge/residency.py", line 126, in <module>
+    main(a.group,a.run,a.smoke,a.out)
+  File "/tmp/dslpilot/lib/python3.12/site-packages/torch/utils/_contextlib.py", line 120, in decorate_context
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ubuntu/DSLPerfGap/experiments/merge/residency.py", line 100, in main
+    device=gpu()
+           ^^^^^
+  File "/home/ubuntu/DSLPerfGap/experiments/merge/residency_driver.py", line 33, in gpu
+    dev=integer(d.cuCtxGetDevice)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ubuntu/DSLPerfGap/experiments/merge/residency_driver.py", line 27, in integer
+    checked(fn(C.byref(out),*args))
+  File "/home/ubuntu/DSLPerfGap/experiments/merge/driver_graph.py", line 29, in checked
+    err=fn(*args)
+        ^^^^^^^^^
+TypeError: 'int' object is not callable

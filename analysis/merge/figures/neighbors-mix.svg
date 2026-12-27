@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 776 276" font-family="Lato, Noto Sans CJK SC, sans-serif" role="img"><title>随机抽取同样多的输入，首次报警能准确定位回归的平均改动数</title>
+<rect x="0.000" y="0.000" width="776.000" height="276.000" fill="#ffffff" opacity="1"/>
+<rect x="302.000" y="10.000" width="10.000" height="10.000" fill="#122b3b" opacity="1"/>
+<text x="319.00" y="20.00" font-size="15" fill="#122b3b" font-weight="650" text-anchor="start">只抽原清单</text>
+<circle cx="467.000" cy="15.000" r="5" fill="#00746c"/>
+<text x="479.00" y="20.00" font-size="15" fill="#00746c" font-weight="650" text-anchor="start">两份各抽一半</text>
+<path fill="#b44218" d="M627.00 10.00l5 5l-5 5l-5 -5z"/>
+<text x="639.00" y="20.00" font-size="15" fill="#b44218" font-weight="650" text-anchor="start">只抽新增清单</text>
+<text x="0.00" y="20.00" font-size="16" fill="#122b3b" font-weight="650" text-anchor="start">首次报警能定位的 PR 数</text>
+<text x="34.00" y="51.00" font-size="16" fill="#122b3b" font-weight="650" text-anchor="start">后续组  ·  9 项改动</text>
+<line x1="34.000" y1="219.000" x2="359.000" y2="219.000" stroke="#b8c9d0" stroke-width="1"/>
+<text x="25.00" y="224.00" font-size="14" fill="#516b7b" font-weight="400" text-anchor="end">0</text>
+<line x1="34.000" y1="188.600" x2="359.000" y2="188.600" stroke="#b8c9d0" stroke-width="1"/>
+<text x="25.00" y="193.60" font-size="14" fill="#516b7b" font-weight="400" text-anchor="end">1</text>
+<line x1="34.000" y1="158.200" x2="359.000" y2="158.200" stroke="#b8c9d0" stroke-width="1"/>
+<text x="25.00" y="163.20" font-size="14" fill="#516b7b" font-weight="400" text-anchor="end">2</text>
+<line x1="34.000" y1="127.800" x2="359.000" y2="127.800" stroke="#b8c9d0" stroke-width="1"/>
+<text x="25.00" y="132.80" font-size="14" fill="#516b7b" font-weight="400" text-anchor="end">3</text>
+<line x1="34.000" y1="97.400" x2="359.000" y2="97.400" stroke="#b8c9d0" stroke-width="1"/>
+<text x="25.00" y="102.40" font-size="14" fill="#516b7b" font-weight="400" text-anchor="end">4</text>
+<line x1="34.000" y1="67.000" x2="359.000" y2="67.000" stroke="#b8c9d0" stroke-width="1"/>
+<text x="25.00" y="72.00" font-size="14" fill="#516b7b" font-weight="400" text-anchor="end">5</text>
+<text x="50.00" y="240.00" font-size="14" fill="#516b7b" font-weight="400" text-anchor="middle">2</text>
+<text x="147.00" y="240.00" font-size="14" fill="#516b7b" font-weight="400" text-anchor="middle">4</text>
+<text x="244.00" y="240.00" font-size="14" fill="#516b7b" font-weight="400" text-anchor="middle">8</text>
+<text x="341.00" y="240.00" font-size="14" fill="#516b7b" font-weight="400" text-anchor="middle">16</text>
+<text x="196.00" y="267.00" font-size="14" fill="#516b7b" font-weight="400" text-anchor="middle">每项 PR 的补测上限</text>
+<rect x="36.500" y="181.833" width="11.000" height="11.000" fill="#122b3b" opacity="1"/>
+<line x1="42.000" y1="187.333" x2="139.000" y2="164.731" stroke="#122b3b" stroke-width="2.5"/>
+<rect x="133.500" y="159.231" width="11.000" height="11.000" fill="#122b3b" opacity="1"/>
+<line x1="139.000" y1="164.731" x2="236.000" y2="139.103" stroke="#122b3b" stroke-width="2.5"/>
+<rect x="230.500" y="133.603" width="11.000" height="11.000" fill="#122b3b" opacity="1"/>
+<line x1="236.000" y1="139.103" x2="333.000" y2="127.800" stroke="#122b3b" stroke-width="2.5"/>
+<rect x="327.500" y="122.300" width="11.000" height="11.000" fill="#122b3b" opacity="1"/>
+<circle cx="50.000" cy="200.711" r="5.5" fill="#00746c"/>
+<line x1="50.000" y1="200.711" x2="147.000" y2="185.666" stroke="#00746c" stroke-width="2.5"/>
+<circle cx="147.000" cy="185.666" r="5.5" fill="#00746c"/>
+<line x1="147.000" y1="185.666" x2="244.000" y2="163.269" stroke="#00746c" stroke-width="2.5"/>
+<circle cx="244.000" cy="163.269" r="5.5" fill="#00746c"/>
+<line x1="244.000" y1="163.269" x2="341.000" y2="138.992" stroke="#00746c" stroke-width="2.5"/>
+<circle cx="341.000" cy="138.992" r="5.5" fill="#00746c"/>
+<path fill="#b44218" d="M58.00 210.37l5.5 5.5l-5.5 5.5l-5.5 -5.5z"/>
+<line x1="58.000" y1="215.872" x2="155.000" y2="213.069" stroke="#b44218" stroke-width="2.5"/>
+<path fill="#b44218" d="M155.00 207.57l5.5 5.5l-5.5 5.5l-5.5 -5.5z"/>
+<line x1="155.000" y1="213.069" x2="252.000" y2="208.313" stroke="#b44218" stroke-width="2.5"/>
+<path fill="#b44218" d="M252.00 202.81l5.5 5.5l-5.5 5.5l-5.5 -5.5z"/>
+<line x1="252.000" y1="208.313" x2="349.000" y2="201.491" stroke="#b44218" stroke-width="2.5"/>
+<path fill="#b44218" d="M349.00 195.99l5.5 5.5l-5.5 5.5l-5.5 -5.5z"/>
+<text x="434.00" y="51.00" font-size="16" fill="#122b3b" font-weight="650" text-anchor="start">Paddle  ·  8 项改动</text>
+<line x1="434.000" y1="219.000" x2="759.000" y2="219.000" stroke="#b8c9d0" stroke-width="1"/>
+<text x="425.00" y="224.00" font-size="14" fill="#516b7b" font-weight="400" text-anchor="end">0</text>
+<line x1="434.000" y1="188.600" x2="759.000" y2="188.600" stroke="#b8c9d0" stroke-width="1"/>
+<text x="425.00" y="193.60" font-size="14" fill="#516b7b" font-weight="400" text-anchor="end">1</text>
+<line x1="434.000" y1="158.200" x2="759.000" y2="158.200" stroke="#b8c9d0" stroke-width="1"/>
+<text x="425.00" y="163.20" font-size="14" fill="#516b7b" font-weight="400" text-anchor="end">2</text>
+<line x1="434.000" y1="127.800" x2="759.000" y2="127.800" stroke="#b8c9d0" stroke-width="1"/>
+<text x="425.00" y="132.80" font-size="14" fill="#516b7b" font-weight="400" text-anchor="end">3</text>
+<line x1="434.000" y1="97.400" x2="759.000" y2="97.400" stroke="#b8c9d0" stroke-width="1"/>
+<text x="425.00" y="102.40" font-size="14" fill="#516b7b" font-weight="400" text-anchor="end">4</text>
+<line x1="434.000" y1="67.000" x2="759.000" y2="67.000" stroke="#b8c9d0" stroke-width="1"/>
+<text x="425.00" y="72.00" font-size="14" fill="#516b7b" font-weight="400" text-anchor="end">5</text>
+<text x="450.00" y="240.00" font-size="14" fill="#516b7b" font-weight="400" text-anchor="middle">2</text>
+<text x="547.00" y="240.00" font-size="14" fill="#516b7b" font-weight="400" text-anchor="middle">4</text>
+<text x="644.00" y="240.00" font-size="14" fill="#516b7b" font-weight="400" text-anchor="middle">8</text>
+<text x="741.00" y="240.00" font-size="14" fill="#516b7b" font-weight="400" text-anchor="middle">16</text>
+<text x="596.00" y="267.00" font-size="14" fill="#516b7b" font-weight="400" text-anchor="middle">每项 PR 的补测上限</text>
+<rect x="436.500" y="161.060" width="11.000" height="11.000" fill="#122b3b" opacity="1"/>
+<line x1="442.000" y1="166.560" x2="539.000" y2="136.352" stroke="#122b3b" stroke-width="2.5"/>
+<rect x="533.500" y="130.852" width="11.000" height="11.000" fill="#122b3b" opacity="1"/>
+<line x1="539.000" y1="136.352" x2="636.000" y2="99.429" stroke="#122b3b" stroke-width="2.5"/>
+<rect x="630.500" y="93.929" width="11.000" height="11.000" fill="#122b3b" opacity="1"/>
+<line x1="636.000" y1="99.429" x2="733.000" y2="67.000" stroke="#122b3b" stroke-width="2.5"/>
+<rect x="727.500" y="61.500" width="11.000" height="11.000" fill="#122b3b" opacity="1"/>
+<circle cx="450.000" cy="177.858" r="5.5" fill="#00746c"/>
+<line x1="450.000" y1="177.858" x2="547.000" y2="149.036" stroke="#00746c" stroke-width="2.5"/>
+<circle cx="547.000" cy="149.036" r="5.5" fill="#00746c"/>
+<line x1="547.000" y1="149.036" x2="644.000" y2="111.997" stroke="#00746c" stroke-width="2.5"/>
+<circle cx="644.000" cy="111.997" r="5.5" fill="#00746c"/>
+<line x1="644.000" y1="111.997" x2="741.000" y2="74.782" stroke="#00746c" stroke-width="2.5"/>
+<circle cx="741.000" cy="74.782" r="5.5" fill="#00746c"/>
+<path fill="#b44218" d="M458.00 188.76l5.5 5.5l-5.5 5.5l-5.5 -5.5z"/>
+<line x1="458.000" y1="194.256" x2="555.000" y2="173.443" stroke="#b44218" stroke-width="2.5"/>
+<path fill="#b44218" d="M555.00 167.94l5.5 5.5l-5.5 5.5l-5.5 -5.5z"/>
+<line x1="555.000" y1="173.443" x2="652.000" y2="141.099" stroke="#b44218" stroke-width="2.5"/>
+<path fill="#b44218" d="M652.00 135.60l5.5 5.5l-5.5 5.5l-5.5 -5.5z"/>
+<line x1="652.000" y1="141.099" x2="749.000" y2="101.501" stroke="#b44218" stroke-width="2.5"/>
+<path fill="#b44218" d="M749.00 96.00l5.5 5.5l-5.5 5.5l-5.5 -5.5z"/>
+</svg>

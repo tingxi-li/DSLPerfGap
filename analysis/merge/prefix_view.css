@@ -1,0 +1,28 @@
+#prefix-study{margin-top:20px}
+#prefix-options{display:grid;grid-template-columns:1.65fr 1fr 1fr;gap:15px;margin:18px 0}
+#prefix-options select{min-width:0;max-width:100%}
+#prefix-slider{display:flex;gap:18px;align-items:center;margin:4px 0 18px}
+#prefix-slider label{flex:auto;text-align:center;font-weight:550;font-size:14px}
+#prefix-count{accent-color:var(--pick);cursor:ew-resize;width:100%;margin:2px auto;height:18px}
+#prefix-plot svg{display:block;cursor:crosshair;max-width:100%;color:var(--ink);font:12px system-ui,sans-serif}
+.prefix-legend{display:flex;flex-wrap:wrap;align-items:center;gap:5px 15px;font-size:13px;color:var(--sub);margin-top:10px}
+.prefix-legend b{color:var(--ink)}
+.prefix-legend span:before{content:"";border-left:2px solid var(--mid);margin:0 7px 0 4px}
+#prefix-baseline:before{display:inline-block;width:22px;border-left:0;border-top:2px dashed var(--tag);vertical-align:middle}
+#prefix-cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));border-block:1px solid var(--line);margin:8px 0 14px;gap:4px 18px}
+#prefix-cards>div{padding:11px 0;font-size:13px;color:var(--sub)}
+#prefix-cards strong{display:block;color:var(--ink);font-size:20px;line-height:1.6}
+#prefix-study [data-class=gain]{color:var(--good)}
+#prefix-study [data-class=loss]{color:var(--bad)}
+#prefix-study [data-class=invalid],#prefix-study [data-class=unstable]{color:var(--tag)}
+#prefix-here{overflow-wrap:anywhere;font-size:14px}
+#prefix-plan{border-left:3px solid var(--pick);padding-left:14px;font-weight:520;margin:16px 0}
+#prefix-roll .tablebox{max-height:440px}
+#prefix-table th{position:sticky;top:0;background:var(--paper)}
+#prefix-table button{min-height:31px;padding:2px 9px}
+#prefix-study .tablebox{font-size:14px}
+@media (max-width:760px){#prefix-options{grid-template-columns:1fr 1fr;gap:10px}#prefix-options label:first-child{grid-column:1 / -1}
+#prefix-slider{gap:8px}#prefix-cards{grid-template-columns:auto auto}#prefix-cards>div:nth-child(2){grid-row:2;grid-column:1 / -1;padding-top:0}
+#prefix-cards strong{font-size:17px}#prefix-cards>div:nth-child(2) strong{display:inline;padding:0 7px}}
+@media (max-width:465px){#prefix-options{grid-template-columns:1fr}#prefix-cards{gap:3px 7px}#prefix-cards>div:nth-child(2) span{display:block}
+#prefix-slider button{padding-inline:9px}#prefix-n{display:block}}

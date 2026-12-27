@@ -1,0 +1,21 @@
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "/home/ubuntu/DSLPerfGap/experiments/merge/score_fp.py", line 55, in <module>
+    main(parser.parse_args())
+  File "/tmp/dslpilot/lib/python3.12/site-packages/torch/utils/_contextlib.py", line 120, in decorate_context
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ubuntu/DSLPerfGap/experiments/merge/score_fp.py", line 42, in main
+    bad=setting(run,net,q,ops,docs,r,i,args.smoke)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ubuntu/DSLPerfGap/experiments/merge/score_path.py", line 141, in setting
+    plans,held=graphs(run,runner)
+               ^^^^^^^^^^^^^^^^^^
+  File "/home/ubuntu/DSLPerfGap/experiments/merge/score_path.py", line 47, in graphs
+    replay,y,meta=capture(fn)
+                  ^^^^^^^^^^^
+  File "/home/ubuntu/DSLPerfGap/experiments/merge/score_memory.py", line 49, in controlled
+    assert len(saved)==count
+           ^^^^^^^^^^^^^^^^^
+AssertionError

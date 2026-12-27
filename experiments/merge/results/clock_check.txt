@@ -1,0 +1,23 @@
+NVIDIA A100-SXM4-40GB, 210, 1215, 0x0000000000000001, 44.02, 30
+GPU clocks set to "(gpuClkMin 1215, gpuClkMax 1215)" for GPU 00000000:06:00.0
+All done.
+Setting locked Memory clocks is not supported for GPU 00000000:06:00.0.
+All done.
+NVIDIA A100-SXM4-40GB, 1215, 1215, 0x0000000000000001, 52.00, 31
+{"second": 1, "throttle": 0, "util": 100, "sm": 1215, "mem": 1215, "watts": 372.8, "temp": 48, "other": 0}
+{"second": 2, "throttle": 0, "util": 100, "sm": 1215, "mem": 1215, "watts": 373.7, "temp": 50, "other": 0}
+{"second": 3, "throttle": 0, "util": 100, "sm": 1215, "mem": 1215, "watts": 375.3, "temp": 52, "other": 0}
+{"second": 4, "throttle": 0, "util": 100, "sm": 1215, "mem": 1215, "watts": 376.3, "temp": 52, "other": 0}
+{"second": 5, "throttle": 0, "util": 100, "sm": 1215, "mem": 1215, "watts": 375.7, "temp": 53, "other": 0}
+{"second": 6, "throttle": 0, "util": 100, "sm": 1215, "mem": 1215, "watts": 377.1, "temp": 54, "other": 0}
+{"second": 7, "throttle": 0, "util": 100, "sm": 1215, "mem": 1215, "watts": 377.4, "temp": 54, "other": 0}
+{"second": 8, "throttle": 0, "util": 100, "sm": 1215, "mem": 1215, "watts": 377.4, "temp": 55, "other": 0}
+{"second": 9, "throttle": 0, "util": 100, "sm": 1215, "mem": 1215, "watts": 378.6, "temp": 56, "other": 0}
+{"second": 10, "throttle": 0, "util": 100, "sm": 1215, "mem": 1215, "watts": 378.9, "temp": 56, "other": 0}
+{"second": 11, "throttle": 0, "util": 100, "sm": 1215, "mem": 1215, "watts": 380.4, "temp": 57, "other": 0}
+{"second": 12, "throttle": 0, "util": 100, "sm": 1215, "mem": 1215, "watts": 380.4, "temp": 57, "other": 0}
+All done.
+Setting locked Memory clocks is not supported for GPU 00000000:06:00.0.
+Treating as warning and moving on.
+All done.
+NVIDIA A100-SXM4-40GB, 1410, 1215, 0x0000000000000000, 67.06, 42

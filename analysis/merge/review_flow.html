@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none';style-src 'unsafe-inline';script-src 'unsafe-inline';base-uri 'none';form-action 'none'">
+<title>再测两个输入，能拦下哪些回归？ · A100 实测</title>
+<style>%%css%%</style>
+</head>
+<body>
+<main>
+<header>
+  <div class="meta"><span>A100　/　合并前复测</span><span>17 项改动　·　408 个独立计时进程</span></div>
+  <h1>再测两个输入，能拦下哪些回归？</h1>
+  <p>公开数字和 A100 原例复测都通过了我们设定的门槛。每轮先测完原例，再测两个单参数改动的输入。在记录中按预算重放，第一次报警就停。点选一个格子，看这项改动测了什么、漏掉了什么。</p>
+</header>
+<section class="controls" aria-label="筛查设置">
+  <div><small>样本</small><div id="panels" class="seg"></div></div>
+  <div><small>计时来源</small>
+  <div class="seg" id="methods"><button data-id="actual">原例后实测</button><button data-id="replay">打乱顺序回放</button></div></div>
+  <label><small>每项 PR 的补测上限</small><select id="budget">
+    <option value="1">两个输入</option>
+    <option value="0">一个输入</option>
+    <option value="2">两个输入，最多 250 ms</option>
+    <option value="3">两个输入，最多 1 秒</option>
+    <option value="4">两个输入，原例耗时的 25%</option>
+    <option value="5">两个输入，原例耗时的 100%</option>
+  </select></label>
+</section>
+<section class="paper">
+  <div class="lead"><div><h2>八种顺序，三轮结果</h2><p id="caption"></p></div>
+    <div class="legend"><span><i class="hit">✓</i>定位</span><span><i class="miss">×</i>漏报</span><span><i class="noise">!</i>报警未确认</span><span><i class="neutral">·</i>两者皆无</span></div>
+  </div>
+  <div class="scroller" tabindex="0" aria-label="每项改动的三轮结果，必要时横向滚动"><table id="grid"></table></div>
+  <div class="foot"><span>每格按三轮先后排列。定位要求报警的那个输入在两轮独立复测里都确认变慢。橙色下划线标出存在整模回归的改动。</span><span>末两列按轮取平均，秒数为组内各项补测之和。</span></div>
+</section>
+<section class="details" id="inspector" aria-labelledby="selected">
+  <div class="lead"><h2 id="selected" aria-live="polite"></h2><a id="source" target="_blank" rel="noopener noreferrer">查看原 PR ↗</a></div>
+  <p id="origin"></p>
+  <div id="facts"></div>
+  <div class="three" id="trials"></div>
+  <section id="model"></section>
+</section>
+<details id="notes">
+  <summary>判定、计费与适用范围</summary>
+  <div class="reading">
+    <div><h3>分母固定</h3><p>原先的 17 项公开速度证据和 A100 复测均满足几何平均加速至少 1.10 倍，单项增时不超过 20%。每个输入等权，公开数字和 A100 计时分别算分。公开对照实现可能不同于本地旧版。后续组含 llama.cpp、ONNX Runtime 和 PyTorch，另列 Paddle。PyTorch 以仓库实际落地的提交为准。某轮原例没有再次放行，仍保留在固定名单内。每个进程完整执行两个补测，页面按停止规则重算。</p></div>
+    <div><h3>比值大于 1 表示变慢</h3><p>补测首轮的配对中位数大于 1.20 即报警。确认要求两个额外进程、每个进程对两份独立捕获的旧版，下界均超过 1.20。这个判定对每次选中该输入的测试都相同。表中的复测区间取四组界限的外包络。某轮新输入未通过结果检查，该轮计费，但不按性能报警。重复选中同一输入不增加独立 PR 数。</p></div>
+    <div><h3>次序和成本</h3><p>原例后实测与打乱顺序的全表计时使用同一组参数，输入取值、顺序和设备状态都可能不同。回放取全表的首轮报警和耗时。每轮随机策略只用已抽到的两项。成本含准备、两种计时与检查，另报原例成本。超时的完整测试照计，超时才出现的报警不算定位。</p></div>
+    <div><h3>模型与算子分开计</h3><p>%%model-scope%%把整模耗时相对旧版增加超过 1% 作为回归门槛。模型和补测共用同一项代码改动，工作负载可以不同。未测、结果未定及不可比均不能当作安全。</p></div>
+    <div><h3>策略如何选择输入</h3><p>两端交替先从最小输入开始。边界指原值以下或等于原值的最大二进制幂及其邻值。新路径按事先设置的参数类别选样，不能保证进入了不同分支。加减一和参数最小值依次修改单个参数，实际输入总大小不一定最小。</p></div>
+    <div><h3>数据来源</h3><p>作者公开结果与首次放行见 public_chain_ledger。输入见 neighbors_links、neighbors_inputs。各轮数据来自 author_inputs、author_decisions、public_chain_jobs，模型来自 %%model-table%%。此文件可离线使用，只有点击原 PR 才需联网。</p></div>
+  </div>
+</details>
+<footer>When GPU Kernel Optimizations Regress　 / 　A100-SXM4-40GB · 1,215 MHz</footer>
+</main>
+<script type="application/json" id="payload">%%data%%</script>
+<script>%%script%%</script>
+</body>
+</html>

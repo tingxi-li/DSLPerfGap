@@ -1,0 +1,54 @@
+begin 3 0 38992 0 logsoftmax 16000
+begin 3 1 30217 0 softmax 286720
+begin 3 2 31630 0 logsoftmax 4194304
+begin 3 3 46535 0 softmax 300000
+begin 3 4 31821 0 softmax 2097152
+begin 3 5 38602 0 softmax 4194304
+begin 3 6 32396 0 logsoftmax 4194304
+begin 3 7 29404 0 softmax 524288
+begin 3 8 40612 0 logsoftmax 4194304
+begin 3 9 38992 12 logsoftmax 1152
+begin 3 10 38992 2 logsoftmax 65536
+begin 3 11 46535 9 softmax 3200032
+Traceback (most recent call last):
+  File "/home/ubuntu/DSLPerfGap/experiments/merge/framework.py", line 50, in dnn
+    yield ref.value,lib.cudnnGetVersion()
+  File "/home/ubuntu/DSLPerfGap/experiments/merge/framework.py", line 251, in main
+    if not evaluate(run,c,stream,handle,a.smoke):
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ubuntu/DSLPerfGap/experiments/merge/framework.py", line 194, in evaluate
+    if not check("initial"):
+           ^^^^^^^^^^^^^^^^
+  File "/home/ubuntu/DSLPerfGap/experiments/merge/framework.py", line 159, in check
+    quality={name:result(c,ys,gold,aux) for name,ys in outputs.items()}
+                  ^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ubuntu/DSLPerfGap/experiments/merge/framework_data.py", line 172, in result
+    checks[slot]=compare(want,got,c["t"] if slot=="y" else "stats")
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ubuntu/DSLPerfGap/experiments/merge/framework_data.py", line 149, in compare
+    value,scale=float(peak),float(ratio)
+                ^^^^^^^^^^^
+torch.AcceleratorError: CUDA error: misaligned address
+CUDA kernel errors might be asynchronously reported at some other API call, so the stacktrace below might be incorrect.
+For debugging consider passing CUDA_LAUNCH_BLOCKING=1
+Compile with `TORCH_USE_CUDA_DSA` to enable device-side assertions.
+
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "/home/ubuntu/DSLPerfGap/experiments/merge/framework.py", line 267, in <module>
+    main(p.parse_args())
+  File "/tmp/dslpilot/lib/python3.12/site-packages/torch/utils/_contextlib.py", line 120, in decorate_context
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ubuntu/DSLPerfGap/experiments/merge/framework.py", line 239, in main
+    with dnn(stream) as (handle,version):
+  File "/usr/lib/python3.12/contextlib.py", line 158, in __exit__
+    self.gen.throw(value)
+  File "/home/ubuntu/DSLPerfGap/experiments/merge/framework.py", line 52, in dnn
+    assert lib.cudnnDestroy(ref)==0
+           ^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError

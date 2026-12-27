@@ -1,0 +1,69 @@
+g02n 3 fp32 1 requests 1 warm 31 seconds 6.22
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "/home/ubuntu/DSLPerfGap/experiments/merge/bias_full.py", line 131, in <module>
+    main(a.model,a.run,a.smoke,a.out)
+  File "/tmp/dslpilot/lib/python3.12/site-packages/torch/utils/_contextlib.py", line 120, in decorate_context
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ubuntu/DSLPerfGap/experiments/merge/bias_full.py", line 117, in main
+    setting(run,net,key,r,dtype,b,xs,local[dtype],chosen[dtype],smoke)
+  File "/home/ubuntu/DSLPerfGap/experiments/merge/bias_full.py", line 73, in setting
+    graphs[a],ys[a],nodes[a]=capture(fn)
+                             ^^^^^^^^^^^
+  File "/home/ubuntu/DSLPerfGap/experiments/merge/bias_full.py", line 38, in capture
+    out=fn()
+        ^^^^
+  File "/home/ubuntu/DSLPerfGap/experiments/merge/bias_call.py", line 103, in forward
+    y=net(x)
+      ^^^^^^
+  File "/tmp/dslpilot/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1773, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/tmp/dslpilot/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1784, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/tmp/dslpilot-data/vision/deps/timm/models/gcvit.py", line 564, in forward
+    x = self.forward_features(x)
+        ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/tmp/dslpilot-data/vision/deps/timm/models/gcvit.py", line 556, in forward_features
+    x = self.stem(x)
+        ^^^^^^^^^^^^
+  File "/tmp/dslpilot/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1773, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/tmp/dslpilot/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1784, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/tmp/dslpilot-data/vision/deps/timm/models/gcvit.py", line 149, in forward
+    x = self.conv1(x)
+        ^^^^^^^^^^^^^
+  File "/tmp/dslpilot/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1773, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/tmp/dslpilot/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1784, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/tmp/dslpilot/lib/python3.12/site-packages/torch/nn/modules/conv.py", line 548, in forward
+    return self._conv_forward(input, self.weight, self.bias)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/tmp/dslpilot/lib/python3.12/site-packages/torch/nn/modules/conv.py", line 543, in _conv_forward
+    return F.conv2d(
+           ^^^^^^^^^
+  File "/home/ubuntu/DSLPerfGap/experiments/merge/bias_call.py", line 57, in __torch_dispatch__
+    return func(*args,**(kwargs or {}))
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/tmp/dslpilot/lib/python3.12/site-packages/torch/_ops.py", line 829, in __call__
+    return self._op(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^
+torch.OutOfMemoryError: CUDA out of memory. Tried to allocate 98.00 MiB. GPU 0 has a total capacity of 39.49 GiB of which 2.56 MiB is free. Including non-PyTorch memory, this process has 39.48 GiB memory in use. Of the allocated memory 35.03 GiB is allocated by PyTorch, with 34.35 GiB allocated in private pools (e.g., CUDA Graphs), and 3.86 GiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://pytorch.org/docs/stable/notes/cuda.html#environment-variables)
+[W1226 08:43:31.049776503 CUDAGraph.cpp:286] Warning: CUDA warning: operation not permitted when stream is capturing (function reset)
+[W1226 08:43:31.050321854 CUDAGraph.cpp:286] Warning: CUDA warning: operation not permitted when stream is capturing (function reset)
+[W1226 08:43:31.050839035 CUDAGraph.cpp:286] Warning: CUDA warning: operation not permitted when stream is capturing (function reset)
+[W1226 08:43:31.051302085 CUDAGraph.cpp:286] Warning: CUDA warning: operation not permitted when stream is capturing (function reset)
+[W1226 08:43:31.051711293 CUDAGraph.cpp:286] Warning: CUDA warning: operation not permitted when stream is capturing (function reset)
+[W1226 08:43:31.052408637 CUDAGraph.cpp:286] Warning: CUDA warning: operation not permitted when stream is capturing (function reset)
+[W1226 08:43:31.052823196 CUDAGraph.cpp:286] Warning: CUDA warning: operation not permitted when stream is capturing (function reset)
+[W1226 08:43:31.053255724 CUDAGraph.cpp:286] Warning: CUDA warning: operation not permitted when stream is capturing (function reset)
+[W1226 08:43:31.053669083 CUDAGraph.cpp:286] Warning: CUDA warning: operation not permitted when stream is capturing (function reset)

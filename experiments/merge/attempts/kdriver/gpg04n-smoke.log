@@ -1,0 +1,22 @@
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "/home/ubuntu/DSLPerfGap/experiments/merge/family.py", line 120, in <module>
+    main(p.parse_args())
+  File "/tmp/dslpilot/lib/python3.12/site-packages/torch/utils/_contextlib.py", line 120, in decorate_context
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ubuntu/DSLPerfGap/experiments/merge/family.py", line 107, in main
+    failed=setting(run,d,pixels,key,r,b,args.smoke)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ubuntu/DSLPerfGap/experiments/merge/family.py", line 82, in setting
+    graphs[arm],held[arm],nodes[arm]=graph(partial(d.net,x))
+                                     ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ubuntu/DSLPerfGap/experiments/merge/flat_call.py", line 170, in graph
+    cmd=summarize(launches(g))
+                  ^^^^^^^^^^^
+  File "/home/ubuntu/DSLPerfGap/experiments/merge/ggml.py", line 57, in launches
+    checked(cd.cudaGraphKernelNodeGetParams(node,ct.byref(params)))
+  File "/home/ubuntu/DSLPerfGap/experiments/merge/graph_nodes.py", line 16, in checked
+    raise RuntimeError("CUDA runtime return code "+str(status))
+RuntimeError: CUDA runtime return code 98

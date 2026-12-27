@@ -1,0 +1,341 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 776 674" font-family="Lato, Noto Sans CJK SC, sans-serif" role="img"><title>逐项工作负载迁移结果</title>
+<rect x="0.000" y="0.000" width="776.000" height="674.000" fill="#ffffff" opacity="1"/>
+<text x="3.00" y="17.00" font-size="15" fill="#122b3b" font-weight="700" text-anchor="start">项目与改动</text>
+<text x="160.00" y="17.00" font-size="15" fill="#122b3b" font-weight="700" text-anchor="start">家族</text>
+<text x="298.00" y="17.00" font-size="15" fill="#122b3b" font-weight="700" text-anchor="end">开发加速</text>
+<text x="312.00" y="17.00" font-size="15" fill="#122b3b" font-weight="700" text-anchor="start">额外输入 · 按公开任务的原次序</text>
+<text x="775.00" y="17.00" font-size="15" fill="#122b3b" font-weight="700" text-anchor="end">增益／总数</text>
+<line x1="0.000" y1="27.000" x2="775.000" y2="27.000" stroke="#122b3b" stroke-width="1.2"/>
+<rect x="0.000" y="28.000" width="776.000" height="23.000" fill="#f6f8fa" opacity="1"/>
+<text x="3.00" y="44.50" font-size="15.6" fill="#122b3b" font-weight="700" text-anchor="start">Liger #1112</text>
+<text x="160.00" y="44.50" font-size="14.2" fill="#516b7b" font-weight="400" text-anchor="start">归一化</text>
+<text x="298.00" y="44.50" font-size="15.5" fill="#122b3b" font-weight="700" text-anchor="end">1.22×</text>
+<rect x="312.875" y="33.900" width="7.600" height="11.200" fill="#117f72" opacity="1"/>
+<rect x="322.225" y="33.900" width="7.600" height="11.200" fill="#117f72" opacity="1"/>
+<rect x="331.575" y="33.900" width="7.600" height="11.200" fill="#117f72" opacity="1"/>
+<rect x="340.925" y="33.900" width="7.600" height="11.200" fill="#c9d5de" opacity="1"/>
+<rect x="350.275" y="33.900" width="7.600" height="11.200" fill="#c9d5de" opacity="1"/>
+<rect x="359.625" y="33.900" width="7.600" height="11.200" fill="#117f72" opacity="1"/>
+<rect x="368.975" y="33.900" width="7.600" height="11.200" fill="#c9d5de" opacity="1"/>
+<path fill="#b13b13" d="M382.12 34.40l5.1 5.1l-5.1 5.1l-5.1 -5.1z"/>
+<text x="768.00" y="44.50" font-size="15.5" fill="#122b3b" font-weight="700" text-anchor="end">4 / 8</text>
+<text x="3.00" y="67.50" font-size="15.6" fill="#516b7b" font-weight="400" text-anchor="start">Liger #1208</text>
+<text x="160.00" y="67.50" font-size="14.2" fill="#516b7b" font-weight="400" text-anchor="start">融合等</text>
+<text x="298.00" y="67.50" font-size="15.5" fill="#516b7b" font-weight="400" text-anchor="end">1.02×</text>
+<rect x="312.875" y="56.900" width="7.600" height="11.200" fill="#c9d5de" opacity="1"/>
+<rect x="322.225" y="56.900" width="7.600" height="11.200" fill="#c9d5de" opacity="1"/>
+<rect x="331.575" y="56.900" width="7.600" height="11.200" fill="#c9d5de" opacity="1"/>
+<rect x="340.925" y="56.900" width="7.600" height="11.200" fill="#c9d5de" opacity="1"/>
+<rect x="350.275" y="56.900" width="7.600" height="11.200" fill="#c9d5de" opacity="1"/>
+<rect x="359.625" y="56.900" width="7.600" height="11.200" fill="#c9d5de" opacity="1"/>
+<rect x="368.975" y="56.900" width="7.600" height="11.200" fill="#c9d5de" opacity="1"/>
+<rect x="378.325" y="56.900" width="7.600" height="11.200" fill="#117f72" opacity="1"/>
+<rect x="387.675" y="56.900" width="7.600" height="11.200" fill="#c9d5de" opacity="1"/>
+<rect x="397.025" y="56.900" width="7.600" height="11.200" fill="#c9d5de" opacity="1"/>
+<rect x="406.375" y="56.900" width="7.600" height="11.200" fill="#c9d5de" opacity="1"/>
+<text x="768.00" y="67.50" font-size="15.5" fill="#516b7b" font-weight="400" text-anchor="end">1 / 11</text>
+<rect x="0.000" y="74.000" width="776.000" height="23.000" fill="#f6f8fa" opacity="1"/>
+<text x="3.00" y="90.50" font-size="15.6" fill="#122b3b" font-weight="700" text-anchor="start">Liger #673</text>
+<text x="160.00" y="90.50" font-size="14.2" fill="#516b7b" font-weight="400" text-anchor="start">融合等</text>
+<text x="298.00" y="90.50" font-size="15.5" fill="#122b3b" font-weight="700" text-anchor="end">1.33×</text>
+<rect x="312.875" y="79.900" width="7.600" height="11.200" fill="#c9d5de" opacity="1"/>
+<rect x="322.225" y="79.900" width="7.600" height="11.200" fill="#c9d5de" opacity="1"/>
+<rect x="331.575" y="79.900" width="7.600" height="11.200" fill="#c9d5de" opacity="1"/>
+<rect x="340.925" y="79.900" width="7.600" height="11.200" fill="#c9d5de" opacity="1"/>
+<rect x="350.275" y="79.900" width="7.600" height="11.200" fill="#117f72" opacity="1"/>
+<rect x="359.625" y="79.900" width="7.600" height="11.200" fill="#117f72" opacity="1"/>
+<rect x="368.975" y="79.900" width="7.600" height="11.200" fill="#c9d5de" opacity="1"/>
+<rect x="378.325" y="79.900" width="7.600" height="11.200" fill="#c9d5de" opacity="1"/>
+<rect x="387.675" y="79.900" width="7.600" height="11.200" fill="#117f72" opacity="1"/>
+<rect x="397.025" y="79.900" width="7.600" height="11.200" fill="#117f72" opacity="1"/>
+<rect x="406.375" y="79.900" width="7.600" height="11.200" fill="#117f72" opacity="1"/>
+<rect x="415.725" y="79.900" width="7.600" height="11.200" fill="#117f72" opacity="1"/>
+<rect x="425.075" y="79.900" width="7.600" height="11.200" fill="#117f72" opacity="1"/>
+<rect x="434.425" y="79.900" width="7.600" height="11.200" fill="#117f72" opacity="1"/>
+<rect x="443.775" y="79.900" width="7.600" height="11.200" fill="#117f72" opacity="1"/>
+<rect x="453.125" y="79.900" width="7.600" height="11.200" fill="#117f72" opacity="1"/>
+<rect x="462.475" y="79.900" width="7.600" height="11.200" fill="#c9d5de" opacity="1"/>
+<rect x="471.825" y="79.900" width="7.600" height="11.200" fill="#c9d5de" opacity="1"/>
+<rect x="481.175" y="79.900" width="7.600" height="11.200" fill="#c9d5de" opacity="1"/>
+<rect x="490.525" y="79.900" width="7.600" height="11.200" fill="#c9d5de" opacity="1"/>
+<rect x="499.875" y="79.900" width="7.600" height="11.200" fill="#117f72" opacity="1"/>
+<rect x="509.225" y="79.900" width="7.600" height="11.200" fill="#117f72" opacity="1"/>
+<rect x="518.575" y="79.900" width="7.600" height="11.200" fill="#c9d5de" opacity="1"/>
+<rect x="527.925" y="79.900" width="7.600" height="11.200" fill="#c9d5de" opacity="1"/>
+<rect x="537.275" y="79.900" width="7.600" height="11.200" fill="#117f72" opacity="1"/>
+<rect x="546.625" y="79.900" width="7.600" height="11.200" fill="#117f72" opacity="1"/>
+<rect x="555.975" y="79.900" width="7.600" height="11.200" fill="#117f72" opacity="1"/>
+<rect x="565.325" y="79.900" width="7.600" height="11.200" fill="#117f72" opacity="1"/>
+<rect x="574.675" y="79.900" width="7.600" height="11.200" fill="#117f72" opacity="1"/>
+<rect x="584.025" y="79.900" width="7.600" height="11.200" fill="#117f72" opacity="1"/>
+<rect x="593.375" y="79.900" width="7.600" height="11.200" fill="#117f72" opacity="1"/>
+<rect x="602.725" y="79.900" width="7.600" height="11.200" fill="#c9d5de" opacity="1"/>
+<rect x="612.075" y="79.900" width="7.600" height="11.200" fill="#c9d5de" opacity="1"/>
+<rect x="621.425" y="79.900" width="7.600" height="11.200" fill="#c9d5de" opacity="1"/>
+<rect x="630.775" y="79.900" width="7.600" height="11.200" fill="#c9d5de" opacity="1"/>
+<rect x="640.125" y="79.900" width="7.600" height="11.200" fill="#c9d5de" opacity="1"/>
+<rect x="649.475" y="79.900" width="7.600" height="11.200" fill="#c9d5de" opacity="1"/>
+<rect x="658.825" y="79.900" width="7.600" height="11.200" fill="#c9d5de" opacity="1"/>
+<rect x="668.175" y="79.900" width="7.600" height="11.200" fill="#c9d5de" opacity="1"/>
+<text x="768.00" y="90.50" font-size="15.5" fill="#122b3b" font-weight="700" text-anchor="end">19 / 39</text>
+<text x="3.00" y="113.50" font-size="15.6" fill="#122b3b" font-weight="700" text-anchor="start">Liger #731</text>
+<text x="160.00" y="113.50" font-size="14.2" fill="#516b7b" font-weight="400" text-anchor="start">归一化</text>
+<text x="298.00" y="113.50" font-size="15.5" fill="#122b3b" font-weight="700" text-anchor="end">1.30×</text>
+<rect x="312.875" y="102.900" width="7.600" height="11.200" fill="#117f72" opacity="1"/>
+<rect x="322.225" y="102.900" width="7.600" height="11.200" fill="#117f72" opacity="1"/>
+<rect x="331.575" y="102.900" width="7.600" height="11.200" fill="#117f72" opacity="1"/>
+<rect x="340.925" y="102.900" width="7.600" height="11.200" fill="#117f72" opacity="1"/>
+<rect x="350.275" y="102.900" width="7.600" height="11.200" fill="#117f72" opacity="1"/>
+<rect x="359.625" y="102.900" width="7.600" height="11.200" fill="#117f72" opacity="1"/>
+<text x="768.00" y="113.50" font-size="15.5" fill="#122b3b" font-weight="700" text-anchor="end">6 / 6</text>
+<rect x="0.000" y="120.000" width="776.000" height="23.000" fill="#f6f8fa" opacity="1"/>
+<text x="3.00" y="136.50" font-size="15.6" fill="#122b3b" font-weight="700" text-anchor="start">SGLang #16397</text>
+<text x="160.00" y="136.50" font-size="14.2" fill="#516b7b" font-weight="400" text-anchor="start">归一化</text>
+<text x="298.00" y="136.50" font-size="15.5" fill="#122b3b" font-weight="700" text-anchor="end">1.40×</text>
+<rect x="312.875" y="125.900" width="7.600" height="11.200" fill="#c9d5de" opacity="1"/>
+<rect x="322.225" y="125.900" width="7.600" height="11.200" fill="#c9d5de" opacity="1"/>
+<rect x="331.575" y="125.900" width="7.600" height="11.200" fill="#c9d5de" opacity="1"/>
+<rect x="340.925" y="125.900" width="7.600" height="11.200" fill="#c9d5de" opacity="1"/>
+<rect x="350.275" y="125.900" width="7.600" height="11.200" fill="#117f72" opacity="1"/>
+<rect x="359.625" y="125.900" width="7.600" height="11.200" fill="#117f72" opacity="1"/>
+<rect x="368.975" y="125.900" width="7.600" height="11.200" fill="#117f72" opacity="1"/>
+<rect x="378.325" y="125.900" width="7.600" height="11.200" fill="#c9d5de" opacity="1"/>
+<rect x="387.675" y="125.900" width="7.600" height="11.200" fill="#c9d5de" opacity="1"/>
+<rect x="397.025" y="125.900" width="7.600" height="11.200" fill="#c9d5de" opacity="1"/>
+<rect x="406.375" y="125.900" width="7.600" height="11.200" fill="#c9d5de" opacity="1"/>
+<rect x="415.725" y="125.900" width="7.600" height="11.200" fill="#c9d5de" opacity="1"/>
+<rect x="425.075" y="125.900" width="7.600" height="11.200" fill="#c9d5de" opacity="1"/>
+<rect x="434.425" y="125.900" width="7.600" height="11.200" fill="#c9d5de" opacity="1"/>
+<text x="768.00" y="136.50" font-size="15.5" fill="#122b3b" font-weight="700" text-anchor="end">3 / 14</text>
+<text x="3.00" y="159.50" font-size="15.6" fill="#516b7b" font-weight="400" text-anchor="start">SGLang #9477</text>
+<text x="160.00" y="159.50" font-size="14.2" fill="#516b7b" font-weight="400" text-anchor="start">归约</text>
+<text x="298.00" y="159.50" font-size="15.5" fill="#516b7b" font-weight="400" text-anchor="end">1.00×</text>
+<rect x="312.875" y="148.900" width="7.600" height="11.200" fill="#117f72" opacity="1"/>
+<rect x="322.225" y="148.900" width="7.600" height="11.200" fill="#117f72" opacity="1"/>
+<rect x="331.575" y="148.900" width="7.600" height="11.200" fill="#117f72" opacity="1"/>
+<rect x="340.925" y="148.900" width="7.600" height="11.200" fill="#117f72" opacity="1"/>
+<rect x="350.275" y="148.900" width="7.600" height="11.200" fill="#117f72" opacity="1"/>
+<rect x="359.625" y="148.900" width="7.600" height="11.200" fill="#117f72" opacity="1"/>
+<rect x="368.975" y="148.900" width="7.600" height="11.200" fill="#c9d5de" opacity="1"/>
+<rect x="378.325" y="148.900" width="7.600" height="11.200" fill="#c9d5de" opacity="1"/>
+<rect x="387.675" y="148.900" width="7.600" height="11.200" fill="#c9d5de" opacity="1"/>
+<rect x="397.025" y="148.900" width="7.600" height="11.200" fill="#c9d5de" opacity="1"/>
+<rect x="406.375" y="148.900" width="7.600" height="11.200" fill="#c9d5de" opacity="1"/>
+<rect x="415.725" y="148.900" width="7.600" height="11.200" fill="#c9d5de" opacity="1"/>
+<text x="768.00" y="159.50" font-size="15.5" fill="#516b7b" font-weight="400" text-anchor="end">6 / 12</text>
+<rect x="0.000" y="166.000" width="776.000" height="23.000" fill="#f6f8fa" opacity="1"/>
+<text x="3.00" y="182.50" font-size="15.6" fill="#122b3b" font-weight="700" text-anchor="start">vLLM #14431</text>
+<text x="160.00" y="182.50" font-size="14.2" fill="#516b7b" font-weight="400" text-anchor="start">注意力</text>
+<text x="298.00" y="182.50" font-size="15.5" fill="#122b3b" font-weight="700" text-anchor="end">1.98×</text>
+<rect x="312.875" y="171.900" width="7.600" height="11.200" fill="#117f72" opacity="1"/>
+<rect x="322.225" y="171.900" width="7.600" height="11.200" fill="#c9d5de" opacity="1"/>
+<rect x="331.575" y="171.900" width="7.600" height="11.200" fill="#117f72" opacity="1"/>
+<rect x="340.925" y="171.900" width="7.600" height="11.200" fill="#117f72" opacity="1"/>
+<rect x="350.275" y="171.900" width="7.600" height="11.200" fill="#117f72" opacity="1"/>
+<rect x="359.625" y="171.900" width="7.600" height="11.200" fill="#117f72" opacity="1"/>
+<rect x="368.975" y="171.900" width="7.600" height="11.200" fill="#117f72" opacity="1"/>
+<rect x="378.325" y="171.900" width="7.600" height="11.200" fill="#117f72" opacity="1"/>
+<rect x="387.675" y="171.900" width="7.600" height="11.200" fill="#117f72" opacity="1"/>
+<rect x="397.025" y="171.900" width="7.600" height="11.200" fill="#c9d5de" opacity="1"/>
+<rect x="406.375" y="171.900" width="7.600" height="11.200" fill="#117f72" opacity="1"/>
+<text x="768.00" y="182.50" font-size="15.5" fill="#122b3b" font-weight="700" text-anchor="end">9 / 11</text>
+<text x="3.00" y="205.50" font-size="15.6" fill="#122b3b" font-weight="700" text-anchor="start">vLLM #14930</text>
+<text x="160.00" y="205.50" font-size="14.2" fill="#516b7b" font-weight="400" text-anchor="start">索引</text>
+<text x="298.00" y="205.50" font-size="15.5" fill="#122b3b" font-weight="700" text-anchor="end">10.26×</text>
+<rect x="312.875" y="194.900" width="7.600" height="11.200" fill="#117f72" opacity="1"/>
+<rect x="322.225" y="194.900" width="7.600" height="11.200" fill="#117f72" opacity="1"/>
+<rect x="331.575" y="194.900" width="7.600" height="11.200" fill="#117f72" opacity="1"/>
+<rect x="340.925" y="194.900" width="7.600" height="11.200" fill="#117f72" opacity="1"/>
+<rect x="350.275" y="194.900" width="7.600" height="11.200" fill="#117f72" opacity="1"/>
+<rect x="359.625" y="194.900" width="7.600" height="11.200" fill="#117f72" opacity="1"/>
+<rect x="368.975" y="194.900" width="7.600" height="11.200" fill="#117f72" opacity="1"/>
+<rect x="378.325" y="194.900" width="7.600" height="11.200" fill="#117f72" opacity="1"/>
+<rect x="387.675" y="194.900" width="7.600" height="11.200" fill="#117f72" opacity="1"/>
+<rect x="397.025" y="194.900" width="7.600" height="11.200" fill="#117f72" opacity="1"/>
+<rect x="406.375" y="194.900" width="7.600" height="11.200" fill="#117f72" opacity="1"/>
+<rect x="415.725" y="194.900" width="7.600" height="11.200" fill="#117f72" opacity="1"/>
+<rect x="425.075" y="194.900" width="7.600" height="11.200" fill="#117f72" opacity="1"/>
+<text x="768.00" y="205.50" font-size="15.5" fill="#122b3b" font-weight="700" text-anchor="end">13 / 13</text>
+<rect x="0.000" y="212.000" width="776.000" height="23.000" fill="#f6f8fa" opacity="1"/>
+<text x="3.00" y="228.50" font-size="15.6" fill="#122b3b" font-weight="700" text-anchor="start">vLLM #16828</text>
+<text x="160.00" y="228.50" font-size="14.2" fill="#516b7b" font-weight="400" text-anchor="start">注意力</text>
+<text x="298.00" y="228.50" font-size="15.5" fill="#122b3b" font-weight="700" text-anchor="end">3.31×</text>
+<rect x="312.875" y="217.900" width="7.600" height="11.200" fill="#117f72" opacity="1"/>
+<rect x="322.225" y="217.900" width="7.600" height="11.200" fill="#117f72" opacity="1"/>
+<rect x="331.575" y="217.900" width="7.600" height="11.200" fill="#117f72" opacity="1"/>
+<rect x="340.925" y="217.900" width="7.600" height="11.200" fill="#117f72" opacity="1"/>
+<path fill="#b13b13" d="M354.07 218.40l5.1 5.1l-5.1 5.1l-5.1 -5.1z"/>
+<path fill="#b13b13" d="M363.43 218.40l5.1 5.1l-5.1 5.1l-5.1 -5.1z"/>
+<path fill="#b13b13" d="M372.77 218.40l5.1 5.1l-5.1 5.1l-5.1 -5.1z"/>
+<path fill="#b13b13" d="M382.12 218.40l5.1 5.1l-5.1 5.1l-5.1 -5.1z"/>
+<rect x="387.675" y="217.900" width="7.600" height="11.200" fill="#117f72" opacity="1"/>
+<rect x="397.025" y="217.900" width="7.600" height="11.200" fill="#c9d5de" opacity="1"/>
+<text x="768.00" y="228.50" font-size="15.5" fill="#122b3b" font-weight="700" text-anchor="end">5 / 10</text>
+<text x="3.00" y="251.50" font-size="15.6" fill="#122b3b" font-weight="700" text-anchor="start">vLLM #20308</text>
+<text x="160.00" y="251.50" font-size="14.2" fill="#516b7b" font-weight="400" text-anchor="start">注意力</text>
+<text x="298.00" y="251.50" font-size="15.5" fill="#122b3b" font-weight="700" text-anchor="end">1.96×</text>
+<rect x="312.875" y="240.900" width="7.600" height="11.200" fill="#117f72" opacity="1"/>
+<rect x="322.225" y="240.900" width="7.600" height="11.200" fill="#117f72" opacity="1"/>
+<rect x="331.575" y="240.900" width="7.600" height="11.200" fill="#117f72" opacity="1"/>
+<rect x="340.925" y="240.900" width="7.600" height="11.200" fill="#117f72" opacity="1"/>
+<rect x="350.275" y="240.900" width="7.600" height="11.200" fill="#117f72" opacity="1"/>
+<rect x="359.625" y="240.900" width="7.600" height="11.200" fill="#c9d5de" opacity="1"/>
+<rect x="368.975" y="240.900" width="7.600" height="11.200" fill="#c9d5de" opacity="1"/>
+<rect x="378.325" y="240.900" width="7.600" height="11.200" fill="#c9d5de" opacity="1"/>
+<rect x="387.675" y="240.900" width="7.600" height="11.200" fill="#c9d5de" opacity="1"/>
+<text x="768.00" y="251.50" font-size="15.5" fill="#122b3b" font-weight="700" text-anchor="end">5 / 9</text>
+<rect x="0.000" y="258.000" width="776.000" height="23.000" fill="#f6f8fa" opacity="1"/>
+<text x="3.00" y="274.50" font-size="15.6" fill="#122b3b" font-weight="700" text-anchor="start">vLLM #22375</text>
+<text x="160.00" y="274.50" font-size="14.2" fill="#516b7b" font-weight="400" text-anchor="start">融合等</text>
+<text x="298.00" y="274.50" font-size="15.5" fill="#122b3b" font-weight="700" text-anchor="end">2.06×</text>
+<rect x="312.875" y="263.900" width="7.600" height="11.200" fill="#117f72" opacity="1"/>
+<rect x="322.225" y="263.900" width="7.600" height="11.200" fill="#117f72" opacity="1"/>
+<rect x="331.575" y="263.900" width="7.600" height="11.200" fill="#117f72" opacity="1"/>
+<rect x="340.925" y="263.900" width="7.600" height="11.200" fill="#117f72" opacity="1"/>
+<rect x="350.275" y="263.900" width="7.600" height="11.200" fill="#117f72" opacity="1"/>
+<rect x="359.625" y="263.900" width="7.600" height="11.200" fill="#117f72" opacity="1"/>
+<text x="768.00" y="274.50" font-size="15.5" fill="#122b3b" font-weight="700" text-anchor="end">6 / 6</text>
+<text x="3.00" y="297.50" font-size="15.6" fill="#122b3b" font-weight="700" text-anchor="start">vLLM #26207</text>
+<text x="160.00" y="297.50" font-size="14.2" fill="#516b7b" font-weight="400" text-anchor="start">归一化</text>
+<text x="298.00" y="297.50" font-size="15.5" fill="#122b3b" font-weight="700" text-anchor="end">1.33×</text>
+<rect x="312.875" y="286.900" width="7.600" height="11.200" fill="#c9d5de" opacity="1"/>
+<rect x="322.225" y="286.900" width="7.600" height="11.200" fill="#c9d5de" opacity="1"/>
+<rect x="331.575" y="286.900" width="7.600" height="11.200" fill="#c9d5de" opacity="1"/>
+<rect x="340.925" y="286.900" width="7.600" height="11.200" fill="#c9d5de" opacity="1"/>
+<rect x="350.275" y="286.900" width="7.600" height="11.200" fill="#117f72" opacity="1"/>
+<rect x="359.625" y="286.900" width="7.600" height="11.200" fill="#117f72" opacity="1"/>
+<rect x="368.975" y="286.900" width="7.600" height="11.200" fill="#117f72" opacity="1"/>
+<rect x="378.325" y="286.900" width="7.600" height="11.200" fill="#c9d5de" opacity="1"/>
+<rect x="387.675" y="286.900" width="7.600" height="11.200" fill="#c9d5de" opacity="1"/>
+<rect x="397.025" y="286.900" width="7.600" height="11.200" fill="#117f72" opacity="1"/>
+<rect x="406.375" y="286.900" width="7.600" height="11.200" fill="#117f72" opacity="1"/>
+<rect x="415.725" y="286.900" width="7.600" height="11.200" fill="#117f72" opacity="1"/>
+<rect x="425.075" y="286.900" width="7.600" height="11.200" fill="#117f72" opacity="1"/>
+<text x="768.00" y="297.50" font-size="15.5" fill="#122b3b" font-weight="700" text-anchor="end">7 / 13</text>
+<rect x="0.000" y="304.000" width="776.000" height="23.000" fill="#f6f8fa" opacity="1"/>
+<text x="3.00" y="320.50" font-size="15.6" fill="#122b3b" font-weight="700" text-anchor="start">vLLM #29210</text>
+<text x="160.00" y="320.50" font-size="14.2" fill="#516b7b" font-weight="400" text-anchor="start">归约</text>
+<text x="298.00" y="320.50" font-size="15.5" fill="#122b3b" font-weight="700" text-anchor="end">1.74×</text>
+<rect x="312.875" y="309.900" width="7.600" height="11.200" fill="#117f72" opacity="1"/>
+<rect x="322.225" y="309.900" width="7.600" height="11.200" fill="#117f72" opacity="1"/>
+<rect x="331.575" y="309.900" width="7.600" height="11.200" fill="#c9d5de" opacity="1"/>
+<rect x="340.925" y="309.900" width="7.600" height="11.200" fill="#117f72" opacity="1"/>
+<rect x="350.275" y="309.900" width="7.600" height="11.200" fill="#117f72" opacity="1"/>
+<rect x="359.625" y="309.900" width="7.600" height="11.200" fill="#117f72" opacity="1"/>
+<text x="768.00" y="320.50" font-size="15.5" fill="#122b3b" font-weight="700" text-anchor="end">5 / 6</text>
+<text x="3.00" y="343.50" font-size="15.6" fill="#122b3b" font-weight="700" text-anchor="start">vLLM #29345</text>
+<text x="160.00" y="343.50" font-size="14.2" fill="#516b7b" font-weight="400" text-anchor="start">融合等</text>
+<text x="298.00" y="343.50" font-size="15.5" fill="#122b3b" font-weight="700" text-anchor="end">34.70×</text>
+<rect x="312.875" y="332.900" width="7.600" height="11.200" fill="#117f72" opacity="1"/>
+<rect x="322.225" y="332.900" width="7.600" height="11.200" fill="#117f72" opacity="1"/>
+<rect x="331.575" y="332.900" width="7.600" height="11.200" fill="#117f72" opacity="1"/>
+<rect x="340.925" y="332.900" width="7.600" height="11.200" fill="#117f72" opacity="1"/>
+<rect x="350.275" y="332.900" width="7.600" height="11.200" fill="#117f72" opacity="1"/>
+<rect x="359.625" y="332.900" width="7.600" height="11.200" fill="#117f72" opacity="1"/>
+<rect x="368.975" y="332.900" width="7.600" height="11.200" fill="#117f72" opacity="1"/>
+<text x="768.00" y="343.50" font-size="15.5" fill="#122b3b" font-weight="700" text-anchor="end">7 / 7</text>
+<rect x="0.000" y="350.000" width="776.000" height="23.000" fill="#f6f8fa" opacity="1"/>
+<text x="3.00" y="366.50" font-size="15.6" fill="#122b3b" font-weight="700" text-anchor="start">vLLM #42290</text>
+<text x="160.00" y="366.50" font-size="14.2" fill="#516b7b" font-weight="400" text-anchor="start">融合等</text>
+<text x="298.00" y="366.50" font-size="15.5" fill="#122b3b" font-weight="700" text-anchor="end">1.29×</text>
+<rect x="312.875" y="355.900" width="7.600" height="11.200" fill="#117f72" opacity="1"/>
+<rect x="322.225" y="355.900" width="7.600" height="11.200" fill="#117f72" opacity="1"/>
+<rect x="331.575" y="355.900" width="7.600" height="11.200" fill="#117f72" opacity="1"/>
+<rect x="340.925" y="355.900" width="7.600" height="11.200" fill="#117f72" opacity="1"/>
+<rect x="350.275" y="355.900" width="7.600" height="11.200" fill="#117f72" opacity="1"/>
+<rect x="359.625" y="355.900" width="7.600" height="11.200" fill="#117f72" opacity="1"/>
+<rect x="368.975" y="355.900" width="7.600" height="11.200" fill="#117f72" opacity="1"/>
+<rect x="378.325" y="355.900" width="7.600" height="11.200" fill="#117f72" opacity="1"/>
+<rect x="387.675" y="355.900" width="7.600" height="11.200" fill="#117f72" opacity="1"/>
+<rect x="397.025" y="355.900" width="7.600" height="11.200" fill="#c9d5de" opacity="1"/>
+<text x="768.00" y="366.50" font-size="15.5" fill="#122b3b" font-weight="700" text-anchor="end">9 / 10</text>
+<text x="3.00" y="389.50" font-size="15.6" fill="#516b7b" font-weight="400" text-anchor="start">vLLM #42527</text>
+<text x="160.00" y="389.50" font-size="14.2" fill="#516b7b" font-weight="400" text-anchor="start">融合等</text>
+<text x="298.00" y="389.50" font-size="15.5" fill="#516b7b" font-weight="400" text-anchor="end">1.00×</text>
+<rect x="312.875" y="378.900" width="7.600" height="11.200" fill="#c9d5de" opacity="1"/>
+<rect x="322.225" y="378.900" width="7.600" height="11.200" fill="#c9d5de" opacity="1"/>
+<rect x="331.575" y="378.900" width="7.600" height="11.200" fill="#c9d5de" opacity="1"/>
+<rect x="340.925" y="378.900" width="7.600" height="11.200" fill="#c9d5de" opacity="1"/>
+<rect x="350.275" y="378.900" width="7.600" height="11.200" fill="#c9d5de" opacity="1"/>
+<rect x="359.625" y="378.900" width="7.600" height="11.200" fill="#c9d5de" opacity="1"/>
+<text x="768.00" y="389.50" font-size="15.5" fill="#516b7b" font-weight="400" text-anchor="end">0 / 6</text>
+<rect x="0.000" y="396.000" width="776.000" height="23.000" fill="#f6f8fa" opacity="1"/>
+<text x="3.00" y="412.50" font-size="15.6" fill="#122b3b" font-weight="700" text-anchor="start">vLLM #8248</text>
+<text x="160.00" y="412.50" font-size="14.2" fill="#516b7b" font-weight="400" text-anchor="start">量化</text>
+<text x="298.00" y="412.50" font-size="15.5" fill="#122b3b" font-weight="700" text-anchor="end">4.52×</text>
+<rect x="312.875" y="401.900" width="7.600" height="11.200" fill="#117f72" opacity="1"/>
+<rect x="322.225" y="401.900" width="7.600" height="11.200" fill="#117f72" opacity="1"/>
+<rect x="331.575" y="401.900" width="7.600" height="11.200" fill="#117f72" opacity="1"/>
+<rect x="340.925" y="401.900" width="7.600" height="11.200" fill="#117f72" opacity="1"/>
+<rect x="350.275" y="401.900" width="7.600" height="11.200" fill="#117f72" opacity="1"/>
+<rect x="359.625" y="401.900" width="7.600" height="11.200" fill="#c9d5de" opacity="1"/>
+<text x="768.00" y="412.50" font-size="15.5" fill="#122b3b" font-weight="700" text-anchor="end">5 / 6</text>
+<line x1="0.000" y1="419.000" x2="776.000" y2="419.000" stroke="#122b3b" stroke-width="1.1"/>
+<text x="3.00" y="435.50" font-size="15.6" fill="#122b3b" font-weight="700" text-anchor="start">SGLang #21387</text>
+<text x="160.00" y="435.50" font-size="14.2" fill="#516b7b" font-weight="400" text-anchor="start">融合等</text>
+<text x="298.00" y="435.50" font-size="15.5" fill="#122b3b" font-weight="700" text-anchor="end">1.86×</text>
+<rect x="312.875" y="424.900" width="7.600" height="11.200" fill="#117f72" opacity="1"/>
+<rect x="322.225" y="424.900" width="7.600" height="11.200" fill="#117f72" opacity="1"/>
+<rect x="331.575" y="424.900" width="7.600" height="11.200" fill="#117f72" opacity="1"/>
+<rect x="340.925" y="424.900" width="7.600" height="11.200" fill="#117f72" opacity="1"/>
+<text x="768.00" y="435.50" font-size="15.5" fill="#122b3b" font-weight="700" text-anchor="end">4 / 4</text>
+<rect x="0.000" y="442.000" width="776.000" height="23.000" fill="#f6f8fa" opacity="1"/>
+<text x="3.00" y="458.50" font-size="15.6" fill="#516b7b" font-weight="400" text-anchor="start">SGLang #23938</text>
+<text x="160.00" y="458.50" font-size="14.2" fill="#516b7b" font-weight="400" text-anchor="start">归一化</text>
+<text x="298.00" y="458.50" font-size="15.5" fill="#516b7b" font-weight="400" text-anchor="end">1.03×</text>
+<rect x="312.875" y="447.900" width="7.600" height="11.200" fill="#c9d5de" opacity="1"/>
+<text x="768.00" y="458.50" font-size="15.5" fill="#516b7b" font-weight="400" text-anchor="end">0 / 1</text>
+<text x="3.00" y="481.50" font-size="15.6" fill="#122b3b" font-weight="700" text-anchor="start">SGLang #24728</text>
+<text x="160.00" y="481.50" font-size="14.2" fill="#516b7b" font-weight="400" text-anchor="start">归约</text>
+<text x="298.00" y="481.50" font-size="15.5" fill="#122b3b" font-weight="700" text-anchor="end">6.62×</text>
+<rect x="312.875" y="470.900" width="7.600" height="11.200" fill="#117f72" opacity="1"/>
+<rect x="322.225" y="470.900" width="7.600" height="11.200" fill="#117f72" opacity="1"/>
+<rect x="331.575" y="470.900" width="7.600" height="11.200" fill="#117f72" opacity="1"/>
+<rect x="340.925" y="470.900" width="7.600" height="11.200" fill="#117f72" opacity="1"/>
+<text x="768.00" y="481.50" font-size="15.5" fill="#122b3b" font-weight="700" text-anchor="end">4 / 4</text>
+<rect x="0.000" y="488.000" width="776.000" height="23.000" fill="#f6f8fa" opacity="1"/>
+<text x="3.00" y="504.50" font-size="15.6" fill="#122b3b" font-weight="700" text-anchor="start">SGLang #24732</text>
+<text x="160.00" y="504.50" font-size="14.2" fill="#516b7b" font-weight="400" text-anchor="start">融合等</text>
+<text x="298.00" y="504.50" font-size="15.5" fill="#122b3b" font-weight="700" text-anchor="end">1.35×</text>
+<rect x="312.875" y="493.900" width="7.600" height="11.200" fill="#117f72" opacity="1"/>
+<text x="768.00" y="504.50" font-size="15.5" fill="#122b3b" font-weight="700" text-anchor="end">1 / 1</text>
+<text x="3.00" y="527.50" font-size="15.6" fill="#122b3b" font-weight="700" text-anchor="start">SGLang #26733</text>
+<text x="160.00" y="527.50" font-size="14.2" fill="#516b7b" font-weight="400" text-anchor="start">归一化</text>
+<text x="298.00" y="527.50" font-size="15.5" fill="#122b3b" font-weight="700" text-anchor="end">4.94×</text>
+<rect x="312.875" y="516.900" width="7.600" height="11.200" fill="#117f72" opacity="1"/>
+<rect x="322.225" y="516.900" width="7.600" height="11.200" fill="#117f72" opacity="1"/>
+<text x="768.00" y="527.50" font-size="15.5" fill="#122b3b" font-weight="700" text-anchor="end">2 / 2</text>
+<rect x="0.000" y="534.000" width="776.000" height="23.000" fill="#f6f8fa" opacity="1"/>
+<text x="3.00" y="550.50" font-size="15.6" fill="#516b7b" font-weight="400" text-anchor="start">vLLM #34854</text>
+<text x="160.00" y="550.50" font-size="14.2" fill="#516b7b" font-weight="400" text-anchor="start">归约</text>
+<text x="298.00" y="550.50" font-size="15.5" fill="#516b7b" font-weight="400" text-anchor="end">1.02×</text>
+<rect x="312.875" y="539.900" width="7.600" height="11.200" fill="#c9d5de" opacity="1"/>
+<rect x="322.225" y="539.900" width="7.600" height="11.200" fill="#117f72" opacity="1"/>
+<rect x="331.575" y="539.900" width="7.600" height="11.200" fill="#117f72" opacity="1"/>
+<rect x="340.925" y="539.900" width="7.600" height="11.200" fill="#117f72" opacity="1"/>
+<text x="768.00" y="550.50" font-size="15.5" fill="#516b7b" font-weight="400" text-anchor="end">3 / 4</text>
+<text x="3.00" y="573.50" font-size="15.6" fill="#122b3b" font-weight="700" text-anchor="start">vLLM #36596</text>
+<text x="160.00" y="573.50" font-size="14.2" fill="#516b7b" font-weight="400" text-anchor="start">注意力</text>
+<text x="298.00" y="573.50" font-size="15.5" fill="#122b3b" font-weight="700" text-anchor="end">1.15×</text>
+<rect x="312.875" y="562.900" width="7.600" height="11.200" fill="#117f72" opacity="1"/>
+<rect x="322.225" y="562.900" width="7.600" height="11.200" fill="#117f72" opacity="1"/>
+<rect x="331.575" y="562.900" width="7.600" height="11.200" fill="#117f72" opacity="1"/>
+<rect x="340.925" y="562.900" width="7.600" height="11.200" fill="#117f72" opacity="1"/>
+<text x="768.00" y="573.50" font-size="15.5" fill="#122b3b" font-weight="700" text-anchor="end">4 / 4</text>
+<rect x="0.000" y="580.000" width="776.000" height="23.000" fill="#f6f8fa" opacity="1"/>
+<text x="3.00" y="596.50" font-size="15.6" fill="#122b3b" font-weight="700" text-anchor="start">vLLM #39458</text>
+<text x="160.00" y="596.50" font-size="14.2" fill="#516b7b" font-weight="400" text-anchor="start">索引</text>
+<text x="298.00" y="596.50" font-size="15.5" fill="#122b3b" font-weight="700" text-anchor="end">4.62×</text>
+<rect x="312.875" y="585.900" width="7.600" height="11.200" fill="#117f72" opacity="1"/>
+<rect x="322.225" y="585.900" width="7.600" height="11.200" fill="#117f72" opacity="1"/>
+<rect x="331.575" y="585.900" width="7.600" height="11.200" fill="#117f72" opacity="1"/>
+<text x="768.00" y="596.50" font-size="15.5" fill="#122b3b" font-weight="700" text-anchor="end">3 / 3</text>
+<line x1="0.000" y1="603.000" x2="775.000" y2="603.000" stroke="#122b3b" stroke-width="1.2"/>
+<rect x="6.000" y="622.000" width="8.000" height="12.000" fill="#117f72" opacity="1"/>
+<text x="27.00" y="633.00" font-size="15" fill="#122b3b" font-weight="400" text-anchor="start">两轮确认加速 ≥ 1.10×</text>
+<path fill="#b13b13" d="M230.00 622.40l5.6 5.6l-5.6 5.6l-5.6 -5.6z"/>
+<text x="247.00" y="633.00" font-size="15" fill="#122b3b" font-weight="400" text-anchor="start">两轮确认耗时比 &gt; 1.20</text>
+<rect x="463.000" y="622.000" width="8.000" height="12.000" fill="#c9d5de" opacity="1"/>
+<text x="484.00" y="633.00" font-size="15" fill="#122b3b" font-weight="400" text-anchor="start">未达上述标准</text>
+<text x="5.00" y="660.00" font-size="14.5" fill="#516b7b" font-weight="400" text-anchor="start">粗体为开发门槛放行。右栏只计额外输入，灰色包含小幅变化及区间未能排除门槛的情况。</text>
+</svg>

@@ -1,0 +1,53 @@
+<div id="prefix-study" hidden>
+ <article>
+  <div class="bar"><h2>从第一处换到最后一处</h2>
+   <a href="https://github.com/linkedin/Liger-Kernel/pull/1112" target="_blank" rel="noopener noreferrer">Liger-Kernel #1112 ↗</a></div>
+  <p>同样的权重和请求，按一次前向中的实际调用顺序，前 k 处改用合并版 GroupNorm，后面的调用保留父版。每个点都跑了完整模型。正值更慢，负值更快。</p>
+  <div id="prefix-options">
+   <label>模型、分辨率与批量<select id="prefix-setting"></select></label>
+   <label>整模判定<select id="prefix-mode">
+    <option value="classification">两次确认 · ±1%</option>
+    <option value="at2">两次确认 · ±2%</option>
+    <option value="curve">全体位置校正 · ±1%</option>
+   </select></label>
+   <label>从原始单测预测<select id="prefix-pred">
+    <option value="add_pct">逐处相加</option>
+    <option value="first_pct">首处乘 k</option>
+    <option value="off">只看整模</option>
+   </select></label>
+  </div>
+  <div class="prefix-legend"><b>整模变化（%）</b><span>各点的区间</span><span id="prefix-baseline">单测预测</span></div>
+  <div id="prefix-plot"></div>
+  <div id="prefix-slider">
+   <button type="button" id="prefix-first">首处</button>
+   <label><span>已换位置数 <strong id="prefix-n"></strong></span>
+     <input type="range" id="prefix-count" min="1" step="1" max="53" value="1"></label>
+   <button type="button" id="prefix-last">全换</button>
+  </div>
+  <div id="prefix-cards" role="status">
+   <div>整模耗时变化<strong id="prefix-effect"></strong><span id="prefix-state"></span></div>
+   <div>区间（%）<strong id="prefix-bounds"></strong><span id="prefix-processes"></span></div>
+   <div>单测预测<strong id="prefix-forecast"></strong><span id="prefix-error"></span></div>
+  </div>
+  <p id="prefix-here"></p>
+  <p id="prefix-split"></p>
+  <div id="prefix-plan"></div>
+  <details id="prefix-roll">
+   <summary>核对每一步的模型结果与预测</summary><div id="prefix-table"></div>
+  </details>
+ </article>
+ <section>
+  <div class="bar"><h2>分别换首处和其余位置</h2>
+    <button type="button" id="prefix-csv">导出本设置全部位置</button></div>
+  <p>三列都使用同一来源、同一提交方式下的全旧模型作比较。残差为全换的变化减去前两项单独变化之和，在同一计时块内计算。表中固定用两次确认与 ±1% 判据。</p>
+  <div id="prefix-comparison"></div>
+  <p>Git 版来自历史提交，提取版来自任务库。图回放计预热后的整图，直接调用从同步后开始，直到前向完成并同步。两者的差值包含主机提交和运行路径的变化。</p>
+ </section>
+ <footer>
+  <h2>同一改动的追加验证</h2>
+  <p>八个设置共 412 个替换范围，都对照各自的全旧模型。用三轮新请求复查之前观察到的反转。每轮 11 个请求，图回放每个请求 15 个随机块，直接提交 11 个。图中每点是后两轮相对主基线的百分比中位数的平均值。旧版另有一次独立捕获。</p>
+  <p>常规判定要求两轮、两份旧版结果都越过相同界限，合并显示区间包络。全体校正先按基线在两轮的 22 个请求上取顺序统计量，按 412 个范围、两份旧版和两端做 Bonferroni 校正。区间可能互有重叠。未定、旧版漂移和数值失败单列。</p>
+  <p>预测用早期提取版单测的新旧微秒差，除以新请求第 0 轮 Git 全旧前向时间。逐处相加累积前 k 个差值，首处乘 k 假设所有调用都与首处相同。这些模型和图像条件彼此相关。数据来自 gn_prefix_curves.csv 与 gn_prefix_estimates.csv。</p>
+ </footer>
+</div>
+<script type="application/json" id="prefix-set">%%prefixset%%</script>

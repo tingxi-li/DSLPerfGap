@@ -1,0 +1,1 @@
+Before launch, CPU import check identified the torch context decorator on context_attention_fwd. Resolve kernel globals through inspect.unwrap for instrumentation. Invoke the same decorated dispatcher.

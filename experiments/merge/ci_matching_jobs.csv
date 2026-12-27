@@ -1,0 +1,12 @@
+pr,run_id,name,conclusion,url
+https://github.com/sgl-project/sglang/pull/23938,25241311658,call-jit-kernel-tests / jit-kernel-benchmark-test,success,https://github.com/sgl-project/sglang/actions/runs/25241311658/job/74046237511
+https://github.com/sgl-project/sglang/pull/24756,27006694733,call-jit-kernel-tests / jit-kernel-benchmark-test,success,https://github.com/sgl-project/sglang/actions/runs/27006694733/job/79700015205
+https://github.com/sgl-project/sglang/pull/47410,44705162466,call-jit-kernel-tests / jit-kernel-benchmark-test-1-gpu-small,success,https://github.com/sgl-project/sglang/actions/runs/44705162466/job/136183223706
+https://github.com/sgl-project/sglang/pull/47410,44705162466,call-jit-kernel-tests / jit-kernel-benchmark-test-1-gpu-large,success,https://github.com/sgl-project/sglang/actions/runs/44705162466/job/136183223759
+https://github.com/sgl-project/sglang/pull/47410,44705162461,extra-c-perf-test-16-npu-a3,skipped,https://github.com/sgl-project/sglang/actions/runs/44705162461/job/136183011547
+https://github.com/sgl-project/sglang/pull/47410,44705162461,extra-c-perf-test-2-npu-a3,skipped,https://github.com/sgl-project/sglang/actions/runs/44705162461/job/136183011634
+https://github.com/sgl-project/sglang/pull/47410,44705162556,"base-a-jit-kernel-benchmark-test-amd (rocm10, linux-mi300-1gpu-sglang)",success,https://github.com/sgl-project/sglang/actions/runs/44705162556/job/136182967363
+https://github.com/sgl-project/sglang/pull/56818,49005517451,"base-a-jit-kernel-benchmark-test-amd (rocm10, linux-mi300-1gpu-sglang)",success,https://github.com/sgl-project/sglang/actions/runs/49005517451/job/150732654927
+https://github.com/sgl-project/sglang/pull/56818,49005517490,extra-c-perf-test-2-npu-a3,skipped,https://github.com/sgl-project/sglang/actions/runs/49005517490/job/150734352025
+https://github.com/sgl-project/sglang/pull/56818,49005517490,extra-c-perf-test-16-npu-a3,skipped,https://github.com/sgl-project/sglang/actions/runs/49005517490/job/150734352118
+https://github.com/sgl-project/sglang/pull/25775,26234287215,call-sgl-kernel-tests / sgl-kernel-benchmark-test,success,https://github.com/sgl-project/sglang/actions/runs/26234287215/job/77430720186

@@ -1,0 +1,190 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 776 381" font-family="Lato, Noto Sans CJK SC, sans-serif" role="img"><title>Each original panel passes. Even the worst single added workload leaves geometric mean speedup above 1.10 for all eight PRs with a regression. Four Paddle changes pass both aggregate checks under every choice from their respective 16 additional tests.</title>
+<rect x="0.000" y="0.000" width="776.000" height="381.000" fill="#ffffff" opacity="1"/>
+<text x="4.00" y="20.00" font-size="16" fill="#122b3b" font-weight="700" text-anchor="start">A. Lowest geometric mean speedup</text>
+<text x="4.00" y="43.00" font-size="14" fill="#516b7b" font-weight="400" text-anchor="start">Original panel plus k of 16 held workloads</text>
+<rect x="43.000" y="65.000" width="285.000" height="167.933" fill="#edf7f4" opacity="1"/>
+<rect x="43.000" y="232.933" width="285.000" height="61.067" fill="#fff2ed" opacity="1"/>
+<line x1="43.000" y1="294.000" x2="328.000" y2="294.000" stroke="#b8c9d0" stroke-width="1"/>
+<text x="36.00" y="298.00" font-size="13" fill="#516b7b" font-weight="400" text-anchor="end">0.9</text>
+<line x1="43.000" y1="263.467" x2="328.000" y2="263.467" stroke="#b8c9d0" stroke-width="1"/>
+<text x="36.00" y="267.47" font-size="13" fill="#516b7b" font-weight="400" text-anchor="end">1.0</text>
+<line x1="43.000" y1="232.933" x2="328.000" y2="232.933" stroke="#b44218" stroke-width="1" stroke-dasharray="4 3"/>
+<text x="36.00" y="236.93" font-size="13" fill="#b44218" font-weight="700" text-anchor="end">1.10</text>
+<line x1="43.000" y1="202.400" x2="328.000" y2="202.400" stroke="#b8c9d0" stroke-width="1"/>
+<text x="36.00" y="206.40" font-size="13" fill="#516b7b" font-weight="400" text-anchor="end">1.2</text>
+<line x1="43.000" y1="141.333" x2="328.000" y2="141.333" stroke="#b8c9d0" stroke-width="1"/>
+<text x="36.00" y="145.33" font-size="13" fill="#516b7b" font-weight="400" text-anchor="end">1.4</text>
+<line x1="43.000" y1="80.267" x2="328.000" y2="80.267" stroke="#b8c9d0" stroke-width="1"/>
+<text x="36.00" y="84.27" font-size="13" fill="#516b7b" font-weight="400" text-anchor="end">1.6</text>
+<text x="43.00" y="313.00" font-size="13" fill="#122b3b" font-weight="400" text-anchor="middle">0</text>
+<line x1="43.000" y1="294.000" x2="43.000" y2="299.000" stroke="#516b7b" stroke-width="0.8"/>
+<text x="78.62" y="313.00" font-size="13" fill="#122b3b" font-weight="400" text-anchor="middle">2</text>
+<line x1="78.625" y1="294.000" x2="78.625" y2="299.000" stroke="#516b7b" stroke-width="0.8"/>
+<text x="114.25" y="313.00" font-size="13" fill="#122b3b" font-weight="400" text-anchor="middle">4</text>
+<line x1="114.250" y1="294.000" x2="114.250" y2="299.000" stroke="#516b7b" stroke-width="0.8"/>
+<text x="149.88" y="313.00" font-size="13" fill="#122b3b" font-weight="400" text-anchor="middle">6</text>
+<line x1="149.875" y1="294.000" x2="149.875" y2="299.000" stroke="#516b7b" stroke-width="0.8"/>
+<text x="185.50" y="313.00" font-size="13" fill="#122b3b" font-weight="400" text-anchor="middle">8</text>
+<line x1="185.500" y1="294.000" x2="185.500" y2="299.000" stroke="#516b7b" stroke-width="0.8"/>
+<text x="221.12" y="313.00" font-size="13" fill="#122b3b" font-weight="400" text-anchor="middle">10</text>
+<line x1="221.125" y1="294.000" x2="221.125" y2="299.000" stroke="#516b7b" stroke-width="0.8"/>
+<text x="256.75" y="313.00" font-size="13" fill="#122b3b" font-weight="400" text-anchor="middle">12</text>
+<line x1="256.750" y1="294.000" x2="256.750" y2="299.000" stroke="#516b7b" stroke-width="0.8"/>
+<text x="292.38" y="313.00" font-size="13" fill="#122b3b" font-weight="400" text-anchor="middle">14</text>
+<line x1="292.375" y1="294.000" x2="292.375" y2="299.000" stroke="#516b7b" stroke-width="0.8"/>
+<text x="328.00" y="313.00" font-size="13" fill="#122b3b" font-weight="400" text-anchor="middle">16</text>
+<line x1="328.000" y1="294.000" x2="328.000" y2="299.000" stroke="#516b7b" stroke-width="0.8"/>
+<text x="185.00" y="340.00" font-size="14" fill="#516b7b" font-weight="400" text-anchor="middle">Extra workloads  ·  k</text>
+<line x1="43.000" y1="87.112" x2="60.812" y2="132.525" stroke="#00746c" stroke-width="1.8"/>
+<line x1="60.812" y1="132.525" x2="78.625" y2="161.299" stroke="#00746c" stroke-width="1.8"/>
+<line x1="78.625" y1="161.299" x2="96.438" y2="177.376" stroke="#00746c" stroke-width="1.8"/>
+<line x1="96.438" y1="177.376" x2="114.250" y2="188.747" stroke="#00746c" stroke-width="1.8"/>
+<line x1="114.250" y1="188.747" x2="132.062" y2="194.722" stroke="#00746c" stroke-width="1.8"/>
+<line x1="132.062" y1="194.722" x2="149.875" y2="199.495" stroke="#00746c" stroke-width="1.8"/>
+<line x1="149.875" y1="199.495" x2="167.688" y2="200.523" stroke="#00746c" stroke-width="1.8"/>
+<line x1="167.688" y1="200.523" x2="185.500" y2="201.096" stroke="#00746c" stroke-width="1.8"/>
+<line x1="185.500" y1="201.096" x2="203.312" y2="200.315" stroke="#00746c" stroke-width="1.8"/>
+<line x1="203.312" y1="200.315" x2="221.125" y2="199.289" stroke="#00746c" stroke-width="1.8"/>
+<line x1="221.125" y1="199.289" x2="238.938" y2="197.859" stroke="#00746c" stroke-width="1.8"/>
+<line x1="238.938" y1="197.859" x2="256.750" y2="196.403" stroke="#00746c" stroke-width="1.8"/>
+<line x1="256.750" y1="196.403" x2="274.562" y2="194.453" stroke="#00746c" stroke-width="1.8"/>
+<line x1="274.562" y1="194.453" x2="292.375" y2="192.457" stroke="#00746c" stroke-width="1.8"/>
+<line x1="292.375" y1="192.457" x2="310.188" y2="189.834" stroke="#00746c" stroke-width="1.8"/>
+<line x1="310.188" y1="189.834" x2="328.000" y2="186.415" stroke="#00746c" stroke-width="1.8"/>
+<circle cx="43.000" cy="87.112" r="3.4" fill="#00746c"/>
+<circle cx="60.812" cy="132.525" r="3.4" fill="#00746c"/>
+<circle cx="78.625" cy="161.299" r="3.4" fill="#00746c"/>
+<circle cx="96.438" cy="177.376" r="3.4" fill="#00746c"/>
+<circle cx="114.250" cy="188.747" r="3.4" fill="#00746c"/>
+<circle cx="132.062" cy="194.722" r="3.4" fill="#00746c"/>
+<circle cx="149.875" cy="199.495" r="3.4" fill="#00746c"/>
+<circle cx="167.688" cy="200.523" r="3.4" fill="#00746c"/>
+<circle cx="185.500" cy="201.096" r="3.4" fill="#00746c"/>
+<circle cx="203.312" cy="200.315" r="3.4" fill="#00746c"/>
+<circle cx="221.125" cy="199.289" r="3.4" fill="#00746c"/>
+<circle cx="238.938" cy="197.859" r="3.4" fill="#00746c"/>
+<circle cx="256.750" cy="196.403" r="3.4" fill="#00746c"/>
+<circle cx="274.562" cy="194.453" r="3.4" fill="#00746c"/>
+<circle cx="292.375" cy="192.457" r="3.4" fill="#00746c"/>
+<circle cx="310.188" cy="189.834" r="3.4" fill="#00746c"/>
+<circle cx="328.000" cy="186.415" r="3.4" fill="#00746c"/>
+<text x="132.06" y="107.75" font-size="14" fill="#00746c" font-weight="700" text-anchor="start">Paddle #45312</text>
+<text x="185.50" y="186.10" font-size="13" fill="#00746c" font-weight="700" text-anchor="middle">1.204×</text>
+<line x1="43.000" y1="109.789" x2="60.812" y2="208.749" stroke="#325a91" stroke-width="1.8"/>
+<line x1="60.812" y1="208.749" x2="78.625" y2="243.747" stroke="#325a91" stroke-width="1.8"/>
+<line x1="78.625" y1="243.747" x2="96.438" y2="261.765" stroke="#325a91" stroke-width="1.8"/>
+<line x1="96.438" y1="261.765" x2="114.250" y2="276.795" stroke="#325a91" stroke-width="1.8"/>
+<line x1="114.250" y1="276.795" x2="132.062" y2="276.228" stroke="#325a91" stroke-width="1.8"/>
+<line x1="132.062" y1="276.228" x2="149.875" y2="275.707" stroke="#325a91" stroke-width="1.8"/>
+<line x1="149.875" y1="275.707" x2="167.688" y2="275.227" stroke="#325a91" stroke-width="1.8"/>
+<line x1="167.688" y1="275.227" x2="185.500" y2="274.783" stroke="#325a91" stroke-width="1.8"/>
+<line x1="185.500" y1="274.783" x2="203.312" y2="274.371" stroke="#325a91" stroke-width="1.8"/>
+<line x1="203.312" y1="274.371" x2="221.125" y2="273.989" stroke="#325a91" stroke-width="1.8"/>
+<line x1="221.125" y1="273.989" x2="238.938" y2="273.632" stroke="#325a91" stroke-width="1.8"/>
+<line x1="238.938" y1="273.632" x2="256.750" y2="272.440" stroke="#325a91" stroke-width="1.8"/>
+<line x1="256.750" y1="272.440" x2="274.562" y2="271.026" stroke="#325a91" stroke-width="1.8"/>
+<line x1="274.562" y1="271.026" x2="292.375" y2="267.642" stroke="#325a91" stroke-width="1.8"/>
+<line x1="292.375" y1="267.642" x2="310.188" y2="264.429" stroke="#325a91" stroke-width="1.8"/>
+<line x1="310.188" y1="264.429" x2="328.000" y2="260.419" stroke="#325a91" stroke-width="1.8"/>
+<rect x="39.600" y="106.389" width="6.800" height="6.800" fill="#325a91" opacity="1"/>
+<rect x="57.413" y="205.349" width="6.800" height="6.800" fill="#325a91" opacity="1"/>
+<rect x="75.225" y="240.347" width="6.800" height="6.800" fill="#325a91" opacity="1"/>
+<rect x="93.037" y="258.365" width="6.800" height="6.800" fill="#325a91" opacity="1"/>
+<rect x="110.850" y="273.395" width="6.800" height="6.800" fill="#325a91" opacity="1"/>
+<rect x="128.662" y="272.828" width="6.800" height="6.800" fill="#325a91" opacity="1"/>
+<rect x="146.475" y="272.307" width="6.800" height="6.800" fill="#325a91" opacity="1"/>
+<rect x="164.287" y="271.827" width="6.800" height="6.800" fill="#325a91" opacity="1"/>
+<rect x="182.100" y="271.383" width="6.800" height="6.800" fill="#325a91" opacity="1"/>
+<rect x="199.912" y="270.971" width="6.800" height="6.800" fill="#325a91" opacity="1"/>
+<rect x="217.725" y="270.589" width="6.800" height="6.800" fill="#325a91" opacity="1"/>
+<rect x="235.537" y="270.232" width="6.800" height="6.800" fill="#325a91" opacity="1"/>
+<rect x="253.350" y="269.040" width="6.800" height="6.800" fill="#325a91" opacity="1"/>
+<rect x="271.163" y="267.626" width="6.800" height="6.800" fill="#325a91" opacity="1"/>
+<rect x="288.975" y="264.242" width="6.800" height="6.800" fill="#325a91" opacity="1"/>
+<rect x="306.788" y="261.029" width="6.800" height="6.800" fill="#325a91" opacity="1"/>
+<rect x="324.600" y="257.019" width="6.800" height="6.800" fill="#325a91" opacity="1"/>
+<text x="167.69" y="256.14" font-size="14" fill="#325a91" font-weight="700" text-anchor="start">ORT #11053</text>
+<line x1="64.812" y1="209.749" x2="85.750" y2="214.919" stroke="#325a91" stroke-width="1"/>
+<text x="87.53" y="218.92" font-size="13" fill="#325a91" font-weight="700" text-anchor="start">1.179×</text>
+<line x1="342.000" y1="5.000" x2="342.000" y2="345.000" stroke="#b8c9d0" stroke-width="1"/>
+<line x1="4.000" y1="353.000" x2="771.000" y2="353.000" stroke="#b8c9d0" stroke-width="1"/>
+<text x="4.00" y="373.00" font-size="14" fill="#516b7b" font-weight="400" text-anchor="start">A100   ·   All original panels pass G. PyTorch #46170 starts at T = 1.072×, below 1.10× before any addition.</text>
+<text x="355.00" y="20.00" font-size="16" fill="#122b3b" font-weight="700" text-anchor="start">B. Can the aggregate fall below 1.10×?</text>
+<text x="355.00" y="43.00" font-size="14" fill="#516b7b" font-weight="400" text-anchor="start">Worst single slowdown and minimum aggregate speedups</text>
+<text x="355.00" y="73.00" font-size="13" fill="#516b7b" font-weight="700" text-anchor="start">Project / PR</text>
+<text x="510.00" y="73.00" font-size="13" fill="#516b7b" font-weight="700" text-anchor="middle">Slowdown</text>
+<text x="583.00" y="73.00" font-size="13" fill="#516b7b" font-weight="700" text-anchor="middle">G  ·  1</text>
+<text x="658.00" y="73.00" font-size="13" fill="#516b7b" font-weight="700" text-anchor="middle">G  ·  any</text>
+<text x="734.00" y="73.00" font-size="13" fill="#516b7b" font-weight="700" text-anchor="middle">T  ·  any</text>
+<line x1="355.000" y1="81.000" x2="771.000" y2="81.000" stroke="#b8c9d0" stroke-width="1"/>
+<text x="355.00" y="103.00" font-size="13" fill="#122b3b" font-weight="400" text-anchor="start">ORT #11053</text>
+<text x="510.00" y="103.00" font-size="13" fill="#122b3b" font-weight="700" text-anchor="middle">67.09×</text>
+<rect x="547.000" y="87.000" width="72.000" height="23.000" fill="#edf7f4" opacity="1"/>
+<text x="583.00" y="103.00" font-size="13" fill="#00746c" font-weight="700" text-anchor="middle">1.179×</text>
+<rect x="622.000" y="87.000" width="72.000" height="23.000" fill="#fff2ed" opacity="1"/>
+<text x="658.00" y="103.00" font-size="13" fill="#b44218" font-weight="700" text-anchor="middle">0.956×</text>
+<rect x="698.000" y="87.000" width="72.000" height="23.000" fill="#fff2ed" opacity="1"/>
+<text x="734.00" y="103.00" font-size="13" fill="#b44218" font-weight="700" text-anchor="middle">1.061×</text>
+<text x="355.00" y="128.00" font-size="13" fill="#122b3b" font-weight="400" text-anchor="start">PyTorch #46170</text>
+<text x="510.00" y="128.00" font-size="13" fill="#122b3b" font-weight="700" text-anchor="middle">1.53×</text>
+<rect x="547.000" y="112.000" width="72.000" height="23.000" fill="#edf7f4" opacity="1"/>
+<text x="583.00" y="128.00" font-size="13" fill="#00746c" font-weight="700" text-anchor="middle">1.159×</text>
+<rect x="622.000" y="112.000" width="72.000" height="23.000" fill="#fff2ed" opacity="1"/>
+<text x="658.00" y="128.00" font-size="13" fill="#b44218" font-weight="700" text-anchor="middle">0.974×</text>
+<rect x="698.000" y="112.000" width="72.000" height="23.000" fill="#fff2ed" opacity="1"/>
+<text x="734.00" y="128.00" font-size="13" fill="#b44218" font-weight="700" text-anchor="middle">1.041×</text>
+<text x="355.00" y="153.00" font-size="13" fill="#122b3b" font-weight="400" text-anchor="start">PyTorch #122970</text>
+<text x="510.00" y="153.00" font-size="13" fill="#122b3b" font-weight="700" text-anchor="middle">1.90×</text>
+<rect x="547.000" y="137.000" width="72.000" height="23.000" fill="#edf7f4" opacity="1"/>
+<text x="583.00" y="153.00" font-size="13" fill="#00746c" font-weight="700" text-anchor="middle">1.116×</text>
+<rect x="622.000" y="137.000" width="72.000" height="23.000" fill="#fff2ed" opacity="1"/>
+<text x="658.00" y="153.00" font-size="13" fill="#b44218" font-weight="700" text-anchor="middle">1.008×</text>
+<rect x="698.000" y="137.000" width="72.000" height="23.000" fill="#edf7f4" opacity="1"/>
+<text x="734.00" y="153.00" font-size="13" fill="#00746c" font-weight="700" text-anchor="middle">1.249×</text>
+<line x1="355.000" y1="164.000" x2="771.000" y2="164.000" stroke="#b8c9d0" stroke-width="1"/>
+<text x="355.00" y="185.00" font-size="13" fill="#122b3b" font-weight="400" text-anchor="start">Paddle #38602</text>
+<text x="510.00" y="185.00" font-size="13" fill="#122b3b" font-weight="700" text-anchor="middle">1.99×</text>
+<rect x="547.000" y="169.000" width="72.000" height="23.000" fill="#edf7f4" opacity="1"/>
+<text x="583.00" y="185.00" font-size="13" fill="#00746c" font-weight="700" text-anchor="middle">1.841×</text>
+<rect x="622.000" y="169.000" width="72.000" height="23.000" fill="#edf7f4" opacity="1"/>
+<text x="658.00" y="185.00" font-size="13" fill="#00746c" font-weight="700" text-anchor="middle">1.147×</text>
+<rect x="698.000" y="169.000" width="72.000" height="23.000" fill="#edf7f4" opacity="1"/>
+<text x="734.00" y="185.00" font-size="13" fill="#00746c" font-weight="700" text-anchor="middle">2.618×</text>
+<text x="355.00" y="210.00" font-size="13" fill="#122b3b" font-weight="400" text-anchor="start">Paddle #40941</text>
+<text x="510.00" y="210.00" font-size="13" fill="#122b3b" font-weight="700" text-anchor="middle">1.89×</text>
+<rect x="547.000" y="194.000" width="72.000" height="23.000" fill="#edf7f4" opacity="1"/>
+<text x="583.00" y="210.00" font-size="13" fill="#00746c" font-weight="700" text-anchor="middle">9.836×</text>
+<rect x="622.000" y="194.000" width="72.000" height="23.000" fill="#edf7f4" opacity="1"/>
+<text x="658.00" y="210.00" font-size="13" fill="#00746c" font-weight="700" text-anchor="middle">1.963×</text>
+<rect x="698.000" y="194.000" width="72.000" height="23.000" fill="#edf7f4" opacity="1"/>
+<text x="734.00" y="210.00" font-size="13" fill="#00746c" font-weight="700" text-anchor="middle">10.851×</text>
+<text x="355.00" y="235.00" font-size="13" fill="#122b3b" font-weight="400" text-anchor="start">Paddle #45312</text>
+<text x="510.00" y="235.00" font-size="13" fill="#122b3b" font-weight="700" text-anchor="middle">1.55×</text>
+<rect x="547.000" y="219.000" width="72.000" height="23.000" fill="#edf7f4" opacity="1"/>
+<text x="583.00" y="235.00" font-size="13" fill="#00746c" font-weight="700" text-anchor="middle">1.429×</text>
+<rect x="622.000" y="219.000" width="72.000" height="23.000" fill="#edf7f4" opacity="1"/>
+<text x="658.00" y="235.00" font-size="13" fill="#00746c" font-weight="700" text-anchor="middle">1.204×</text>
+<rect x="698.000" y="219.000" width="72.000" height="23.000" fill="#edf7f4" opacity="1"/>
+<text x="734.00" y="235.00" font-size="13" fill="#00746c" font-weight="700" text-anchor="middle">1.557×</text>
+<text x="355.00" y="260.00" font-size="13" fill="#122b3b" font-weight="400" text-anchor="start">Paddle #72225</text>
+<text x="510.00" y="260.00" font-size="13" fill="#122b3b" font-weight="700" text-anchor="middle">1.56×</text>
+<rect x="547.000" y="244.000" width="72.000" height="23.000" fill="#edf7f4" opacity="1"/>
+<text x="583.00" y="260.00" font-size="13" fill="#00746c" font-weight="700" text-anchor="middle">1.411×</text>
+<rect x="622.000" y="244.000" width="72.000" height="23.000" fill="#fff2ed" opacity="1"/>
+<text x="658.00" y="260.00" font-size="13" fill="#b44218" font-weight="700" text-anchor="middle">1.016×</text>
+<rect x="698.000" y="244.000" width="72.000" height="23.000" fill="#edf7f4" opacity="1"/>
+<text x="734.00" y="260.00" font-size="13" fill="#00746c" font-weight="700" text-anchor="middle">1.463×</text>
+<text x="355.00" y="285.00" font-size="13" fill="#122b3b" font-weight="400" text-anchor="start">Paddle #78409</text>
+<text x="510.00" y="285.00" font-size="13" fill="#122b3b" font-weight="700" text-anchor="middle">1.54×</text>
+<rect x="547.000" y="269.000" width="72.000" height="23.000" fill="#edf7f4" opacity="1"/>
+<text x="583.00" y="285.00" font-size="13" fill="#00746c" font-weight="700" text-anchor="middle">2.820×</text>
+<rect x="622.000" y="269.000" width="72.000" height="23.000" fill="#edf7f4" opacity="1"/>
+<text x="658.00" y="285.00" font-size="13" fill="#00746c" font-weight="700" text-anchor="middle">2.087×</text>
+<rect x="698.000" y="269.000" width="72.000" height="23.000" fill="#edf7f4" opacity="1"/>
+<text x="734.00" y="285.00" font-size="13" fill="#00746c" font-weight="700" text-anchor="middle">2.568×</text>
+<line x1="355.000" y1="297.000" x2="771.000" y2="297.000" stroke="#b8c9d0" stroke-width="1"/>
+<text x="355.00" y="318.00" font-size="13.5" fill="#122b3b" font-weight="700" text-anchor="start">G = geometric mean</text>
+<text x="508.00" y="318.00" font-size="13.5" fill="#122b3b" font-weight="700" text-anchor="start">T = parent / merged total time</text>
+<text x="355.00" y="340.00" font-size="13.5" fill="#516b7b" font-weight="400" text-anchor="start">1 = worst single addition</text>
+<text x="534.00" y="340.00" font-size="13.5" fill="#516b7b" font-weight="400" text-anchor="start">any = worst of 65,535 subsets</text>
+</svg>

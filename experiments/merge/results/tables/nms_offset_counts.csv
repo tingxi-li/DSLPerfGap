@@ -1,0 +1,12 @@
+origin,model,calls,recovered,released,unordered,changed,moved_matches,moved_sets,matched,tie,crossed,consistent,admitted_changed,final_changed,already_same
+fresh,all,36,36,36,4,4,4,4,4,0,4,4,0,0,32
+fresh,faster,36,36,36,4,4,4,4,4,0,4,4,0,0,32
+original,all,307,307,307,40,40,40,40,40,0,40,40,7,7,267
+original,faster,36,36,36,0,0,0,0,0,0,0,0,0,0,36
+original,fcos,36,36,36,7,7,7,7,7,0,7,7,1,1,29
+original,lite,96,96,96,9,9,9,9,9,0,9,9,2,2,87
+original,mask,36,36,36,2,2,2,2,2,0,2,2,0,0,34
+original,retina,36,36,36,7,7,7,7,7,0,7,7,4,4,29
+original,ssd,67,67,67,15,15,15,15,15,0,15,15,0,0,52
+synthetic,all,684,684,684,54,54,54,54,54,0,52,52,,,630
+synthetic,faster,684,684,684,54,54,54,54,54,0,52,52,,,630

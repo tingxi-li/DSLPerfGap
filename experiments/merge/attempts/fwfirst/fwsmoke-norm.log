@@ -1,0 +1,139 @@
+begin 3 0 50362 0 layer 4194304
+begin 3 1 39596 0 group 505856
+begin 3 2 77337 0 layer 6291456
+begin 3 3 78321 0 layer 8059392
+begin 3 4 76890 0 layer 3145728
+begin 3 5 77098 0 rms 20971520
+begin 3 6 43118 0 layer 3145728
+begin 3 7 43226 0 fused_layer 12582912
+begin 3 8 65711 0 fused_layer 16777216
+begin 3 9 39167 0 layer 29360128
+begin 3 10 77337 8 layer 4193280
+begin 3 11 77337 11 layer 8388608
+begin 3 12 43226 7 fused_layer 2097152
+begin 3 13 50362 12 layer 8388608
+begin 3 14 78321 16 layer 1179648
+begin 3 15 78321 7 layer 3145728
+begin 3 16 65711 10 fused_layer 16777216
+begin 3 17 43226 9 fused_layer 6289408
+begin 3 18 43118 8 layer 2621440
+begin 3 19 77098 9 rms 768
+begin 3 20 50362 11 layer 8380416
+begin 3 21 39167 2 layer 1048576
+begin 3 22 65711 3 fused_layer 264192
+begin 3 23 43118 9 layer 3145728
+begin 3 24 39596 7 group 4816896
+begin 3 25 65711 4 fused_layer 1048576
+begin 3 26 43226 3 fused_layer 98272
+begin 3 27 65711 8 fused_layer 8388608
+begin 3 28 76890 2 layer 1048576
+begin 3 29 43118 7 layer 2099200
+begin 3 30 39167 12 layer 8388608
+begin 3 31 39596 8 group 1047552
+begin 3 32 50362 7 layer 4177920
+begin 3 33 43226 8 fused_layer 4194304
+invalid 43226 8 initial True True {'old': {'a': {'ok': False, 'peak': 0.13428497314453125, 'fraction': 648.3637084960938}, 'b': {'ok': False, 'peak': 1.6532424688339233, 'fraction': 2146.160888671875}, 'y': {'ok': False, 'peak': 1.58203125, 'fraction': 162.47030639648438}}, 'aa': {'a': {'ok': False, 'peak': 0.13428497314453125, 'fraction': 648.3637084960938}, 'b': {'ok': False, 'peak': 1.6532424688339233, 'fraction': 2146.160888671875}, 'y': {'ok': False, 'peak': 1.58203125, 'fraction': 162.47030639648438}}, 'new': {'a': {'ok': False, 'peak': 0.13428497314453125, 'fraction': 648.3637084960938}, 'b': {'ok': False, 'peak': 1.6532424688339233, 'fraction': 2146.160888671875}, 'y': {'ok': False, 'peak': 1.58203125, 'fraction': 162.47030639648438}}}
+begin 3 34 78321 8 layer 4193280
+begin 3 35 77098 15 rms 262144
+begin 3 36 39167 9 layer 3145728
+begin 3 37 76890 9 layer 4194304
+begin 3 38 78321 13 layer 16777216
+begin 3 39 65711 1 fused_layer 260096
+begin 3 40 65711 9 fused_layer 8392704
+begin 3 41 50362 13 layer 8396800
+begin 3 42 43118 2 layer 1048576
+begin 3 43 39167 15 layer 2097152
+begin 3 44 77337 3 layer 1049600
+begin 3 45 39167 6 layer 2097152
+begin 3 46 76890 16 layer 1179648
+begin 3 47 39167 13 layer 1024
+begin 3 48 39596 16 group 1047552
+begin 3 49 76890 12 layer 12582912
+begin 3 50 43118 10 layer 3670016
+begin 3 51 76890 11 layer 8388608
+begin 3 52 77098 7 rms 33554432
+begin 3 53 43118 1 layer 131072
+begin 3 54 76890 13 layer 16777216
+begin 3 55 77098 4 rms 525312
+begin 3 56 39167 10 layer 3670016
+begin 3 57 76890 7 layer 3145728
+begin 3 58 65711 11 fused_layer 25165824
+begin 3 59 76890 5 layer 1572864
+begin 3 60 43226 6 fused_layer 131072
+begin 3 61 76890 10 layer 4195328
+begin 3 62 77098 16 rms 8388608
+begin 3 63 78321 9 layer 4194304
+begin 3 64 50362 3 layer 1048576
+begin 3 65 43226 4 fused_layer 98304
+begin 3 66 77098 12 rms 8388608
+begin 3 67 78321 4 layer 1179648
+begin 3 68 77337 13 layer 16777216
+begin 3 69 78321 14 layer 16384
+begin 3 70 43118 4 layer 1572864
+begin 3 71 76890 1 layer 786432
+begin 3 72 77337 2 layer 1048576
+begin 3 73 39167 5 layer 2095104
+begin 3 74 39596 6 group 4194304
+begin 3 75 65711 14 fused_layer 32768
+begin 3 76 77337 1 layer 786432
+begin 3 77 50362 10 layer 8372224
+begin 3 78 43226 2 fused_layer 65536
+invalid 43226 2 initial True True {'old': {'a': {'ok': False, 'peak': 0.1323699951171875, 'fraction': 599.1725463867188}, 'b': {'ok': False, 'peak': 1.4874789714813232, 'fraction': 1943.6043701171875}, 'y': {'ok': False, 'peak': 1.33203125, 'fraction': 134.9818572998047}}, 'aa': {'a': {'ok': False, 'peak': 0.1323699951171875, 'fraction': 599.1725463867188}, 'b': {'ok': False, 'peak': 1.4874789714813232, 'fraction': 1943.6043701171875}, 'y': {'ok': False, 'peak': 1.33203125, 'fraction': 134.9818572998047}}, 'new': {'a': {'ok': False, 'peak': 0.1323699951171875, 'fraction': 599.1725463867188}, 'b': {'ok': False, 'peak': 1.4874789714813232, 'fraction': 1943.6043701171875}, 'y': {'ok': False, 'peak': 1.33203125, 'fraction': 134.9818572998047}}}
+begin 3 79 76890 4 layer 1179648
+begin 3 80 39167 7 layer 2099200
+begin 3 81 50362 4 layer 2088960
+begin 3 82 77337 14 layer 16384
+begin 3 83 65711 15 fused_layer 3145728
+begin 3 84 76890 14 layer 16384
+begin 3 85 43118 12 layer 8388608
+begin 3 86 43226 16 fused_layer 25165824
+begin 3 87 50362 15 layer 2097152
+begin 3 88 39596 10 group 1984
+begin 3 89 43226 11 fused_layer 6293504
+begin 3 90 77098 1 rms 524160
+begin 3 91 77337 10 layer 4195328
+begin 3 92 76890 6 layer 2097152
+begin 3 93 76890 3 layer 1049600
+begin 3 94 43118 13 layer 1024
+begin 3 95 78321 3 layer 1049600
+begin 3 96 50362 14 layer 32640
+begin 3 97 50362 8 layer 4186112
+begin 3 98 43226 14 fused_layer 1572864
+begin 3 99 78321 10 layer 4195328
+begin 3 100 65711 7 fused_layer 2099200
+begin 3 101 43118 11 layer 4194304
+begin 3 102 77098 11 rms 262144
+begin 3 103 43118 5 layer 2095104
+begin 3 104 50362 6 layer 2105344
+begin 3 105 39167 16 layer 1572864
+begin 3 106 39596 13 group 163840
+begin 3 107 39596 11 group 2048
+begin 3 108 43226 12 fused_layer 8388608
+begin 3 109 77098 3 rms 524416
+begin 3 110 50362 1 layer 262144
+begin 3 111 39596 12 group 2112
+begin 3 112 77098 8 rms 33587200
+begin 3 113 43226 15 fused_layer 25165824
+begin 3 114 77337 6 layer 2097152
+begin 3 115 76890 8 layer 4193280
+begin 3 116 78321 1 layer 786432
+begin 3 117 78321 11 layer 8388608
+begin 3 118 39167 1 layer 131072
+begin 3 119 43118 16 layer 1572864
+begin 3 120 65711 16 fused_layer 8388608
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "/home/ubuntu/DSLPerfGap/experiments/merge/framework.py", line 242, in <module>
+    main(p.parse_args())
+  File "/tmp/dslpilot/lib/python3.12/site-packages/torch/utils/_contextlib.py", line 120, in decorate_context
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ubuntu/DSLPerfGap/experiments/merge/framework.py", line 226, in main
+    if not evaluate(run,c,stream,handle,a.smoke):
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ubuntu/DSLPerfGap/experiments/merge/framework.py", line 168, in evaluate
+    direct[name]()
+  File "/home/ubuntu/DSLPerfGap/experiments/merge/framework.py", line 101, in submit
+    raise RuntimeError(f"operator error {code}")
+RuntimeError: operator error 1

@@ -1,0 +1,79 @@
+ggml_cuda_init: found 1 CUDA devices (Total VRAM: 40441 MiB):
+  Device 0: NVIDIA A100-SXM4-40GB, compute capability 8.0, VMM: yes, VRAM: 40441 MiB
+ggml_cuda_init: found 1 CUDA devices (Total VRAM: 40441 MiB):
+  Device 0: NVIDIA A100-SXM4-40GB, compute capability 8.0, VMM: yes, VRAM: 40441 MiB
+28713 0 radix True
+28713 7 bitonic True
+28713 15 radix True
+28713 3 bitonic True
+28713 1 bitonic True
+28713 13 cub True
+28713 5 cub True
+28713 9 cub True
+28713 14 radix True
+28713 11 bitonic True
+28713 16 radix True
+28713 8 radix True
+28713 2 bitonic True
+28713 4 bitonic True
+28713 6 bitonic True
+28713 10 bitonic True
+28713 12 radix True
+28713 72 radix True
+28713 202 radix True
+28713 28 radix True
+28713 70 bitonic True
+28713 144 radix True
+28713 17 bitonic True
+28713 129 radix True
+28713 119 bitonic True
+28713 124 bitonic True
+28713 107 radix True
+CUDA error: operation not permitted when stream is capturing
+  current device: 0, in function argsort_f32_i32_cuda_cub at /tmp/merge_study/cache/ggml-pinned/28713-old/ggml/src/ggml-cuda/argsort.cu:154
+  DeviceSegmentedSort::SortPairsDescending(d_temp_storage, temp_storage_bytes, temp_keys, temp_keys_out, temp_indices, dst, ncols * nrows, nrows, offset_iterator, offset_iterator + 1, stream)
+/tmp/merge_study/cache/ggml-pinned/28713-old/ggml/src/ggml-cuda/ggml-cuda.cu:109: CUDA error
+[New LWP 495342]
+[New LWP 495338]
+[New LWP 495337]
+
+This GDB supports auto-downloading debuginfo from the following URLs:
+  <https://debuginfod.ubuntu.com>
+Enable debuginfod for this session? (y or [n]) [answered N; input not from terminal]
+Debuginfod has been disabled.
+To make this setting permanent, add 'set debuginfod enabled off' to .gdbinit.
+[Thread debugging using libthread_db enabled]
+Using host libthread_db library "/lib/x86_64-linux-gnu/libthread_db.so.1".
+0x0000735418f10913 in __GI___wait4 (pid=495353, stat_loc=0x0, options=0, usage=0x0) at ../sysdeps/unix/sysv/linux/wait4.c:30
+warning: 30	../sysdeps/unix/sysv/linux/wait4.c: No such file or directory
+#0  0x0000735418f10913 in __GI___wait4 (pid=495353, stat_loc=0x0, options=0, usage=0x0) at ../sysdeps/unix/sysv/linux/wait4.c:30
+30	in ../sysdeps/unix/sysv/linux/wait4.c
+#1  0x00007352d5c20053 in ggml_print_backtrace () from /tmp/merge_study/cache/ggml-pinned/28713-old/row.so
+#2  0x00007352d5c201fb in ggml_abort () from /tmp/merge_study/cache/ggml-pinned/28713-old/row.so
+#3  0x00007352d5c0a447 in ggml_cuda_error(char const*, char const*, char const*, int, char const*) () from /tmp/merge_study/cache/ggml-pinned/28713-old/row.so
+#4  0x00007352d5c1e852 in argsort_f32_i32_cuda_cub(ggml_cuda_pool&, float const*, int*, int, int, ggml_sort_order, CUstream_st*) () from /tmp/merge_study/cache/ggml-pinned/28713-old/row.so
+#5  0x00007352d5c15d6f in ggml_cuda_op_top_k(ggml_backend_cuda_context&, ggml_tensor*) () from /tmp/merge_study/cache/ggml-pinned/28713-old/row.so
+#6  0x00007352d5c09e31 in merge_ggml_call () from /tmp/merge_study/cache/ggml-pinned/28713-old/row.so
+#7  0x0000735418d5eb16 in ?? () from /lib/x86_64-linux-gnu/libffi.so.8
+#8  0x0000735418d5b3ef in ?? () from /lib/x86_64-linux-gnu/libffi.so.8
+#9  0x0000735418d5e0be in ffi_call () from /lib/x86_64-linux-gnu/libffi.so.8
+#10 0x0000735418d7111c in ?? () from /usr/lib/python3.12/lib-dynload/_ctypes.cpython-312-x86_64-linux-gnu.so
+#11 0x0000735418d6c2af in ?? () from /usr/lib/python3.12/lib-dynload/_ctypes.cpython-312-x86_64-linux-gnu.so
+#12 0x000000000054b12c in PyObject_Call ()
+#13 0x000000000064f814 in ?? ()
+#14 0x0000000000548fb5 in _PyObject_MakeTpCall ()
+#15 0x00000000005d710f in _PyEval_EvalFrameDefault ()
+#16 0x00000000005d55eb in PyEval_EvalCode ()
+#17 0x00000000005d33dc in ?? ()
+#18 0x0000000000581fed in ?? ()
+#19 0x00000000005499b5 in PyObject_Vectorcall ()
+#20 0x00000000005d710f in _PyEval_EvalFrameDefault ()
+#21 0x00000000006bcf22 in ?? ()
+#22 0x00000000006bcb52 in Py_RunMain ()
+#23 0x00000000006bc7bd in Py_BytesMain ()
+#24 0x0000735418e2a1ca in __libc_start_call_main (main=main@entry=0x5188c0, argc=argc@entry=8, argv=argv@entry=0x7ffdfce8dc98) at ../sysdeps/nptl/libc_start_call_main.h:58
+warning: 58	../sysdeps/nptl/libc_start_call_main.h: No such file or directory
+#25 0x0000735418e2a28b in __libc_start_main_impl (main=0x5188c0, argc=8, argv=0x7ffdfce8dc98, init=<optimized out>, fini=<optimized out>, rtld_fini=<optimized out>, stack_end=0x7ffdfce8dc88) at ../csu/libc-start.c:360
+warning: 360	../csu/libc-start.c: No such file or directory
+#26 0x0000000000657a05 in _start ()
+[Inferior 1 (process 495336) detached]

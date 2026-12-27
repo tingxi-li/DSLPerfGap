@@ -1,0 +1,54 @@
+#views{gap:6px;margin:16px 0 8px}
+#views button{padding-inline:16px}
+#effects-options{display:grid;grid-template-columns:1fr 1.5fr 1fr 1fr;gap:14px;margin:15px 0 22px}
+#effects-options select,#compare,#which-sort{width:100%;min-width:0}
+#map-header,#phenomena,#gate-filter{display:flex;flex-wrap:wrap;align-items:end;gap:8px}
+#map-header{justify-content:space-between}
+.map-mode{display:flex;gap:8px;flex-wrap:wrap}
+#phenomena{margin:18px 0 10px}
+#cross-study button:disabled{opacity:.57;color:var(--sub);border-color:var(--line);cursor:default}
+#transitions{margin:10px 0}
+#transitions table{border-collapse:separate;border-spacing:5px}
+#transitions th,#transitions td{border:0;text-align:center;padding:0;font-size:14px}
+#transitions th{background:none}
+#transitions th:first-child{text-align:left;width:17%}
+#transitions td{width:20.75%}
+#transitions th .label{font-weight:600}
+#transitions td button{width:100%;padding:5px 6px;display:grid;justify-items:center;align-content:center;background:color-mix(in srgb,var(--shade) var(--intensity),var(--paper));border-color:transparent;font-size:13px;line-height:1.5}
+#transitions td button span:first-child{font-weight:700;font-size:19px;line-height:1.4}
+#transitions td button[aria-pressed=true]{outline:2px solid var(--pick);outline-offset:-1px}
+#transitions td button:not(:disabled):hover{border-color:var(--pick);color:var(--ink)}
+#transitions td button:disabled{background:var(--page)}
+#cross-data td:first-child{max-width:325px;min-width:240px}
+#cross-data button{text-align:left;border:0;background:none;padding:0;color:var(--pick);white-space:normal;font-weight:550;line-height:1.55}
+#cross-data button:hover{text-decoration:underline}
+#cross-data small{display:block;font-size:12px;font-weight:400}
+#cross-data .selected td:first-child{box-shadow:inset 3px 0 var(--pick)}
+#cross-data th,#cross-data td{padding:7px 9px}
+#paging{gap:9px;justify-content:center}
+#picked{margin-top:20px;padding:20px 22px;background:var(--paper);border-radius:8px;border:1px solid var(--line)}
+#picked h2{font-size:17px;overflow-wrap:anywhere}
+#picked:focus-visible{outline:2px solid var(--pick)}
+#picked-note,#map-count,#picked-scope,#group-context{font-size:14px}
+@media(max-width:850px){
+#effects-options{grid-template-columns:1fr 1fr;gap:11px}
+#effects-options select{padding-inline:7px}
+}
+@media(max-width:600px){
+#transitions table{border-spacing:3px}
+.map-mode{display:grid;grid-template-columns:1fr 1fr;width:100%}
+#transitions th,#transitions td{font-size:12px;white-space:normal}
+#transitions td button{font-size:11px;padding:4px 0}
+#transitions td button span:first-child{font-size:16px}
+#transitions th:first-child{width:19%}
+#transitions td{width:20.25%}
+#map-header,#phenomena,#gate-filter{gap:5px}
+#cross-study button,#effects-options select{font-size:13px;padding-inline:8px}
+#views button{padding-inline:11px}
+#picked{padding:12px}
+#cross-data td:first-child{min-width:170px}
+#cross-study .bar label{flex-direction:row;align-items:center;gap:10px;white-space:nowrap}
+#cross-study .bar select,.map-mode select{font-size:13px}
+}
+@media(max-width:425px){.map-mode select{min-width:0;padding-inline:3px}#effects-options{grid-template-columns:1fr}#views button{padding-inline:8px;font-size:13px}}
+@media print{#paging,#more-positions,#download-grid,#reset-group{display:none}#cross-data td,#cross-data th,#cross-data button{font-size:11px;white-space:normal}#cross-data td:first-child{min-width:130px}}

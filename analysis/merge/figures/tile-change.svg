@@ -1,0 +1,172 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 776 284" font-family="Lato, Noto Sans CJK SC, sans-serif" role="img"><title>ONNX Runtime Tile on A100. Eighteen published workloads improve, but four of sixteen other inputs regress. At width 1,024, input-based work allocation uses one block and takes 60.42 microseconds versus 8.19 for output-based allocation. T5 decoder scoring slows by 1.61 percent at this length. The follow-up repair removes the spike.</title>
+<rect x="0.000" y="0.000" width="776.000" height="284.000" fill="#ffffff" opacity="1"/>
+<text x="3.00" y="20.00" font-size="16" fill="#122b3b" font-weight="700" text-anchor="start">A. Benchmark coverage</text>
+<text x="3.00" y="42.00" font-size="14" fill="#516b7b" font-weight="400" text-anchor="start">New / old Tile time  ·  log scale</text>
+<rect x="30.000" y="74.000" width="114.226" height="138.000" fill="#eef7f5" opacity="1"/>
+<text x="24.00" y="205.75" font-size="13" fill="#516b7b" font-weight="400" text-anchor="end">0.5</text>
+<line x1="30.000" y1="201.747" x2="247.000" y2="201.747" stroke="#b8c9d0" stroke-width="0.9"/>
+<text x="24.00" y="189.82" font-size="13" fill="#516b7b" font-weight="400" text-anchor="end">1</text>
+<line x1="30.000" y1="185.823" x2="247.000" y2="185.823" stroke="#b8c9d0" stroke-width="0.9"/>
+<text x="24.00" y="157.98" font-size="13" fill="#516b7b" font-weight="400" text-anchor="end">4</text>
+<line x1="30.000" y1="153.976" x2="247.000" y2="153.976" stroke="#b8c9d0" stroke-width="0.9"/>
+<text x="24.00" y="126.13" font-size="13" fill="#516b7b" font-weight="400" text-anchor="end">16</text>
+<line x1="30.000" y1="122.128" x2="247.000" y2="122.128" stroke="#b8c9d0" stroke-width="0.9"/>
+<text x="24.00" y="94.28" font-size="13" fill="#516b7b" font-weight="400" text-anchor="end">64</text>
+<line x1="30.000" y1="90.280" x2="247.000" y2="90.280" stroke="#b8c9d0" stroke-width="0.9"/>
+<line x1="30.000" y1="185.823" x2="247.000" y2="185.823" stroke="#516b7b" stroke-width="1.15"/>
+<line x1="30.000" y1="181.635" x2="247.000" y2="181.635" stroke="#b44218" stroke-width="0.9" stroke-dasharray="2 2"/>
+<line x1="36.028" y1="189.738" x2="36.028" y2="189.667" stroke="#00746c" stroke-width="1.2"/>
+<circle cx="36.028" cy="189.727" r="2.55" fill="#00746c"/>
+<line x1="42.056" y1="189.871" x2="42.056" y2="189.806" stroke="#00746c" stroke-width="1.2"/>
+<circle cx="42.056" cy="189.806" r="2.55" fill="#00746c"/>
+<line x1="48.083" y1="187.637" x2="48.083" y2="187.577" stroke="#00746c" stroke-width="1.2"/>
+<circle cx="48.083" cy="187.577" r="2.55" fill="#00746c"/>
+<line x1="54.111" y1="187.668" x2="54.111" y2="187.597" stroke="#00746c" stroke-width="1.2"/>
+<circle cx="54.111" cy="187.668" r="2.55" fill="#00746c"/>
+<line x1="60.139" y1="190.012" x2="60.139" y2="188.529" stroke="#00746c" stroke-width="1.2"/>
+<circle cx="60.139" cy="190.012" r="2.55" fill="#00746c"/>
+<line x1="66.167" y1="189.661" x2="66.167" y2="188.640" stroke="#00746c" stroke-width="1.2"/>
+<circle cx="66.167" cy="188.760" r="2.55" fill="#00746c"/>
+<line x1="72.194" y1="190.810" x2="72.194" y2="190.012" stroke="#00746c" stroke-width="1.2"/>
+<circle cx="72.194" cy="190.124" r="2.55" fill="#00746c"/>
+<line x1="78.222" y1="192.328" x2="78.222" y2="191.507" stroke="#00746c" stroke-width="1.2"/>
+<circle cx="78.222" cy="191.597" r="2.55" fill="#00746c"/>
+<line x1="84.250" y1="192.969" x2="84.250" y2="192.357" stroke="#00746c" stroke-width="1.2"/>
+<circle cx="84.250" cy="192.661" r="2.55" fill="#00746c"/>
+<line x1="90.278" y1="193.056" x2="90.278" y2="192.659" stroke="#00746c" stroke-width="1.2"/>
+<circle cx="90.278" cy="192.827" r="2.55" fill="#00746c"/>
+<line x1="96.306" y1="194.622" x2="96.306" y2="193.139" stroke="#00746c" stroke-width="1.2"/>
+<circle cx="96.306" cy="194.622" r="2.55" fill="#00746c"/>
+<line x1="102.333" y1="199.993" x2="102.333" y2="199.625" stroke="#00746c" stroke-width="1.2"/>
+<circle cx="102.333" cy="199.625" r="2.55" fill="#00746c"/>
+<line x1="108.361" y1="204.041" x2="108.361" y2="203.244" stroke="#00746c" stroke-width="1.2"/>
+<circle cx="108.361" cy="203.586" r="2.55" fill="#00746c"/>
+<line x1="114.389" y1="204.225" x2="114.389" y2="203.450" stroke="#00746c" stroke-width="1.2"/>
+<circle cx="114.389" cy="203.896" r="2.55" fill="#00746c"/>
+<line x1="120.417" y1="204.403" x2="120.417" y2="203.637" stroke="#00746c" stroke-width="1.2"/>
+<circle cx="120.417" cy="204.078" r="2.55" fill="#00746c"/>
+<line x1="126.444" y1="203.263" x2="126.444" y2="202.751" stroke="#00746c" stroke-width="1.2"/>
+<circle cx="126.444" cy="202.957" r="2.55" fill="#00746c"/>
+<line x1="132.472" y1="202.868" x2="132.472" y2="202.413" stroke="#00746c" stroke-width="1.2"/>
+<circle cx="132.472" cy="202.759" r="2.55" fill="#00746c"/>
+<line x1="138.500" y1="202.433" x2="138.500" y2="201.974" stroke="#00746c" stroke-width="1.2"/>
+<circle cx="138.500" cy="202.202" r="2.55" fill="#00746c"/>
+<line x1="150.556" y1="185.823" x2="150.556" y2="185.823" stroke="#516b7b" stroke-width="1.2"/>
+<circle cx="150.556" cy="185.823" r="2.55" fill="#516b7b"/>
+<line x1="156.583" y1="189.365" x2="156.583" y2="185.823" stroke="#516b7b" stroke-width="1.2"/>
+<circle cx="156.583" cy="185.823" r="2.55" fill="#516b7b"/>
+<line x1="162.611" y1="185.823" x2="162.611" y2="185.823" stroke="#516b7b" stroke-width="1.2"/>
+<circle cx="162.611" cy="185.823" r="2.55" fill="#516b7b"/>
+<line x1="168.639" y1="188.891" x2="168.639" y2="185.823" stroke="#516b7b" stroke-width="1.2"/>
+<circle cx="168.639" cy="185.823" r="2.55" fill="#516b7b"/>
+<line x1="174.667" y1="188.529" x2="174.667" y2="188.529" stroke="#516b7b" stroke-width="1.2"/>
+<circle cx="174.667" cy="188.529" r="2.55" fill="#516b7b"/>
+<line x1="180.694" y1="185.823" x2="180.694" y2="182.756" stroke="#516b7b" stroke-width="1.2"/>
+<circle cx="180.694" cy="185.823" r="2.55" fill="#516b7b"/>
+<line x1="186.722" y1="185.823" x2="186.722" y2="185.823" stroke="#516b7b" stroke-width="1.2"/>
+<circle cx="186.722" cy="185.823" r="2.55" fill="#516b7b"/>
+<line x1="192.750" y1="185.823" x2="192.750" y2="183.824" stroke="#516b7b" stroke-width="1.2"/>
+<circle cx="192.750" cy="185.823" r="2.55" fill="#516b7b"/>
+<line x1="198.778" y1="188.013" x2="198.778" y2="185.823" stroke="#516b7b" stroke-width="1.2"/>
+<circle cx="198.778" cy="185.823" r="2.55" fill="#516b7b"/>
+<line x1="204.806" y1="163.005" x2="204.806" y2="158.943" stroke="#b44218" stroke-width="1.2"/>
+<path fill="#b44218" d="M204.81 156.98l3.6 3.6l-3.6 3.6l-3.6 -3.6z"/>
+<line x1="210.833" y1="144.661" x2="210.833" y2="142.626" stroke="#b44218" stroke-width="1.2"/>
+<path fill="#b44218" d="M210.83 139.03l3.6 3.6l-3.6 3.6l-3.6 -3.6z"/>
+<line x1="216.861" y1="163.005" x2="216.861" y2="160.585" stroke="#b44218" stroke-width="1.2"/>
+<path fill="#b44218" d="M216.86 156.98l3.6 3.6l-3.6 3.6l-3.6 -3.6z"/>
+<line x1="222.889" y1="195.138" x2="222.889" y2="192.949" stroke="#516b7b" stroke-width="1.2"/>
+<circle cx="222.889" cy="193.553" r="2.55" fill="#516b7b"/>
+<line x1="228.917" y1="195.974" x2="228.917" y2="193.553" stroke="#516b7b" stroke-width="1.2"/>
+<circle cx="228.917" cy="195.138" r="2.55" fill="#516b7b"/>
+<line x1="234.944" y1="195.138" x2="234.944" y2="191.364" stroke="#516b7b" stroke-width="1.2"/>
+<circle cx="234.944" cy="193.553" r="2.55" fill="#516b7b"/>
+<line x1="240.972" y1="89.228" x2="240.972" y2="89.197" stroke="#b44218" stroke-width="1.2"/>
+<path fill="#b44218" d="M240.97 85.60l3.6 3.6l-3.6 3.6l-3.6 -3.6z"/>
+<text x="234.94" y="84.23" font-size="13" fill="#b44218" font-weight="700" text-anchor="end">67×</text>
+<text x="87.11" y="230.00" font-size="14" fill="#00746c" font-weight="700" text-anchor="middle">18 published</text>
+<text x="195.76" y="230.00" font-size="14" fill="#122b3b" font-weight="700" text-anchor="middle">16 held out</text>
+<text x="87.11" y="252.00" font-size="13" fill="#00746c" font-weight="400" text-anchor="middle">0 regressions</text>
+<text x="195.76" y="252.00" font-size="13" fill="#b44218" font-weight="700" text-anchor="middle">4 regressions</text>
+<line x1="37.000" y1="64.000" x2="57.000" y2="64.000" stroke="#b44218" stroke-width="1.2" stroke-dasharray="3 2"/>
+<text x="62.00" y="68.00" font-size="13" fill="#b44218" font-weight="700" text-anchor="start">1.20 threshold</text>
+<text x="138.50" y="278.00" font-size="13" fill="#516b7b" font-weight="400" text-anchor="middle">One marker per input</text>
+<line x1="260.000" y1="4.000" x2="260.000" y2="278.000" stroke="#b8c9d0" stroke-width="1"/>
+<line x1="519.000" y1="4.000" x2="519.000" y2="278.000" stroke="#b8c9d0" stroke-width="1"/>
+<text x="273.00" y="20.00" font-size="16" fill="#122b3b" font-weight="700" text-anchor="start">B. Allocation control</text>
+<text x="273.00" y="42.00" font-size="14" fill="#516b7b" font-weight="400" text-anchor="start">Tile time (µs)  ·  forced schedule</text>
+<path fill="#b44218" d="M304.00 56.40l4.6 4.6l-4.6 4.6l-4.6 -4.6z"/>
+<text x="314.00" y="66.00" font-size="13.5" fill="#b44218" font-weight="700" text-anchor="start">Input</text>
+<circle cx="392.000" cy="61.000" r="3.7" fill="#325a91"/>
+<text x="402.00" y="66.00" font-size="13.5" fill="#325a91" font-weight="700" text-anchor="start">Output</text>
+<text x="297.00" y="216.00" font-size="13" fill="#516b7b" font-weight="400" text-anchor="end">0</text>
+<line x1="303.000" y1="212.000" x2="503.000" y2="212.000" stroke="#b8c9d0" stroke-width="0.9"/>
+<text x="297.00" y="178.19" font-size="13" fill="#516b7b" font-weight="400" text-anchor="end">20</text>
+<line x1="303.000" y1="174.192" x2="503.000" y2="174.192" stroke="#b8c9d0" stroke-width="0.9"/>
+<text x="297.00" y="140.38" font-size="13" fill="#516b7b" font-weight="400" text-anchor="end">40</text>
+<line x1="303.000" y1="136.384" x2="503.000" y2="136.384" stroke="#b8c9d0" stroke-width="0.9"/>
+<text x="297.00" y="102.58" font-size="13" fill="#516b7b" font-weight="400" text-anchor="end">60</text>
+<line x1="303.000" y1="98.575" x2="503.000" y2="98.575" stroke="#b8c9d0" stroke-width="0.9"/>
+<line x1="336.333" y1="157.798" x2="336.333" y2="196.514" stroke="#516b7b" stroke-width="1.4"/>
+<path fill="#b44218" d="M336.33 152.70l5.1 5.1l-5.1 5.1l-5.1 -5.1z"/>
+<circle cx="336.333" cy="196.514" r="4" fill="#325a91"/>
+<text x="336.33" y="147.80" font-size="13.5" fill="#b44218" font-weight="700" text-anchor="middle">28.67</text>
+<text x="342.33" y="200.51" font-size="12.5" fill="#325a91" font-weight="700" text-anchor="start">8.19</text>
+<text x="336.33" y="232.00" font-size="14" fill="#122b3b" font-weight="700" text-anchor="middle">1,023</text>
+<text x="336.33" y="252.00" font-size="12.8" fill="#516b7b" font-weight="400" text-anchor="middle">4 blocks</text>
+<line x1="403.000" y1="97.789" x2="403.000" y2="196.514" stroke="#516b7b" stroke-width="1.4"/>
+<path fill="#b44218" d="M403.00 92.69l5.1 5.1l-5.1 5.1l-5.1 -5.1z"/>
+<circle cx="403.000" cy="196.514" r="4" fill="#325a91"/>
+<text x="403.00" y="87.79" font-size="13.5" fill="#b44218" font-weight="700" text-anchor="middle">60.42</text>
+<text x="409.00" y="200.51" font-size="12.5" fill="#325a91" font-weight="700" text-anchor="start">8.19</text>
+<text x="403.00" y="232.00" font-size="14" fill="#122b3b" font-weight="700" text-anchor="middle">1,024</text>
+<text x="403.00" y="252.00" font-size="12.8" fill="#516b7b" font-weight="400" text-anchor="middle">1 block</text>
+<line x1="469.667" y1="159.734" x2="469.667" y2="196.514" stroke="#516b7b" stroke-width="1.4"/>
+<path fill="#b44218" d="M469.67 154.63l5.1 5.1l-5.1 5.1l-5.1 -5.1z"/>
+<circle cx="469.667" cy="196.514" r="4" fill="#325a91"/>
+<text x="469.67" y="149.73" font-size="13.5" fill="#b44218" font-weight="700" text-anchor="middle">27.65</text>
+<text x="475.67" y="200.51" font-size="12.5" fill="#325a91" font-weight="700" text-anchor="start">8.19</text>
+<text x="469.67" y="232.00" font-size="14" fill="#122b3b" font-weight="700" text-anchor="middle">1,025</text>
+<text x="469.67" y="252.00" font-size="12.8" fill="#516b7b" font-weight="400" text-anchor="middle">5 blocks</text>
+<text x="403.00" y="278.00" font-size="13" fill="#516b7b" font-weight="400" text-anchor="middle">Width and input-grid size</text>
+<text x="530.00" y="20.00" font-size="16" fill="#122b3b" font-weight="700" text-anchor="start">C. Decoder impact</text>
+<text x="530.00" y="42.00" font-size="14" fill="#516b7b" font-weight="400" text-anchor="start">T5 scoring time change (%)</text>
+<path fill="#b44218" d="M561.00 56.40l4.6 4.6l-4.6 4.6l-4.6 -4.6z"/>
+<text x="571.00" y="66.00" font-size="13.5" fill="#b44218" font-weight="700" text-anchor="start">#11053</text>
+<circle cx="649.000" cy="61.000" r="3.7" fill="#325a91"/>
+<text x="659.00" y="66.00" font-size="13.5" fill="#325a91" font-weight="700" text-anchor="start">Fix #11187</text>
+<text x="554.00" y="208.87" font-size="13" fill="#516b7b" font-weight="400" text-anchor="end">0</text>
+<line x1="560.000" y1="204.873" x2="768.000" y2="204.873" stroke="#b8c9d0" stroke-width="0.9"/>
+<text x="554.00" y="176.48" font-size="13" fill="#516b7b" font-weight="400" text-anchor="end">0.5</text>
+<line x1="560.000" y1="172.479" x2="768.000" y2="172.479" stroke="#b8c9d0" stroke-width="0.9"/>
+<text x="554.00" y="144.08" font-size="13" fill="#516b7b" font-weight="400" text-anchor="end">1</text>
+<line x1="560.000" y1="140.085" x2="768.000" y2="140.085" stroke="#b8c9d0" stroke-width="0.9"/>
+<text x="554.00" y="111.69" font-size="13" fill="#516b7b" font-weight="400" text-anchor="end">1.5</text>
+<line x1="560.000" y1="107.690" x2="768.000" y2="107.690" stroke="#b8c9d0" stroke-width="0.9"/>
+<text x="554.00" y="79.30" font-size="13" fill="#516b7b" font-weight="400" text-anchor="end">2</text>
+<line x1="560.000" y1="75.296" x2="768.000" y2="75.296" stroke="#b8c9d0" stroke-width="0.9"/>
+<line x1="560.000" y1="140.085" x2="768.000" y2="140.085" stroke="#b44218" stroke-width="1.1" stroke-dasharray="3 3"/>
+<line x1="594.667" y1="192.909" x2="594.667" y2="192.495" stroke="#b44218" stroke-width="1.6"/>
+<line x1="594.667" y1="205.154" x2="594.667" y2="204.574" stroke="#325a91" stroke-width="1.6"/>
+<line x1="594.667" y1="192.679" x2="594.667" y2="204.815" stroke="#516b7b" stroke-width="1.4"/>
+<path fill="#b44218" d="M594.67 187.58l5.1 5.1l-5.1 5.1l-5.1 -5.1z"/>
+<circle cx="594.667" cy="204.815" r="4" fill="#325a91"/>
+<text x="594.67" y="181.68" font-size="13.5" fill="#b44218" font-weight="700" text-anchor="middle">+0.19</text>
+<text x="594.67" y="232.00" font-size="14" fill="#122b3b" font-weight="700" text-anchor="middle">1,023</text>
+<line x1="664.000" y1="100.844" x2="664.000" y2="100.102" stroke="#b44218" stroke-width="1.6"/>
+<line x1="664.000" y1="205.172" x2="664.000" y2="204.618" stroke="#325a91" stroke-width="1.6"/>
+<line x1="664.000" y1="100.395" x2="664.000" y2="204.800" stroke="#516b7b" stroke-width="1.4"/>
+<path fill="#b44218" d="M664.00 95.30l5.1 5.1l-5.1 5.1l-5.1 -5.1z"/>
+<circle cx="664.000" cy="204.800" r="4" fill="#325a91"/>
+<text x="664.00" y="90.40" font-size="13.5" fill="#b44218" font-weight="700" text-anchor="middle">+1.61</text>
+<text x="664.00" y="232.00" font-size="14" fill="#122b3b" font-weight="700" text-anchor="middle">1,024</text>
+<line x1="733.333" y1="194.538" x2="733.333" y2="193.975" stroke="#b44218" stroke-width="1.6"/>
+<line x1="733.333" y1="205.115" x2="733.333" y2="204.744" stroke="#325a91" stroke-width="1.6"/>
+<line x1="733.333" y1="194.360" x2="733.333" y2="204.983" stroke="#516b7b" stroke-width="1.4"/>
+<path fill="#b44218" d="M733.33 189.26l5.1 5.1l-5.1 5.1l-5.1 -5.1z"/>
+<circle cx="733.333" cy="204.983" r="4" fill="#325a91"/>
+<text x="733.33" y="183.36" font-size="13.5" fill="#b44218" font-weight="700" text-anchor="middle">+0.16</text>
+<text x="733.33" y="232.00" font-size="14" fill="#122b3b" font-weight="700" text-anchor="middle">1,025</text>
+<text x="664.00" y="252.00" font-size="13" fill="#516b7b" font-weight="400" text-anchor="middle">Batch 4  ·  one Tile node</text>
+<text x="664.00" y="278.00" font-size="13" fill="#516b7b" font-weight="400" text-anchor="middle">Sequence length</text>
+</svg>

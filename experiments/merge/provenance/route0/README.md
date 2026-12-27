@@ -1,0 +1,1 @@
+The intervention binding reinstalls the unchanged Python dispatcher in its own namespace so that separate untimed call tracing also covers forced launches. No change to the guards, kernel or production path.

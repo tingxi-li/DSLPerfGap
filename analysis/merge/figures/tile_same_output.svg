@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 776 356" font-family="Lato, Noto Sans CJK SC, sans-serif" role="img"><title>两种获得相同 Tile 输出的方式</title>
+<rect x="0.000" y="0.000" width="776.000" height="356.000" fill="#ffffff" opacity="1"/>
+<text x="2.00" y="20.00" font-size="15" fill="#516b7b" font-weight="400" text-anchor="start">原测试输入</text>
+<text x="145.00" y="20.00" font-size="15" fill="#516b7b" font-weight="400" text-anchor="start">分支</text>
+<rect x="253.000" y="10.000" width="10.000" height="10.000" fill="#00746c" opacity="1"/>
+<text x="269.00" y="20.00" font-size="15" fill="#00746c" font-weight="700" text-anchor="start">提前扩充输入</text>
+<circle cx="420.000" cy="15.000" r="5" fill="#b44218"/>
+<text x="431.00" y="20.00" font-size="15" fill="#b44218" font-weight="700" text-anchor="start">增大复制次数</text>
+<text x="774.00" y="20.00" font-size="15" fill="#516b7b" font-weight="400" text-anchor="end">合并版 / 父提交</text>
+<line x1="282.840" y1="35.000" x2="282.840" y2="322.000" stroke="#516b7b" stroke-width="1.4"/>
+<text x="282.84" y="342.00" font-size="14" fill="#122b3b" font-weight="700" text-anchor="middle">1</text>
+<line x1="351.771" y1="35.000" x2="351.771" y2="322.000" stroke="#b8c9d0" stroke-width="0.8"/>
+<text x="351.77" y="342.00" font-size="14" fill="#516b7b" font-weight="400" text-anchor="middle">2</text>
+<line x1="420.702" y1="35.000" x2="420.702" y2="322.000" stroke="#b8c9d0" stroke-width="0.8"/>
+<text x="420.70" y="342.00" font-size="14" fill="#516b7b" font-weight="400" text-anchor="middle">4</text>
+<line x1="489.634" y1="35.000" x2="489.634" y2="322.000" stroke="#b8c9d0" stroke-width="0.8"/>
+<text x="489.63" y="342.00" font-size="14" fill="#516b7b" font-weight="400" text-anchor="middle">8</text>
+<line x1="558.565" y1="35.000" x2="558.565" y2="322.000" stroke="#b8c9d0" stroke-width="0.8"/>
+<text x="558.56" y="342.00" font-size="14" fill="#516b7b" font-weight="400" text-anchor="middle">16</text>
+<line x1="627.496" y1="35.000" x2="627.496" y2="322.000" stroke="#b8c9d0" stroke-width="0.8"/>
+<text x="627.50" y="342.00" font-size="14" fill="#516b7b" font-weight="400" text-anchor="middle">32</text>
+<line x1="696.427" y1="35.000" x2="696.427" y2="322.000" stroke="#b8c9d0" stroke-width="0.8"/>
+<text x="696.43" y="342.00" font-size="14" fill="#516b7b" font-weight="400" text-anchor="middle">64</text>
+<line x1="300.971" y1="35.000" x2="300.971" y2="322.000" stroke="#b44218" stroke-width="1.1" stroke-dasharray="3 4"/>
+<text x="2.00" y="55.00" font-size="15" fill="#122b3b" font-weight="700" text-anchor="start">3</text>
+<text x="145.00" y="55.00" font-size="15" fill="#516b7b" font-weight="400" text-anchor="start">整体复制</text>
+<line x1="271.127" y1="50.000" x2="734.258" y2="50.000" stroke="#b8c9d0" stroke-width="2"/>
+<rect x="266.127" y="45.000" width="10.000" height="10.000" fill="#00746c" opacity="1"/>
+<circle cx="734.258" cy="50.000" r="5" fill="#b44218"/>
+<text x="722.26" y="46.00" font-size="15" fill="#b44218" font-weight="700" text-anchor="end">93.6</text>
+<text x="2.00" y="81.00" font-size="15" fill="#122b3b" font-weight="700" text-anchor="start">2 × 2</text>
+<text x="145.00" y="81.00" font-size="15" fill="#516b7b" font-weight="400" text-anchor="start">整体复制</text>
+<line x1="282.840" y1="76.000" x2="732.652" y2="76.000" stroke="#b8c9d0" stroke-width="2"/>
+<rect x="277.840" y="71.000" width="10.000" height="10.000" fill="#00746c" opacity="1"/>
+<circle cx="732.652" cy="76.000" r="5" fill="#b44218"/>
+<text x="720.65" y="72.00" font-size="15" fill="#b44218" font-weight="700" text-anchor="end">92.1</text>
+<text x="2.00" y="107.00" font-size="15" fill="#122b3b" font-weight="700" text-anchor="start">2 × 3</text>
+<text x="145.00" y="107.00" font-size="15" fill="#516b7b" font-weight="400" text-anchor="start">整体复制</text>
+<line x1="271.127" y1="102.000" x2="677.673" y2="102.000" stroke="#b8c9d0" stroke-width="2"/>
+<rect x="266.127" y="97.000" width="10.000" height="10.000" fill="#00746c" opacity="1"/>
+<circle cx="677.673" cy="102.000" r="5" fill="#b44218"/>
+<text x="665.67" y="98.00" font-size="15" fill="#b44218" font-weight="700" text-anchor="end">53.0</text>
+<text x="2.00" y="133.00" font-size="15" fill="#122b3b" font-weight="700" text-anchor="start">2 × 2</text>
+<text x="145.00" y="133.00" font-size="15" fill="#516b7b" font-weight="400" text-anchor="start">分批复制</text>
+<line x1="282.840" y1="128.000" x2="707.621" y2="128.000" stroke="#b8c9d0" stroke-width="2"/>
+<rect x="277.840" y="123.000" width="10.000" height="10.000" fill="#00746c" opacity="1"/>
+<circle cx="707.621" cy="128.000" r="5" fill="#b44218"/>
+<text x="695.62" y="124.00" font-size="15" fill="#b44218" font-weight="700" text-anchor="end">71.6</text>
+<text x="2.00" y="159.00" font-size="15" fill="#122b3b" font-weight="700" text-anchor="start">2 × 4</text>
+<text x="145.00" y="159.00" font-size="15" fill="#516b7b" font-weight="400" text-anchor="start">分批复制</text>
+<line x1="271.127" y1="154.000" x2="665.460" y2="154.000" stroke="#b8c9d0" stroke-width="2"/>
+<rect x="266.127" y="149.000" width="10.000" height="10.000" fill="#00746c" opacity="1"/>
+<circle cx="665.460" cy="154.000" r="5" fill="#b44218"/>
+<text x="653.46" y="150.00" font-size="15" fill="#b44218" font-weight="700" text-anchor="end">46.9</text>
+<text x="2.00" y="185.00" font-size="15" fill="#122b3b" font-weight="700" text-anchor="start">2 × 1 × 3</text>
+<text x="145.00" y="185.00" font-size="15" fill="#516b7b" font-weight="400" text-anchor="start">分批复制</text>
+<line x1="271.127" y1="180.000" x2="654.011" y2="180.000" stroke="#b8c9d0" stroke-width="2"/>
+<rect x="266.127" y="175.000" width="10.000" height="10.000" fill="#00746c" opacity="1"/>
+<circle cx="654.011" cy="180.000" r="5" fill="#b44218"/>
+<text x="642.01" y="176.00" font-size="15" fill="#b44218" font-weight="700" text-anchor="end">41.8</text>
+<text x="2.00" y="211.00" font-size="15" fill="#122b3b" font-weight="700" text-anchor="start">1 × 2 × 3 × 4</text>
+<text x="145.00" y="211.00" font-size="15" fill="#516b7b" font-weight="400" text-anchor="start">通用</text>
+<line x1="282.840" y1="206.000" x2="282.840" y2="206.000" stroke="#b8c9d0" stroke-width="2"/>
+<rect x="278.840" y="197.000" width="8.000" height="8.000" fill="#00746c" opacity="1"/>
+<circle cx="282.840" cy="211.000" r="4" fill="#b44218"/>
+<text x="296.84" y="211.00" font-size="15" fill="#516b7b" font-weight="700" text-anchor="start">1.0</text>
+<text x="2.00" y="237.00" font-size="15" fill="#122b3b" font-weight="700" text-anchor="start">2 × 3 × 2 × 3 × 2</text>
+<text x="145.00" y="237.00" font-size="15" fill="#516b7b" font-weight="400" text-anchor="start">通用</text>
+<line x1="282.840" y1="232.000" x2="282.840" y2="232.000" stroke="#b8c9d0" stroke-width="2"/>
+<rect x="278.840" y="223.000" width="8.000" height="8.000" fill="#00746c" opacity="1"/>
+<circle cx="282.840" cy="237.000" r="4" fill="#b44218"/>
+<text x="296.84" y="237.00" font-size="15" fill="#516b7b" font-weight="700" text-anchor="start">1.0</text>
+<text x="2.00" y="263.00" font-size="15" fill="#122b3b" font-weight="700" text-anchor="start">1 × 1 × 3</text>
+<text x="145.00" y="263.00" font-size="15" fill="#516b7b" font-weight="400" text-anchor="start">整体复制</text>
+<line x1="271.127" y1="258.000" x2="734.258" y2="258.000" stroke="#b8c9d0" stroke-width="2"/>
+<rect x="266.127" y="253.000" width="10.000" height="10.000" fill="#00746c" opacity="1"/>
+<circle cx="734.258" cy="258.000" r="5" fill="#b44218"/>
+<text x="722.26" y="254.00" font-size="15" fill="#b44218" font-weight="700" text-anchor="end">93.6</text>
+<text x="2.00" y="289.00" font-size="15" fill="#122b3b" font-weight="700" text-anchor="start">1 × 1 × 3</text>
+<text x="145.00" y="289.00" font-size="15" fill="#516b7b" font-weight="400" text-anchor="start">整体复制</text>
+<line x1="271.127" y1="284.000" x2="734.258" y2="284.000" stroke="#b8c9d0" stroke-width="2"/>
+<rect x="266.127" y="279.000" width="10.000" height="10.000" fill="#00746c" opacity="1"/>
+<circle cx="734.258" cy="284.000" r="5" fill="#b44218"/>
+<text x="722.26" y="280.00" font-size="15" fill="#b44218" font-weight="700" text-anchor="end">93.6</text>
+<text x="2.00" y="315.00" font-size="15" fill="#122b3b" font-weight="700" text-anchor="start">2 × 1 × 3</text>
+<text x="145.00" y="315.00" font-size="15" fill="#516b7b" font-weight="400" text-anchor="start">分批复制</text>
+<line x1="271.127" y1="310.000" x2="654.011" y2="310.000" stroke="#b8c9d0" stroke-width="2"/>
+<rect x="266.127" y="305.000" width="10.000" height="10.000" fill="#00746c" opacity="1"/>
+<circle cx="654.011" cy="310.000" r="5" fill="#b44218"/>
+<text x="642.01" y="306.00" font-size="15" fill="#b44218" font-weight="700" text-anchor="end">41.8</text>
+</svg>

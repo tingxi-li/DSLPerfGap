@@ -1,0 +1,72 @@
+Traceback (most recent call last):
+  File "/tmp/merge_study/addons/diffusers/utils/import_utils.py", line 953, in _get_module
+    return importlib.import_module("." + module_name, self.__name__)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/importlib/__init__.py", line 90, in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<frozen importlib._bootstrap>", line 1387, in _gcd_import
+  File "<frozen importlib._bootstrap>", line 1360, in _find_and_load
+  File "<frozen importlib._bootstrap>", line 1310, in _find_and_load_unlocked
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "<frozen importlib._bootstrap>", line 1387, in _gcd_import
+  File "<frozen importlib._bootstrap>", line 1360, in _find_and_load
+  File "<frozen importlib._bootstrap>", line 1331, in _find_and_load_unlocked
+  File "<frozen importlib._bootstrap>", line 935, in _load_unlocked
+  File "<frozen importlib._bootstrap_external>", line 995, in exec_module
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "/tmp/merge_study/addons/diffusers/models/unets/__init__.py", line 5, in <module>
+    from .unet_1d import UNet1DModel
+  File "/tmp/merge_study/addons/diffusers/models/unets/unet_1d.py", line 24, in <module>
+    from ..modeling_utils import ModelMixin
+  File "/tmp/merge_study/addons/diffusers/models/modeling_utils.py", line 41, in <module>
+    from ..quantizers import DiffusersAutoQuantizer, DiffusersQuantizer
+  File "/tmp/merge_study/addons/diffusers/quantizers/__init__.py", line 18, in <module>
+    from .pipe_quant_config import PipelineQuantizationConfig
+  File "/tmp/merge_study/addons/diffusers/quantizers/pipe_quant_config.py", line 23, in <module>
+    from transformers.utils.quantization_config import QuantizationConfigMixin as TransformersQuantConfigMixin
+  File "/tmp/dslpilot/lib/python3.12/site-packages/transformers/__init__.py", line 27, in <module>
+    from . import dependency_versions_check
+  File "/tmp/dslpilot/lib/python3.12/site-packages/transformers/dependency_versions_check.py", line 16, in <module>
+    from .utils.versions import require_version, require_version_core
+  File "/tmp/dslpilot/lib/python3.12/site-packages/transformers/utils/__init__.py", line 24, in <module>
+    from .auto_docstring import (
+  File "/tmp/dslpilot/lib/python3.12/site-packages/transformers/utils/auto_docstring.py", line 30, in <module>
+    from .generic import ModelOutput
+  File "/tmp/dslpilot/lib/python3.12/site-packages/transformers/utils/generic.py", line 35, in <module>
+    from .import_utils import (
+  File "/tmp/dslpilot/lib/python3.12/site-packages/transformers/utils/import_utils.py", line 239, in <module>
+    _liger_kernel_available = _is_package_available("liger_kernel")
+                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/tmp/dslpilot/lib/python3.12/site-packages/transformers/utils/import_utils.py", line 47, in _is_package_available
+    package_exists = importlib.util.find_spec(pkg_name) is not None
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<frozen importlib.util>", line 112, in find_spec
+ValueError: liger_kernel.__spec__ is None
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "/home/ubuntu/DSLPerfGap/experiments/merge/gn_prefix.py", line 264, in <module>
+    main(cli.parse_args())
+  File "/tmp/dslpilot/lib/python3.12/site-packages/torch/utils/_contextlib.py", line 120, in decorate_context
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ubuntu/DSLPerfGap/experiments/merge/gn_prefix.py", line 244, in main
+    net = vision_model(m).cuda()
+          ^^^^^^^^^^^^^^^
+  File "/home/ubuntu/DSLPerfGap/experiments/merge/site_assets.py", line 45, in vision_model
+    from diffusers import UNet2DModel
+  File "<frozen importlib._bootstrap>", line 1412, in _handle_fromlist
+  File "/tmp/merge_study/addons/diffusers/utils/import_utils.py", line 944, in __getattr__
+    value = getattr(module, name)
+            ^^^^^^^^^^^^^^^^^^^^^
+  File "/tmp/merge_study/addons/diffusers/utils/import_utils.py", line 943, in __getattr__
+    module = self._get_module(self._class_to_module[name])
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/tmp/merge_study/addons/diffusers/utils/import_utils.py", line 955, in _get_module
+    raise RuntimeError(
+RuntimeError: Failed to import diffusers.models.unets.unet_2d because of the following error (look up to see its traceback):
+liger_kernel.__spec__ is None

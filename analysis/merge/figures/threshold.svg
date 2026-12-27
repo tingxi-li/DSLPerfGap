@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 776 295" font-family="Lato, Noto Sans CJK SC, sans-serif" role="img"><title>提高单点门槛对 35 个新增改动的影响</title>
+<rect x="0.000" y="0.000" width="776.000" height="295.000" fill="#ffffff" opacity="1"/>
+<text x="4.00" y="18.00" font-size="15" fill="#122b3b" font-weight="700" text-anchor="start">门槛</text>
+<rect x="105.000" y="6.000" width="17.000" height="12.000" fill="#00746c" opacity="1"/>
+<text x="132.00" y="18.00" font-size="15" fill="#00746c" font-weight="700" text-anchor="start">放行且未确认回归</text>
+<rect x="326.000" y="6.000" width="17.000" height="12.000" fill="#b44218" opacity="1"/>
+<text x="353.00" y="18.00" font-size="15" fill="#b44218" font-weight="700" text-anchor="start">放行且有回归</text>
+<text x="657.00" y="18.00" font-size="15" fill="#122b3b" font-weight="700" text-anchor="end">回归／放行</text>
+<text x="773.00" y="18.00" font-size="15" fill="#122b3b" font-weight="700" text-anchor="end">挡掉其他项</text>
+<line x1="105.000" y1="34.000" x2="105.000" y2="262.000" stroke="#516b7b" stroke-width="1.4"/>
+<text x="105.00" y="282.00" font-size="14" fill="#122b3b" font-weight="700" text-anchor="middle">0</text>
+<line x1="168.000" y1="34.000" x2="168.000" y2="262.000" stroke="#b8c9d0" stroke-width="0.8"/>
+<text x="168.00" y="282.00" font-size="14" fill="#516b7b" font-weight="400" text-anchor="middle">5</text>
+<line x1="231.000" y1="34.000" x2="231.000" y2="262.000" stroke="#b8c9d0" stroke-width="0.8"/>
+<text x="231.00" y="282.00" font-size="14" fill="#516b7b" font-weight="400" text-anchor="middle">10</text>
+<line x1="294.000" y1="34.000" x2="294.000" y2="262.000" stroke="#b8c9d0" stroke-width="0.8"/>
+<text x="294.00" y="282.00" font-size="14" fill="#516b7b" font-weight="400" text-anchor="middle">15</text>
+<line x1="357.000" y1="34.000" x2="357.000" y2="262.000" stroke="#b8c9d0" stroke-width="0.8"/>
+<text x="357.00" y="282.00" font-size="14" fill="#516b7b" font-weight="400" text-anchor="middle">20</text>
+<line x1="420.000" y1="34.000" x2="420.000" y2="262.000" stroke="#b8c9d0" stroke-width="0.8"/>
+<text x="420.00" y="282.00" font-size="14" fill="#516b7b" font-weight="400" text-anchor="middle">25</text>
+<line x1="483.000" y1="34.000" x2="483.000" y2="262.000" stroke="#b8c9d0" stroke-width="0.8"/>
+<text x="483.00" y="282.00" font-size="14" fill="#516b7b" font-weight="400" text-anchor="middle">30</text>
+<line x1="546.000" y1="34.000" x2="546.000" y2="262.000" stroke="#b8c9d0" stroke-width="0.8"/>
+<text x="546.00" y="282.00" font-size="14" fill="#516b7b" font-weight="400" text-anchor="middle">35</text>
+<text x="4.00" y="56.00" font-size="16" fill="#122b3b" font-weight="400" text-anchor="start">1.00×</text>
+<rect x="105.000" y="42.000" width="365.400" height="18.000" fill="#00746c" opacity="1"/>
+<rect x="470.400" y="42.000" width="50.400" height="18.000" fill="#b44218" opacity="1"/>
+<text x="656.00" y="56.00" font-size="16" fill="#b44218" font-weight="400" text-anchor="end">4 / 33</text>
+<text x="760.00" y="56.00" font-size="16" fill="#122b3b" font-weight="400" text-anchor="end">2</text>
+<text x="4.00" y="88.00" font-size="16" fill="#122b3b" font-weight="700" text-anchor="start">1.10×</text>
+<rect x="105.000" y="74.000" width="327.600" height="18.000" fill="#00746c" opacity="1"/>
+<rect x="432.600" y="74.000" width="50.400" height="18.000" fill="#b44218" opacity="1"/>
+<text x="656.00" y="88.00" font-size="16" fill="#b44218" font-weight="700" text-anchor="end">4 / 30</text>
+<text x="760.00" y="88.00" font-size="16" fill="#122b3b" font-weight="700" text-anchor="end">5</text>
+<text x="4.00" y="120.00" font-size="16" fill="#122b3b" font-weight="400" text-anchor="start">1.20×</text>
+<rect x="105.000" y="106.000" width="315.000" height="18.000" fill="#00746c" opacity="1"/>
+<rect x="420.000" y="106.000" width="37.800" height="18.000" fill="#b44218" opacity="1"/>
+<text x="656.00" y="120.00" font-size="16" fill="#b44218" font-weight="400" text-anchor="end">3 / 28</text>
+<text x="760.00" y="120.00" font-size="16" fill="#122b3b" font-weight="400" text-anchor="end">6</text>
+<text x="4.00" y="152.00" font-size="16" fill="#122b3b" font-weight="400" text-anchor="start">1.25×</text>
+<rect x="105.000" y="138.000" width="315.000" height="18.000" fill="#00746c" opacity="1"/>
+<rect x="420.000" y="138.000" width="25.200" height="18.000" fill="#b44218" opacity="1"/>
+<text x="656.00" y="152.00" font-size="16" fill="#b44218" font-weight="400" text-anchor="end">2 / 27</text>
+<text x="760.00" y="152.00" font-size="16" fill="#122b3b" font-weight="400" text-anchor="end">6</text>
+<text x="4.00" y="184.00" font-size="16" fill="#122b3b" font-weight="400" text-anchor="start">1.50×</text>
+<rect x="105.000" y="170.000" width="264.600" height="18.000" fill="#00746c" opacity="1"/>
+<rect x="369.600" y="170.000" width="25.200" height="18.000" fill="#b44218" opacity="1"/>
+<text x="656.00" y="184.00" font-size="16" fill="#b44218" font-weight="400" text-anchor="end">2 / 23</text>
+<text x="760.00" y="184.00" font-size="16" fill="#122b3b" font-weight="400" text-anchor="end">10</text>
+<text x="4.00" y="216.00" font-size="16" fill="#122b3b" font-weight="400" text-anchor="start">2.00×</text>
+<rect x="105.000" y="202.000" width="239.400" height="18.000" fill="#00746c" opacity="1"/>
+<rect x="344.400" y="202.000" width="12.600" height="18.000" fill="#b44218" opacity="1"/>
+<text x="656.00" y="216.00" font-size="16" fill="#b44218" font-weight="400" text-anchor="end">1 / 20</text>
+<text x="760.00" y="216.00" font-size="16" fill="#122b3b" font-weight="400" text-anchor="end">12</text>
+<text x="4.00" y="248.00" font-size="16" fill="#122b3b" font-weight="400" text-anchor="start">3.00×</text>
+<rect x="105.000" y="234.000" width="138.600" height="18.000" fill="#00746c" opacity="1"/>
+<rect x="243.600" y="234.000" width="0.000" height="18.000" fill="#b44218" opacity="1"/>
+<text x="656.00" y="248.00" font-size="16" fill="#122b3b" font-weight="400" text-anchor="end">0 / 11</text>
+<text x="760.00" y="248.00" font-size="16" fill="#122b3b" font-weight="400" text-anchor="end">20</text>
+</svg>

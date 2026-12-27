@@ -1,0 +1,7 @@
+study,complete,inputs,primary,original,shortest,n,aligned,half,double,all_aligned,gain_decimal_diff,gain_step_diff,gain_step_tie,alarm_decimal_diff,alarm_step_diff,alarm_step_tie,loss_decimal_diff,loss_step_diff,loss_step_tie,snappable,snap_admit,snap_both,snap_flips,shift,retained_rows,dev,dev_possible,both,fixed_dev,possible,affected,stays,stays_dev,stays_loss
+replication,3,39,1,0,7.168,7254,7254,7254,3472,39,0,0,0,0,0,0,0,0,0,3,1,0,0,0.0,0,1,1,0,0,0,0,0,0,0
+replication,3,39,1,0,7.168,7254,7254,7254,3472,39,0,0,0,0,0,0,0,0,0,3,1,0,0,0.032,0,1,1,0,0,0,0,0,0,0
+replication,3,39,1,0,7.168,7254,7254,7254,3472,39,0,0,0,0,0,0,0,0,0,3,1,0,0,0.256,0,1,2,0,0,0,0,0,0,0
+replication,3,39,1,0,7.168,7254,7254,7254,3472,39,0,0,0,0,0,0,0,0,0,3,1,0,0,0.512,0,1,2,0,0,0,0,0,0,0
+replication,3,39,1,0,7.168,7254,7254,7254,3472,39,0,0,0,0,0,0,0,0,0,3,1,0,0,1.024,0,1,2,0,0,1,0,0,0,0
+replication,3,39,1,0,7.168,7254,7254,7254,3472,39,0,0,0,0,0,0,0,0,0,3,1,0,0,2.048,0,1,2,0,0,1,0,0,0,0

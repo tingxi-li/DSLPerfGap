@@ -1,0 +1,96 @@
+<div id="cross-study" hidden>
+  <form autocomplete="off" id="effects-options">
+    <label>模型实验分组
+      <select id="series">
+        <option value="distinct">首批 · 主分析</option>
+        <option value="first">首批 · 全部设置</option>
+        <option value="released">首批 · 改用提取版</option>
+        <option value="later">扩展 · J–M</option>
+      </select>
+    </label>
+    <label>优化改动<select id="which-pr"></select></label>
+    <label>RQ1 的模拟合并测试
+      <select id="which-gate">
+        <option value="all">全部改动</option>
+        <option value="entered">通过开发输入</option>
+        <option value="harm">通过后发现回归</option>
+        <option value="pass">通过后未确认回归</option>
+        <option value="below">开发输入未通过</option>
+      </select>
+    </label>
+    <label>局部差值门槛
+      <select id="which-floor">
+        <option value="primary">只用相对变化</option>
+        <option value="floor">同时要求至少 2 μs</option>
+      </select>
+    </label>
+  </form>
+  <article id="map">
+    <div class="bar">
+      <h2>模型里的结果，能从局部看出来吗？</h2>
+      <button type="button" id="reset-group">重置本组</button>
+    </div>
+    <p id="group-context"></p>
+    <div id="map-header">
+      <div id="gate-filter" role="group" aria-label="可比结果和排除原因"></div>
+      <div class="map-mode">
+        <label>执行位置
+          <select id="where">
+            <option value="all">所有设置</option>
+            <option value="many">多处执行</option>
+            <option value="one">一处执行</option>
+          </select>
+        </label>
+        <label>对照范围
+          <select id="compare">
+            <option value="local-full">单测 → 全换</option>
+            <option value="local-one">单测 → 换一处</option>
+            <option value="one-full">换一处 → 全换</option>
+          </select>
+        </label>
+      </div>
+    </div>
+    <div id="transitions"></div>
+    <p class="caption" id="map-guide">格内为设置数和涉及的不同 PR 数。点选一格，查看每种输入的配对变化。同行和同列可能包含相同的 PR。切换为排除项后，下表列出被排除的设置，矩阵始终只统计可比较项。</p>
+    <div id="phenomena" role="group" aria-label="按现象筛选"></div>
+    <p class="caption">单测要求加速超过 1.10× 或耗时上升超过 20%。整模判据为 ±1%。稀释要求单测有大变化且相应的单处或全换区间落入范围。累积要求只换一处时在范围内，全换超出，增量也越过同方向的 1 个百分点。反转要求两端方向都得到确认。各现象可重叠。</p>
+  </article>
+  <section id="cross-results">
+    <div class="bar">
+      <h2>核对具体输入</h2>
+      <button type="button" id="download-grid">导出当前 CSV</button>
+    </div>
+    <div class="bar">
+      <p id="map-count" aria-live="polite"></p>
+      <label>按绝对变化排序
+        <select id="which-sort">
+          <option value="full_ratio">全换 · 相对变化</option>
+          <option value="full_delta">全换 · 时间差</option>
+          <option value="one_ratio">单处 · 相对变化</option>
+          <option value="local_ratio">局部 · 相对变化</option>
+          <option value="extra_pp">单处至全换增量</option>
+        </select>
+      </label>
+    </div>
+    <div id="cross-data"></div>
+    <div class="bar" id="paging">
+      <button id="prev-rows" type="button">上一页</button>
+      <span id="shown-rows"></span>
+      <button id="next-rows" type="button">下一页</button>
+    </div>
+    <aside id="picked" aria-live="polite" tabindex="-1">
+      <div class="bar"><h2 id="picked-title"></h2><a id="picked-link" rel="noopener noreferrer" target="_blank"></a></div>
+      <a id="review-link" rel="noopener noreferrer" target="_blank">核对这项改动的原始基准和补测输入 ↗</a>
+      <p id="picked-scope"></p>
+      <div id="picked-numbers"></div>
+      <p id="picked-note"></p>
+      <button id="more-positions" type="button">查看其他替换位置</button>
+    </aside>
+  </section>
+  <footer>
+    <h2>如何读这张表</h2>
+    <p>两轮确认进程各自估计配对比值。页面用两轮主旧基线的均值作点估计，区间覆盖两轮和可用的重复旧基线。单测单位是一个局部调用，其余变化都相对全旧模型。增量使用同一个计时块内的全换与单处时间相减，再除以全旧时间。点估计与单独计算的中位数之差可能不同。</p>
+    <p>“范围内”要求整个区间在界限内。跨线保留为不确定。数值与重复旧基线检查未通过、分支未激活的设置均不用于推断。相对门槛的切换只改变局部判定，RQ1 的开发输入和附加测试始终用各研究固定的相对门槛。</p>
+    <p>模型和设置为有目的选择。两批实验计时与输入数不同，不合并比例。RQ1 和模型路径可能用到不同的输入及封装，附加测试中的确认回归无法直接等同于模型中的回归。原始判定见 transfer_settings.csv、later_transfer_cases.csv。下载保留两种局部门槛下的字段和未舍入区间。原始图名称中的 11 和 12 为 ONNX 模型版本号。</p>
+  </footer>
+</div>

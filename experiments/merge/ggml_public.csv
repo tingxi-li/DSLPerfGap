@@ -1,0 +1,23 @@
+pr,index,device,n,m,y,z,old_line,new_line,old_us,new_us,ratio,url
+10441,0,RTX 3090 Ti,32,10,1,1,15,10,3.71,1.23,0.33153638814016173,https://github.com/ggml-org/llama.cpp/pull/10441
+10441,17,RTX 3090 Ti,1024,10,1,1,16,11,49.73,1.76,0.035391112004826066,https://github.com/ggml-org/llama.cpp/pull/10441
+10441,18,RTX 3090 Ti,32000,512,1,1,17,12,9097.55,83.35,0.009161807299767519,https://github.com/ggml-org/llama.cpp/pull/10441
+18362,0,not stated,128,128,4,4,5,13,3.52,2.71,0.7698863636363636,https://github.com/ggml-org/llama.cpp/pull/18362
+18362,17,not stated,2048,16,5,4,6,14,4.45,2.77,0.6224719101123596,https://github.com/ggml-org/llama.cpp/pull/18362
+18362,18,not stated,20000,10,4,1,7,15,29.82,9.92,0.33266264252179745,https://github.com/ggml-org/llama.cpp/pull/18362
+18362,19,not stated,152000,10,4,1,8,16,215.16,67.18,0.3122327570180331,https://github.com/ggml-org/llama.cpp/pull/18362
+18930,0,RTX PRO 6000 Blackwell Max-Q,65000,16,1,1,11,23,393.42,394.60,1.0029993391286667,https://github.com/ggml-org/llama.cpp/pull/18930
+18930,17,RTX PRO 6000 Blackwell Max-Q,200000,1,1,1,12,24,129.78,119.31,0.9193250115580213,https://github.com/ggml-org/llama.cpp/pull/18930
+18930,18,RTX PRO 6000 Blackwell Max-Q,200000,16,1,1,13,25,1100.22,1097.34,0.9973823417134754,https://github.com/ggml-org/llama.cpp/pull/18930
+33137,0,RTX 5090,3072,1,1,1,11,11,1.07,0.87,0.8130841121495327,https://github.com/ggml-org/llama.cpp/pull/33137
+33137,21,RTX 5090,3072,512,1,1,11,11,3.70,2.09,0.5648648648648648,https://github.com/ggml-org/llama.cpp/pull/33137
+33137,22,RTX 5090,3072,2048,1,1,11,11,11.32,5.53,0.4885159010600707,https://github.com/ggml-org/llama.cpp/pull/33137
+33137,0,GB10,3072,1,1,1,12,12,1.09,0.95,0.8715596330275228,https://github.com/ggml-org/llama.cpp/pull/33137
+33137,21,GB10,3072,512,1,1,12,12,10.79,5.33,0.49397590361445787,https://github.com/ggml-org/llama.cpp/pull/33137
+33137,22,GB10,3072,2048,1,1,12,12,83.8,79.3,0.9463007159904535,https://github.com/ggml-org/llama.cpp/pull/33137
+33137,17,RTX 5090,4096,1,1,1,13,13,1.10,0.91,0.8272727272727273,https://github.com/ggml-org/llama.cpp/pull/33137
+33137,19,RTX 5090,4096,512,1,1,13,13,3.84,2.32,0.6041666666666666,https://github.com/ggml-org/llama.cpp/pull/33137
+33137,23,RTX 5090,4096,2048,1,1,13,13,11.75,6.46,0.5497872340425531,https://github.com/ggml-org/llama.cpp/pull/33137
+33137,17,GB10,4096,1,1,1,14,14,1.13,1.00,0.8849557522123894,https://github.com/ggml-org/llama.cpp/pull/33137
+33137,19,GB10,4096,512,1,1,14,14,11.20,6.05,0.5401785714285714,https://github.com/ggml-org/llama.cpp/pull/33137
+33137,23,GB10,4096,2048,1,1,14,14,136.9,138.9,1.014609203798393,https://github.com/ggml-org/llama.cpp/pull/33137

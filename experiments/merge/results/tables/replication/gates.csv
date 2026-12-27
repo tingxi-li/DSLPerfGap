@@ -1,0 +1,2 @@
+study,project,pr,id,complete,dev,url,n_gate,n_held,gain,worst,accepted,observed_harm,in_gate_harm
+replication,bitsandbytes,1746,1746,1,16384x16384_f16_nf4_64_uniform,https://github.com/bitsandbytes-foundation/bitsandbytes/pull/1746,5,8,1.7860943535189024,0.7333333333333333,1,0,0

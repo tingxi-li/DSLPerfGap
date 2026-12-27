@@ -1,0 +1,4 @@
+$MERGE_CACHE/ggml/18930-new/ggml/src/ggml-cuda/argsort.cu(36): error: namespace "cuda" has no member "make_strided_iterator"
+$MERGE_CACHE/ggml/18930-new/ggml/src/ggml-cuda/argsort.cu(36): error: namespace "cuda" has no member "make_counting_iterator"
+tmpxft_00069553_00000000-6_ggml-cuda.cudafe1.cpp:(.text._ZN25ggml_backend_cuda_contextD2Ev+0xfa): undefined reference to `cublasLtDestroy'
+/usr/bin/ld: tmpxft_00069553_00000000-6_ggml-cuda.cudafe1.cpp:(.text._ZN25ggml_backend_cuda_contextD2Ev+0x15d): undefined reference to `ggml_cuda_internal_async::~ggml_cuda_internal_async()'

@@ -1,0 +1,99 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 776 329" font-family="Lato, Noto Sans CJK SC, sans-serif" role="img"><title>Faster R-CNN 两种数值模式下候选框选择与整模的增时</title>
+<rect x="0.000" y="0.000" width="776.000" height="329.000" fill="#ffffff" opacity="1"/>
+<text x="5.00" y="18.00" font-size="14" fill="#122b3b" font-weight="700" text-anchor="start">每层上限</text>
+<text x="293.00" y="18.00" font-size="15" fill="#122b3b" font-weight="700" text-anchor="middle">选择器 · 单次回放</text>
+<text x="593.00" y="18.00" font-size="15" fill="#122b3b" font-weight="700" text-anchor="middle">整模 · 同步前向</text>
+<rect x="123.000" y="34.000" width="102.800" height="252.000" fill="#e8eff3" opacity="1"/>
+<line x1="123.000" y1="34.000" x2="123.000" y2="286.000" stroke="#b8c9d0" stroke-width="1"/>
+<text x="123.00" y="309.00" font-size="14" fill="#516b7b" font-weight="400" text-anchor="middle">0%</text>
+<line x1="174.400" y1="34.000" x2="174.400" y2="286.000" stroke="#b8c9d0" stroke-width="1"/>
+<text x="174.40" y="309.00" font-size="14" fill="#516b7b" font-weight="400" text-anchor="middle">10%</text>
+<line x1="225.800" y1="34.000" x2="225.800" y2="286.000" stroke="#516b7b" stroke-width="1.4" stroke-dasharray="4 3"/>
+<text x="225.80" y="309.00" font-size="14" fill="#516b7b" font-weight="400" text-anchor="middle">20%</text>
+<line x1="277.200" y1="34.000" x2="277.200" y2="286.000" stroke="#b8c9d0" stroke-width="1"/>
+<text x="277.20" y="309.00" font-size="14" fill="#516b7b" font-weight="400" text-anchor="middle">30%</text>
+<line x1="328.600" y1="34.000" x2="328.600" y2="286.000" stroke="#b8c9d0" stroke-width="1"/>
+<text x="328.60" y="309.00" font-size="14" fill="#516b7b" font-weight="400" text-anchor="middle">40%</text>
+<line x1="380.000" y1="34.000" x2="380.000" y2="286.000" stroke="#b8c9d0" stroke-width="1"/>
+<text x="380.00" y="309.00" font-size="14" fill="#516b7b" font-weight="400" text-anchor="middle">50%</text>
+<rect x="433.000" y="34.000" width="77.250" height="252.000" fill="#e8eff3" opacity="1"/>
+<line x1="433.000" y1="34.000" x2="433.000" y2="286.000" stroke="#b8c9d0" stroke-width="1"/>
+<text x="433.00" y="309.00" font-size="14" fill="#516b7b" font-weight="400" text-anchor="middle">0%</text>
+<line x1="510.250" y1="34.000" x2="510.250" y2="286.000" stroke="#516b7b" stroke-width="1.4" stroke-dasharray="4 3"/>
+<text x="510.25" y="309.00" font-size="14" fill="#516b7b" font-weight="400" text-anchor="middle">1%</text>
+<line x1="587.500" y1="34.000" x2="587.500" y2="286.000" stroke="#b8c9d0" stroke-width="1"/>
+<text x="587.50" y="309.00" font-size="14" fill="#516b7b" font-weight="400" text-anchor="middle">2%</text>
+<line x1="664.750" y1="34.000" x2="664.750" y2="286.000" stroke="#b8c9d0" stroke-width="1"/>
+<text x="664.75" y="309.00" font-size="14" fill="#516b7b" font-weight="400" text-anchor="middle">3%</text>
+<line x1="742.000" y1="34.000" x2="742.000" y2="286.000" stroke="#b8c9d0" stroke-width="1"/>
+<text x="742.00" y="309.00" font-size="14" fill="#516b7b" font-weight="400" text-anchor="middle">4%</text>
+<text x="3.00" y="72.00" font-size="15" fill="#122b3b" font-weight="700" text-anchor="start">32</text>
+<text x="108.00" y="56.00" font-size="14" fill="#325a91" font-weight="700" text-anchor="end">FP32</text>
+<line x1="329.366" y1="51.000" x2="338.349" y2="51.000" stroke="#325a91" stroke-width="2"/>
+<line x1="329.366" y1="45.000" x2="329.366" y2="57.000" stroke="#325a91" stroke-width="1.5"/>
+<line x1="338.349" y1="45.000" x2="338.349" y2="57.000" stroke="#325a91" stroke-width="1.5"/>
+<circle cx="331.777" cy="51.000" r="5" fill="#325a91"/>
+<text x="319.37" y="56.00" font-size="14" fill="#325a91" font-weight="600" text-anchor="end">40.62</text>
+<line x1="553.471" y1="51.000" x2="581.828" y2="51.000" stroke="#325a91" stroke-width="2"/>
+<line x1="553.471" y1="45.000" x2="553.471" y2="57.000" stroke="#325a91" stroke-width="1.5"/>
+<line x1="581.828" y1="45.000" x2="581.828" y2="57.000" stroke="#325a91" stroke-width="1.5"/>
+<circle cx="567.809" cy="51.000" r="5" fill="#325a91"/>
+<text x="543.47" y="56.00" font-size="14" fill="#325a91" font-weight="600" text-anchor="end">1.75</text>
+<text x="108.00" y="89.00" font-size="14" fill="#b44218" font-weight="700" text-anchor="end">AMP</text>
+<line x1="325.810" y1="84.000" x2="332.407" y2="84.000" stroke="#b44218" stroke-width="2"/>
+<line x1="325.810" y1="78.000" x2="325.810" y2="90.000" stroke="#b44218" stroke-width="1.5"/>
+<line x1="332.407" y1="78.000" x2="332.407" y2="90.000" stroke="#b44218" stroke-width="1.5"/>
+<path fill="#b44218" d="M328.07 79.00l5 5l-5 5l-5 -5z"/>
+<text x="315.81" y="89.00" font-size="14" fill="#b44218" font-weight="600" text-anchor="end">39.90</text>
+<line x1="655.234" y1="84.000" x2="717.637" y2="84.000" stroke="#b44218" stroke-width="2"/>
+<line x1="655.234" y1="78.000" x2="655.234" y2="90.000" stroke="#b44218" stroke-width="1.5"/>
+<line x1="717.637" y1="78.000" x2="717.637" y2="90.000" stroke="#b44218" stroke-width="1.5"/>
+<path fill="#b44218" d="M691.87 79.00l5 5l-5 5l-5 -5z"/>
+<text x="645.23" y="89.00" font-size="14" fill="#b44218" font-weight="600" text-anchor="end">3.35</text>
+<text x="3.00" y="160.00" font-size="15" fill="#122b3b" font-weight="700" text-anchor="start">1,000</text>
+<text x="108.00" y="144.00" font-size="14" fill="#325a91" font-weight="700" text-anchor="end">FP32</text>
+<line x1="315.878" y1="139.000" x2="325.612" y2="139.000" stroke="#325a91" stroke-width="2"/>
+<line x1="315.878" y1="133.000" x2="315.878" y2="145.000" stroke="#325a91" stroke-width="1.5"/>
+<line x1="325.612" y1="133.000" x2="325.612" y2="145.000" stroke="#325a91" stroke-width="1.5"/>
+<circle cx="319.668" cy="139.000" r="5" fill="#325a91"/>
+<text x="305.88" y="144.00" font-size="14" fill="#325a91" font-weight="600" text-anchor="end">38.26</text>
+<line x1="474.902" y1="139.000" x2="488.668" y2="139.000" stroke="#325a91" stroke-width="2"/>
+<line x1="474.902" y1="133.000" x2="474.902" y2="145.000" stroke="#325a91" stroke-width="1.5"/>
+<line x1="488.668" y1="133.000" x2="488.668" y2="145.000" stroke="#325a91" stroke-width="1.5"/>
+<circle cx="483.139" cy="139.000" r="5" fill="#325a91"/>
+<text x="500.67" y="144.00" font-size="14" fill="#325a91" font-weight="600" text-anchor="start">0.65</text>
+<text x="108.00" y="177.00" font-size="14" fill="#b44218" font-weight="700" text-anchor="end">AMP</text>
+<line x1="309.941" y1="172.000" x2="316.539" y2="172.000" stroke="#b44218" stroke-width="2"/>
+<line x1="309.941" y1="166.000" x2="309.941" y2="178.000" stroke="#b44218" stroke-width="1.5"/>
+<line x1="316.539" y1="166.000" x2="316.539" y2="178.000" stroke="#b44218" stroke-width="1.5"/>
+<path fill="#b44218" d="M312.38 167.00l5 5l-5 5l-5 -5z"/>
+<text x="299.94" y="177.00" font-size="14" fill="#b44218" font-weight="600" text-anchor="end">36.84</text>
+<line x1="627.176" y1="172.000" x2="672.567" y2="172.000" stroke="#b44218" stroke-width="2"/>
+<line x1="627.176" y1="166.000" x2="627.176" y2="178.000" stroke="#b44218" stroke-width="1.5"/>
+<line x1="672.567" y1="166.000" x2="672.567" y2="178.000" stroke="#b44218" stroke-width="1.5"/>
+<path fill="#b44218" d="M645.00 167.00l5 5l-5 5l-5 -5z"/>
+<text x="617.18" y="177.00" font-size="14" fill="#b44218" font-weight="600" text-anchor="end">2.74</text>
+<text x="3.00" y="248.00" font-size="15" fill="#122b3b" font-weight="700" text-anchor="start">2,000</text>
+<text x="108.00" y="232.00" font-size="14" fill="#325a91" font-weight="700" text-anchor="end">FP32</text>
+<line x1="303.151" y1="227.000" x2="321.632" y2="227.000" stroke="#325a91" stroke-width="2"/>
+<line x1="303.151" y1="221.000" x2="303.151" y2="233.000" stroke="#325a91" stroke-width="1.5"/>
+<line x1="321.632" y1="221.000" x2="321.632" y2="233.000" stroke="#325a91" stroke-width="1.5"/>
+<circle cx="309.326" cy="227.000" r="5" fill="#325a91"/>
+<text x="293.15" y="232.00" font-size="14" fill="#325a91" font-weight="600" text-anchor="end">36.25</text>
+<line x1="473.047" y1="227.000" x2="494.445" y2="227.000" stroke="#325a91" stroke-width="2"/>
+<line x1="473.047" y1="221.000" x2="473.047" y2="233.000" stroke="#325a91" stroke-width="1.5"/>
+<line x1="494.445" y1="221.000" x2="494.445" y2="233.000" stroke="#325a91" stroke-width="1.5"/>
+<circle cx="480.129" cy="227.000" r="5" fill="#325a91"/>
+<text x="506.45" y="232.00" font-size="14" fill="#325a91" font-weight="600" text-anchor="start">0.61</text>
+<text x="108.00" y="265.00" font-size="14" fill="#b44218" font-weight="700" text-anchor="end">AMP</text>
+<line x1="299.796" y1="260.000" x2="305.500" y2="260.000" stroke="#b44218" stroke-width="2"/>
+<line x1="299.796" y1="254.000" x2="299.796" y2="266.000" stroke="#b44218" stroke-width="1.5"/>
+<line x1="305.500" y1="254.000" x2="305.500" y2="266.000" stroke="#b44218" stroke-width="1.5"/>
+<path fill="#b44218" d="M302.42 255.00l5 5l-5 5l-5 -5z"/>
+<text x="289.80" y="265.00" font-size="14" fill="#b44218" font-weight="600" text-anchor="end">34.91</text>
+<line x1="599.343" y1="260.000" x2="643.300" y2="260.000" stroke="#b44218" stroke-width="2"/>
+<line x1="599.343" y1="254.000" x2="599.343" y2="266.000" stroke="#b44218" stroke-width="1.5"/>
+<line x1="643.300" y1="254.000" x2="643.300" y2="266.000" stroke="#b44218" stroke-width="1.5"/>
+<path fill="#b44218" d="M620.95 255.00l5 5l-5 5l-5 -5z"/>
+<text x="589.34" y="265.00" font-size="14" fill="#b44218" font-weight="600" text-anchor="end">2.43</text>
+</svg>

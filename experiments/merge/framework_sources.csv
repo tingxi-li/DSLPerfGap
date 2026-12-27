@@ -1,0 +1,41 @@
+pr,op,url,where,kind,matched,note
+3853,softmax,https://github.com/Oneflow-Inc/oneflow/pull/3853,body/title,proxy,0,"block size and arithmetic, no example"
+3987,prelu,https://github.com/Oneflow-Inc/oneflow/pull/3987,body/title,proxy,0,"ResNet throughput only, early feature map proxy"
+4058,softmax,https://github.com/Oneflow-Inc/oneflow/pull/4058,body,variant,9,"half forward variants versus cuDNN, shared fused path through 8192"
+4977,softmax,https://github.com/Oneflow-Inc/oneflow/pull/4977,body/title,proxy,0,small width below one warp
+6842,layer,https://github.com/Oneflow-Inc/oneflow/pull/6842,body/title,proxy,0,"Welford and piecewise dispatch, shared affine subset"
+6869,prelu,https://github.com/Oneflow-Inc/oneflow/pull/6869,body/title,proxy,0,"shape from fp16 example, common precision fp32"
+7351,gather,https://github.com/Oneflow-Inc/oneflow/pull/7351,body/title,proxy,0,"no body, embedding-like retrieval"
+7381,segment,https://github.com/Oneflow-Inc/oneflow/pull/7381,body/title,proxy,0,"no body, four updates per bin on average"
+9195,layer,https://github.com/Oneflow-Inc/oneflow/pull/9195,body,shape,12,"forward padding table, dtype inferred from byte counts"
+9373,group,https://github.com/Oneflow-Inc/oneflow/pull/9373,body/title,proxy,0,"NHWC stated, U-Net-like size"
+9518,layer,https://github.com/Oneflow-Inc/oneflow/pull/9518,body/title,proxy,0,"half shared memory, above warp range"
+10009,topk,https://github.com/Oneflow-Inc/oneflow/pull/10009,body/title,proxy,0,"one row stated, k above both heap thresholds"
+21087,topk,https://github.com/PaddlePaddle/Paddle/pull/21087,body/title,proxy,0,"200000 values, k and dtype assumed"
+28458,gather,https://github.com/PaddlePaddle/Paddle/pull/28458,body/title,proxy,0,"profile, no shape in prose, V2 axis path"
+29404,softmax,https://github.com/PaddlePaddle/Paddle/pull/29404,body/title,proxy,0,"short sequence, eligible width and multiple of four"
+30217,softmax,https://github.com/PaddlePaddle/Paddle/pull/30217,image0,pair,12,all 12 displayed fp16 rows
+30403,topk,https://github.com/PaddlePaddle/Paddle/pull/30403,body/title,proxy,0,"reported [20,242991] axis 0, k and dtype assumed"
+31630,logsoftmax,https://github.com/PaddlePaddle/Paddle/pull/31630,body/title,proxy,0,"final axis at stated limit, fp32 shared by both"
+31821,softmax,https://github.com/PaddlePaddle/Paddle/pull/31821,body/title,proxy,0,"vector load, short last axis"
+32396,logsoftmax,https://github.com/PaddlePaddle/Paddle/pull/32396,body,pair,2,both fp32 benchmarks
+38602,softmax,https://github.com/PaddlePaddle/Paddle/pull/38602,body,pair,4,both axis configurations and both dtypes
+38992,logsoftmax,https://github.com/PaddlePaddle/Paddle/pull/38992,body,pair,10,all five axis configurations and both dtypes
+39167,layer,https://github.com/PaddlePaddle/Paddle/pull/39167,body,shape,10,"standalone table, hidden width 1024, fp16 assumed"
+39596,group,https://github.com/PaddlePaddle/Paddle/pull/39596,body,shape,20,"20 NCHW examples, fp32 assumed"
+40612,logsoftmax,https://github.com/PaddlePaddle/Paddle/pull/40612,body/title,proxy,0,"config IDs without shapes, use earlier non-final case"
+40941,topk,https://github.com/PaddlePaddle/Paddle/pull/40941,body,pair,3,"three vectors, largest and sorted assumed"
+43118,layer,https://github.com/PaddlePaddle/Paddle/pull/43118,image0,proxy,0,"first fp16 column in screenshot, no row count"
+43226,fused_layer,https://github.com/PaddlePaddle/Paddle/pull/43226,body/title,proxy,0,"reported width 3072, assumed rows and dtype"
+45312,topk,https://github.com/PaddlePaddle/Paddle/pull/45312,image0,pair,8,"eight matrices, largest and sorted assumed"
+46535,softmax,https://github.com/PaddlePaddle/Paddle/pull/46535,image0,pair,4,four A100 examples
+50362,layer,https://github.com/PaddlePaddle/Paddle/pull/50362,body,flag,8,eight shapes measured with default first and opt-in separately
+51131,prelu,https://github.com/PaddlePaddle/Paddle/pull/51131,body,pair,4,"both shared and channel weights, channel first assumed"
+65711,fused_layer,https://github.com/PaddlePaddle/Paddle/pull/65711,body/title,proxy,0,"quantized output with residual and bias, first named operator"
+72225,gather,https://github.com/PaddlePaddle/Paddle/pull/72225,body,pair,9,"all nine fp16 examples, int32 iid indices, including GPUGather on axis zero"
+72623,gather_nd,https://github.com/PaddlePaddle/Paddle/pull/72623,body,shape,4,"depth-two index rows only, index leading dims folded, types assumed"
+76890,layer,https://github.com/PaddlePaddle/Paddle/pull/76890,body/title,proxy,0,"first registered width, inside new lookup gate"
+77098,rms,https://github.com/PaddlePaddle/Paddle/pull/77098,image0,pair,24,"24 displayed forward rows, sequence folded into batch"
+77337,layer,https://github.com/PaddlePaddle/Paddle/pull/77337,body/title,proxy,0,first remaining registered width in restricted lookup
+78321,layer,https://github.com/PaddlePaddle/Paddle/pull/78321,image1+image0,flag,27,"target width 1152 first, unique flattened shapes, default only"
+78409,topk,https://github.com/PaddlePaddle/Paddle/pull/78409,image1,pair,10,"displayed A100 fp32 rows with 1 < k < n/4, sorted assumed"

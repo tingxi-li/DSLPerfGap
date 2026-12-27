@@ -1,0 +1,148 @@
+frame,pr,index,ordinal,device,metric,before_line,after_line,approx,basis,speedup,note
+I,10441,0,0,RTX 3090 Ti,latency,15,10,0,reported,3.016260162601626,ggml_public in microseconds
+I,10441,17,17,RTX 3090 Ti,latency,16,11,0,reported,28.255681818181817,ggml_public in microseconds
+I,10441,18,18,RTX 3090 Ti,latency,17,12,0,reported,109.14877024595081,ggml_public in microseconds
+I,18362,0,0,not stated,latency,5,13,0,reported,1.2988929889298892,ggml_public in microseconds
+I,18362,17,17,not stated,latency,6,14,0,reported,1.6064981949458483,ggml_public in microseconds
+I,18362,18,18,not stated,latency,7,15,0,reported,3.0060483870967745,ggml_public in microseconds
+I,18362,19,19,not stated,latency,8,16,0,reported,3.202738910389997,ggml_public in microseconds
+I,18930,0,0,RTX PRO 6000 Blackwell Max-Q,latency,11,23,0,reported,0.9970096300050684,ggml_public in microseconds
+I,18930,17,17,RTX PRO 6000 Blackwell Max-Q,latency,12,24,0,reported,1.087754588886095,ggml_public in microseconds
+I,18930,18,18,RTX PRO 6000 Blackwell Max-Q,latency,13,25,0,reported,1.0026245284050523,ggml_public in microseconds
+I,33137,0,0,RTX 5090,latency,11,11,0,reported,1.2298850574712645,ggml_public in microseconds
+I,33137,21,21,RTX 5090,latency,11,11,0,reported,1.7703349282296652,ggml_public in microseconds
+I,33137,22,22,RTX 5090,latency,11,11,0,reported,2.047016274864376,ggml_public in microseconds
+I,33137,0,0,GB10,latency,12,12,0,reported,1.1473684210526318,ggml_public in microseconds
+I,33137,21,21,GB10,latency,12,12,0,reported,2.024390243902439,ggml_public in microseconds
+I,33137,22,22,GB10,latency,12,12,0,reported,1.0567465321563683,ggml_public in microseconds
+I,33137,17,17,RTX 5090,latency,13,13,0,reported,1.208791208791209,ggml_public in microseconds
+I,33137,19,19,RTX 5090,latency,13,13,0,reported,1.6551724137931034,ggml_public in microseconds
+I,33137,23,23,RTX 5090,latency,13,13,0,reported,1.8188854489164086,ggml_public in microseconds
+I,33137,17,17,GB10,latency,14,14,0,reported,1.13,ggml_public in microseconds
+I,33137,19,19,GB10,latency,14,14,0,reported,1.8512396694214874,ggml_public in microseconds
+I,33137,23,23,GB10,latency,14,14,0,reported,0.9856011519078474,ggml_public in microseconds
+J,4233,0,0,unspecified,latency,11,11,0,reported,1.1536719271877087,fp32 assumed
+J,4233,17,1,unspecified,latency,12,12,0,reported,2.0971783406518867,fp32 assumed
+J,4233,18,2,unspecified,latency,13,13,0,reported,2.8284505879925725,fp32 assumed
+J,9648,0,0,unspecified,latency,6,17,1,reported,50.0,approximate values and fp32 assumed
+J,10891,0,0,A100,latency,6,6,0,reported,2.149562612750604,interpret permutation as 0 2 1
+J,10891,17,1,A100,latency,7,7,0,reported,1.1475993932338517,interpret permutation as 0 2 1
+J,11053,0,0,V100,cycles,7,8,0,reported,99.37301406380995,fp32 assumed and V100 label from first table
+J,11053,17,1,V100,cycles,7,8,0,reported,98.54699702682706,fp32 assumed and V100 label from first table
+J,11053,18,2,V100,cycles,7,8,0,reported,101.3561737510108,fp32 assumed and V100 label from first table
+J,11053,19,3,V100,cycles,7,8,0,reported,101.42634315758265,fp32 assumed and V100 label from first table
+J,11053,20,4,V100,cycles,15,18,0,reported,1.4991579656449983,fp32 assumed and V100 label from first table
+J,11053,21,5,V100,cycles,15,18,0,reported,1.7859827256543812,fp32 assumed and V100 label from first table
+J,11053,22,6,V100,cycles,15,18,0,reported,1.8038460288045775,fp32 assumed and V100 label from first table
+J,11053,23,7,V100,cycles,15,18,0,reported,1.8344438877755511,fp32 assumed and V100 label from first table
+J,11053,24,8,V100,cycles,15,18,0,reported,1.8469355017470586,fp32 assumed and V100 label from first table
+J,11053,25,9,V100,cycles,15,18,0,reported,1.8863259757220237,fp32 assumed and V100 label from first table
+J,11053,26,10,V100,cycles,25,28,0,reported,1.5685978267185774,fp32 assumed and V100 label from first table
+J,11053,27,11,V100,cycles,25,28,0,reported,1.5635839611670121,fp32 assumed and V100 label from first table
+J,11053,28,12,V100,cycles,25,28,0,reported,1.6911101642936404,fp32 assumed and V100 label from first table
+J,11053,29,13,V100,cycles,25,28,0,reported,1.6916720986384877,fp32 assumed and V100 label from first table
+J,11053,30,14,V100,cycles,25,28,0,reported,1.7939484338376306,fp32 assumed and V100 label from first table
+J,11053,31,15,V100,cycles,25,28,0,reported,1.766989113244019,fp32 assumed and V100 label from first table
+J,11053,32,16,V100,cycles,25,28,0,reported,1.833271598803856,fp32 assumed and V100 label from first table
+J,11053,33,17,V100,cycles,25,28,0,reported,1.957131571225425,fp32 assumed and V100 label from first table
+J,13641,0,0,V100,cycles,9,9,0,reported,1.1940720046030577,fp32 assumed
+J,13641,17,1,V100,cycles,10,10,0,reported,1.3173345998285801,fp32 assumed
+K,46170,0,2,V100,latency,78,65,0,reported,1.4552273548734571,forward only
+K,46170,17,0,V100,latency,72,59,0,reported,1.0006790688397298,forward only
+K,46170,18,1,V100,latency,75,62,0,reported,1.004816955416572,forward only
+K,67977,0,0,Volta,latency,2,2,1,reported,3.673469387755102,approximate with two dtype alternatives
+K,67977,17,1,Volta,latency,2,2,1,reported,3.673469387755102,approximate with two dtype alternatives
+K,122970,0,93,A100,throughput,24,40,0,reported,1.5156675036101268,row count and precision from linked example
+K,122970,17,0,A100,throughput,18,34,0,reported,1.0114942733045558,row count and precision from linked example
+K,122970,18,1,A100,throughput,19,35,0,reported,0.9699247994107131,row count and precision from linked example
+K,122970,19,2,A100,throughput,20,36,0,reported,1.0032948222225468,row count and precision from linked example
+K,122970,20,3,A100,throughput,21,37,0,reported,0.9811066258625933,row count and precision from linked example
+K,122970,21,4,A100,throughput,22,38,0,reported,1.0024813364324967,row count and precision from linked example
+K,122970,110,94,A100,throughput,25,41,0,reported,1.419767718808534,row count and precision from linked example
+K,122970,111,95,A100,throughput,26,42,0,reported,1.4412939378198937,row count and precision from linked example
+K,122970,112,96,A100,throughput,27,43,0,reported,1.4758614127900282,row count and precision from linked example
+K,122970,113,97,A100,throughput,28,44,0,reported,1.504286408436957,row count and precision from linked example
+L,97090,0,0,RTX 3080,latency,43,43,0,release,1.5311510031678988,float histogram only
+L,97090,17,1,RTX 3080,latency,44,44,0,release,1.1446945337620578,float histogram only
+L,97090,18,2,RTX 3080,latency,45,45,0,release,2.47276688453159,float histogram only
+L,97090,19,3,RTX 3080,latency,46,46,0,release,1.3223684210526316,float histogram only
+L,97090,20,4,RTX 3080,latency,47,47,0,release,1.7203389830508475,float histogram only
+L,97090,21,5,RTX 3080,latency,48,48,0,release,3.7009345794392523,float histogram only
+L,97090,22,6,RTX 3080,latency,49,49,0,release,1.4885496183206106,float histogram only
+L,97090,23,7,RTX 3080,latency,50,50,0,release,1.1125722422313427,float histogram only
+L,97090,24,8,RTX 3080,latency,51,51,0,release,6.069395017793594,float histogram only
+L,97090,25,9,RTX 3080,latency,52,52,0,release,1.0091307523739956,float histogram only
+L,97090,26,10,RTX 3080,latency,53,53,0,release,6.572232645403377,float histogram only
+L,97090,27,11,RTX 3080,latency,54,54,0,release,16.323284823284826,float histogram only
+L,103314,0,0,A100,latency,10,10,0,custom,1.688702928870293,fp32 assumed
+L,103314,17,1,A100,latency,11,11,0,custom,1.7635760018970834,fp32 assumed
+L,103314,18,2,A100,latency,12,12,0,custom,1.5060151891928222,fp32 assumed
+L,103314,19,3,A100,latency,13,13,0,custom,1.2955225823246128,fp32 assumed
+L,103314,20,4,A100,latency,14,14,0,custom,1.296484099093993,fp32 assumed
+L,103314,21,5,A100,latency,15,15,0,custom,1.2822912035913994,fp32 assumed
+L,103314,22,6,A100,latency,16,16,0,custom,1.3470588235294116,fp32 assumed
+L,103314,23,7,A100,latency,17,17,0,custom,1.209090909090909,fp32 assumed
+L,103314,24,8,A100,latency,18,18,0,custom,1.2861356932153394,fp32 assumed
+L,103314,25,9,A100,latency,19,19,0,custom,1.3912408759124086,fp32 assumed
+L,103314,26,10,A100,latency,20,20,0,custom,1.1971816577581138,fp32 assumed
+L,103314,27,11,A100,latency,21,21,0,custom,1.178995494082889,fp32 assumed
+L,115013,0,0,RTX 3080,latency,13,13,0,release,3.821428571428571,"upper triangle, duplicates retained"
+L,115013,17,1,RTX 3080,latency,14,14,0,release,3.7241379310344827,"upper triangle, duplicates retained"
+L,115013,17,26,RTX 3080,latency,42,42,0,release,3.7241379310344827,"upper triangle, duplicates retained"
+L,115013,18,2,RTX 3080,latency,15,15,0,release,2.5333333333333337,"upper triangle, duplicates retained"
+L,115013,18,21,RTX 3080,latency,36,36,0,release,2.5333333333333337,"upper triangle, duplicates retained"
+L,115013,19,3,RTX 3080,latency,16,16,0,release,2.0975609756097557,"upper triangle, duplicates retained"
+L,115013,20,4,RTX 3080,latency,17,17,0,release,1.9821428571428572,"upper triangle, duplicates retained"
+L,115013,21,5,RTX 3080,latency,18,18,0,release,2.204081632653061,"upper triangle, duplicates retained"
+L,115013,21,29,RTX 3080,latency,45,45,0,release,2.204081632653061,"upper triangle, duplicates retained"
+L,115013,22,6,RTX 3080,latency,19,19,0,release,1.2747252747252749,"upper triangle, duplicates retained"
+L,115013,22,24,RTX 3080,latency,39,39,0,release,1.2747252747252749,"upper triangle, duplicates retained"
+L,115013,23,7,RTX 3080,latency,20,20,0,release,0.9943181818181818,"upper triangle, duplicates retained"
+L,115013,24,8,RTX 3080,latency,22,22,0,release,2.5659163987138265,"upper triangle, duplicates retained"
+L,115013,25,9,RTX 3080,latency,23,23,0,release,2.347826086956522,"upper triangle, duplicates retained"
+L,115013,26,10,RTX 3080,latency,24,24,0,release,2.347826086956522,"upper triangle, duplicates retained"
+L,115013,27,11,RTX 3080,latency,25,25,0,release,2.9210526315789473,"upper triangle, duplicates retained"
+L,115013,28,12,RTX 3080,latency,26,26,0,release,1.7586206896551722,"upper triangle, duplicates retained"
+L,115013,29,13,RTX 3080,latency,27,27,0,release,2.0,"upper triangle, duplicates retained"
+L,115013,30,14,RTX 3080,latency,28,28,0,release,1.3044189852700492,"upper triangle, duplicates retained"
+L,115013,31,15,RTX 3080,latency,29,29,0,release,1.3333333333333333,"upper triangle, duplicates retained"
+L,115013,32,16,RTX 3080,latency,30,30,0,release,1.3181818181818183,"upper triangle, duplicates retained"
+L,115013,33,17,RTX 3080,latency,31,31,0,release,1.2258064516129032,"upper triangle, duplicates retained"
+L,115013,34,18,RTX 3080,latency,32,32,0,release,1.4166666666666667,"upper triangle, duplicates retained"
+L,115013,35,19,RTX 3080,latency,33,33,0,release,1.2295081967213115,"upper triangle, duplicates retained"
+L,115013,36,20,RTX 3080,latency,35,35,0,release,2.5135135135135136,"upper triangle, duplicates retained"
+L,115013,37,22,RTX 3080,latency,37,37,0,release,2.6037735849056607,"upper triangle, duplicates retained"
+L,115013,38,23,RTX 3080,latency,38,38,0,release,1.065934065934066,"upper triangle, duplicates retained"
+L,115013,39,25,RTX 3080,latency,40,40,0,release,1.5555555555555558,"upper triangle, duplicates retained"
+L,115013,40,27,RTX 3080,latency,43,43,0,release,2.452380952380952,"upper triangle, duplicates retained"
+L,115013,41,28,RTX 3080,latency,44,44,0,release,5.7,"upper triangle, duplicates retained"
+L,115013,42,30,RTX 3080,latency,46,46,0,release,2.6666666666666665,"upper triangle, duplicates retained"
+L,115013,43,31,RTX 3080,latency,47,47,0,release,1.9827586206896552,"upper triangle, duplicates retained"
+L,125362,0,0,unspecified,latency,14,34,0,reported,1.9342564925894543,"unit stride and dilation, no padding or bias assumed"
+L,125362,17,1,unspecified,latency,14,34,0,reported,0.9896805319737144,"unit stride and dilation, no padding or bias assumed"
+L,125362,18,2,unspecified,latency,15,35,0,reported,1.9212464356013264,"unit stride and dilation, no padding or bias assumed"
+L,125362,19,3,unspecified,latency,15,35,0,reported,1.0003559281816026,"unit stride and dilation, no padding or bias assumed"
+L,125362,20,4,unspecified,latency,16,36,0,reported,1.461841474883333,"unit stride and dilation, no padding or bias assumed"
+L,125362,21,5,unspecified,latency,16,36,0,reported,0.9968256232835182,"unit stride and dilation, no padding or bias assumed"
+L,125362,22,6,unspecified,latency,17,37,0,reported,1.4319948849104858,"unit stride and dilation, no padding or bias assumed"
+L,125362,23,7,unspecified,latency,17,37,0,reported,0.9924431950068346,"unit stride and dilation, no padding or bias assumed"
+L,125362,24,8,unspecified,latency,18,38,0,reported,1.4597248448880498,"unit stride and dilation, no padding or bias assumed"
+L,125362,25,9,unspecified,latency,18,38,0,reported,0.9969475219056184,"unit stride and dilation, no padding or bias assumed"
+L,125362,26,10,unspecified,latency,19,39,0,reported,1.688750337124998,"unit stride and dilation, no padding or bias assumed"
+L,125362,27,11,unspecified,latency,19,39,0,reported,1.8029335586365463,"unit stride and dilation, no padding or bias assumed"
+L,125362,28,12,unspecified,latency,20,40,0,reported,1.4668314155533246,"unit stride and dilation, no padding or bias assumed"
+L,125362,29,13,unspecified,latency,20,40,0,reported,1.1140483956610787,"unit stride and dilation, no padding or bias assumed"
+L,125362,30,14,unspecified,latency,21,41,0,reported,1.373454057213628,"unit stride and dilation, no padding or bias assumed"
+L,125362,31,15,unspecified,latency,21,41,0,reported,1.0002013445340552,"unit stride and dilation, no padding or bias assumed"
+L,125362,32,16,unspecified,latency,22,42,0,reported,1.4384844696605443,"unit stride and dilation, no padding or bias assumed"
+L,125362,33,17,unspecified,latency,22,42,0,reported,0.9917022101589764,"unit stride and dilation, no padding or bias assumed"
+L,125362,34,18,unspecified,latency,23,43,0,reported,1.9566796956367245,"unit stride and dilation, no padding or bias assumed"
+L,125362,35,19,unspecified,latency,23,43,0,reported,0.9871093060215435,"unit stride and dilation, no padding or bias assumed"
+L,125362,36,20,unspecified,latency,24,44,0,reported,1.9526781870733658,"unit stride and dilation, no padding or bias assumed"
+L,125362,37,21,unspecified,latency,24,44,0,reported,0.9998457504241863,"unit stride and dilation, no padding or bias assumed"
+L,125362,38,22,unspecified,latency,25,45,0,reported,1.0115732843458862,"unit stride and dilation, no padding or bias assumed"
+L,125362,39,23,unspecified,latency,25,45,0,reported,0.9901396229391812,"unit stride and dilation, no padding or bias assumed"
+L,125362,40,24,unspecified,latency,26,46,0,reported,1.2938775510204081,"unit stride and dilation, no padding or bias assumed"
+L,125362,41,25,unspecified,latency,26,46,0,reported,1.0132450331125828,"unit stride and dilation, no padding or bias assumed"
+L,125362,42,26,unspecified,latency,27,47,0,reported,1.0102581637886818,"unit stride and dilation, no padding or bias assumed"
+L,125362,43,27,unspecified,latency,27,47,0,reported,1.0084084084084084,"unit stride and dilation, no padding or bias assumed"

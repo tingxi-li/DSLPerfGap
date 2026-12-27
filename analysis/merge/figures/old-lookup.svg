@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 776 281" font-family="Lato, Noto Sans CJK SC, sans-serif" role="img"><title>原生查表耗时随词表行频次变化</title>
+<rect x="0.000" y="0.000" width="776.000" height="281.000" fill="#ffffff" opacity="1"/>
+<text x="0.00" y="16.00" font-size="15" fill="#516b7b" font-weight="600" text-anchor="start">索引分布</text>
+<text x="136.00" y="16.00" font-size="15" fill="#122b3b" font-weight="700" text-anchor="start">四条请求展平，32,768 个位置 · μs</text>
+<text x="772.00" y="16.00" font-size="15" fill="#516b7b" font-weight="600" text-anchor="end">两次测量</text>
+<line x1="136.000" y1="29.000" x2="136.000" y2="248.000" stroke="#516b7b" stroke-width="1.4"/>
+<text x="136.00" y="268.00" font-size="14" fill="#122b3b" font-weight="700" text-anchor="middle">0</text>
+<line x1="237.165" y1="29.000" x2="237.165" y2="248.000" stroke="#b8c9d0" stroke-width="0.8"/>
+<text x="237.17" y="268.00" font-size="14" fill="#516b7b" font-weight="400" text-anchor="middle">20</text>
+<line x1="338.330" y1="29.000" x2="338.330" y2="248.000" stroke="#b8c9d0" stroke-width="0.8"/>
+<text x="338.33" y="268.00" font-size="14" fill="#516b7b" font-weight="400" text-anchor="middle">40</text>
+<line x1="439.495" y1="29.000" x2="439.495" y2="248.000" stroke="#b8c9d0" stroke-width="0.8"/>
+<text x="439.50" y="268.00" font-size="14" fill="#516b7b" font-weight="400" text-anchor="middle">60</text>
+<line x1="540.660" y1="29.000" x2="540.660" y2="248.000" stroke="#b8c9d0" stroke-width="0.8"/>
+<text x="540.66" y="268.00" font-size="14" fill="#516b7b" font-weight="400" text-anchor="middle">80</text>
+<line x1="641.825" y1="29.000" x2="641.825" y2="248.000" stroke="#b8c9d0" stroke-width="0.8"/>
+<text x="641.83" y="268.00" font-size="14" fill="#516b7b" font-weight="400" text-anchor="middle">100</text>
+<text x="0.00" y="53.00" font-size="16" fill="#122b3b" font-weight="400" text-anchor="start">真实索引</text>
+<rect x="136.000" y="40.000" width="305.599" height="16.000" fill="#e8eff3" opacity="1"/>
+<line x1="439.010" y1="40.000" x2="439.010" y2="48.000" stroke="#00746c" stroke-width="3"/>
+<line x1="444.189" y1="48.000" x2="444.189" y2="56.000" stroke="#00746c" stroke-width="3"/>
+<text x="772.00" y="53.00" font-size="16" fill="#00746c" font-weight="700" text-anchor="end">59.90 / 60.93</text>
+<text x="0.00" y="89.00" font-size="16" fill="#122b3b" font-weight="400" text-anchor="start">打乱顺序</text>
+<rect x="136.000" y="76.000" width="312.074" height="16.000" fill="#e8eff3" opacity="1"/>
+<line x1="446.779" y1="76.000" x2="446.779" y2="84.000" stroke="#00746c" stroke-width="3"/>
+<line x1="449.369" y1="84.000" x2="449.369" y2="92.000" stroke="#00746c" stroke-width="3"/>
+<text x="772.00" y="89.00" font-size="16" fill="#00746c" font-weight="700" text-anchor="end">61.44 / 61.95</text>
+<text x="0.00" y="125.00" font-size="16" fill="#122b3b" font-weight="400" text-anchor="start">重新编号</text>
+<rect x="136.000" y="112.000" width="305.599" height="16.000" fill="#e8eff3" opacity="1"/>
+<line x1="441.599" y1="112.000" x2="441.599" y2="120.000" stroke="#00746c" stroke-width="3"/>
+<line x1="441.599" y1="120.000" x2="441.599" y2="128.000" stroke="#00746c" stroke-width="3"/>
+<text x="772.00" y="125.00" font-size="16" fill="#00746c" font-weight="700" text-anchor="end">60.42 / 60.42</text>
+<text x="0.00" y="161.00" font-size="16" fill="#122b3b" font-weight="400" text-anchor="start">摊平频次</text>
+<rect x="136.000" y="148.000" width="336.677" height="16.000" fill="#e8eff3" opacity="1"/>
+<line x1="470.087" y1="148.000" x2="470.087" y2="156.000" stroke="#00746c" stroke-width="3"/>
+<line x1="475.267" y1="156.000" x2="475.267" y2="164.000" stroke="#00746c" stroke-width="3"/>
+<text x="772.00" y="161.00" font-size="16" fill="#00746c" font-weight="700" text-anchor="end">66.05 / 67.07</text>
+<text x="0.00" y="197.00" font-size="16" fill="#122b3b" font-weight="400" text-anchor="start">均匀随机</text>
+<rect x="136.000" y="184.000" width="486.887" height="16.000" fill="#e8eff3" opacity="1"/>
+<line x1="622.887" y1="184.000" x2="622.887" y2="192.000" stroke="#325a91" stroke-width="3"/>
+<line x1="622.887" y1="192.000" x2="622.887" y2="200.000" stroke="#325a91" stroke-width="3"/>
+<text x="772.00" y="197.00" font-size="16" fill="#325a91" font-weight="700" text-anchor="end">96.26 / 96.26</text>
+<text x="0.00" y="233.00" font-size="16" fill="#122b3b" font-weight="400" text-anchor="start">同一行</text>
+<rect x="136.000" y="220.000" width="233.084" height="16.000" fill="#e8eff3" opacity="1"/>
+<line x1="369.084" y1="220.000" x2="369.084" y2="228.000" stroke="#325a91" stroke-width="3"/>
+<line x1="369.084" y1="228.000" x2="369.084" y2="236.000" stroke="#325a91" stroke-width="3"/>
+<text x="772.00" y="233.00" font-size="16" fill="#325a91" font-weight="700" text-anchor="end">46.08 / 46.08</text>
+</svg>

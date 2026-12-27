@@ -1,0 +1,30 @@
+<section id="coverage-study" hidden>
+  <details id="coverage-detail">
+    <summary>多测几个输入，为什么还会漏报？</summary>
+    <p>固定后批放行的 39 项，逐个 PR 从 16 个留出输入中均匀无放回抽 k 个。完整测完，按第 0 轮决定，另两轮复核。所有规则拿到完全相同的一批结果。此处固定用 1.10× 和增时 20%，不跟随页顶筛选。</p>
+    <div class="section-head">
+      <label>确认回归的条件
+        <select id="width-method">
+          <option value="ordinary">两轮确认</option>
+          <option value="joint">同时校正</option>
+          <option value="both">同时校正，另查重复旧版</option>
+        </select>
+      </label>
+      <label><span>每项补测 <b id="width-current"></b> 个输入</span>
+        <input id="width-choice" type="range" min="1" max="16" value="8" step="1">
+      </label>
+    </div>
+    <div class="width-key"><b>按几何平均判定时漏报的 PR 数（满格 5 项）</b><span>没抽到</span><span>已报警却放行</span></div>
+    <div id="width-bars" role="group" aria-label="选择每个 PR 的补测数量"></div>
+    <p id="width-readout" aria-live="polite"></p>
+    <div class="table-wrap" tabindex="0" aria-label="各规则与在相同误拦上限下可调的均值门槛">
+      <table>
+        <thead><tr><th>规则</th><th>漏报</th><th>误拦</th><th>拦下回归</th><th>最优固定门槛</th><th>混合上界</th></tr></thead>
+        <tbody id="width-comparison"></tbody>
+      </table>
+    </div>
+    <p>各栏为 PR 数的期望，各分项独立保留三位小数。误拦指拒绝未确认回归的 PR，其中可能有加速不足的改动。最后两栏给只用这 k 项几何平均加速的规则相同误拦配额，显示它最多能拦下多少有回归的 PR。先用全部已知结果选择最佳全局门槛，最后一栏还允许事先按概率混合多个门槛。</p>
+    <p>几何平均要求加速 ≥ 1.10×，逐项上限要求每项增时 ≤ 20%。同时校正按两轮全部计划的比值上下界分配 5% 显著性水平。这里的漏报分解中，已选中确认回归、但这些输入全都没有触发首轮报警的情况为零。不同子集重叠，不能当作更多独立样本。</p>
+  </details>
+</section>
+<script id="width-data" type="application/json">%%widthdata%%</script>

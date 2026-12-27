@@ -1,0 +1,33 @@
+BEGIN 40941 3 2026-12-26T19:16:29+00:00
+start 40941 3 1 40 35
+start 40941 3 2 40 12
+start 40941 3 3 40 24
+start 40941 3 4 40 1
+start 40941 3 5 40 25
+start 40941 3 6 40 22
+start 40941 3 7 40 20
+start 40941 3 8 40 29
+start 40941 3 9 40 4
+start 40941 3 10 40 0
+start 40941 3 11 40 14
+start 40941 3 12 40 33
+start 40941 3 13 40 8
+start 40941 3 14 40 36
+start 40941 3 15 40 6
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "/home/ubuntu/DSLPerfGap/experiments/merge/neighbors.py", line 131, in <module>
+    main(args)
+  File "/home/ubuntu/DSLPerfGap/experiments/merge/neighbors.py", line 109, in main
+    ok=evaluate(run,mod,q,r,env,a.smoke)
+       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ubuntu/DSLPerfGap/experiments/merge/neighbors.py", line 56, in evaluate
+    return mod.evaluate(run,q,**env,smoke=smoke)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ubuntu/DSLPerfGap/experiments/merge/framework.py", line 192, in evaluate
+    direct[name]()
+  File "/home/ubuntu/DSLPerfGap/experiments/merge/framework.py", line 111, in submit
+    raise LaunchError(code)
+experiments.merge.framework.LaunchError: operator error -900
+ERROR 40941 3 process exit 1

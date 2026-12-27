@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 776 294" font-family="Lato, Noto Sans CJK SC, sans-serif" role="img"><title>解码步长在代码与对话样本中的相对频率</title>
+<rect x="0.000" y="0.000" width="776.000" height="294.000" fill="#ffffff" opacity="1"/>
+<rect x="154.000" y="8.000" width="15.000" height="13.000" fill="#b44218" opacity="1"/>
+<text x="175.00" y="20.00" font-size="14" fill="#122b3b" font-weight="400" text-anchor="start">≤ 256</text>
+<rect x="287.000" y="8.000" width="15.000" height="13.000" fill="#325a91" opacity="1"/>
+<text x="308.00" y="20.00" font-size="14" fill="#122b3b" font-weight="400" text-anchor="start">257 至 1,024</text>
+<rect x="451.000" y="8.000" width="15.000" height="13.000" fill="#00746c" opacity="1"/>
+<text x="472.00" y="20.00" font-size="14" fill="#122b3b" font-weight="400" text-anchor="start">1,025 至 4,096</text>
+<rect x="627.000" y="8.000" width="15.000" height="13.000" fill="#122b3b" opacity="1"/>
+<text x="648.00" y="20.00" font-size="14" fill="#122b3b" font-weight="400" text-anchor="start">超过 4,096</text>
+<line x1="150.000" y1="33.000" x2="150.000" y2="257.000" stroke="#b8c9d0" stroke-width="0.9"/>
+<text x="150.00" y="277.00" font-size="14" fill="#516b7b" font-weight="400" text-anchor="middle">0%</text>
+<line x1="267.800" y1="33.000" x2="267.800" y2="257.000" stroke="#b8c9d0" stroke-width="0.9"/>
+<text x="267.80" y="277.00" font-size="14" fill="#516b7b" font-weight="400" text-anchor="middle">20%</text>
+<line x1="385.600" y1="33.000" x2="385.600" y2="257.000" stroke="#b8c9d0" stroke-width="0.9"/>
+<text x="385.60" y="277.00" font-size="14" fill="#516b7b" font-weight="400" text-anchor="middle">40%</text>
+<line x1="503.400" y1="33.000" x2="503.400" y2="257.000" stroke="#b8c9d0" stroke-width="0.9"/>
+<text x="503.40" y="277.00" font-size="14" fill="#516b7b" font-weight="400" text-anchor="middle">60%</text>
+<line x1="621.200" y1="33.000" x2="621.200" y2="257.000" stroke="#b8c9d0" stroke-width="0.9"/>
+<text x="621.20" y="277.00" font-size="14" fill="#516b7b" font-weight="400" text-anchor="middle">80%</text>
+<line x1="739.000" y1="33.000" x2="739.000" y2="257.000" stroke="#b8c9d0" stroke-width="0.9"/>
+<text x="739.00" y="277.00" font-size="14" fill="#516b7b" font-weight="400" text-anchor="middle">100%</text>
+<text x="135.00" y="61.00" font-size="15" fill="#122b3b" font-weight="700" text-anchor="end">代码 · 所有步</text>
+<rect x="150.000" y="44.000" width="69.542" height="23.000" fill="#b44218" opacity="1"/>
+<text x="184.77" y="60.00" font-size="13" fill="#ffffff" font-weight="700" text-anchor="middle">11.8</text>
+<rect x="219.542" y="44.000" width="141.791" height="23.000" fill="#325a91" opacity="1"/>
+<text x="290.44" y="60.00" font-size="13" fill="#ffffff" font-weight="700" text-anchor="middle">24.1</text>
+<rect x="361.333" y="44.000" width="292.635" height="23.000" fill="#00746c" opacity="1"/>
+<text x="507.65" y="60.00" font-size="13" fill="#ffffff" font-weight="700" text-anchor="middle">49.7</text>
+<rect x="653.968" y="44.000" width="85.032" height="23.000" fill="#122b3b" opacity="1"/>
+<text x="696.48" y="60.00" font-size="13" fill="#ffffff" font-weight="700" text-anchor="middle">14.4</text>
+<text x="135.00" y="94.00" font-size="15" fill="#122b3b" font-weight="400" text-anchor="end">代码 · 首步</text>
+<rect x="150.000" y="77.000" width="94.571" height="23.000" fill="#b44218" opacity="1"/>
+<text x="197.29" y="93.00" font-size="13" fill="#ffffff" font-weight="700" text-anchor="middle">16.1</text>
+<rect x="244.571" y="77.000" width="128.433" height="23.000" fill="#325a91" opacity="1"/>
+<text x="308.79" y="93.00" font-size="13" fill="#ffffff" font-weight="700" text-anchor="middle">21.8</text>
+<rect x="373.004" y="77.000" width="283.113" height="23.000" fill="#00746c" opacity="1"/>
+<text x="514.56" y="93.00" font-size="13" fill="#ffffff" font-weight="700" text-anchor="middle">48.1</text>
+<rect x="656.117" y="77.000" width="82.883" height="23.000" fill="#122b3b" opacity="1"/>
+<text x="697.56" y="93.00" font-size="13" fill="#ffffff" font-weight="700" text-anchor="middle">14.1</text>
+<text x="135.00" y="127.00" font-size="15" fill="#122b3b" font-weight="400" text-anchor="end">代码 · 长度等权</text>
+<rect x="150.000" y="110.000" width="19.303" height="23.000" fill="#b44218" opacity="1"/>
+<rect x="169.303" y="110.000" width="58.595" height="23.000" fill="#325a91" opacity="1"/>
+<text x="198.60" y="126.00" font-size="13" fill="#ffffff" font-weight="700" text-anchor="middle">9.9</text>
+<rect x="227.898" y="110.000" width="234.379" height="23.000" fill="#00746c" opacity="1"/>
+<text x="345.09" y="126.00" font-size="13" fill="#ffffff" font-weight="700" text-anchor="middle">39.8</text>
+<rect x="462.277" y="110.000" width="276.723" height="23.000" fill="#122b3b" opacity="1"/>
+<text x="600.64" y="126.00" font-size="13" fill="#ffffff" font-weight="700" text-anchor="middle">47.0</text>
+<text x="135.00" y="174.00" font-size="15" fill="#122b3b" font-weight="700" text-anchor="end">对话 · 所有步</text>
+<rect x="150.000" y="157.000" width="24.662" height="23.000" fill="#b44218" opacity="1"/>
+<rect x="174.662" y="157.000" width="111.917" height="23.000" fill="#325a91" opacity="1"/>
+<text x="230.62" y="173.00" font-size="13" fill="#ffffff" font-weight="700" text-anchor="middle">19.0</text>
+<rect x="286.579" y="157.000" width="438.924" height="23.000" fill="#00746c" opacity="1"/>
+<text x="506.04" y="173.00" font-size="13" fill="#ffffff" font-weight="700" text-anchor="middle">74.5</text>
+<rect x="725.504" y="157.000" width="13.496" height="23.000" fill="#122b3b" opacity="1"/>
+<text x="135.00" y="207.00" font-size="15" fill="#122b3b" font-weight="400" text-anchor="end">对话 · 首步</text>
+<rect x="150.000" y="190.000" width="79.107" height="23.000" fill="#b44218" opacity="1"/>
+<text x="189.55" y="206.00" font-size="13" fill="#ffffff" font-weight="700" text-anchor="middle">13.4</text>
+<rect x="229.107" y="190.000" width="218.799" height="23.000" fill="#325a91" opacity="1"/>
+<text x="338.51" y="206.00" font-size="13" fill="#ffffff" font-weight="700" text-anchor="middle">37.1</text>
+<rect x="447.906" y="190.000" width="278.441" height="23.000" fill="#00746c" opacity="1"/>
+<text x="587.13" y="206.00" font-size="13" fill="#ffffff" font-weight="700" text-anchor="middle">47.3</text>
+<rect x="726.348" y="190.000" width="12.652" height="23.000" fill="#122b3b" opacity="1"/>
+<text x="135.00" y="240.00" font-size="15" fill="#122b3b" font-weight="400" text-anchor="end">对话 · 长度等权</text>
+<rect x="150.000" y="223.000" width="21.140" height="23.000" fill="#b44218" opacity="1"/>
+<rect x="171.140" y="223.000" width="63.919" height="23.000" fill="#325a91" opacity="1"/>
+<text x="203.10" y="239.00" font-size="13" fill="#ffffff" font-weight="700" text-anchor="middle">10.9</text>
+<rect x="235.058" y="223.000" width="255.674" height="23.000" fill="#00746c" opacity="1"/>
+<text x="362.90" y="239.00" font-size="13" fill="#ffffff" font-weight="700" text-anchor="middle">43.4</text>
+<rect x="490.733" y="223.000" width="248.267" height="23.000" fill="#122b3b" opacity="1"/>
+<text x="614.87" y="239.00" font-size="13" fill="#ffffff" font-weight="700" text-anchor="middle">42.2</text>
+</svg>

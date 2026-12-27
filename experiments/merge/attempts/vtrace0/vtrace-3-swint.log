@@ -1,0 +1,5 @@
+swint 3 f16 16 11 / 11 seconds 1.58 {'ready': 190}
+swint 3 f32 16 11 / 11 seconds 1.04 {'ready': 380}
+swint 3 f16 1 40 / 40 seconds 1.71 {'ready': 823}
+swint 3 f32 1 40 / 40 seconds 1.6 {'ready': 1266}
+complete swint 3 {'ready': 1266}

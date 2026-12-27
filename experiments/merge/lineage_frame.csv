@@ -1,0 +1,204 @@
+project,series,sha,timestamp,title,pr,match,status
+vllm,unified,25d29fe0981237225acbef58ec57d5e8cee665fd,2026-12-17T14:59:18+08:00,[Perf][Attention] Optimize Triton unified attention for head_dim=512 and sliding-window decode (#60317),60317,1,include
+vllm,unified,211a61485c7db7d7463f498d87e467feb79ad530,2026-12-12T08:51:30+08:00,[Perf][Attention] Apply the causal sliding window in the V load at head size 256 in Triton unified attention (#69538),69538,1,include
+vllm,unified,eb42ba633eec9453f161e33494ae49d0284b12f2,2026-11-24T10:00:11-05:00,[Perf][Attention] Vectorize per-token-head KV tile loads in Triton attention (#69170),69170,1,include
+vllm,unified,77d76a89bf808fdf79287d7662b823a1be52a78e,2026-11-17T09:36:40-06:00,[Perf][Attention] Split only the sliding window into Triton split-K decode segments (#61646),61646,1,include
+vllm,unified,3ced658775c3224211135b316a23ac4d1a9e483d,2026-11-10T07:45:42+08:00,[XPU][Attention] Enable tuned large-head prefill config on XPU (#61630),61630,0,not matched
+vllm,unified,692cf2d75ae765ed08ec9ccc075f46a1c09a98f1,2026-11-09T16:01:29-05:00,[Bugfix][Kernel] Preserve batch invariance in Triton unified attention on SM100 (#60531),60531,0,not matched
+vllm,unified,9b9bd049a73617e996d06cf35e6baf2a29ed03ae,2026-11-08T19:17:20+00:00,[CI] Add check-docstring-style pre-commit hook and use single backticks in docstrings (#65158),65158,0,not matched
+vllm,unified,4d2fa5637c945b19afaa2b48270e8bbe24d0823f,2026-11-03T18:43:53+00:00,[ROCm] [RDNA] [Perf] Add tuned configs for TRITON_ATTN kernel and swap places of TRITON_ATTN and ROCM_ATTN in priority list (#60418),60418,1,ROCm-specific configuration
+vllm,unified,98f721116227f0f48690deb05c815c057bac0668,2026-10-13T04:37:56+04:00,"[Attention][Spec Decode] Multi-query Triton split-K for spec-decode verify, with empty-segment/padding hardening (#56148)",56148,0,not matched
+vllm,unified,ba77c4c13018aa19244545cdc7ae8e016d66955e,2026-10-08T12:35:22+02:00,[Bugfix][Attention] Preserve small FP8 softmax weights in Triton attention (#60156),60156,0,not matched
+vllm,unified,1117140edbaf3d1e1f73b01b09cde3cf98ec24ff,2026-09-30T05:34:26+00:00,[Bugfix][Model] Fix DiffusionGemma silently freezing attention mask under CUDA graph replay (#51994),51994,0,not matched
+vllm,unified,07ea9350baf84e33fd696d36fec9b9f24735a733,2026-08-31T22:21:22+00:00,[Kernel][Gemma4] Prune Triton sliding-window tiles for multimodal prefixes (#53147),53147,0,not matched
+vllm,unified,50ac1c7bab47f14d56d86967532574824d02260e,2026-07-14T10:32:57+00:00,[Misc] Rename VLLM_TRITON_ATTN_USE_TD to VLLM_TRITON_USE_TD (#45781),45781,0,not matched
+vllm,unified,8b79971bb9f97ca0dd59203c628f52de4664de10,2026-07-06T21:01:21+08:00,attention: pass None for unused args in unified attention TD path (#43597),43597,0,not matched
+vllm,unified,1f486d96a17303ce8db8e02be39545b2be338446,2026-07-03T00:11:50-07:00,Add Triton Backend for Unlimited-OCR R-SWA (#47102),47102,0,not matched
+vllm,unified,979f5511d78b317760d45df9290233c27793a0af,2026-07-02T19:57:41-07:00,[Bugfix][Gemma4] Keep image bidirectional attention within the sliding window (#47217),47217,0,not matched
+vllm,unified,70749fdcca7da31be7206101e6f6fc77de9e6839,2026-06-24T10:21:25+00:00,[Feature] Triton INT4 per-token-head KV cache quantization (#40835),40835,0,not matched
+vllm,unified,eb28452b10a1376d143b2847a78b31726db346dd,2026-06-11T22:17:35-07:00,[Model] Add DiffusionGemma Support (#45163),45163,0,not matched
+vllm,unified,d247a931cc25e7253feccbd6260d48216ff5c081,2026-05-19T09:02:05-07:00,[feat] Add FP8 per-tensor Q scale support to Triton attention backend (#42080),42080,0,not matched
+vllm,unified,3c413a548177c6b1a3d684ece1bd24725fac89d8,2026-05-13T13:57:41+02:00,Triton attention: add USE_TD constexpr for tensor descriptor Q/K/V load/store (#40327),40327,0,not matched
+vllm,unified,914d0464c1b1ec77d1560b485624f32002532b83,2026-04-24T17:18:06+02:00,[Refactor] Unify 2D/3D kernels in triton_unified_attention (#40631),40631,0,not matched
+vllm,unified,123674879e8ebb714b9a88c853806826b95b8f81,2026-04-21T23:34:50-07:00,[Model] Add block-local attention and YaRN for local layers to Gemma3 (#39823),39823,0,not matched
+vllm,unified,2ce3d0ce360bf1e31e7ea3b2b0971a37bf5707c6,2026-04-02T08:13:26-04:00,[Feature] KV cache per-token-head INT8/FP8 quantization (#38378),38378,0,not matched
+vllm,unified,dc6908ac6a188234c1480ed3e2bf3b2b8136642a,2026-03-23T18:31:14-04:00,[Bugfix] Register VLLM_BATCH_INVARIANT in envs.py to fix spurious unknown env var warning (#35007),35007,0,not matched
+vllm,unified,45f8fd6f979de059e2d8a03ea2ddc40c06394931,2026-02-04T13:27:34+08:00,[Feature] Enable `TRITON_ATTN` for Batch Invariance (#33688),33688,0,not matched
+vllm,unified,c826c72a9633454679871fcb81fbc31fe03fb150,2026-01-18T10:20:46+00:00,[Model] Support Step1 Model (#32511),32511,0,not matched
+vllm,unified,b8bf5c45bbbb1249bd1656557603da71e9d4c3b9,2026-01-10T18:13:44+00:00,[Kernel] Optimize Sliding Window Attention in 3D Triton Kernel (#31984),31984,1,include
+vllm,unified,2612ba9285d828f3179801334b6d2db0046b9b6c,2026-01-09T13:10:24-08:00,[1/N][Attention] Restructure attention: move files (#31916),31916,0,not matched
+vllm,unified,b5545d9d5cab2625ac04a19f552631a2034c8f47,2025-12-19T21:39:54+08:00,[Bugfix] [Kernel] Triton attention kernels: mask out V blocks that fall outside sliding window (#30887),30887,0,not matched
+vllm,unified,ac1c934276167085dc7d9e5adb8c2089de0460f9,2025-12-19T16:00:33+08:00,[Bugfix] Fix incorrect tiles creation for mm prefix triton attention (#30974),30974,0,not matched
+vllm,unified,d2dc5dfc6ecafbd3d725c1c42dd019db2b1efd30,2025-12-18T20:42:32+01:00,[Bugfix] Remove `tile_size=64` for mm_prefix triton attention (#30973),30973,0,not matched
+vllm,unified,74a1ac38b00a8cf502db085d1bbd77712cf47e41,2025-12-17T16:05:24-08:00,[v1] Add PrefixLM support to TritonAttention backend (#30386),30386,0,not matched
+vllm,unified,9c0ee995a81fbd87b397c956ca56fc94f784966e,2025-12-12T16:55:40+01:00,[Kernel] Support CUDA Graphs in 3D Triton Attention Kernel (#28306),28306,0,not matched
+vllm,unified,d6953beb91da4e9c99be4c0a1304a2d24189535c,2025-10-05T07:06:22-07:00,Convert formatting to use `ruff` instead of `yapf` + `isort` (#26247),26247,0,not matched
+vllm,unified,a2a5f79e09075f50943750a2376b3b5d95a47ac5,2025-09-19T13:07:26-06:00,Optimize triton unified attention performance for sliding window attention (#24390),24390,1,include
+vllm,unified,01a583fea40571986ffe277549e5bb441d409768,2025-09-18T14:27:01+00:00,[Kernel] Decouple Tile Size from Block Size in Triton Unified Attention Kernel (#21197),21197,0,not matched
+vllm,unified,9a161307f5f096c63ae4134c5055d87a36d224a8,2025-09-10T13:59:55-07:00,[torch.compile][ROCm][V1] Enable attention output FP8 fusion for V1 attention backends (#19767),19767,0,not matched
+vllm,unified,6d80ae83e1455cb0e47196cea557398fde0f03d1,2025-09-03T15:01:09+00:00,[Bugfix] Fixing division by zero in triton_attn if query_heads/kv_heads > 16  (#23424),23424,0,not matched
+vllm,unified,4a6b72c2ab9848af31d51d3105a1992b7d5a01dc,2025-08-06T09:47:38-07:00,[BugFix] Fix triton compile error in `kernel_unified_attention_2/3d` caused by attention sinks (#22368),22368,0,not matched
+vllm,unified,6e20924350e3fed375bc63d55166a303b6f0828a,2025-08-05T22:37:21-07:00,Add attention sink in attention backends (#22320),22320,0,not matched
+vllm,unified,aa7012eb6db69baab57c80ac596d088eb81e090f,2025-08-03T22:13:26-07:00,Add tree attention backend for v1 (part 1) (#20401),20401,0,not matched
+vllm,unified,c1acd6d7d48505d070546b7afa922e4a93ac5447,2025-07-12T19:39:55-07:00,[Refactor] Change the way of import triton (#20774),20774,0,not matched
+vllm,unified,22dd9c2730dc1124b9d0ac15fff223d0b8d9020b,2025-07-07T19:08:12+00:00,[Kernel] Optimize Prefill Attention in Unified Triton Attention Kernel (#20308),20308,1,"already in released arm, id 115"
+vllm,unified,ccd7c050898cfea4b6b0de16446dcc47fa02a399,2025-06-17T10:45:07+00:00,[Kernel] Add Split-KV Support to Unified Triton Attention Kernel (#19152),19152,0,not matched
+vllm,unified,02f0c7b220422792f5e53de2a7d51d2d3ff2df28,2025-06-03T11:20:17-07:00,[Misc] Add SPDX-FileCopyrightText  (#19100),19100,0,not matched
+vllm,unified,269d901734326432d5ef15deaca07364149f9b48,2025-05-29T07:21:46+08:00,[Bugfix][ROCm] fix the power of 2 exception from triton_unified_attention.py when running llama4 models and unit test fix (#18100),18100,0,not matched
+vllm,unified,980a172474fa0f32433dda87ae1fa4aadba24c51,2025-05-20T11:19:34-07:00,[Kernel] update comment for KV shape in unified triton attn (#18099),18099,0,not matched
+vllm,unified,01c22335baa03dbbc3ae662c76a089ff1c5b5742,2025-05-15T06:39:00-07:00,[Kernel] [V1] Fix performance regression for triton unified attention (#18161),18161,1,compiler-version issue outside scope
+vllm,unified,e6b8e65d2d68fc96871bc2f07999cb495e054ced,2025-05-15T13:26:34+08:00,[Bugfix] Fix fp8 tests for triton_unified_attention for Triton 3.3 (#18013),18013,0,not matched
+vllm,unified,2f925e5777cce9d574292bb6c91ff9f92de3fe62,2025-05-06T18:21:48-04:00,[Kernel] Unified Triton kernel that doesn't distinguish between prefill + decode (#16828),16828,0,not matched
+sglang,decode,552113fe296b50ec0855d2b2d4ac76287523f6c5,2026-12-13T20:28:11+08:00,[Perf] attention: Use constant split-loop bounds in Triton grouped decode when the loop runs once (#56818),56818,1,include
+sglang,decode,5e64d2e18f2d5db8162d90c38eeb32ad6726f0a7,2026-12-04T23:58:56+08:00,[Perf] attention: Load V in K's orientation for single-request Triton decode (#54696),54696,1,selected at SM90/100/103 only
+sglang,decode,324668d8d5b5cabc4024842a5d5f80f56061d116,2026-11-26T00:27:36+09:00,[Feat] [AMD] inkling2: Add the MI35x attention kernels (#52726),52726,0,not matched
+sglang,decode,e2d88a64f05dec87a23980a52215eb1491b44421,2026-11-22T16:39:36-08:00,[Perf] deterministic: Launch a fixed number of Triton decode blocks for large split budgets (#47410),47410,1,include
+sglang,decode,bbf0b4e89b84ceffe78af250f3a08b5edbd7ff6b,2026-11-18T17:06:51+08:00,[Refactor] kernels: Fix silent failures and prune dead code in the kernels package (3/4) (#50805),50805,0,not matched
+sglang,decode,40723a52ded9229e221a437254f34bc8a3327251,2026-11-15T15:06:04+08:00,[Fix] attention: Triton decode reads wrong KV head for GQA groups > 16 not divisible by 16 (GLM-4-32B breaks) (#47802),47802,0,not matched
+sglang,decode,a133231d3140e081424d833caa0187f15d40dc3c,2026-11-02T18:19:36+08:00,[Refactor] kernels: Centralize GPU architecture queries in sglang.kernels.arch (#47782),47782,0,not matched
+sglang,decode,7c4cc5a51c8f4b5ec8549b8dcb1ee69e92102f1a,2026-10-19T23:03:27+08:00,[Perf] [AMD] attention: Spread uneven Triton decode batches across XCDs (#41229),41229,1,AMD-only
+sglang,decode,c55790d38ba0c41170cec8993e7a85d5c687149c,2026-10-10T02:13:53-07:00,[CI] Drop CPU tests with no bug-catching signal and run Rust workspace tests in their own workflow (#43503),43503,0,not matched
+sglang,decode,0bdd0cc8dc48573dcc5278e1ad0129a502affc47,2026-10-04T00:48:02-07:00,[Deps] Upgrade the CUDA PyTorch stack to 2.14 (#38641),38641,0,not matched
+sglang,decode,4e756ecc4a0fa2841b00c093aa401f6025c31650,2026-09-03T23:04:21-07:00,[AMD] CI: fix Lean decode crash on the EAGLE path (#37119),37119,0,not matched
+sglang,decode,28262c20df6f2945c1b1cd7b27b0faef59cb0438,2026-09-02T19:46:08-07:00,[CI][RFC] Replace black-jupyter with ruff-format (#37210),37210,0,not matched
+sglang,decode,3865efc9f7e88b3b0e59211b67dbdc072c972128,2026-08-31T01:19:11-07:00,[AMD] support gfx1250 on ROCM 10 (#36871),36871,0,not matched
+sglang,decode,4bea51d885538466caef09223e8beb1c307b4489,2026-08-30T15:10:12-07:00,feat(unified-memory): dense KV views for uniform-row MHA/SWA models (#34602),34602,0,not matched
+sglang,decode,4944e50e2c08245312ddc058117968766b72e0bc,2026-08-28T17:00:44-07:00, [AMD] Add Work-Centric (Lean) Attention: a persistent-CTA decode kernel for long-context serving (#33576),33576,0,not matched
+sglang,decode,d01812d89e21a7972e3cad33898830181f05be06,2026-08-17T21:16:14-07:00,[AMD] Optimize KIMI-K3 with Triton MLA decode kernel by tuning the stage-1 geometry for gfx950 (#34580),34580,1,AMD-only MLA
+sglang,decode,02236fa38cb065660a0b4156aab283a3807a5290,2026-07-19T22:57:37-07:00,Add Inkling model support (#31681),31681,0,not matched
+sglang,decode,6ed9843b57aaecbf0566f24a4eaf78c7c92ef25d,2026-07-10T21:41:08+08:00,"[Kernel] Introduce sglang.kernels namespace and migrate scattered triton_ops kernels (RFC #29630, Phase 2) (#30044)",30044,0,not matched
+sglang,decode,26ba3458d383cb05c9d574d5098d47e906917e35,2026-07-09T11:20:04-07:00,[AMD] Fix int32 offset overflow in Triton decode-attention kernels (#28788),28788,0,not matched
+sglang,decode,fc96edd297c0127824546532db34116525a80844,2026-06-29T14:49:54-07:00,feat(mem_cache): page-major (layer-major within a page) KV/state layout (#29533),29533,0,not matched
+sglang,decode,3fe8bc987e0d474e1ef056d21c3a3b7695f95660,2026-05-06T18:32:39-07:00,Support Triton MLA FP8 KV cache (#20479),20479,0,not matched
+sglang,decode,07b8d763ef0b096508d26a4c800738d9cdea852b,2026-03-02T23:38:34-08:00,feat: Add FP8 KV cache support for Triton attention backend (#18882),18882,0,not matched
+sglang,decode,86d10d220f665092f93a3f6e8a31a65a36a4f376,2025-08-23T05:40:18-07:00,Update grok.py and tiktoken tokenizer (#9532),9532,0,not matched
+sglang,decode,be1a3cd9b48c58886ace821fda6f7c5d223287ef,2025-08-17T12:52:02-07:00,Fix swa eagle verify accuracy for Triton backend (#9279),9279,0,not matched
+sglang,decode,399e7ec8b3bcc681ed55e98a761466a6e6d78f6b,2025-08-06T21:37:02+08:00,Refine naming (#8868),8868,0,not matched
+sglang,decode,c1d2061f97ae2facb8edbc188da5b719aaac2f09,2025-08-05T13:42:01-07:00,Add initial support for gpt-oss (#8824),8824,0,not matched
+sglang,decode,38af4f68a90cd0df6f77e81fae24829cced36f88,2025-06-14T22:49:41-07:00,Fix grammar abort & Minor style fixes (#7204),7204,0,not matched
+sglang,decode,6b12d6a8d5812d8910e2dcfb09cefa98f4092515,2025-06-10T19:01:39-07:00,Simplify the heuristics for setting --mem-fraction-static (#7054),7054,0,not matched
+sglang,decode,9e93ef3f8e82b54a3a33687b8434b8ec8050c79b,2025-03-20T02:01:52-07:00,[fix] fix illegal mem access and clean up triton attention backend (#4571),4571,0,not matched
+sglang,decode,c0e9a36c5f5e8e018663a3b84c401780c5999381,2025-03-18T21:25:38-07:00, Optimize Triton decoding kernel for dynamic workload (#4553),4553,1,include
+sglang,decode,d1da58e275e377db3b131e9988b432a37aa232c0,2025-03-11T18:12:56-07:00,unify is_cuda and is_hip (#4321),4321,0,not matched
+sglang,decode,e5ce395a6cb87aab3ae86c7678e3fee0a2c75a28,2025-02-18T23:03:26+08:00,Fix draft decode max batch size (#3676),3676,0,not matched
+sglang,decode,a07364ccc5008d09c7b58c5ca057bf321358f2f3,2025-02-04T23:26:04+08:00,Update Triton decode backend interface (#3292),3292,0,not matched
+sglang,decode,d9eb9358ccf8803253d2f5cf7feafef13b60b8c5,2025-02-01T17:29:45-08:00,Tune paged attention parameters for AMD GPU. (#3255),3255,0,not matched
+sglang,decode,c7ae474a49f9167c6ef3046c5a968e1442b926c8,2025-01-02T16:23:19-08:00,"[Feature, Hardware] Enable DeepseekV3 on AMD GPUs (#2601)",2601,0,not matched
+sglang,decode,2f9bd0fafd7bfe9f8c085a5f482635c8638accc6,2024-12-14T16:50:54+08:00,Fix correctness issue for triton decoding kernel (#2479),2479,0,not matched
+sglang,decode,61dec545b0446256b655d4a8aeccb50d3a341ee4,2024-12-08T03:37:03-08:00,Remove unused vars in the triton backend (#2401),2401,0,not matched
+sglang,decode,7dc66fcb40aa693a299bdcf17247f52cc9deeff0,2024-12-08T01:17:37-08:00,Optimize Triton decoding kernel for long context (#2394),2394,1,include
+sglang,decode,a78d8f8db380e86c4e534a5e466ffc0ae7b13a5c,2024-11-23T01:00:07-08:00,[CI] Fix test cases (#2137),2137,0,not matched
+sglang,decode,c5f865013e729a6449384c595492018041e9fb64,2024-11-23T16:51:46+08:00,Fix grid size in Triton decoding kernel (#2134),2134,0,not matched
+sglang,decode,62a4a339ebc1b2a9ecf5deac10ebf1de9108bca3,2024-11-22T22:16:53+08:00,docs: fix module docstrings and copyright headers (#2077),2077,0,not matched
+sglang,decode,087ab832236ef264746d8c75af8cd8752f56ca6b,2024-11-10T18:54:43-08:00,"[Performance, Triton] Optimize over mask compute to tl.load in fused_moe_kernel (#1980)",1980,1,HIP-only change to decode_attention_fwd
+sglang,decode,2d4ce1b7928d253144bc4b030a643af2b9267b40,2024-10-30T17:33:36-07:00,"[Performance, Triton Kernel Args] _decode_grouped_softmax_reducev_fwd… (#1845)",1845,1,HIP-only kernel arguments
+sglang,decode,c77762d57f4161efae8222ad828b818d95f8d268,2024-10-27T10:54:38-07:00,Fix Triton decode kernel & ut (#1819),1819,0,not matched
+sglang,decode,99ec439da476c1a83ce29863395433833f0ac850,2024-09-30T15:54:18-07:00,Organize Attention Backends (#1547),1547,0,not matched
+sglang,decode,9463bc13856a6c7954e9777a3230bd457d111898,2024-09-14T15:38:37-07:00,Enable torch.compile for triton backend (#1422),1422,0,not matched
+sglang,decode,3efa798116419311eeabbb450f69b181e21fd461,2024-09-12T00:36:55-07:00,Support cuda graph in the triton attention backend (#1401),1401,0,not matched
+sglang,decode,fec185ce0cbaf3b0597d0d1a71c335a8c52ce1ba,2024-09-11T11:44:26-07:00,Refactor attention backend (#1381),1381,0,not matched
+sglang,decode,8c0efa514dd17c49de2cf334a3cb49ec40fa3f3a,2024-09-11T03:22:07-07:00,remove assertion in triton attention and add an unit test (#1385),1385,0,not matched
+sglang,decode,3a6e8b6d78d8d33b5c241b4d95f531ac20e31964,2024-09-10T15:15:08-07:00,[Minor] move triton attention kernels into a separate folder (#1379),1379,0,not matched
+sglang,decode,e72275cf7f6f9783cbd6031a1dcfd93bd45e40da,2024-09-10T19:57:52+10:00,Support MiniCPM3 (#1371),1371,0,not matched
+sglang,decode,8e6bdf851c4aa6619baa584fc450af748720319d,2024-09-09T01:30:24-07:00,[triton] Support head_dim not 2^n in triton extend and decode attention (#1281),1281,0,not matched
+sglang,decode,f6af3a6561b2528531bcb4815012b085280d4ec7,2024-08-24T08:02:23-07:00,"Cleanup readme, llava examples, usage examples and nccl init (#1194)",1194,0,not matched
+sglang,decode,df191254abc002b3284560d9c4b94214a4656265,2024-08-19T20:23:07+10:00,Optimize MLA/GQA/MQA Triton decoding (#1138),1138,1,include
+sglang,decode,fb1f28cbbbd3e2abcbf40dc043e5b2556938abec,2024-08-12T05:54:37+00:00,Clean up the comments and names under python/sglang/srt/layers (#1047),1047,0,not matched
+sglang,decode,e1eae1fd15ed8e125ddcd18d0193ae8529c0c309,2024-08-05T03:40:33+10:00,Support MLA for DeepSeek-V2 with Triton - step 1 (#905),905,0,not matched
+sglang,decode,cdcbde5fc3155edaa6b98a13ab8764101e657b23,2024-07-29T23:04:48-07:00,Code structure refactor (#807),807,0,not matched
+sglang,decode,dd7e8b9421f31a2af824cf578cf4c8bed92da52a,2024-07-28T23:07:12+10:00,chore: add copyright for srt (#790),790,0,not matched
+sglang,decode,752e643007070107808794f0ad46aa196b39c66c,2024-07-27T20:18:56-07:00,Allow disabling flashinfer sampling kernel (#778),778,0,not matched
+sglang,decode,e1792cca2491af86f29782a3b83533a6566ac75b,2024-07-18T23:28:40-07:00,Remove cached triton launcher (#656),656,0,not matched
+sglang,decode,abd5385ac5be52a9e378a678cb0164673b2febf1,2024-07-17T13:49:15-07:00,Move `global_server_args_dict` (#642),642,0,not matched
+sglang,decode,396a69240fc99e54d079d9f623ad83239eb39167,2024-07-12T18:21:11-07:00,Cleanup attention backend: flashinfer and triton (#611),611,0,not matched
+sglang,decode,af4e7910e75bcac920a6b2fdf800188fd5615205,2024-07-12T13:00:03-07:00,Clean up the usage of flashinfer (#610),610,0,not matched
+sglang,decode,5a57b8addd3fc6fc40e7a605750e327d84141aec,2024-07-05T09:48:54-07:00,Add Gemma2 (#592),592,0,not matched
+sglang,decode,0463f7fb52f06dcae2b10b7ca2a18a86ac135f96,2024-05-27T21:24:10-07:00,Support data parallelism (static) (#480),480,0,not matched
+sglang,decode,2cea6146d8735780da602c0dfa0569b0fb5d47ba,2024-05-24T03:48:53-07:00,Improve logging & add logit cap (#471),471,1,logging and new logit cap
+sglang,decode,9acc6e350475a64207a6702a579850c93ab27b43,2024-04-22T22:38:09+08:00,add `.isort.cfg` (#378),378,0,not matched
+sglang,decode,4aa5dd2c5f1e386e8bf7d9c6309dc414e2fded7e,2024-03-11T05:49:27-07:00,Update version to v0.1.13 (#280),280,0,not matched
+sglang,decode,1b355479276bf07502c40ffc7bc8b6c494b93b10,2024-03-11T20:06:52+08:00,Organize `server_args` (#277),277,0,not matched
+sglang,decode,faba293a0d6c144de0a9687ffc0ed2be6699600d,2024-03-11T04:43:39-07:00,Improve gemma and documentations (#278),278,1,model/docs
+sglang,decode,89885b31efa6f36faf070b405640763431f3074e,2024-03-11T12:14:27+08:00,Gemma Support (#256),256,0,not matched
+sglang,decode,22085081bb247cc57fe971c3d72eb66f053d77b6,2024-01-08T04:37:50+00:00,release initial code,,0,not matched
+sglang,extend,2bc4165345a5121b111bfa72816f3b17b6970b35,2026-12-24T23:06:31+08:00,[Refactor] env: Remove redundant runtime switches and unused private arguments (#60271),60271,0,not matched
+sglang,extend,b0933946ef8fcdfce9527d519381a54923b5d40c,2026-12-07T09:35:39+08:00,[Feat] attention: Block-bidirectional (prefix-LM) attention for decision models via bidir_prefix_len (#45776),45776,0,not matched
+sglang,extend,be59d5659e8fbdea5bca75b4235db90dd409cf30,2026-12-01T01:59:20-08:00,[Feat] [AMD] inkling2: Support deterministic inference on MI35x (#54044),54044,0,not matched
+sglang,extend,f0720cce160c373e54276edfc0c15bc337aaf782,2026-11-28T18:36:37+08:00,[Fix] attention: Read the sliding-window tree mask at the window's columns in the unified extend kernel (#51449),51449,0,not matched
+sglang,extend,bbf0b4e89b84ceffe78af250f3a08b5edbd7ff6b,2026-11-18T17:06:51+08:00,[Refactor] kernels: Fix silent failures and prune dead code in the kernels package (3/4) (#50805),50805,0,not matched
+sglang,extend,da395ae0913ab92e57d9c1faeb5ab6b33a914b23,2026-11-17T22:41:02-08:00,[Feat] [AMD] muse-spark: Add gfx1250 support (#50707),50707,0,not matched
+sglang,extend,4af099e86edb34c724e447be9e3f907405ecc161,2026-11-18T14:33:08+08:00,"[Feat] [AMD] speculative: MLA draft verify, DFLASH MLA context and target-only sampling kernels (#50999)",50999,0,not matched
+sglang,extend,418f4db7debc90a95a2d26e919aee50b8551cc4c,2026-11-10T12:49:26-08:00,[Feat] [AMD] muse-spark: Add the ROCm day0 implementation (#47371),47371,0,not matched
+sglang,extend,27bc1a0615b6e49a19ed10b67fa7c07f8447547a,2026-11-06T17:16:40+08:00,[Refactor] env: Dispatch on the GPU architecture instead of env vars that restate it (#48399),48399,0,not matched
+sglang,extend,944549cb539feafec92a82b56047a9d70f652920,2026-11-06T09:33:31+08:00,[Refactor] kernels/diffusion/tests: Prune new dead code and make silently skipped tests run (#48366),48366,0,not matched
+sglang,extend,8d12b65e541ac6d4513a8fad03fed877557702ca,2026-11-01T12:13:20+08:00,[Fix] attention: Compute extend attention KV offsets in int64 (#47029),47029,0,not matched
+sglang,extend,4b5c9c4b5e69623c075d1ee05a2642dc61124790,2026-10-20T22:02:50-07:00,[Perf] [AMD] attention: Restore the gfx950 extend tile for head_dim <= 128 (#45099),45099,1,AMD-only
+sglang,extend,d5e83ea4f6a07c43d16774b1e329196cebde3280,2026-10-20T16:11:01-07:00,[Perf] [AMD] deterministic: Faster extend attention launch on gfx950 (#45098),45098,1,AMD-only
+sglang,extend,329072d99a7e150d72ba0731066525269b61b843,2026-10-19T08:55:47+08:00,[Refactor] kernels/diffusion/tests: Prune dead code and fix tests that never ran (#44690),44690,0,not matched
+sglang,extend,3edb156decff8c2d1a4b5ddb9317260c3cebf0b6,2026-10-18T05:39:09-07:00,[Feat] unified-memory: Fuse drafts with sliding-window and recurrent-state layers (#43326),43326,0,not matched
+sglang,extend,4c5ed0597eefac21948348730e63374dcea4ffbf,2026-10-13T22:40:53+08:00,Skip fully-masked KV tiles in sliding-window extend attention (#39769),39769,0,not matched
+sglang,extend,465253ef5224a717bbdaccb48cefcd479f88e45b,2026-10-09T19:06:18-07:00,[Scheduler] Fix the deterministic-inference hang when a prefill chunk is shorter than its alignment (#43444),43444,0,not matched
+sglang,extend,d1ba943016cb93fe874b924bbd293214ff086413,2026-10-08T13:54:45-07:00,[Model] Add support for EmbeddingGemma 2 (#42782),42782,0,not matched
+sglang,extend,d7190b0122c5ae181731d61fc6573f883b7a94b5,2026-10-07T10:31:00+08:00,[Perf] Accelerate DiffusionGemma with FA4 and CUDA graphs on Blackwell (#42239),42239,1,edits separate unified extend path outside the named API
+sglang,extend,3c2724c48ddd357b3a2ef6b92751153d26e8ff00,2026-09-04T17:44:30-07:00,[AMD] Optimize Kimi-K3 Triton MLA prefill on gfx950 (#35770),35770,1,AMD-only MLA
+sglang,extend,3865efc9f7e88b3b0e59211b67dbdc072c972128,2026-08-31T01:19:11-07:00,[AMD] support gfx1250 on ROCM 10 (#36871),36871,0,not matched
+sglang,extend,2070927e00257d923758438c6230de69dc5e882d,2026-08-24T00:58:52-07:00,"[Triton] Bound the sliding-window extend-attention KV loop: -86.6% on SWA layers, -9.4% prefill GPU, bit-identical (#34462)",34462,0,not matched
+sglang,extend,666b08b4a5e908117e2fad8c5af20b8ac202349e,2026-08-24T00:29:39-07:00,"[ROCm] Extend the gfx950 extend-attention tile to head_dim <= 128: -43% kernel, -14% TTFT, bit-identical (#34461)",34461,0,not matched
+sglang,extend,65d62109dd15e3eeb577e5b37ae45d2db75e6eef,2026-08-14T00:05:42-07:00,[AMD] Fix Triton 3.7 gfx950 extend-attention spills (#34741),34741,0,not matched
+sglang,extend,18e6c61c21ad39725522c008190d2b540dd6228d,2026-08-06T14:46:10-07:00,[AMD] perf: compact Triton extend-attention for ragged prefill (AMD/HIP-only) (#29677),29677,1,AMD-only tuning
+sglang,extend,1b63155efead7494843f6db8681851ba94611f73,2026-07-22T22:00:25-07:00,[Perf] Skip blocks past per-request live length in full-width Triton kernels (#32109),32109,1,include
+sglang,extend,02236fa38cb065660a0b4156aab283a3807a5290,2026-07-19T22:57:37-07:00,Add Inkling model support (#31681),31681,0,not matched
+sglang,extend,6ed9843b57aaecbf0566f24a4eaf78c7c92ef25d,2026-07-10T21:41:08+08:00,"[Kernel] Introduce sglang.kernels namespace and migrate scattered triton_ops kernels (RFC #29630, Phase 2) (#30044)",30044,0,not matched
+sglang,extend,fc96edd297c0127824546532db34116525a80844,2026-06-29T14:49:54-07:00,feat(mem_cache): page-major (layer-major within a page) KV/state layout (#29533),29533,0,not matched
+sglang,extend,b2c8f7a22efb0857127a91ce8287ff07150a2fa3,2026-06-23T17:35:56-07:00,[AMD] Support triton backend decode context parallel for Qwen3.5 (#25090),25090,0,not matched
+sglang,extend,c1067f88d6970562525d0385b80c7916aa8ea2a8,2026-06-18T15:16:52-07:00,[AMD][Perf] Tune extend attention block sizes for gfx950 (head_dim > 128) (#27793),27793,1,AMD-only tuning
+sglang,extend,f57f8a8afd845ca5f03e229f41d891b727890fd3,2026-06-06T14:14:25+08:00,Optimize Gemma4 H200 MoE and extend attention (#26588),26588,1,tuning conditional on compute capability >=9
+sglang,extend,3fe8bc987e0d474e1ef056d21c3a3b7695f95660,2026-05-06T18:32:39-07:00,Support Triton MLA FP8 KV cache (#20479),20479,0,not matched
+sglang,extend,5638d40f3a31a338edb1a708decee16915af0565,2026-04-10T08:44:34+08:00,[nvidia] Gemma4 nvfp4 fix (#22079),22079,0,not matched
+sglang,extend,07b8d763ef0b096508d26a4c800738d9cdea852b,2026-03-02T23:38:34-08:00,feat: Add FP8 KV cache support for Triton attention backend (#18882),18882,0,not matched
+sglang,extend,632c7afa8ce20c2a696380ccf5b28337fd9903b7,2026-01-29T21:01:57-08:00,[Fix] add block size logic for sm120 smem size (#14311),14311,0,not matched
+sglang,extend,4fff1ec1d9ada84a6c4194f029640ae6b8b0b626,2025-10-20T01:47:36+08:00,Deterministic Mode: Add 1-stage triton kernel for prefill (#11147),11147,0,not matched
+sglang,extend,86d10d220f665092f93a3f6e8a31a65a36a4f376,2025-08-23T05:40:18-07:00,Update grok.py and tiktoken tokenizer (#9532),9532,0,not matched
+sglang,extend,be1a3cd9b48c58886ace821fda6f7c5d223287ef,2025-08-17T12:52:02-07:00,Fix swa eagle verify accuracy for Triton backend (#9279),9279,0,not matched
+sglang,extend,0475448ee303a361d00783274d544ae10977a3ff,2025-08-06T21:37:50+08:00,Optimize triton swa kernel by skipping computation (#8860),8860,1,include
+sglang,extend,399e7ec8b3bcc681ed55e98a761466a6e6d78f6b,2025-08-06T21:37:02+08:00,Refine naming (#8868),8868,0,not matched
+sglang,extend,c1d2061f97ae2facb8edbc188da5b719aaac2f09,2025-08-05T13:42:01-07:00,Add initial support for gpt-oss (#8824),8824,0,not matched
+sglang,extend,22630ca24266f4e2837bf0a02b6f899edb575601,2025-05-30T01:11:53-07:00,Support sliding window in triton backend (#6509),6509,0,not matched
+sglang,extend,97cb762bb65ebf05025eb342de03c184660427a3,2025-04-20T18:16:51-07:00,[misc] remove is_cuda_available (#5319),5319,0,not matched
+sglang,extend,3bface15e6b12a29e5d863039b8e91625c4edc58,2025-04-17T01:50:48-07:00,Feat/support encoder model (like bert) (#4887),4887,0,not matched
+sglang,extend,45fdf1f7f397a323754745126fd954cce50ffff1,2025-03-26T10:41:53-07:00,Fix shared memory OOM on sm86 GPUs. (#4797),4797,0,not matched
+sglang,extend,75b656488a6418c14421611132ea0b4bc10e993d,2025-03-17T00:03:43-07:00,Support serving DeepSeek-R1-Channel-INT8 with 32 L40S. (#4418),4418,0,not matched
+sglang,extend,d1da58e275e377db3b131e9988b432a37aa232c0,2025-03-11T18:12:56-07:00,unify is_cuda and is_hip (#4321),4321,0,not matched
+sglang,extend,ddcf9fe3beacd8aed573c711942194dd02350da4,2025-02-21T00:54:41+08:00,Optimize triton attention custom mask (#3731),3731,1,include
+sglang,extend,6252ade98571c3374d7e7df3430a2bfbddfc5eb3,2025-02-20T23:30:18+08:00,revert BLOCK and num_warps on HIP (#3722),3722,0,not matched
+sglang,extend,634a3561ac5b58d6ed1fe07c2665bf523d7825ac,2025-02-18T09:35:58-08:00,AMD Prefill optimize (#3665),3665,1,AMD-only prefill
+sglang,extend,2d6113237407f9c447e07a23c82a8c9d803d9bf8,2025-02-10T20:00:42+08:00,Support Eagle2 for Triton backend (#3466),3466,0,not matched
+sglang,extend,e868d0b60eb2d435c5599165f787bca06bdc9c3d,2025-02-07T13:08:06+08:00,update waves_per_eu to 1 (#3356),3356,0,not matched
+sglang,extend,a322051e31d81d74e1d03819e6c9585e24f8d023,2025-02-06T01:16:02+08:00,Support custom mask for Triton attention (#3317),3317,0,not matched
+sglang,extend,de5533341ee3c1b7667b1eb1f209b6825335d136,2025-02-05T18:12:22+08:00,Update Triton extend backend interface (#3309),3309,0,not matched
+sglang,extend,70dc2fbe2d1ebecbb9b1a052f864253c446ec301,2024-12-27T00:32:17-08:00,Change extend attention kernel launch parameter for ROCm platform to … (#2610),2610,0,not matched
+sglang,extend,ec52464ddeabcc70b1fd3117b93adfefd5cb7ed0,2024-12-05T01:50:28+08:00,MLA prefill w/o weight absorption (#2349),2349,0,not matched
+sglang,extend,a78d8f8db380e86c4e534a5e466ffc0ae7b13a5c,2024-11-23T01:00:07-08:00,[CI] Fix test cases (#2137),2137,0,not matched
+sglang,extend,62a4a339ebc1b2a9ecf5deac10ebf1de9108bca3,2024-11-22T22:16:53+08:00,docs: fix module docstrings and copyright headers (#2077),2077,0,not matched
+sglang,extend,67c424cce310d36b7261992ebce00bd218378769,2024-11-07T18:24:02-08:00,"[Performance, Triton Kernel Args] extend_attention, optimize kern args to _fwd_kernel (#1941)",1941,1,HIP-only kernel arguments
+sglang,extend,5d638c92f5215aa43c4fb38d5106d2d3967cabb1,2024-10-12T18:10:32+00:00,"[Feature, Hardware] Enable SGLang on XPU GPUs via PyTorch (#1480)",1480,0,not matched
+sglang,extend,99ec439da476c1a83ce29863395433833f0ac850,2024-09-30T15:54:18-07:00,Organize Attention Backends (#1547),1547,0,not matched
+sglang,extend,fec185ce0cbaf3b0597d0d1a71c335a8c52ce1ba,2024-09-11T11:44:26-07:00,Refactor attention backend (#1381),1381,0,not matched
+sglang,extend,8c0efa514dd17c49de2cf334a3cb49ec40fa3f3a,2024-09-11T03:22:07-07:00,remove assertion in triton attention and add an unit test (#1385),1385,0,not matched
+sglang,extend,3a6e8b6d78d8d33b5c241b4d95f531ac20e31964,2024-09-10T15:15:08-07:00,[Minor] move triton attention kernels into a separate folder (#1379),1379,0,not matched
+sglang,extend,e72275cf7f6f9783cbd6031a1dcfd93bd45e40da,2024-09-10T19:57:52+10:00,Support MiniCPM3 (#1371),1371,0,not matched
+sglang,extend,8e6bdf851c4aa6619baa584fc450af748720319d,2024-09-09T01:30:24-07:00,[triton] Support head_dim not 2^n in triton extend and decode attention (#1281),1281,0,not matched
+sglang,extend,00b19f198f198bd2f7182596773d80f5217ab757,2024-09-01T03:12:06-07:00,[triton] Remove the zero initialization of qk_acc by directly writing the result (#1288),1288,0,not matched
+sglang,extend,6cb32ef92c99ee7c1192ff90023692adc106049c,2024-09-01T19:46:40+10:00,Support Triton fp8 e5m2 kv cache (#1286),1286,0,not matched
+sglang,extend,65915f9f3e93a0f682c97fe8ece268f2f2c00fa5,2024-08-13T15:48:54+10:00,fix: temporary solution for DeepSeek V2 H100 layout conversion issue (#1060),1060,0,not matched
+sglang,extend,fb1f28cbbbd3e2abcbf40dc043e5b2556938abec,2024-08-12T05:54:37+00:00,Clean up the comments and names under python/sglang/srt/layers (#1047),1047,0,not matched
+sglang,extend,e1eae1fd15ed8e125ddcd18d0193ae8529c0c309,2024-08-05T03:40:33+10:00,Support MLA for DeepSeek-V2 with Triton - step 1 (#905),905,0,not matched
+sglang,extend,dd7e8b9421f31a2af824cf578cf4c8bed92da52a,2024-07-28T23:07:12+10:00,chore: add copyright for srt (#790),790,0,not matched
+sglang,extend,e1792cca2491af86f29782a3b83533a6566ac75b,2024-07-18T23:28:40-07:00,Remove cached triton launcher (#656),656,0,not matched
+sglang,extend,5a57b8addd3fc6fc40e7a605750e327d84141aec,2024-07-05T09:48:54-07:00,Add Gemma2 (#592),592,0,not matched
+sglang,extend,2cea6146d8735780da602c0dfa0569b0fb5d47ba,2024-05-24T03:48:53-07:00,Improve logging & add logit cap (#471),471,1,logging and new logit cap
+sglang,extend,9acc6e350475a64207a6702a579850c93ab27b43,2024-04-22T22:38:09+08:00,add `.isort.cfg` (#378),378,0,not matched
+sglang,extend,89885b31efa6f36faf070b405640763431f3074e,2024-03-11T12:14:27+08:00,Gemma Support (#256),256,0,not matched
+sglang,extend,c4707f1bb52c1743d1f438940d388ae0da36c92b,2024-01-16T19:53:55-08:00,Improve docs (#17),17,1,documentation
+sglang,extend,ffe4aaee1da5ccfdda1c6228ae911d6f139b68eb,2024-01-16T15:49:03-08:00,Fix for T4 GPUs (#16),16,0,not matched
+sglang,extend,22085081bb247cc57fe971c3d72eb66f053d77b6,2024-01-08T04:37:50+00:00,release initial code,,0,not matched

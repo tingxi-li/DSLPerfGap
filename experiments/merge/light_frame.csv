@@ -1,0 +1,48 @@
+pr,merge,parent,epoch,scope,decision,reason,url
+1669,cf041b5ed9aae77195175cea6ad8bafa409e9935,ccf4e33d0ce9895fdbbf70da90e5062bcb6e55b2,1793590016,autotuner,other title,,https://github.com/ModelTC/LightLLM/pull/1669
+1667,e824b695f32b7317557ac68c5b88ae4e382c95fe,e9992354be242f1cc67fc997673227e9df9176df,1793685137,glm,other title,,https://github.com/ModelTC/LightLLM/pull/1667
+1675,269ab62d0bb575510c5a9d383950e3ad54722131,e824b695f32b7317557ac68c5b88ae4e382c95fe,1793685474,dspark,paired,,https://github.com/ModelTC/LightLLM/pull/1675
+1679,aab72d919e629028f282e380ca2694de5eefa124,269ab62d0bb575510c5a9d383950e3ad54722131,1793688133,quant,other title,,https://github.com/ModelTC/LightLLM/pull/1679
+1677,834625f9ebaf6068c79a0fcfeedf99b3da015f4c,aab72d919e629028f282e380ca2694de5eefa124,1793691001,multimodal,other title,,https://github.com/ModelTC/LightLLM/pull/1677
+1676,65e9a760cb9b6af496de911c55a01379191b1104,834625f9ebaf6068c79a0fcfeedf99b3da015f4c,1793692722,sampling,paired,,https://github.com/ModelTC/LightLLM/pull/1676
+1678,c68f85b72f1ba08dbda9f930ea4ab4d21de3c61d,65e9a760cb9b6af496de911c55a01379191b1104,1793778968,dsv4,other title,,https://github.com/ModelTC/LightLLM/pull/1678
+1680,bdaa7a5f82789c099521dada681daac1380361fb,c68f85b72f1ba08dbda9f930ea4ab4d21de3c61d,1793841676,dsv4,other title,,https://github.com/ModelTC/LightLLM/pull/1680
+1683,35b3b7933b4060ac0240a7559d5c0a6b60c5e84b,aadae840d2ee8e8610ac1d918b498295c389c5cb,1794189225,cache,other title,,https://github.com/ModelTC/LightLLM/pull/1683
+1686,573bf09f063af16b7995163f5f058997ed5f81eb,f4ee12405bc4abd11fb223f0a37077ee613b9938,1794293889,glm,other title,,https://github.com/ModelTC/LightLLM/pull/1686
+1684,973737511bb372e758cc46aae16d8de0f8ccf653,573bf09f063af16b7995163f5f058997ed5f81eb,1794294841,glm,other title,,https://github.com/ModelTC/LightLLM/pull/1684
+1698,54ce3b7bbd2cb743b5e29d9aae4625945184a982,973737511bb372e758cc46aae16d8de0f8ccf653,1794300070,function_call,other title,,https://github.com/ModelTC/LightLLM/pull/1698
+1685,e5596ddd01ebdafa0eadae4ecce917ed01fa9f75,54ce3b7bbd2cb743b5e29d9aae4625945184a982,1794323694,glm,other title,,https://github.com/ModelTC/LightLLM/pull/1685
+1702,2a4bfda7fc2d45686313799c87e2d01a0fb43622,5e9a7e66a39c13f881caab5b2181714859dbe7ba,1794404936,moe,out,Local aggregate without mapped sizes,https://github.com/ModelTC/LightLLM/pull/1702
+1705,dc53088aa8973bd9e63bc4200b56017e0082ad39,94f2728835a9b91db77578a73ee05ad7c12398f3,1794476602,kda,other title,,https://github.com/ModelTC/LightLLM/pull/1705
+1703,9640f76dfb61e36add0a75479edcecdcb452b6e2,db192ec76e77fe4366e065c1bb45da11cc332e52,1794483797,kda,other title,,https://github.com/ModelTC/LightLLM/pull/1703
+1710,d60f6fce88c6276a8644b4cdbabac4833f1ccade,9640f76dfb61e36add0a75479edcecdcb452b6e2,1794492626,glm,other title,,https://github.com/ModelTC/LightLLM/pull/1710
+1708,d69f6d54ef6dd24a24c0dd3e903b75b015117d5b,d60f6fce88c6276a8644b4cdbabac4833f1ccade,1794499044,glm,other title,,https://github.com/ModelTC/LightLLM/pull/1708
+1716,bc21c9312b1207dc2441e05497754c60c9b3da3d,d69f6d54ef6dd24a24c0dd3e903b75b015117d5b,1794505397,function_call,other title,,https://github.com/ModelTC/LightLLM/pull/1716
+1712,24ce64dc62abfabc974e6b4700a56d7ba1c284f4,bc21c9312b1207dc2441e05497754c60c9b3da3d,1794556459,glm,other title,,https://github.com/ModelTC/LightLLM/pull/1712
+1713,e7c97f80d5879ee83c1cee4217067ca2e6b5f4db,1a2a306d3dd8b245ced0830100a6d0b0d302407a,1794737457,pd,other title,,https://github.com/ModelTC/LightLLM/pull/1713
+1709,2f56e50965618f962c0384c9ed02f6123d8c2bd1,77e75aa3ba39d5643b7c61f73293fa2ea7c245eb,1794812006,moe,out,Hopper DeepGEMM FP8 support and no per-size pair,https://github.com/ModelTC/LightLLM/pull/1709
+1711,9e90aa859e82540e20c6d653724f2218e1f67242,8e39856bca622cf52cd3e3201e7ad9f8f3169c7d,1794848200,glm,other title,,https://github.com/ModelTC/LightLLM/pull/1711
+1736,39cc51eb274713e596ba0a2d59c862939c6466c5,8e98d47e12b5c811b8fcc85223e695d7d1b4d28c,1794897261,glm,other title,,https://github.com/ModelTC/LightLLM/pull/1736
+1740,0070eb8761ca15b2cd3f36b359776999b27eb764,0d57783612f24a63a2b768ba2562331232ca9d5f,1794908363,pd,other title,,https://github.com/ModelTC/LightLLM/pull/1740
+1738,608d4f02113d75be8f1abbb9dff0fd0c7b6ac614,0070eb8761ca15b2cd3f36b359776999b27eb764,1794918280,parser,other title,,https://github.com/ModelTC/LightLLM/pull/1738
+1759,8863b3f3f2eea8f703ec11d5a8bf78e032319fb8,0c0b0683a03eb51aa44ece2cdecd8337e5aedb8b,1795440444,moe,out,Expert parallel SM budget without mapped measurements,https://github.com/ModelTC/LightLLM/pull/1759
+1761,45b65518976ac21fc0752e920b1e9473ac8b7929,8863b3f3f2eea8f703ec11d5a8bf78e032319fb8,1795496926,kda,other title,,https://github.com/ModelTC/LightLLM/pull/1761
+1762,42794515361a9aae5f64f3a5eac7f5db48ad0306,b5bfab2ed76011256b070e77eea067803d3f6e57,1795524840,replayssm,other title,,https://github.com/ModelTC/LightLLM/pull/1762
+1776,f0f75d3e252fcf6ec1fa1343c8bbe32716edab62,1c1bf8ba05b9b1b5d86b90bae4bb6e15d3ddc0d6,1796024435,pd,other title,,https://github.com/ModelTC/LightLLM/pull/1776
+1775,1e25a2d0748310bbc68a976c898cca349f5716be,f812ab24783d46747e5bcfd6fc8ee9f27123f25a,1796042790,v41,other title,,https://github.com/ModelTC/LightLLM/pull/1775
+1772,f9ee34e6a15020466e854713221bcce778e55c7d,596c8b8c50df0d871cc08a93271386f111bbcfc8,1796044138,v41,other title,,https://github.com/ModelTC/LightLLM/pull/1772
+1769,2f60104910bcacb0d2dbc137df600e68bd005d89,f9ee34e6a15020466e854713221bcce778e55c7d,1796044334,dspark,paired,,https://github.com/ModelTC/LightLLM/pull/1769
+1770,e2eefc62639ad8ec1efccedacbaab4fec9d02a25,2f60104910bcacb0d2dbc137df600e68bd005d89,1796044787,v41,other title,,https://github.com/ModelTC/LightLLM/pull/1770
+1771,c75c18703f7f57f64e9e256f66399b687c3627c6,e2eefc62639ad8ec1efccedacbaab4fec9d02a25,1796113463,cache,other title,,https://github.com/ModelTC/LightLLM/pull/1771
+1802,3b6200fe793d96e947444c74c2a9b8e89241ac25,35ee583518a1a58ae884990def9eaf4fdd6be258,1797155359,deepseek_v4,other title,,https://github.com/ModelTC/LightLLM/pull/1802
+1803,5934f59a1b7813b978a9dd127752d60025511fe6,3b6200fe793d96e947444c74c2a9b8e89241ac25,1797164140,detokenization,other title,,https://github.com/ModelTC/LightLLM/pull/1803
+1875,3daea1b1212a36aacb069fed76d3a0c13451933f,db885be3cb79ca219f8e9fa94692a1d3a134384a,1797602753,"tokenizer,shm",other title,,https://github.com/ModelTC/LightLLM/pull/1875
+1853,6f6caf00e0394ad980c2b66b016612b7720602ef,7138cecce5930045ecb8aede192dbf38aff9716f,1797742716,decode,paired,,https://github.com/ModelTC/LightLLM/pull/1853
+1854,4340de4a02b2b2602314ab5b7f87b8ca630d4f43,6f6caf00e0394ad980c2b66b016612b7720602ef,1797756903,dspark,paired,,https://github.com/ModelTC/LightLLM/pull/1854
+1855,ac93a8adb2183ea04ab7b1e4ea904c88bbc89d19,4340de4a02b2b2602314ab5b7f87b8ca630d4f43,1797764848,mtp,out,Isolated scatter alternatives omit parent index remap and full score scan,https://github.com/ModelTC/LightLLM/pull/1855
+1846,778c3b25cb74a27b2bfabeddd64081a5ead6a462,7d8742c496d7b743e71041f4e99e131586f59ddf,1797949102,moe,approximate,,https://github.com/ModelTC/LightLLM/pull/1846
+1847,99cef72c557445151c3d8035f6d9613967c7b777,778c3b25cb74a27b2bfabeddd64081a5ead6a462,1797950155,http,other title,,https://github.com/ModelTC/LightLLM/pull/1847
+1848,b84b136df1d0280ad2b70058e7519fa395e25124,99cef72c557445151c3d8035f6d9613967c7b777,1797951885,kda,other title,,https://github.com/ModelTC/LightLLM/pull/1848
+1849,e87a24e2e5d405c2ff7d3176f6581c1485408ddd,b84b136df1d0280ad2b70058e7519fa395e25124,1797954475,pd,other title,,https://github.com/ModelTC/LightLLM/pull/1849
+1859,cb6f2e8307d40943212fd956cafb922d160d02c8,801e446d1f4df6a9f2e02c82ba7c3d82c2ba72e4,1798006479,moe,out,Hopper FP8 path with no matching A100 expert consumer,https://github.com/ModelTC/LightLLM/pull/1859
+1973,57f359209afbf53afe657475a31bd47c606b22f2,df1f9a62260fafb05d849b3825718245dfa4b391,1798021138,sample,out,Off by default and ranges without per-shape pairs,https://github.com/ModelTC/LightLLM/pull/1973

@@ -1,0 +1,17 @@
+case norm 3 0 39167 0
+case norm 3 1 76890 0
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "/home/ubuntu/DSLPerfGap/experiments/merge/properties.py", line 137, in <module>
+    main(a.group,a.run,a.smoke,a.out)
+  File "/tmp/dslpilot/lib/python3.12/site-packages/torch/utils/_contextlib.py", line 120, in decorate_context
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ubuntu/DSLPerfGap/experiments/merge/properties.py", line 123, in main
+    if not evaluate(run,c,stream,handle,smoke):
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ubuntu/DSLPerfGap/experiments/merge/properties.py", line 75, in evaluate
+    assert counters[a]()==counts[a]
+           ^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError

@@ -1,0 +1,161 @@
+id,entry,pr,source,target,minimum,kernel,family,series,status
+0,NVIDIA_TensorRT-LLM/11662/e0,https://github.com/NVIDIA/TensorRT-LLM/pull/11662,cuda,cuda,sm90+,scale_matrix_per_tensor_vec,,other,architecture
+1,NVIDIA_TensorRT-LLM/12642/e0,https://github.com/NVIDIA/TensorRT-LLM/pull/12642,pytorch,triton,sm70+,triton_paged_flash_decode,,pilot,pilot incomplete
+2,NVIDIA_TensorRT-LLM/12642/e1,https://github.com/NVIDIA/TensorRT-LLM/pull/12642,pytorch,triton,sm70+,triton_paged_context,,other,another variant
+3,NVIDIA_TensorRT-LLM/14775/e1,https://github.com/NVIDIA/TensorRT-LLM/pull/14775,pytorch,triton,sm90+,dequant_nvfp4_2d_linear,,other,architecture
+4,NVIDIA_TensorRT-LLM/14869/e0,https://github.com/NVIDIA/TensorRT-LLM/pull/14869,pytorch,triton,sm80+,promote_mamba_state,,pilot,pilot incomplete
+5,NVIDIA_TensorRT-LLM/15714/e0,https://github.com/NVIDIA/TensorRT-LLM/pull/15714,cpp,cuda,sm70+,mxfp4_dequantize_unswizzled,,other,host or host proxy
+6,NVIDIA_TensorRT-LLM/15714/e1,https://github.com/NVIDIA/TensorRT-LLM/pull/15714,cpp_cpu,cuda,sm70+,unpack_int4_packed_tensor_to_int8,,other,host or host proxy
+7,NVIDIA_TensorRT-LLM/4955/e0,https://github.com/NVIDIA/TensorRT-LLM/pull/4955,pytorch,cuda,sm80+,renorm_moe_routing,reduction,native,measured
+8,NVIDIA_TensorRT-LLM/6818/e0,https://github.com/NVIDIA/TensorRT-LLM/pull/6818,pytorch,cuda,sm80+,custom_moe_routing_softmax_before_topk,reduction,native,measured
+9,NVIDIA_TensorRT-LLM/7068/e1,https://github.com/NVIDIA/TensorRT-LLM/pull/7068,cuda,cuda,sm80+,moe_topk_last_dim_fast_path,reduction,native,measured
+10,NVIDIA_TensorRT-LLM/7126/e0,https://github.com/NVIDIA/TensorRT-LLM/pull/7126,pytorch,cuda,sm80+,per_token_fp4_global_scale,quantization,native,measured
+11,NVIDIA_TensorRT-LLM/8104/e0,https://github.com/NVIDIA/TensorRT-LLM/pull/8104,pytorch,cuda,sm80+,helix_postprocess,,native,reference or alternate
+12,NVIDIA_TensorRT-LLM/8960/e0,https://github.com/NVIDIA/TensorRT-LLM/pull/8960,pytorch,cuda,sm90+,indexer_k_cache_scatter,,other,architecture
+13,NVIDIA_TensorRT-LLM/9924/e0,https://github.com/NVIDIA/TensorRT-LLM/pull/9924,pytorch,cuda,sm80+,helix_postprocess_native,,native,reference or alternate
+14,NVIDIA_TransformerEngine/1456/e0,https://github.com/NVIDIA/TransformerEngine/pull/1456,pytorch,triton,sm80+,online_softmax_cross_entropy,,pilot,training or gradient
+15,NVIDIA_TransformerEngine/1641/e2,https://github.com/NVIDIA/TransformerEngine/pull/1641,pytorch,cuda,sm90+,fp8_block_scaling_partial_cast,,other,architecture
+16,NVIDIA_TransformerEngine/1641/e3,https://github.com/NVIDIA/TransformerEngine/pull/1641,pytorch,cuda,sm80+,fp8_block_scaling_compute_partial_amax,,other,training or gradient
+17,NVIDIA_TransformerEngine/166/e0,https://github.com/NVIDIA/TransformerEngine/pull/166,pytorch,cuda,sm80+,fa_prepare_fwd,indexing,native,measured
+18,NVIDIA_TransformerEngine/2019/e0,https://github.com/NVIDIA/TransformerEngine/pull/2019,cuda,cuda,sm70+,multi_tensor_swizzle,quantization,native,measured
+19,NVIDIA_TransformerEngine/2732/e1,https://github.com/NVIDIA/TransformerEngine/pull/2732,cpp,cuda,sm70+,unswizzle_col_scaling,,other,host or host proxy
+20,NVIDIA_TransformerEngine/2790/e2,https://github.com/NVIDIA/TransformerEngine/pull/2790,pytorch,triton,sm80+,mhc_fused_sinkhorn,,pilot,training or gradient
+21,NVIDIA_TransformerEngine/2790/e3,https://github.com/NVIDIA/TransformerEngine/pull/2790,pytorch,triton,sm70+,mhc_fused_scale,,other,another variant
+22,NVIDIA_TransformerEngine/2864/e0,https://github.com/NVIDIA/TransformerEngine/pull/2864,pytorch,triton,sm80+,grouped_dbias_dscales,,short,training or gradient
+23,NVIDIA_TransformerEngine/45/e0,https://github.com/NVIDIA/TransformerEngine/pull/45,pytorch,cuda,sm90+,rmsnorm_fwd,,other,architecture
+24,NVIDIA_TransformerEngine/45/e1,https://github.com/NVIDIA/TransformerEngine/pull/45,pytorch,cuda,sm70+,rmsnorm_bwd,,other,training or gradient
+25,NVIDIA_TransformerEngine/47/e2,https://github.com/NVIDIA/TransformerEngine/pull/47,cuda,cuda,sm90+,dgeglu_cast_transpose,,other,architecture
+26,NVIDIA_TransformerEngine/73/e0,https://github.com/NVIDIA/TransformerEngine/pull/73,cuda,cuda,sm90+,fp8_transpose_dbias,,other,architecture
+27,cupy_cupy/7413/e0,https://github.com/cupy/cupy/pull/7413,scipy,cuda,sm70+,pba_2d_edt,,other,non-PyTorch interface
+28,cupy_cupy/7474/e0,https://github.com/cupy/cupy/pull/7474,scipy,cuda,sm70+,exprel_ufunc,,other,non-PyTorch interface
+29,cupy_cupy/7526/e0,https://github.com/cupy/cupy/pull/7526,cupy,cuda,sm70+,symiirorder2_bwd_sc,,other,non-PyTorch interface
+30,cupy_cupy/8916/e0,https://github.com/cupy/cupy/pull/8916,cuda,cuda,sm70+,bbox_coords,,other,non-PyTorch interface
+31,flashinfer-ai_flashinfer/1025/e0,https://github.com/flashinfer-ai/flashinfer/pull/1025,pytorch,triton,sm70+,pad_ragged_tensor_to_multiple_of,,pilot,reference or alternate
+32,flashinfer-ai_flashinfer/1025/e1,https://github.com/flashinfer-ai/flashinfer/pull/1025,pytorch,triton,sm70+,pack_ragged_tensor,,other,another variant
+33,flashinfer-ai_flashinfer/1843/e0,https://github.com/flashinfer-ai/flashinfer/pull/1843,cuda,cuda,sm70+,qk_rmsnorm,norm,native,measured
+34,flashinfer-ai_flashinfer/1926/e0,https://github.com/flashinfer-ai/flashinfer/pull/1926,pytorch,cuda,sm80+,general_layernorm,,native,reference or alternate
+35,flashinfer-ai_flashinfer/207/e3,https://github.com/flashinfer-ai/flashinfer/pull/207,pytorch,cuda,sm70+,sampling_from_prob,,native,reference or alternate
+36,flashinfer-ai_flashinfer/2119/e1,https://github.com/flashinfer-ai/flashinfer/pull/2119,cuda,cuda,sm70+,radix_topk_renorm_probs,reduction,native,measured
+37,flashinfer-ai_flashinfer/2243/e0,https://github.com/flashinfer-ai/flashinfer/pull/2243,cuda,cuda,sm90+,rmsnorm_quant,,other,architecture
+38,flashinfer-ai_flashinfer/2243/e1,https://github.com/flashinfer-ai/flashinfer/pull/2243,cuda,cuda,sm90+,fused_add_rmsnorm_quant,,other,architecture
+39,flashinfer-ai_flashinfer/2301/e1,https://github.com/flashinfer-ai/flashinfer/pull/2301,triton,cuda,sm90+,selective_state_update_producer_consumer_sm90,,other,architecture
+40,flashinfer-ai_flashinfer/2679/e1,https://github.com/flashinfer-ai/flashinfer/pull/2679,cuda,cuda,sm90+,gdn_decode_bf16state_ilp,,other,architecture
+41,flashinfer-ai_flashinfer/2752/e0,https://github.com/flashinfer-ai/flashinfer/pull/2752,cuda,cuda,sm70+,air_top_p_renorm,reduction,native,measured
+42,flashinfer-ai_flashinfer/2757/e0,https://github.com/flashinfer-ai/flashinfer/pull/2757,pytorch,cuda,sm90+,nvfp4_kv_dequant,,other,architecture
+43,flashinfer-ai_flashinfer/3249/e0,https://github.com/flashinfer-ai/flashinfer/pull/3249,pytorch,cuda,sm90+,moe_bgmv_shrink,,other,architecture
+44,flashinfer-ai_flashinfer/3249/e1,https://github.com/flashinfer-ai/flashinfer/pull/3249,pytorch,cuda,sm80+,moe_bgmv_expand,,native,reference or alternate
+45,flashinfer-ai_flashinfer/3285/e0,https://github.com/flashinfer-ai/flashinfer/pull/3285,pytorch,cuda,sm80+,mhc_post,,native,reference or alternate
+46,flashinfer-ai_flashinfer/3285/e1,https://github.com/flashinfer-ai/flashinfer/pull/3285,pytorch,cuda,sm80+,mhc_pre_big_fuse,,other,another variant
+47,flashinfer-ai_flashinfer/585/e0,https://github.com/flashinfer-ai/flashinfer/pull/585,pytorch,cuda,sm70+,rope_pos_ids_cos_sin_cache,,native,reference or alternate
+48,flashinfer-ai_flashinfer/588/e0,https://github.com/flashinfer-ai/flashinfer/pull/588,cuda,cuda,sm70+,append_paged_kv_cache_kernel,indexing,native,measured
+49,flashinfer-ai_flashinfer/592/e0,https://github.com/flashinfer-ai/flashinfer/pull/592,cuda,cuda,sm70+,fused_add_rmsnorm_vec_smem,norm,native,measured
+50,flashinfer-ai_flashinfer/609/e0,https://github.com/flashinfer-ai/flashinfer/pull/609,cuda,cuda,sm70+,rope_pos_ids_head_parallel,fused/other,native,measured
+51,flashinfer-ai_flashinfer/716/e0,https://github.com/flashinfer-ai/flashinfer/pull/716,cuda,triton,sm90+,silu_and_mul_triton,,other,architecture
+52,flashinfer-ai_flashinfer/804/e0,https://github.com/flashinfer-ai/flashinfer/pull/804,cuda,cuda,sm90+,batch_mla_page_attention_fa2,,other,architecture
+53,flashinfer-ai_flashinfer/844/e0,https://github.com/flashinfer-ai/flashinfer/pull/844,cuda,cuda,sm80+,decode_mla_cute_sm80,attention,native,measured
+54,flashinfer-ai_flashinfer/888/e0,https://github.com/flashinfer-ai/flashinfer/pull/888,pytorch,cuda,sm70+,append_paged_mla_kv_cache,,native,reference or alternate
+55,jax-ml_jax/36442/e0,https://github.com/jax-ml/jax/pull/36442,cusolver,cuda,sm70+,orgqr_small_batched,,other,non-PyTorch interface
+56,linkedin_Liger-Kernel/1112/e0,https://github.com/linkedin/Liger-Kernel/pull/1112,triton,triton,sm70+,group_norm_forward_flat_affine_loop,norm,pilot,measured
+57,linkedin_Liger-Kernel/1130/e0,https://github.com/linkedin/Liger-Kernel/pull/1130,triton,triton,sm80+,kldiv_backward_fused_grad_scale_reduction,,pilot,training or gradient
+58,linkedin_Liger-Kernel/1171/e0,https://github.com/linkedin/Liger-Kernel/pull/1171,pytorch,triton,sm80+,relu_squared,,pilot,training or gradient
+59,linkedin_Liger-Kernel/1208/e0,https://github.com/linkedin/Liger-Kernel/pull/1208,triton,triton,sm80+,dyt_fwd_autotune,fused/other,pilot,measured
+60,linkedin_Liger-Kernel/135/e0,https://github.com/linkedin/Liger-Kernel/pull/135,pytorch,triton,sm70+,liger_embedding,,pilot,training or gradient
+61,linkedin_Liger-Kernel/169/e0,https://github.com/linkedin/Liger-Kernel/pull/169,pytorch,triton,sm70+,liger_layer_norm,,pilot,training or gradient
+62,linkedin_Liger-Kernel/195/e0,https://github.com/linkedin/Liger-Kernel/pull/195,pytorch,triton,sm75+,mm_int8int2,,pilot,reference or alternate
+63,linkedin_Liger-Kernel/384/e0,https://github.com/linkedin/Liger-Kernel/pull/384,pytorch,triton,sm80+,qwen2vl_mrope,,pilot,training or gradient
+64,linkedin_Liger-Kernel/618/e0,https://github.com/linkedin/Liger-Kernel/pull/618,pytorch,triton,sm70+,dyt,,pilot,training or gradient
+65,linkedin_Liger-Kernel/673/e0,https://github.com/linkedin/Liger-Kernel/pull/673,triton,triton,sm80+,dyt_fwd_elementwise,fused/other,pilot,measured
+66,linkedin_Liger-Kernel/673/e1,https://github.com/linkedin/Liger-Kernel/pull/673,triton,triton,sm70+,dyt_bwd_persistent,,other,another variant
+67,linkedin_Liger-Kernel/731/e0,https://github.com/linkedin/Liger-Kernel/pull/731,triton,triton,sm80+,block_rms_norm_forward,norm,pilot,measured
+68,pytorch_ao/1455/e1,https://github.com/pytorch/ao/pull/1455,triton,triton,sm90+,reduction_block_size,,other,architecture
+69,pytorch_ao/2064/e0,https://github.com/pytorch/ao/pull/2064,pytorch,triton,sm90+,fp8_row_major_jagged_rowwise_scales,,other,architecture
+70,pytorch_ao/2668/e0,https://github.com/pytorch/ao/pull/2668,triton,triton,sm90+,fp8_row_major_jagged_rowwise_scales,,other,architecture
+71,pytorch_ao/2668/e1,https://github.com/pytorch/ao/pull/2668,triton,triton,sm90+,fp8_col_major_jagged_colwise_scales,,other,architecture
+72,pytorch_ao/2827/e0,https://github.com/pytorch/ao/pull/2827,triton,triton,sm90+,fp8_blockwise_act_quant_lhs,,other,architecture
+73,pytorch_ao/2827/e1,https://github.com/pytorch/ao/pull/2827,triton,triton,sm90+,fp8_blockwise_act_quant_rhs,,other,architecture
+74,pytorch_ao/2894/e0,https://github.com/pytorch/ao/pull/2894,pytorch,triton,sm70+,triton_mx_block_rearrange_per_group_3d,,pilot,training or gradient
+75,pytorch_ao/4069/e1,https://github.com/pytorch/ao/pull/4069,triton,triton,sm90+,fp8_per_group_colwise_scales_dual,,other,architecture
+76,pytorch_ao/415/e0,https://github.com/pytorch/ao/pull/415,cuda,cuda,sm80+,dequantize_tensor_core_tiled_layout,,native,reference or alternate
+77,pytorch_ao/415/e1,https://github.com/pytorch/ao/pull/415,pytorch,cuda,sm80+,unpack_tensor_core_tiled_layout,,other,another variant
+78,rapidsai_cuml/5187/e1,https://github.com/rapidsai/cuml/pull/5187,cuda,cuda,sm70+,exact_rows_kernel,indexing,native,measured
+79,sgl-project_sglang/16273/e0,https://github.com/sgl-project/sglang/pull/16273,pytorch,cuda,sm80+,store_kvcache,indexing,native,measured
+80,sgl-project_sglang/16397/e0,https://github.com/sgl-project/sglang/pull/16397,triton,triton,sm80+,layer_norm_fwd_1pass_multirow,norm,pilot,measured
+81,sgl-project_sglang/16725/e0,https://github.com/sgl-project/sglang/pull/16725,cuda,cuda,sm90+,per_token_quant_fp8_smem,,other,architecture
+82,sgl-project_sglang/17305/e0,https://github.com/sgl-project/sglang/pull/17305,cuda,triton,sm80+,triton_one_pass_rms_norm,norm,native,measured
+83,sgl-project_sglang/18844/e0,https://github.com/sgl-project/sglang/pull/18844,cuda,cuda,sm80+,fused_rope,fused/other,native,measured
+84,sgl-project_sglang/19148/e0,https://github.com/sgl-project/sglang/pull/19148,triton,cuda,sm90+,fused_store_indexer_cache,,other,architecture
+85,sgl-project_sglang/20976/e0,https://github.com/sgl-project/sglang/pull/20976,pytorch,cuda,sm70+,resolve_future_token_ids,indexing,native,measured
+86,sgl-project_sglang/21387/e0,https://github.com/sgl-project/sglang/pull/21387,triton,triton,sm80+,rotary_embedding_multihead_block,fused/other,short,measured
+87,sgl-project_sglang/21766/e0,https://github.com/sgl-project/sglang/pull/21766,cuda,cuda,sm90+,act_and_mul,,other,architecture
+88,sgl-project_sglang/23938/e0,https://github.com/sgl-project/sglang/pull/23938,triton,triton,sm80+,group_norm_apply_scalar_affine,norm,short,measured
+89,sgl-project_sglang/24728/e0,https://github.com/sgl-project/sglang/pull/24728,pytorch,triton,sm70+,hash_topk_triton,reduction,short,measured
+90,sgl-project_sglang/24732/e0,https://github.com/sgl-project/sglang/pull/24732,triton,triton,sm80+,ltx2_split_rotary_head_blocking,fused/other,short,measured
+91,sgl-project_sglang/24756/e0,https://github.com/sgl-project/sglang/pull/24756,cuda,cuda,sm70+,update_token_table_decode,indexing,native,measured
+92,sgl-project_sglang/25418/e0,https://github.com/sgl-project/sglang/pull/25418,pytorch,triton,sm90+,dequantize_k_cache_paged,,other,architecture
+93,sgl-project_sglang/25460/e0,https://github.com/sgl-project/sglang/pull/25460,pytorch,triton,sm90+,fp8_quantize,,other,architecture
+94,sgl-project_sglang/26318/e0,https://github.com/sgl-project/sglang/pull/26318,pytorch,triton,sm80+,fused_pack_qkv,,pilot,reference or alternate
+95,sgl-project_sglang/26318/e1,https://github.com/sgl-project/sglang/pull/26318,pytorch,triton,sm80+,fused_scatter_to_padded,,other,another variant
+96,sgl-project_sglang/26733/e1,https://github.com/sgl-project/sglang/pull/26733,pytorch,triton,sm80+,grouped_gated_rmsnorm,norm,short,measured
+97,sgl-project_sglang/26818/e0,https://github.com/sgl-project/sglang/pull/26818,pytorch,triton,sm70+,scatter_req_token_ids,,pilot,reference or alternate
+98,sgl-project_sglang/29281/e0,https://github.com/sgl-project/sglang/pull/29281,triton,cuda,sm80+,causal_conv3d_cat_pad_cuda,fused/other,native,measured
+99,sgl-project_sglang/4104/e0,https://github.com/sgl-project/sglang/pull/4104,cuda,cuda,sm75+,awq_dequantize,,native,reference or alternate
+100,sgl-project_sglang/4639/e0,https://github.com/sgl-project/sglang/pull/4639,cuda,cuda,sm70+,per_token_quant_fp8,quantization,native,measured
+101,sgl-project_sglang/4639/e1,https://github.com/sgl-project/sglang/pull/4639,cuda,cuda,sm90+,per_tensor_quant_fp8,,other,architecture
+102,sgl-project_sglang/6699/e0,https://github.com/sgl-project/sglang/pull/6699,triton,cuda,sm70+,ep_moe_pre_reorder,indexing,native,measured
+103,sgl-project_sglang/9477/e0,https://github.com/sgl-project/sglang/pull/9477,triton,triton,sm80+,moe_sum_reduce,reduction,pilot,measured
+104,vllm-project_vllm/11523/e0,https://github.com/vllm-project/vllm/pull/11523,pytorch,triton,sm90+,w8a8_block_fp8_matmul,,other,architecture
+105,vllm-project_vllm/12185/e0,https://github.com/vllm-project/vllm/pull/12185,cuda,triton,sm80+,fused_moe_kernel_gptq_awq,quantization,native,measured
+106,vllm-project_vllm/13321/e0,https://github.com/vllm-project/vllm/pull/13321,triton,cuda,sm80+,moe_wna16_gemm,quantization,native,measured
+107,vllm-project_vllm/14431/e0,https://github.com/vllm-project/vllm/pull/14431,triton,triton,sm70+,kernel_paged_attention_2d_gqa,attention,pilot,measured
+108,vllm-project_vllm/14568/e1,https://github.com/vllm-project/vllm/pull/14568,cuda,cuda,sm80+,moe_unpermute,fused/other,native,measured
+109,vllm-project_vllm/14930/e1,https://github.com/vllm-project/vllm/pull/14930,pytorch,triton,sm70+,rejection_greedy_sample,indexing,pilot,measured
+110,vllm-project_vllm/14930/e2,https://github.com/vllm-project/vllm/pull/14930,pytorch,triton,sm70+,sample_recovered_tokens,,other,another variant
+111,vllm-project_vllm/16828/e0,https://github.com/vllm-project/vllm/pull/16828,triton,triton,sm80+,kernel_unified_attention_2d,attention,pilot,measured
+112,vllm-project_vllm/1804/e0,https://github.com/vllm-project/vllm/pull/1804,pytorch,cuda,sm80+,bgmv_shrink,,native,reference or alternate
+113,vllm-project_vllm/1804/e1,https://github.com/vllm-project/vllm/pull/1804,pytorch,cuda,sm80+,bgmv_expand,,other,another variant
+114,vllm-project_vllm/18844/e0,https://github.com/vllm-project/vllm/pull/18844,cuda,cuda,sm90+,scaled_fp8_quant_vec16,,other,architecture
+115,vllm-project_vllm/20308/e0,https://github.com/vllm-project/vllm/pull/20308,triton,triton,sm80+,unified_attention_2d_causal_tile_skip,attention,pilot,measured
+116,vllm-project_vllm/20331/e0,https://github.com/vllm-project/vllm/pull/20331,cuda,cuda,sm70+,vectorize_read_with_alignment,quantization,native,measured
+117,vllm-project_vllm/20839/e0,https://github.com/vllm-project/vllm/pull/20839,cuda,triton,sm70+,rms_norm_gated,norm,native,measured
+118,vllm-project_vllm/21083/e0,https://github.com/vllm-project/vllm/pull/21083,triton,cuda,sm90+,per_token_group_quant_8bit,,other,architecture
+119,vllm-project_vllm/21229/e0,https://github.com/vllm-project/vllm/pull/21229,pytorch,triton,sm80+,fused_moe_lora,,short,reference or alternate
+120,vllm-project_vllm/22036/e0,https://github.com/vllm-project/vllm/pull/22036,cuda,cuda,sm90+,reshape_and_cache_flash,,other,architecture
+121,vllm-project_vllm/22375/e0,https://github.com/vllm-project/vllm/pull/22375,triton,triton,sm80+,triton_qwen2vl_mrope,fused/other,pilot,measured
+122,vllm-project_vllm/23414/e0,https://github.com/vllm-project/vllm/pull/23414,pytorch,cuda,sm80+,poly_norm,,native,reference or alternate
+123,vllm-project_vllm/23791/e0,https://github.com/vllm-project/vllm/pull/23791,cuda,cuda,sm80+,cp_fused_concat_and_cache_mla,,native,reference or alternate
+124,vllm-project_vllm/23791/e1,https://github.com/vllm-project/vllm/pull/23791,pytorch,cuda,sm70+,cp_gather_cache,,other,another variant
+125,vllm-project_vllm/23972/e0,https://github.com/vllm-project/vllm/pull/23972,cuda,cuda,sm70+,unified_encode_int4b,,native,host or host proxy
+126,vllm-project_vllm/2566/e0,https://github.com/vllm-project/vllm/pull/2566,cuda,cuda,sm75+,awq_dequant_fp16_matmul,quantization,native,measured
+127,vllm-project_vllm/26132/e0,https://github.com/vllm-project/vllm/pull/26132,cuda,cuda,sm90+,concat_and_cache_ds_mla,,other,architecture
+128,vllm-project_vllm/26207/e0,https://github.com/vllm-project/vllm/pull/26207,triton,triton,sm80+,layer_norm_fwd_multirow_tile,norm,pilot,measured
+129,vllm-project_vllm/26234/e0,https://github.com/vllm-project/vllm/pull/26234,cuda,cuda,sm80+,rms_norm_vectorized_variance,norm,native,measured
+130,vllm-project_vllm/27532/e0,https://github.com/vllm-project/vllm/pull/27532,pytorch,cuda,sm90+,cp_gather_and_upconvert_fp8_kv_cache,,other,architecture
+131,vllm-project_vllm/27931/e0,https://github.com/vllm-project/vllm/pull/27931,cuda,cuda,sm80+,rms_norm_vectorized,norm,native,measured
+132,vllm-project_vllm/27931/e1,https://github.com/vllm-project/vllm/pull/27931,cuda,cuda,sm90+,rms_norm_static_fp8_quant_vectorized,,other,architecture
+133,vllm-project_vllm/29210/e0,https://github.com/vllm-project/vllm/pull/29210,triton,triton,sm70+,gumbel_sample_two_step_argmax,reduction,pilot,measured
+134,vllm-project_vllm/29345/e0,https://github.com/vllm-project/vllm/pull/29345,triton,triton,sm80+,bmm_batch_invariant_triton,fused/other,pilot,measured
+135,vllm-project_vllm/29470/e0,https://github.com/vllm-project/vllm/pull/29470,cuda+triton,triton,sm90+,silu_mul_per_token_group_quant_fp8_colmajor,,other,architecture
+136,vllm-project_vllm/29512/e0,https://github.com/vllm-project/vllm/pull/29512,cuda,cuda,sm80+,act_and_mul_vectorized,fused/other,native,measured
+137,vllm-project_vllm/29512/e1,https://github.com/vllm-project/vllm/pull/29512,cuda,cuda,sm80+,swigluoai_and_mul_vectorized,,other,another variant
+138,vllm-project_vllm/29703/e0,https://github.com/vllm-project/vllm/pull/29703,pytorch+cuda,triton,sm70+,apply_penalties_triton,fused/other,native,measured
+139,vllm-project_vllm/3/e0,https://github.com/vllm-project/vllm/pull/3,pytorch,cuda,sm70+,single_query_cached_kv_attention,attention,native,measured
+140,vllm-project_vllm/31246/e0,https://github.com/vllm-project/vllm/pull/31246,pytorch,cuda,sm80+,topk_sigmoid,,native,reference or alternate
+141,vllm-project_vllm/34854/e0,https://github.com/vllm-project/vllm/pull/34854,triton,triton,sm70+,gumbel_sample_kernel,reduction,short,measured
+142,vllm-project_vllm/36596/e0,https://github.com/vllm-project/vllm/pull/36596,triton,triton,sm80+,fused_recurrent_gated_delta_rule_packed_decode,attention,short,measured
+143,vllm-project_vllm/39458/e0,https://github.com/vllm-project/vllm/pull/39458,pytorch,triton,sm70+,prepare_uniform_decode,indexing,short,measured
+144,vllm-project_vllm/40033/e0,https://github.com/vllm-project/vllm/pull/40033,pytorch,triton,sm90+,triton_nvfp4_quant_dequant,,other,architecture
+145,vllm-project_vllm/40033/e1,https://github.com/vllm-project/vllm/pull/40033,pytorch,triton,sm90+,triton_dequantize_nvfp4,,other,architecture
+146,vllm-project_vllm/42290/e0,https://github.com/vllm-project/vllm/pull/42290,triton,triton,sm80+,fused_moe_lora_one_shot,fused/other,pilot,measured
+147,vllm-project_vllm/42290/e1,https://github.com/vllm-project/vllm/pull/42290,triton,triton,sm80+,fused_moe_lora_small_batch,,other,another variant
+148,vllm-project_vllm/42527/e0,https://github.com/vllm-project/vllm/pull/42527,pytorch,triton,sm80+,pack_topk_ids_weights,fused/other,pilot,measured
+149,vllm-project_vllm/4353/e0,https://github.com/vllm-project/vllm/pull/4353,pytorch,cuda,sm80+,reshape_and_cache_flash,,native,reference or alternate
+150,vllm-project_vllm/43827/e2,https://github.com/vllm-project/vllm/pull/43827,pytorch,cute_dsl,sm90+,cutedsl_full_cache_store,,other,architecture
+151,vllm-project_vllm/44173/e0,https://github.com/vllm-project/vllm/pull/44173,cuda,cuda,sm80+,silu_and_mul_per_block_quant,quantization,native,measured
+152,vllm-project_vllm/44340/e0,https://github.com/vllm-project/vllm/pull/44340,pytorch,triton,sm80+,dequant_gather,,pilot,reference or alternate
+153,vllm-project_vllm/46643/e0,https://github.com/vllm-project/vllm/pull/46643,cuda,cuda,sm80+,moe_sum_vec_fp32,reduction,native,measured
+154,vllm-project_vllm/5396/e0,https://github.com/vllm-project/vllm/pull/5396,cuda,cuda,sm90+,scaled_fp8_quant_vectorized,,other,architecture
+155,vllm-project_vllm/6338/e0,https://github.com/vllm-project/vllm/pull/6338,pytorch,cuda,sm70+,advance_step,,native,host or host proxy
+156,vllm-project_vllm/6612/e1,https://github.com/vllm-project/vllm/pull/6612,pytorch,cuda,sm80+,awq_marlin_repack,,native,reference or alternate
+157,vllm-project_vllm/7386/e1,https://github.com/vllm-project/vllm/pull/7386,pytorch,triton,sm70+,awq_dequantize_triton,,pilot,reference or alternate
+158,vllm-project_vllm/8248/e1,https://github.com/vllm-project/vllm/pull/8248,triton,triton,sm70+,awq_dequantize_kernel,quantization,pilot,measured
+159,vllm-project_vllm/9857/e0,https://github.com/vllm-project/vllm/pull/9857,pytorch,triton,sm90+,triton_scaled_mm,,other,architecture

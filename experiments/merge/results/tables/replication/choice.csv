@@ -1,0 +1,6 @@
+subset,rule,evaluated,admitted,admitted_with_loss,possible,min_admit,max_admit
+replication,original,3,1,0,0,0,1
+replication,minimum,3,1,0,0,0,1
+replication,maximum,3,1,0,0,0,1
+replication,uniform,3,1.6923076923076923,0,0,0.3076923076923077,1
+replication,documented,3,1.5833333333333333,0,0,0.25,1

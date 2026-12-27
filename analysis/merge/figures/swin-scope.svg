@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 776 367" font-family="Lato, Noto Sans CJK SC, sans-serif" role="img"><title>两种窗口各自和一起替换对前向耗时的影响</title>
+<rect x="0.000" y="0.000" width="776.000" height="367.000" fill="#ffffff" opacity="1"/>
+<text x="2.00" y="17.00" font-size="15" fill="#122b3b" font-weight="700" text-anchor="start">整模增时</text>
+<text x="378.62" y="17.00" font-size="14" fill="#b44218" font-weight="700" text-anchor="start">+1% 界线</text>
+<text x="769.00" y="17.00" font-size="14" fill="#516b7b" font-weight="400" text-anchor="end">估计值   [复测区间]   %</text>
+<rect x="369.615" y="30.000" width="243.385" height="310.000" fill="#fff2ed" opacity="0.62"/>
+<line x1="161.000" y1="30.000" x2="161.000" y2="340.000" stroke="#b8c9d0" stroke-width="1"/>
+<text x="161.00" y="360.00" font-size="14" fill="#516b7b" font-weight="400" text-anchor="middle">−0.5</text>
+<line x1="230.538" y1="30.000" x2="230.538" y2="340.000" stroke="#516b7b" stroke-width="1"/>
+<text x="230.54" y="360.00" font-size="14" fill="#516b7b" font-weight="400" text-anchor="middle">0.0</text>
+<line x1="300.077" y1="30.000" x2="300.077" y2="340.000" stroke="#b8c9d0" stroke-width="1"/>
+<text x="300.08" y="360.00" font-size="14" fill="#516b7b" font-weight="400" text-anchor="middle">0.5</text>
+<line x1="369.615" y1="30.000" x2="369.615" y2="340.000" stroke="#b44218" stroke-width="1.4" stroke-dasharray="4 3"/>
+<text x="369.62" y="360.00" font-size="14" fill="#516b7b" font-weight="400" text-anchor="middle">1.0</text>
+<line x1="439.154" y1="30.000" x2="439.154" y2="340.000" stroke="#b8c9d0" stroke-width="1"/>
+<text x="439.15" y="360.00" font-size="14" fill="#516b7b" font-weight="400" text-anchor="middle">1.5</text>
+<line x1="508.692" y1="30.000" x2="508.692" y2="340.000" stroke="#b8c9d0" stroke-width="1"/>
+<text x="508.69" y="360.00" font-size="14" fill="#516b7b" font-weight="400" text-anchor="middle">2.0</text>
+<line x1="578.231" y1="30.000" x2="578.231" y2="340.000" stroke="#b8c9d0" stroke-width="1"/>
+<text x="578.23" y="360.00" font-size="14" fill="#516b7b" font-weight="400" text-anchor="middle">2.5</text>
+<text x="2.00" y="44.00" font-size="15" fill="#122b3b" font-weight="700" text-anchor="start">Swin V2 Tiny 256</text>
+<text x="2.00" y="64.00" font-size="14" fill="#516b7b" font-weight="400" text-anchor="start">#31821</text>
+<text x="148.00" y="73.00" font-size="14" fill="#122b3b" font-weight="400" text-anchor="end">仅移位 5</text>
+<line x1="300.145" y1="68.000" x2="328.184" y2="68.000" stroke="#325a91" stroke-width="2"/>
+<line x1="300.145" y1="64.000" x2="300.145" y2="72.000" stroke="#325a91" stroke-width="1.5"/>
+<line x1="328.184" y1="64.000" x2="328.184" y2="72.000" stroke="#325a91" stroke-width="1.5"/>
+<circle cx="307.202" cy="68.000" r="5" fill="#325a91"/>
+<text x="769.00" y="73.00" font-size="14" fill="#325a91" font-weight="400" text-anchor="end">0.55  [0.50, 0.70]</text>
+<text x="148.00" y="97.00" font-size="14" fill="#122b3b" font-weight="400" text-anchor="end">仅普通 7</text>
+<line x1="321.119" y1="92.000" x2="356.084" y2="92.000" stroke="#325a91" stroke-width="2"/>
+<line x1="321.119" y1="88.000" x2="321.119" y2="96.000" stroke="#325a91" stroke-width="1.5"/>
+<line x1="356.084" y1="88.000" x2="356.084" y2="96.000" stroke="#325a91" stroke-width="1.5"/>
+<circle cx="335.051" cy="92.000" r="5" fill="#325a91"/>
+<text x="769.00" y="97.00" font-size="14" fill="#325a91" font-weight="400" text-anchor="end">0.75  [0.65, 0.90]</text>
+<text x="148.00" y="121.00" font-size="14" fill="#122b3b" font-weight="400" text-anchor="end">全换 12</text>
+<line x1="411.610" y1="116.000" x2="432.604" y2="116.000" stroke="#b44218" stroke-width="2"/>
+<line x1="411.610" y1="112.000" x2="411.610" y2="120.000" stroke="#b44218" stroke-width="1.5"/>
+<line x1="432.604" y1="112.000" x2="432.604" y2="120.000" stroke="#b44218" stroke-width="1.5"/>
+<path fill="#b44218" d="M418.72 111.00l5 5l-5 5l-5 -5z"/>
+<text x="769.00" y="121.00" font-size="14" fill="#b44218" font-weight="700" text-anchor="end">1.35  [1.30, 1.45]</text>
+<text x="2.00" y="150.00" font-size="15" fill="#122b3b" font-weight="700" text-anchor="start">Swin-B 384</text>
+<text x="2.00" y="170.00" font-size="14" fill="#516b7b" font-weight="400" text-anchor="start">#31821</text>
+<text x="148.00" y="179.00" font-size="14" fill="#122b3b" font-weight="400" text-anchor="end">仅移位 11</text>
+<line x1="383.009" y1="174.000" x2="491.758" y2="174.000" stroke="#b44218" stroke-width="2"/>
+<line x1="383.009" y1="170.000" x2="383.009" y2="178.000" stroke="#b44218" stroke-width="1.5"/>
+<line x1="491.758" y1="170.000" x2="491.758" y2="178.000" stroke="#b44218" stroke-width="1.5"/>
+<circle cx="425.064" cy="174.000" r="5" fill="#b44218"/>
+<text x="769.00" y="179.00" font-size="14" fill="#b44218" font-weight="400" text-anchor="end">1.40  [1.10, 1.88]</text>
+<text x="148.00" y="203.00" font-size="14" fill="#122b3b" font-weight="400" text-anchor="end">仅普通 13</text>
+<line x1="260.416" y1="198.000" x2="353.669" y2="198.000" stroke="#325a91" stroke-width="2"/>
+<line x1="260.416" y1="194.000" x2="260.416" y2="202.000" stroke="#325a91" stroke-width="1.5"/>
+<line x1="353.669" y1="194.000" x2="353.669" y2="202.000" stroke="#325a91" stroke-width="1.5"/>
+<circle cx="291.946" cy="198.000" r="5" fill="#325a91"/>
+<text x="769.00" y="203.00" font-size="14" fill="#325a91" font-weight="400" text-anchor="end">0.44  [0.21, 0.89]</text>
+<text x="148.00" y="227.00" font-size="14" fill="#122b3b" font-weight="400" text-anchor="end">全换 24</text>
+<line x1="490.579" y1="222.000" x2="582.365" y2="222.000" stroke="#b44218" stroke-width="2"/>
+<line x1="490.579" y1="218.000" x2="490.579" y2="226.000" stroke="#b44218" stroke-width="1.5"/>
+<line x1="582.365" y1="218.000" x2="582.365" y2="226.000" stroke="#b44218" stroke-width="1.5"/>
+<path fill="#b44218" d="M507.30 217.00l5 5l-5 5l-5 -5z"/>
+<text x="769.00" y="227.00" font-size="14" fill="#b44218" font-weight="700" text-anchor="end">1.99  [1.87, 2.53]</text>
+<text x="2.00" y="256.00" font-size="15" fill="#122b3b" font-weight="700" text-anchor="start">Swin-B 384</text>
+<text x="2.00" y="276.00" font-size="14" fill="#516b7b" font-weight="400" text-anchor="start">#30217</text>
+<text x="148.00" y="285.00" font-size="14" fill="#122b3b" font-weight="400" text-anchor="end">仅移位 11</text>
+<line x1="382.836" y1="280.000" x2="518.432" y2="280.000" stroke="#b44218" stroke-width="2"/>
+<line x1="382.836" y1="276.000" x2="382.836" y2="284.000" stroke="#b44218" stroke-width="1.5"/>
+<line x1="518.432" y1="276.000" x2="518.432" y2="284.000" stroke="#b44218" stroke-width="1.5"/>
+<circle cx="479.957" cy="280.000" r="5" fill="#b44218"/>
+<text x="769.00" y="285.00" font-size="14" fill="#b44218" font-weight="400" text-anchor="end">1.79  [1.10, 2.07]</text>
+<text x="148.00" y="309.00" font-size="14" fill="#122b3b" font-weight="400" text-anchor="end">仅普通 13</text>
+<line x1="178.758" y1="304.000" x2="322.460" y2="304.000" stroke="#325a91" stroke-width="2"/>
+<line x1="178.758" y1="300.000" x2="178.758" y2="308.000" stroke="#325a91" stroke-width="1.5"/>
+<line x1="322.460" y1="300.000" x2="322.460" y2="308.000" stroke="#325a91" stroke-width="1.5"/>
+<circle cx="281.026" cy="304.000" r="5" fill="#325a91"/>
+<text x="769.00" y="309.00" font-size="14" fill="#325a91" font-weight="400" text-anchor="end">0.36  [-0.37, 0.66]</text>
+<text x="148.00" y="333.00" font-size="14" fill="#122b3b" font-weight="400" text-anchor="end">全换 24</text>
+<line x1="398.027" y1="328.000" x2="515.557" y2="328.000" stroke="#b44218" stroke-width="2"/>
+<line x1="398.027" y1="324.000" x2="398.027" y2="332.000" stroke="#b44218" stroke-width="1.5"/>
+<line x1="515.557" y1="324.000" x2="515.557" y2="332.000" stroke="#b44218" stroke-width="1.5"/>
+<path fill="#b44218" d="M487.72 323.00l5 5l-5 5l-5 -5z"/>
+<text x="769.00" y="333.00" font-size="14" fill="#b44218" font-weight="700" text-anchor="end">1.85  [1.20, 2.05]</text>
+</svg>

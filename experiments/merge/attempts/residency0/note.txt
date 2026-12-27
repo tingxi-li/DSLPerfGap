@@ -1,0 +1,1 @@
+First commissioning stopped on an incorrect Python call to the CUDA status checker before capturing any panel or timing. Keep the grid and analysis fixed.

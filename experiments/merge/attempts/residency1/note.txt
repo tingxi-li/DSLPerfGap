@@ -1,0 +1,1 @@
+Smoke harness failed before any graph capture because the commission pass omitted its row count. No timings.

@@ -1,0 +1,5 @@
+swin 3 f32 16 11 / 11 seconds 1.58 {'ready': 190}
+swin 3 f16 1 76 / 76 seconds 2.96 {'ready': 945}
+swin 3 f32 1 76 / 76 seconds 2.77 {'ready': 1700}
+swin 3 f16 16 11 / 11 seconds 1.04 {'ready': 1890}
+complete swin 3 {'ready': 1890}

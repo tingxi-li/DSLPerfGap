@@ -1,0 +1,1 @@
+Driver graph argument array provided as void pointer from shared wrapper. Attempt stopped before graph editing or timing. Tests added for ownership and indexing.

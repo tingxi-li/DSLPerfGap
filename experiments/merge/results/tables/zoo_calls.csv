@@ -1,0 +1,70 @@
+index,entry,model,opset,batch,size,mode,site,source,node,op,provider,x,shape,y,out,control,depth,repeat,identity,gpu,expansion
+0,0,BERT-Squad,10,1,256,stock,0,217,bert/embeddings/one_hot,OneHot,CPU,int64,[256],float,"[256, 2]",int32,2,[],0,0,0
+1,1,BERT-Squad-int8,12,1,256,stock,0,1,bert/embeddings/one_hot,OneHot,CPU,int64,[256],float,"[256, 2]",int32,2,[],0,0,0
+2,1,BERT-Squad-int8,12,1,256,depth,0,1,bert/embeddings/one_hot,OneHot,CUD,int64,[256],float,"[256, 2]",int64,2,[],0,1,1
+3,2,BERT-Squad,12,1,256,stock,0,217,bert/embeddings/one_hot,OneHot,CPU,int64,[256],float,"[256, 2]",int32,2,[],0,0,0
+4,2,BERT-Squad,12,1,256,depth,0,217,bert/embeddings/one_hot,OneHot,CUD,int64,[256],float,"[256, 2]",int64,2,[],0,1,1
+5,3,BERT-Squad,8,1,256,stock,0,134,bert/encoder/ones,Tile,CUD,float,"[1, 1, 1]",float,"[1, 256, 1]",int64,,"[1, 256, 1]",0,1,1
+6,3,BERT-Squad,8,32,256,stock,0,134,bert/encoder/ones,Tile,CUD,float,"[1, 1, 1]",float,"[32, 256, 1]",int64,,"[32, 256, 1]",0,1,1
+7,10,T5-decoder-with-lm-head,12,1,256,stock,0,31,Tile_31,Tile,CUD,int64,"[1, 1, 256]",int64,"[1, 256, 256]",int64,,"[1, 256, 1]",0,1,1
+8,10,T5-decoder-with-lm-head,12,4,1024,stock,0,31,Tile_31,Tile,CUD,int64,"[1, 1, 1024]",int64,"[4, 1024, 1024]",int64,,"[4, 1024, 1]",0,1,1
+9,157,SSD-MobilenetV1,10,1,300,stock,0,141,MultipleGridAnchorGenerator/Meshgrid_14/Tile,Tile,CPU,float,"[1, 1, 6]",float,"[2, 2, 6]",int64,,"[2, 2, 1]",0,0,0
+9,157,SSD-MobilenetV1,10,1,300,stock,1,111,MultipleGridAnchorGenerator/Meshgrid_13/Tile,Tile,CPU,float,"[1, 1, 6]",float,"[2, 2, 6]",int64,,"[2, 2, 1]",0,0,0
+9,157,SSD-MobilenetV1,10,1,300,stock,2,181,MultipleGridAnchorGenerator/Meshgrid_2/Tile,Tile,CPU,float,"[1, 1, 3]",float,"[19, 19, 3]",int64,,"[19, 19, 1]",0,0,0
+9,157,SSD-MobilenetV1,10,1,300,stock,3,127,MultipleGridAnchorGenerator/Meshgrid_1/Tile,Tile,CPU,float,"[1, 1, 3]",float,"[19, 19, 3]",int64,,"[19, 19, 1]",0,0,0
+9,157,SSD-MobilenetV1,10,1,300,stock,4,171,MultipleGridAnchorGenerator/Meshgrid_5/Tile,Tile,CPU,float,"[1, 1, 6]",float,"[10, 10, 6]",int64,,"[10, 10, 1]",0,0,0
+9,157,SSD-MobilenetV1,10,1,300,stock,5,123,MultipleGridAnchorGenerator/Meshgrid_4/Tile,Tile,CPU,float,"[1, 1, 6]",float,"[10, 10, 6]",int64,,"[10, 10, 1]",0,0,0
+9,157,SSD-MobilenetV1,10,1,300,stock,6,161,MultipleGridAnchorGenerator/Meshgrid_8/Tile,Tile,CPU,float,"[1, 1, 6]",float,"[5, 5, 6]",int64,,"[5, 5, 1]",0,0,0
+9,157,SSD-MobilenetV1,10,1,300,stock,7,119,MultipleGridAnchorGenerator/Meshgrid_7/Tile,Tile,CPU,float,"[1, 1, 6]",float,"[5, 5, 6]",int64,,"[5, 5, 1]",0,0,0
+9,157,SSD-MobilenetV1,10,1,300,stock,8,151,MultipleGridAnchorGenerator/Meshgrid_11/Tile,Tile,CPU,float,"[1, 1, 6]",float,"[3, 3, 6]",int64,,"[3, 3, 1]",0,0,0
+9,157,SSD-MobilenetV1,10,1,300,stock,9,115,MultipleGridAnchorGenerator/Meshgrid_10/Tile,Tile,CPU,float,"[1, 1, 6]",float,"[3, 3, 6]",int64,,"[3, 3, 1]",0,0,0
+9,157,SSD-MobilenetV1,10,1,300,stock,10,290,Postprocessor/Tile,Tile,CUD,float,"[1, 1917, 4]",float,"[1, 1917, 4]",int64,,"[1, 1, 1]",1,1,0
+10,157,SSD-MobilenetV1,10,1,300,unfold,0,141,MultipleGridAnchorGenerator/Meshgrid_14/Tile,Tile,CPU,float,"[1, 1, 6]",float,"[2, 2, 6]",int64,,"[2, 2, 1]",0,0,0
+10,157,SSD-MobilenetV1,10,1,300,unfold,1,111,MultipleGridAnchorGenerator/Meshgrid_13/Tile,Tile,CPU,float,"[1, 1, 6]",float,"[2, 2, 6]",int64,,"[2, 2, 1]",0,0,0
+10,157,SSD-MobilenetV1,10,1,300,unfold,2,181,MultipleGridAnchorGenerator/Meshgrid_2/Tile,Tile,CPU,float,"[1, 1, 3]",float,"[19, 19, 3]",int64,,"[19, 19, 1]",0,0,0
+10,157,SSD-MobilenetV1,10,1,300,unfold,3,127,MultipleGridAnchorGenerator/Meshgrid_1/Tile,Tile,CPU,float,"[1, 1, 3]",float,"[19, 19, 3]",int64,,"[19, 19, 1]",0,0,0
+10,157,SSD-MobilenetV1,10,1,300,unfold,4,171,MultipleGridAnchorGenerator/Meshgrid_5/Tile,Tile,CPU,float,"[1, 1, 6]",float,"[10, 10, 6]",int64,,"[10, 10, 1]",0,0,0
+10,157,SSD-MobilenetV1,10,1,300,unfold,5,123,MultipleGridAnchorGenerator/Meshgrid_4/Tile,Tile,CPU,float,"[1, 1, 6]",float,"[10, 10, 6]",int64,,"[10, 10, 1]",0,0,0
+10,157,SSD-MobilenetV1,10,1,300,unfold,6,161,MultipleGridAnchorGenerator/Meshgrid_8/Tile,Tile,CPU,float,"[1, 1, 6]",float,"[5, 5, 6]",int64,,"[5, 5, 1]",0,0,0
+10,157,SSD-MobilenetV1,10,1,300,unfold,7,119,MultipleGridAnchorGenerator/Meshgrid_7/Tile,Tile,CPU,float,"[1, 1, 6]",float,"[5, 5, 6]",int64,,"[5, 5, 1]",0,0,0
+10,157,SSD-MobilenetV1,10,1,300,unfold,8,151,MultipleGridAnchorGenerator/Meshgrid_11/Tile,Tile,CPU,float,"[1, 1, 6]",float,"[3, 3, 6]",int64,,"[3, 3, 1]",0,0,0
+10,157,SSD-MobilenetV1,10,1,300,unfold,9,115,MultipleGridAnchorGenerator/Meshgrid_10/Tile,Tile,CPU,float,"[1, 1, 6]",float,"[3, 3, 6]",int64,,"[3, 3, 1]",0,0,0
+10,157,SSD-MobilenetV1,10,1,300,unfold,10,290,Postprocessor/Tile,Tile,CUD,float,"[1, 1917, 4]",float,"[1, 1917, 4]",int64,,"[1, 1, 1]",1,1,0
+11,158,SSD-MobilenetV1-12-int8,12,1,300,stock,0,177,Postprocessor/Tile,Tile,CUD,float,"[1, 1917, 4]",float,"[1, 1917, 4]",int64,,"[1, 1, 1]",1,1,0
+12,159,SSD-MobilenetV1-12,12,1,300,stock,0,301,Postprocessor/Tile,Tile,CUD,float,"[1, 1917, 4]",float,"[1, 1917, 4]",int64,,"[1, 1, 1]",1,1,0
+13,159,SSD-MobilenetV1-12,12,1,300,unfold,0,88,MultipleGridAnchorGenerator/Meshgrid_1/Tile,Tile,CUD,float,"[1, 1, 3]",float,"[19, 19, 3]",int64,,"[19, 19, 1]",0,1,1
+13,159,SSD-MobilenetV1-12,12,1,300,unfold,1,51,MultipleGridAnchorGenerator/Meshgrid_2/Tile,Tile,CUD,float,"[1, 1, 3]",float,"[19, 19, 3]",int64,,"[19, 19, 1]",0,1,1
+13,159,SSD-MobilenetV1-12,12,1,300,unfold,2,79,MultipleGridAnchorGenerator/Meshgrid_10/Tile,Tile,CUD,float,"[1, 1, 6]",float,"[3, 3, 6]",int64,,"[3, 3, 1]",0,1,1
+13,159,SSD-MobilenetV1-12,12,1,300,unfold,3,76,MultipleGridAnchorGenerator/Meshgrid_11/Tile,Tile,CUD,float,"[1, 1, 6]",float,"[3, 3, 6]",int64,,"[3, 3, 1]",0,1,1
+13,159,SSD-MobilenetV1-12,12,1,300,unfold,4,67,MultipleGridAnchorGenerator/Meshgrid_13/Tile,Tile,CUD,float,"[1, 1, 6]",float,"[2, 2, 6]",int64,,"[2, 2, 1]",0,1,1
+13,159,SSD-MobilenetV1-12,12,1,300,unfold,5,64,MultipleGridAnchorGenerator/Meshgrid_14/Tile,Tile,CUD,float,"[1, 1, 6]",float,"[2, 2, 6]",int64,,"[2, 2, 1]",0,1,1
+13,159,SSD-MobilenetV1-12,12,1,300,unfold,6,42,MultipleGridAnchorGenerator/Meshgrid_4/Tile,Tile,CUD,float,"[1, 1, 6]",float,"[10, 10, 6]",int64,,"[10, 10, 1]",0,1,1
+13,159,SSD-MobilenetV1-12,12,1,300,unfold,7,39,MultipleGridAnchorGenerator/Meshgrid_5/Tile,Tile,CUD,float,"[1, 1, 6]",float,"[10, 10, 6]",int64,,"[10, 10, 1]",0,1,1
+13,159,SSD-MobilenetV1-12,12,1,300,unfold,8,30,MultipleGridAnchorGenerator/Meshgrid_7/Tile,Tile,CUD,float,"[1, 1, 6]",float,"[5, 5, 6]",int64,,"[5, 5, 1]",0,1,1
+13,159,SSD-MobilenetV1-12,12,1,300,unfold,9,27,MultipleGridAnchorGenerator/Meshgrid_8/Tile,Tile,CUD,float,"[1, 1, 6]",float,"[5, 5, 6]",int64,,"[5, 5, 1]",0,1,1
+13,159,SSD-MobilenetV1-12,12,1,300,unfold,10,301,Postprocessor/Tile,Tile,CUD,float,"[1, 1917, 4]",float,"[1, 1917, 4]",int64,,"[1, 1, 1]",1,1,0
+14,159,SSD-MobilenetV1-12,12,2,300,stock,0,301,Postprocessor/Tile,Tile,CUD,float,"[1, 1917, 4]",float,"[2, 1917, 4]",int64,,"[2, 1, 1]",0,1,1
+15,159,SSD-MobilenetV1-12,12,4,300,stock,0,301,Postprocessor/Tile,Tile,CUD,float,"[1, 1917, 4]",float,"[4, 1917, 4]",int64,,"[4, 1, 1]",0,1,1
+16,160,SSD-MobilenetV1-12-qdq,13,1,300,stock,0,348,Postprocessor/Tile,Tile,CUD,float,"[1, 1917, 4]",float,"[1, 1917, 4]",int64,,"[1, 1, 1]",1,1,0
+17,167,Tiny YOLOv3,11,1,416,stock,0,224,TFNodes/yolo_evaluation_layer_1/Tile_3,Tile,CUD,int32,"[1, 26, 1, 1]",int32,"[26, 26, 1, 1]",int64,,"[26, 1, 1, 1]",0,1,1
+17,167,Tiny YOLOv3,11,1,416,stock,1,209,TFNodes/yolo_evaluation_layer_1/Tile_2,Tile,CUD,int32,"[26, 1, 1, 1]",int32,"[26, 26, 1, 1]",int64,,"[1, 26, 1, 1]",0,1,1
+17,167,Tiny YOLOv3,11,1,416,stock,2,148,TFNodes/yolo_evaluation_layer_1/Tile_1,Tile,CUD,int32,"[1, 13, 1, 1]",int32,"[13, 13, 1, 1]",int64,,"[13, 1, 1, 1]",0,1,1
+17,167,Tiny YOLOv3,11,1,416,stock,3,133,TFNodes/yolo_evaluation_layer_1/Tile,Tile,CUD,int32,"[13, 1, 1, 1]",int32,"[13, 13, 1, 1]",int64,,"[1, 13, 1, 1]",0,1,1
+18,169,YOLOv3,10,1,416,stock,0,427,TFNodes/yolo_evaluation_layer_1/Tile_5,Tile,CUD,int32,"[1, 52, 1, 1]",int32,"[52, 52, 1, 1]",int64,,"[52, 1, 1, 1]",0,1,1
+18,169,YOLOv3,10,1,416,stock,1,423,TFNodes/yolo_evaluation_layer_1/Tile_4,Tile,CUD,int32,"[52, 1, 1, 1]",int32,"[52, 52, 1, 1]",int64,,"[1, 52, 1, 1]",0,1,1
+18,169,YOLOv3,10,1,416,stock,2,340,TFNodes/yolo_evaluation_layer_1/Tile_3,Tile,CUD,int32,"[1, 26, 1, 1]",int32,"[26, 26, 1, 1]",int64,,"[26, 1, 1, 1]",0,1,1
+18,169,YOLOv3,10,1,416,stock,3,336,TFNodes/yolo_evaluation_layer_1/Tile_2,Tile,CUD,int32,"[26, 1, 1, 1]",int32,"[26, 26, 1, 1]",int64,,"[1, 26, 1, 1]",0,1,1
+18,169,YOLOv3,10,1,416,stock,4,236,TFNodes/yolo_evaluation_layer_1/Tile_1,Tile,CUD,int32,"[1, 13, 1, 1]",int32,"[13, 13, 1, 1]",int64,,"[13, 1, 1, 1]",0,1,1
+18,169,YOLOv3,10,1,416,stock,5,232,TFNodes/yolo_evaluation_layer_1/Tile,Tile,CUD,int32,"[13, 1, 1, 1]",int32,"[13, 13, 1, 1]",int64,,"[1, 13, 1, 1]",0,1,1
+19,170,YOLOv3-12-int8,12,1,416,stock,0,374,TFNodes/yolo_evaluation_layer_1/Tile_5,Tile,CUD,int32,"[1, 52, 1, 1]",int32,"[52, 52, 1, 1]",int64,,"[52, 1, 1, 1]",0,1,1
+19,170,YOLOv3-12-int8,12,1,416,stock,1,373,TFNodes/yolo_evaluation_layer_1/Tile_4,Tile,CUD,int32,"[52, 1, 1, 1]",int32,"[52, 52, 1, 1]",int64,,"[1, 52, 1, 1]",0,1,1
+19,170,YOLOv3-12-int8,12,1,416,stock,2,307,TFNodes/yolo_evaluation_layer_1/Tile_3,Tile,CUD,int32,"[1, 26, 1, 1]",int32,"[26, 26, 1, 1]",int64,,"[26, 1, 1, 1]",0,1,1
+19,170,YOLOv3-12-int8,12,1,416,stock,3,306,TFNodes/yolo_evaluation_layer_1/Tile_2,Tile,CUD,int32,"[26, 1, 1, 1]",int32,"[26, 26, 1, 1]",int64,,"[1, 26, 1, 1]",0,1,1
+19,170,YOLOv3-12-int8,12,1,416,stock,4,226,TFNodes/yolo_evaluation_layer_1/Tile_1,Tile,CUD,int32,"[1, 13, 1, 1]",int32,"[13, 13, 1, 1]",int64,,"[13, 1, 1, 1]",0,1,1
+19,170,YOLOv3-12-int8,12,1,416,stock,5,225,TFNodes/yolo_evaluation_layer_1/Tile,Tile,CUD,int32,"[13, 1, 1, 1]",int32,"[13, 13, 1, 1]",int64,,"[1, 13, 1, 1]",0,1,1
+20,171,YOLOv3-12,12,1,416,stock,0,429,TFNodes/yolo_evaluation_layer_1/Tile_5,Tile,CUD,int32,"[1, 52, 1, 1]",int32,"[52, 52, 1, 1]",int64,,"[52, 1, 1, 1]",0,1,1
+20,171,YOLOv3-12,12,1,416,stock,1,425,TFNodes/yolo_evaluation_layer_1/Tile_4,Tile,CUD,int32,"[52, 1, 1, 1]",int32,"[52, 52, 1, 1]",int64,,"[1, 52, 1, 1]",0,1,1
+20,171,YOLOv3-12,12,1,416,stock,2,342,TFNodes/yolo_evaluation_layer_1/Tile_3,Tile,CUD,int32,"[1, 26, 1, 1]",int32,"[26, 26, 1, 1]",int64,,"[26, 1, 1, 1]",0,1,1
+20,171,YOLOv3-12,12,1,416,stock,3,338,TFNodes/yolo_evaluation_layer_1/Tile_2,Tile,CUD,int32,"[26, 1, 1, 1]",int32,"[26, 26, 1, 1]",int64,,"[1, 26, 1, 1]",0,1,1
+20,171,YOLOv3-12,12,1,416,stock,4,237,TFNodes/yolo_evaluation_layer_1/Tile_1,Tile,CUD,int32,"[1, 13, 1, 1]",int32,"[13, 13, 1, 1]",int64,,"[13, 1, 1, 1]",0,1,1
+20,171,YOLOv3-12,12,1,416,stock,5,233,TFNodes/yolo_evaluation_layer_1/Tile,Tile,CUD,int32,"[13, 1, 1, 1]",int32,"[13, 13, 1, 1]",int64,,"[1, 13, 1, 1]",0,1,1

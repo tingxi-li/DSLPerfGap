@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 776 322" font-family="Lato, Noto Sans CJK SC, sans-serif" role="img"><title>两个样本中确认回归的八个改动</title>
+<rect x="0.000" y="0.000" width="776.000" height="322.000" fill="#ffffff" opacity="1"/>
+<text x="5.00" y="19.00" font-size="15" fill="#122b3b" font-weight="700" text-anchor="start">样本与改动</text>
+<circle cx="200.000" cy="13.000" r="5" fill="#00746c"/>
+<text x="213.00" y="19.00" font-size="15" fill="#00746c" font-weight="700" text-anchor="start">开发输入</text>
+<path fill="#b44218" d="M325.00 7.00l6 6l-6 6l-6 -6z"/>
+<text x="339.00" y="19.00" font-size="15" fill="#b44218" font-weight="700" text-anchor="start">回归输入</text>
+<text x="606.00" y="19.00" font-size="15" fill="#516b7b" font-weight="400" text-anchor="end">耗时比 · 对数轴</text>
+<text x="690.00" y="19.00" font-size="15" fill="#00746c" font-weight="700" text-anchor="end">开发</text>
+<text x="771.00" y="19.00" font-size="15" fill="#b44218" font-weight="700" text-anchor="end">回归</text>
+<rect x="346.527" y="32.000" width="258.473" height="254.000" fill="#fff2ed" opacity="1"/>
+<rect x="190.000" y="32.000" width="138.333" height="254.000" fill="#edf7f4" opacity="1"/>
+<line x1="190.000" y1="32.000" x2="190.000" y2="286.000" stroke="#b8c9d0" stroke-width="0.8"/>
+<text x="190.00" y="306.00" font-size="15" fill="#516b7b" font-weight="400" text-anchor="middle">0.25</text>
+<line x1="259.167" y1="32.000" x2="259.167" y2="286.000" stroke="#b8c9d0" stroke-width="0.8"/>
+<text x="259.17" y="306.00" font-size="15" fill="#516b7b" font-weight="400" text-anchor="middle">0.5</text>
+<line x1="328.333" y1="32.000" x2="328.333" y2="286.000" stroke="#516b7b" stroke-width="1.4"/>
+<text x="328.33" y="306.00" font-size="15" fill="#122b3b" font-weight="700" text-anchor="middle">1</text>
+<line x1="397.500" y1="32.000" x2="397.500" y2="286.000" stroke="#b8c9d0" stroke-width="0.8"/>
+<text x="397.50" y="306.00" font-size="15" fill="#516b7b" font-weight="400" text-anchor="middle">2</text>
+<line x1="466.667" y1="32.000" x2="466.667" y2="286.000" stroke="#b8c9d0" stroke-width="0.8"/>
+<text x="466.67" y="306.00" font-size="15" fill="#516b7b" font-weight="400" text-anchor="middle">4</text>
+<line x1="535.833" y1="32.000" x2="535.833" y2="286.000" stroke="#b8c9d0" stroke-width="0.8"/>
+<text x="535.83" y="306.00" font-size="15" fill="#516b7b" font-weight="400" text-anchor="middle">8</text>
+<line x1="605.000" y1="32.000" x2="605.000" y2="286.000" stroke="#b8c9d0" stroke-width="0.8"/>
+<text x="605.00" y="306.00" font-size="15" fill="#516b7b" font-weight="400" text-anchor="middle">16</text>
+<line x1="346.527" y1="32.000" x2="346.527" y2="286.000" stroke="#b44218" stroke-width="1.25" stroke-dasharray="4 4"/>
+<line x1="4.000" y1="95.600" x2="772.000" y2="95.600" stroke="#b8c9d0" stroke-width="0.9"/>
+<line x1="4.000" y1="222.800" x2="772.000" y2="222.800" stroke="#b8c9d0" stroke-width="0.9"/>
+<text x="5.00" y="53.00" font-size="14" fill="#516b7b" font-weight="700" text-anchor="start">A</text>
+<text x="26.00" y="53.00" font-size="16" fill="#122b3b" font-weight="700" text-anchor="start">Liger #1112</text>
+<line x1="308.332" y1="48.000" x2="465.331" y2="48.000" stroke="#728993" stroke-width="1.7"/>
+<circle cx="308.332" cy="48.000" r="5.5" fill="#00746c"/>
+<path fill="#b44218" d="M465.33 41.00l7 7l-7 7l-7 -7z"/>
+<text x="690.00" y="53.00" font-size="16" fill="#00746c" font-weight="700" text-anchor="end">0.82</text>
+<text x="770.00" y="53.00" font-size="16" fill="#b44218" font-weight="700" text-anchor="end">3.95</text>
+<text x="5.00" y="84.80" font-size="14" fill="#516b7b" font-weight="700" text-anchor="start">A</text>
+<text x="26.00" y="84.80" font-size="16" fill="#122b3b" font-weight="700" text-anchor="start">vLLM #16828</text>
+<line x1="208.877" y1="79.800" x2="403.337" y2="79.800" stroke="#728993" stroke-width="1.7"/>
+<circle cx="208.877" cy="79.800" r="5.5" fill="#00746c"/>
+<path fill="#b44218" d="M403.34 72.80l7 7l-7 7l-7 -7z"/>
+<text x="690.00" y="84.80" font-size="16" fill="#00746c" font-weight="700" text-anchor="end">0.30</text>
+<text x="770.00" y="84.80" font-size="16" fill="#b44218" font-weight="700" text-anchor="end">2.12</text>
+<text x="5.00" y="116.60" font-size="14" fill="#516b7b" font-weight="700" text-anchor="start">A</text>
+<text x="26.00" y="116.60" font-size="16" fill="#122b3b" font-weight="700" text-anchor="start">TRT-LLM #6818</text>
+<line x1="271.656" y1="111.600" x2="356.232" y2="111.600" stroke="#728993" stroke-width="1.7"/>
+<circle cx="271.656" cy="111.600" r="5.5" fill="#00746c"/>
+<path fill="#b44218" d="M356.23 104.60l7 7l-7 7l-7 -7z"/>
+<text x="690.00" y="116.60" font-size="16" fill="#00746c" font-weight="700" text-anchor="end">0.57</text>
+<text x="770.00" y="116.60" font-size="16" fill="#b44218" font-weight="700" text-anchor="end">1.32</text>
+<text x="5.00" y="148.40" font-size="14" fill="#516b7b" font-weight="700" text-anchor="start">A</text>
+<text x="26.00" y="148.40" font-size="16" fill="#122b3b" font-weight="700" text-anchor="start">FlashInfer #2752</text>
+<line x1="314.236" y1="143.400" x2="355.229" y2="143.400" stroke="#728993" stroke-width="1.7"/>
+<circle cx="314.236" cy="143.400" r="5.5" fill="#00746c"/>
+<path fill="#b44218" d="M355.23 136.40l7 7l-7 7l-7 -7z"/>
+<text x="690.00" y="148.40" font-size="16" fill="#00746c" font-weight="700" text-anchor="end">0.87</text>
+<text x="770.00" y="148.40" font-size="16" fill="#b44218" font-weight="700" text-anchor="end">1.31</text>
+<text x="5.00" y="180.20" font-size="14" fill="#516b7b" font-weight="700" text-anchor="start">A</text>
+<text x="26.00" y="180.20" font-size="16" fill="#122b3b" font-weight="700" text-anchor="start">vLLM #13321</text>
+<line x1="251.592" y1="175.200" x2="355.102" y2="175.200" stroke="#728993" stroke-width="1.7"/>
+<circle cx="251.592" cy="175.200" r="5.5" fill="#00746c"/>
+<path fill="#b44218" d="M355.10 168.20l7 7l-7 7l-7 -7z"/>
+<text x="690.00" y="180.20" font-size="16" fill="#00746c" font-weight="700" text-anchor="end">0.46</text>
+<text x="770.00" y="180.20" font-size="16" fill="#b44218" font-weight="700" text-anchor="end">1.31</text>
+<text x="5.00" y="212.00" font-size="14" fill="#516b7b" font-weight="700" text-anchor="start">A</text>
+<text x="26.00" y="212.00" font-size="16" fill="#122b3b" font-weight="700" text-anchor="start">vLLM #20331</text>
+<line x1="306.555" y1="207.000" x2="354.939" y2="207.000" stroke="#728993" stroke-width="1.7"/>
+<circle cx="306.555" cy="207.000" r="5.5" fill="#00746c"/>
+<path fill="#b44218" d="M354.94 200.00l7 7l-7 7l-7 -7z"/>
+<text x="690.00" y="212.00" font-size="16" fill="#00746c" font-weight="700" text-anchor="end">0.80</text>
+<text x="770.00" y="212.00" font-size="16" fill="#b44218" font-weight="700" text-anchor="end">1.31</text>
+<text x="5.00" y="243.80" font-size="14" fill="#516b7b" font-weight="700" text-anchor="start">B</text>
+<text x="26.00" y="243.80" font-size="16" fill="#122b3b" font-weight="700" text-anchor="start">FlagGems #952</text>
+<line x1="311.335" y1="238.800" x2="419.767" y2="238.800" stroke="#728993" stroke-width="1.7"/>
+<circle cx="311.335" cy="238.800" r="5.5" fill="#00746c"/>
+<path fill="#b44218" d="M419.77 231.80l7 7l-7 7l-7 -7z"/>
+<text x="690.00" y="243.80" font-size="16" fill="#00746c" font-weight="700" text-anchor="end">0.84</text>
+<text x="770.00" y="243.80" font-size="16" fill="#b44218" font-weight="700" text-anchor="end">2.50</text>
+<text x="5.00" y="275.60" font-size="14" fill="#516b7b" font-weight="700" text-anchor="start">B</text>
+<text x="26.00" y="275.60" font-size="16" fill="#122b3b" font-weight="700" text-anchor="start">FlagGems #12859</text>
+<line x1="228.055" y1="270.600" x2="595.177" y2="270.600" stroke="#728993" stroke-width="1.7"/>
+<circle cx="228.055" cy="270.600" r="5.5" fill="#00746c"/>
+<path fill="#b44218" d="M595.18 263.60l7 7l-7 7l-7 -7z"/>
+<text x="690.00" y="275.60" font-size="16" fill="#00746c" font-weight="700" text-anchor="end">0.37</text>
+<text x="770.00" y="275.60" font-size="16" fill="#b44218" font-weight="700" text-anchor="end">14.50</text>
+</svg>

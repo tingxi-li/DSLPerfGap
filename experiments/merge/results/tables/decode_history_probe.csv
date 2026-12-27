@@ -1,0 +1,31 @@
+run,cache,arm,usable,compiled,kind,message
+0,bf16,parent,1,1,,
+0,bf16,landed,1,1,,
+0,bf16,inkling,1,1,,
+0,bf16,orientation,1,1,,
+0,bf16,fix,1,1,,
+0,fp8,parent,0,0,CompilationError,"ValueError(""type fp8e4nv not supported in this architecture. The supported fp8 dtypes are ('fp8e4b15', 'fp8e5')"")"
+0,fp8,landed,0,0,CompilationError,"ValueError(""type fp8e4nv not supported in this architecture. The supported fp8 dtypes are ('fp8e4b15', 'fp8e5')"")"
+0,fp8,inkling,0,0,CompilationError,"ValueError(""type fp8e4nv not supported in this architecture. The supported fp8 dtypes are ('fp8e4b15', 'fp8e5')"")"
+0,fp8,orientation,0,0,CompilationError,"ValueError(""type fp8e4nv not supported in this architecture. The supported fp8 dtypes are ('fp8e4b15', 'fp8e5')"")"
+0,fp8,fix,0,0,CompilationError,"ValueError(""type fp8e4nv not supported in this architecture. The supported fp8 dtypes are ('fp8e4b15', 'fp8e5')"")"
+1,bf16,parent,1,1,,
+1,bf16,landed,1,1,,
+1,bf16,inkling,1,1,,
+1,bf16,orientation,1,1,,
+1,bf16,fix,1,1,,
+1,fp8,parent,0,0,CompilationError,"ValueError(""type fp8e4nv not supported in this architecture. The supported fp8 dtypes are ('fp8e4b15', 'fp8e5')"")"
+1,fp8,landed,0,0,CompilationError,"ValueError(""type fp8e4nv not supported in this architecture. The supported fp8 dtypes are ('fp8e4b15', 'fp8e5')"")"
+1,fp8,inkling,0,0,CompilationError,"ValueError(""type fp8e4nv not supported in this architecture. The supported fp8 dtypes are ('fp8e4b15', 'fp8e5')"")"
+1,fp8,orientation,0,0,CompilationError,"ValueError(""type fp8e4nv not supported in this architecture. The supported fp8 dtypes are ('fp8e4b15', 'fp8e5')"")"
+1,fp8,fix,0,0,CompilationError,"ValueError(""type fp8e4nv not supported in this architecture. The supported fp8 dtypes are ('fp8e4b15', 'fp8e5')"")"
+2,bf16,parent,1,1,,
+2,bf16,landed,1,1,,
+2,bf16,inkling,1,1,,
+2,bf16,orientation,1,1,,
+2,bf16,fix,1,1,,
+2,fp8,parent,0,0,CompilationError,"ValueError(""type fp8e4nv not supported in this architecture. The supported fp8 dtypes are ('fp8e4b15', 'fp8e5')"")"
+2,fp8,landed,0,0,CompilationError,"ValueError(""type fp8e4nv not supported in this architecture. The supported fp8 dtypes are ('fp8e4b15', 'fp8e5')"")"
+2,fp8,inkling,0,0,CompilationError,"ValueError(""type fp8e4nv not supported in this architecture. The supported fp8 dtypes are ('fp8e4b15', 'fp8e5')"")"
+2,fp8,orientation,0,0,CompilationError,"ValueError(""type fp8e4nv not supported in this architecture. The supported fp8 dtypes are ('fp8e4b15', 'fp8e5')"")"
+2,fp8,fix,0,0,CompilationError,"ValueError(""type fp8e4nv not supported in this architecture. The supported fp8 dtypes are ('fp8e4b15', 'fp8e5')"")"

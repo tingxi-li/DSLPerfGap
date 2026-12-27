@@ -1,0 +1,134 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 776 317" font-family="Lato, Noto Sans CJK SC, sans-serif" role="img"><title>Torchvision #8766 and disjoint FP32 boxes on one A100 host. Three interventions move the CPU allocation threshold. A one-box speedup transition moves with it. Near 32 MiB, the original NMS and a fresh destination copy both become slower when crossing the threshold. GPU NMS and a copy into reused memory are much less sensitive.</title>
+<rect x="0.000" y="0.000" width="776.000" height="317.000" fill="#ffffff" opacity="1"/>
+<text x="5.00" y="20.00" font-size="16" fill="#122b3b" font-weight="700" text-anchor="start">A. Where the PR starts to help</text>
+<text x="5.00" y="41.00" font-size="13.5" fill="#516b7b" font-weight="400" text-anchor="start">New / old NMS time, by allocator setting</text>
+<text x="41.00" y="67.00" font-size="14" fill="#122b3b" font-weight="700" text-anchor="middle">Boxes</text>
+<text x="114.00" y="67.00" font-size="14" fill="#122b3b" font-weight="700" text-anchor="middle">16,320</text>
+<text x="196.00" y="67.00" font-size="14" fill="#122b3b" font-weight="700" text-anchor="middle">16,384</text>
+<text x="278.00" y="67.00" font-size="14" fill="#122b3b" font-weight="700" text-anchor="middle">16,448</text>
+<text x="41.00" y="91.00" font-size="13.8" fill="#122b3b" font-weight="400" text-anchor="middle">16,319</text>
+<rect x="74.000" y="74.000" width="80.000" height="25.000" fill="#fce5dd" opacity="1"/>
+<text x="114.00" y="91.00" font-size="14" fill="#b44218" font-weight="700" text-anchor="middle">3.34×</text>
+<rect x="156.000" y="74.000" width="80.000" height="25.000" fill="#fce5dd" opacity="1"/>
+<text x="196.00" y="91.00" font-size="14" fill="#b44218" font-weight="700" text-anchor="middle">3.32×</text>
+<rect x="238.000" y="74.000" width="80.000" height="25.000" fill="#fce5dd" opacity="1"/>
+<text x="278.00" y="91.00" font-size="14" fill="#b44218" font-weight="700" text-anchor="middle">3.32×</text>
+<text x="41.00" y="118.00" font-size="13.8" fill="#122b3b" font-weight="400" text-anchor="middle">16,320</text>
+<rect x="74.000" y="101.000" width="80.000" height="25.000" fill="#d9efe9" opacity="1"/>
+<text x="114.00" y="118.00" font-size="14" fill="#00746c" font-weight="700" text-anchor="middle">0.61×</text>
+<line x1="74.000" y1="100.000" x2="154.000" y2="100.000" stroke="#122b3b" stroke-width="2.2"/>
+<rect x="156.000" y="101.000" width="80.000" height="25.000" fill="#fce5dd" opacity="1"/>
+<text x="196.00" y="118.00" font-size="14" fill="#b44218" font-weight="700" text-anchor="middle">3.32×</text>
+<rect x="238.000" y="101.000" width="80.000" height="25.000" fill="#fce5dd" opacity="1"/>
+<text x="278.00" y="118.00" font-size="14" fill="#b44218" font-weight="700" text-anchor="middle">3.32×</text>
+<text x="41.00" y="145.00" font-size="13.8" fill="#122b3b" font-weight="700" text-anchor="middle">16,383</text>
+<rect x="74.000" y="128.000" width="80.000" height="25.000" fill="#d9efe9" opacity="1"/>
+<text x="114.00" y="145.00" font-size="14" fill="#00746c" font-weight="700" text-anchor="middle">0.59×</text>
+<rect x="156.000" y="128.000" width="80.000" height="25.000" fill="#fce5dd" opacity="1"/>
+<text x="196.00" y="145.00" font-size="14" fill="#b44218" font-weight="700" text-anchor="middle">3.23×</text>
+<rect x="238.000" y="128.000" width="80.000" height="25.000" fill="#fce5dd" opacity="1"/>
+<text x="278.00" y="145.00" font-size="14" fill="#b44218" font-weight="700" text-anchor="middle">3.23×</text>
+<text x="41.00" y="172.00" font-size="13.8" fill="#122b3b" font-weight="700" text-anchor="middle">16,384</text>
+<rect x="74.000" y="155.000" width="80.000" height="25.000" fill="#d9efe9" opacity="1"/>
+<text x="114.00" y="172.00" font-size="14" fill="#00746c" font-weight="700" text-anchor="middle">0.59×</text>
+<rect x="156.000" y="155.000" width="80.000" height="25.000" fill="#d9efe9" opacity="1"/>
+<text x="196.00" y="172.00" font-size="14" fill="#00746c" font-weight="700" text-anchor="middle">0.59×</text>
+<line x1="156.000" y1="154.000" x2="236.000" y2="154.000" stroke="#122b3b" stroke-width="2.2"/>
+<rect x="238.000" y="155.000" width="80.000" height="25.000" fill="#fce5dd" opacity="1"/>
+<text x="278.00" y="172.00" font-size="14" fill="#b44218" font-weight="700" text-anchor="middle">3.27×</text>
+<text x="41.00" y="199.00" font-size="13.8" fill="#122b3b" font-weight="400" text-anchor="middle">16,385</text>
+<rect x="74.000" y="182.000" width="80.000" height="25.000" fill="#d9efe9" opacity="1"/>
+<text x="114.00" y="199.00" font-size="14" fill="#00746c" font-weight="700" text-anchor="middle">0.65×</text>
+<rect x="156.000" y="182.000" width="80.000" height="25.000" fill="#d9efe9" opacity="1"/>
+<text x="196.00" y="199.00" font-size="14" fill="#00746c" font-weight="700" text-anchor="middle">0.65×</text>
+<rect x="238.000" y="182.000" width="80.000" height="25.000" fill="#fce5dd" opacity="1"/>
+<text x="278.00" y="199.00" font-size="14" fill="#b44218" font-weight="700" text-anchor="middle">3.55×</text>
+<text x="41.00" y="226.00" font-size="13.8" fill="#122b3b" font-weight="400" text-anchor="middle">16,447</text>
+<rect x="74.000" y="209.000" width="80.000" height="25.000" fill="#d9efe9" opacity="1"/>
+<text x="114.00" y="226.00" font-size="14" fill="#00746c" font-weight="700" text-anchor="middle">0.65×</text>
+<rect x="156.000" y="209.000" width="80.000" height="25.000" fill="#d9efe9" opacity="1"/>
+<text x="196.00" y="226.00" font-size="14" fill="#00746c" font-weight="700" text-anchor="middle">0.65×</text>
+<rect x="238.000" y="209.000" width="80.000" height="25.000" fill="#fce5dd" opacity="1"/>
+<text x="278.00" y="226.00" font-size="14" fill="#b44218" font-weight="700" text-anchor="middle">3.53×</text>
+<text x="41.00" y="253.00" font-size="13.8" fill="#122b3b" font-weight="400" text-anchor="middle">16,448</text>
+<rect x="74.000" y="236.000" width="80.000" height="25.000" fill="#d9efe9" opacity="1"/>
+<text x="114.00" y="253.00" font-size="14" fill="#00746c" font-weight="700" text-anchor="middle">0.65×</text>
+<rect x="156.000" y="236.000" width="80.000" height="25.000" fill="#d9efe9" opacity="1"/>
+<text x="196.00" y="253.00" font-size="14" fill="#00746c" font-weight="700" text-anchor="middle">0.65×</text>
+<rect x="238.000" y="236.000" width="80.000" height="25.000" fill="#d9efe9" opacity="1"/>
+<text x="278.00" y="253.00" font-size="14" fill="#00746c" font-weight="700" text-anchor="middle">0.64×</text>
+<line x1="238.000" y1="235.000" x2="318.000" y2="235.000" stroke="#122b3b" stroke-width="2.2"/>
+<rect x="7.000" y="275.000" width="13.000" height="13.000" fill="#fce5dd" opacity="1"/>
+<text x="25.00" y="286.00" font-size="13.2" fill="#b44218" font-weight="700" text-anchor="start">Slower</text>
+<rect x="91.000" y="275.000" width="13.000" height="13.000" fill="#d9efe9" opacity="1"/>
+<text x="109.00" y="286.00" font-size="13.2" fill="#00746c" font-weight="700" text-anchor="start">Faster</text>
+<line x1="170.000" y1="282.000" x2="193.000" y2="282.000" stroke="#122b3b" stroke-width="2.2"/>
+<text x="199.00" y="286.00" font-size="13.2" fill="#122b3b" font-weight="600" text-anchor="start">Allocation change</text>
+<line x1="329.000" y1="3.000" x2="329.000" y2="289.000" stroke="#b8c9d0" stroke-width="1"/>
+<text x="338.00" y="20.00" font-size="16" fill="#122b3b" font-weight="700" text-anchor="start">B. Complete NMS</text>
+<text x="338.00" y="41.00" font-size="13.5" fill="#516b7b" font-weight="400" text-anchor="start">Wall time (ms)</text>
+<path fill="#b44218" d="M344.00 58.00l4.0 4.0l-4.0 4.0l-4.0 -4.0z"/>
+<text x="353.00" y="67.00" font-size="13.5" fill="#b44218" font-weight="700" text-anchor="start">Old</text>
+<circle cx="435.000" cy="62.000" r="3.5" fill="#325a91"/>
+<text x="444.00" y="67.00" font-size="13.5" fill="#325a91" font-weight="700" text-anchor="start">New</text>
+<text x="357.00" y="252.00" font-size="13" fill="#516b7b" font-weight="400" text-anchor="end">0</text>
+<line x1="364.000" y1="248.000" x2="540.000" y2="248.000" stroke="#b8c9d0" stroke-width="0.85"/>
+<text x="357.00" y="198.56" font-size="13" fill="#516b7b" font-weight="400" text-anchor="end">10</text>
+<line x1="364.000" y1="194.562" x2="540.000" y2="194.562" stroke="#b8c9d0" stroke-width="0.85"/>
+<text x="357.00" y="145.12" font-size="13" fill="#516b7b" font-weight="400" text-anchor="end">20</text>
+<line x1="364.000" y1="141.125" x2="540.000" y2="141.125" stroke="#b8c9d0" stroke-width="0.85"/>
+<text x="357.00" y="91.69" font-size="13" fill="#516b7b" font-weight="400" text-anchor="end">30</text>
+<line x1="364.000" y1="87.688" x2="540.000" y2="87.688" stroke="#b8c9d0" stroke-width="0.85"/>
+<text x="401.00" y="267.00" font-size="13" fill="#122b3b" font-weight="400" text-anchor="middle">16,383</text>
+<text x="505.00" y="267.00" font-size="13" fill="#122b3b" font-weight="400" text-anchor="middle">16,384</text>
+<line x1="401.000" y1="220.821" x2="505.000" y2="99.906" stroke="#b44218" stroke-width="2"/>
+<path fill="#ffffff" d="M401.00 214.82l6 6l-6 6l-6 -6z"/>
+<path fill="#b44218" d="M401.00 215.92l4.9 4.9l-4.9 4.9l-4.9 -4.9z"/>
+<text style="paint-order:stroke;stroke:white;stroke-width:2.4px" x="396.00" y="210.82" font-size="13" fill="#b44218" font-weight="700" text-anchor="middle">5.09</text>
+<path fill="#ffffff" d="M505.00 93.91l6 6l-6 6l-6 -6z"/>
+<path fill="#b44218" d="M505.00 95.01l4.9 4.9l-4.9 4.9l-4.9 -4.9z"/>
+<text style="paint-order:stroke;stroke:white;stroke-width:2.4px" x="512.00" y="105.91" font-size="13" fill="#b44218" font-weight="700" text-anchor="start">27.71</text>
+<line x1="401.000" y1="160.086" x2="505.000" y2="159.953" stroke="#325a91" stroke-width="2"/>
+<circle cx="401.000" cy="160.086" r="6" fill="#ffffff"/>
+<circle cx="401.000" cy="160.086" r="4.1" fill="#325a91"/>
+<text style="paint-order:stroke;stroke:white;stroke-width:2.4px" x="401.00" y="150.09" font-size="13" fill="#325a91" font-weight="700" text-anchor="middle">16.45</text>
+<circle cx="505.000" cy="159.953" r="6" fill="#ffffff"/>
+<circle cx="505.000" cy="159.953" r="4.1" fill="#325a91"/>
+<text style="paint-order:stroke;stroke:white;stroke-width:2.4px" x="505.00" y="149.95" font-size="13" fill="#325a91" font-weight="700" text-anchor="middle">16.48</text>
+<text x="452.00" y="286.00" font-size="13.2" fill="#516b7b" font-weight="400" text-anchor="middle">Boxes</text>
+<line x1="553.000" y1="3.000" x2="553.000" y2="289.000" stroke="#b8c9d0" stroke-width="1"/>
+<text x="562.00" y="20.00" font-size="16" fill="#122b3b" font-weight="700" text-anchor="start">C. Copy to CPU</text>
+<text x="562.00" y="41.00" font-size="13.5" fill="#516b7b" font-weight="400" text-anchor="start">Wall time (ms)</text>
+<path fill="#b44218" d="M568.00 58.00l4.0 4.0l-4.0 4.0l-4.0 -4.0z"/>
+<text x="577.00" y="67.00" font-size="13.5" fill="#b44218" font-weight="700" text-anchor="start">Fresh</text>
+<circle cx="659.000" cy="62.000" r="3.5" fill="#325a91"/>
+<text x="668.00" y="67.00" font-size="13.5" fill="#325a91" font-weight="700" text-anchor="start">Reused</text>
+<text x="581.00" y="252.00" font-size="13" fill="#516b7b" font-weight="400" text-anchor="end">0</text>
+<line x1="588.000" y1="248.000" x2="764.000" y2="248.000" stroke="#b8c9d0" stroke-width="0.85"/>
+<text x="581.00" y="198.56" font-size="13" fill="#516b7b" font-weight="400" text-anchor="end">10</text>
+<line x1="588.000" y1="194.562" x2="764.000" y2="194.562" stroke="#b8c9d0" stroke-width="0.85"/>
+<text x="581.00" y="145.12" font-size="13" fill="#516b7b" font-weight="400" text-anchor="end">20</text>
+<line x1="588.000" y1="141.125" x2="764.000" y2="141.125" stroke="#b8c9d0" stroke-width="0.85"/>
+<text x="581.00" y="91.69" font-size="13" fill="#516b7b" font-weight="400" text-anchor="end">30</text>
+<line x1="588.000" y1="87.688" x2="764.000" y2="87.688" stroke="#b8c9d0" stroke-width="0.85"/>
+<text x="625.00" y="267.00" font-size="13" fill="#122b3b" font-weight="400" text-anchor="middle">16,383</text>
+<text x="729.00" y="267.00" font-size="13" fill="#122b3b" font-weight="400" text-anchor="middle">16,384</text>
+<line x1="617.000" y1="237.173" x2="729.000" y2="128.921" stroke="#b44218" stroke-width="2"/>
+<path fill="#ffffff" d="M617.00 231.17l6 6l-6 6l-6 -6z"/>
+<path fill="#b44218" d="M617.00 232.27l4.9 4.9l-4.9 4.9l-4.9 -4.9z"/>
+<text style="paint-order:stroke;stroke:white;stroke-width:2.4px" x="601.00" y="228.17" font-size="13" fill="#b44218" font-weight="700" text-anchor="middle">2.03</text>
+<path fill="#ffffff" d="M729.00 122.92l6 6l-6 6l-6 -6z"/>
+<path fill="#b44218" d="M729.00 124.02l4.9 4.9l-4.9 4.9l-4.9 -4.9z"/>
+<text style="paint-order:stroke;stroke:white;stroke-width:2.4px" x="729.00" y="118.92" font-size="13" fill="#b44218" font-weight="700" text-anchor="middle">22.28</text>
+<line x1="633.000" y1="237.617" x2="729.000" y2="236.510" stroke="#325a91" stroke-width="2"/>
+<circle cx="633.000" cy="237.617" r="6" fill="#ffffff"/>
+<circle cx="633.000" cy="237.617" r="4.1" fill="#325a91"/>
+<text style="paint-order:stroke;stroke:white;stroke-width:2.4px" x="649.00" y="228.62" font-size="13" fill="#325a91" font-weight="700" text-anchor="middle">1.94</text>
+<circle cx="729.000" cy="236.510" r="6" fill="#ffffff"/>
+<circle cx="729.000" cy="236.510" r="4.1" fill="#325a91"/>
+<text style="paint-order:stroke;stroke:white;stroke-width:2.4px" x="729.00" y="226.51" font-size="13" fill="#325a91" font-weight="700" text-anchor="middle">2.15</text>
+<text x="676.00" y="286.00" font-size="13.2" fill="#516b7b" font-weight="400" text-anchor="middle">Boxes</text>
+<line x1="5.000" y1="295.000" x2="771.000" y2="295.000" stroke="#b8c9d0" stroke-width="1"/>
+<text x="6.00" y="311.00" font-size="13" fill="#516b7b" font-weight="400" text-anchor="start">Columns in A mark the first mask size above each threshold.</text>
+<text x="771.00" y="311.00" font-size="13" fill="#516b7b" font-weight="400" text-anchor="end">B and C use the center setting. Mask grid in B is 256 × 256.</text>
+</svg>

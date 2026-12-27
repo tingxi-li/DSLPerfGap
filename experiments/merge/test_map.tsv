@@ -1,0 +1,75 @@
+id	kind	cells	file	lines	assessment
+7	tuple	0-10	tests/unittest/_torch/modules/test_moe_routing.py	80-100	Customized renormalization, token, expert, k and dtype product with unique scores, explicit parent comparison.
+8	tuple	0-1	tests/unittest/_torch/modules/test_fused_moe.py	56-95	Default routing in the end-to-end MoE unit test, length 8, k=2. Non-Triton backend admits FP16, bias off.
+8	related	2-5	tests/unittest/_torch/modules/test_fused_moe.py	641-677	72 experts BF16 and k=2 match the deep GEMM fixture, which skips pre-Blackwell.
+8	related	6-11	tests/unittest/_torch/modules/test_fused_moe.py	818-857	72 experts BF16 and k=6 match the CuTe fixture, which skips pre-Blackwell.
+9	related	0-17	tests/unittest/_torch/modules/test_moe_routing.py	83-102	Product matches a different router. No direct assertion for the extracted last-dimension top-k op identified.
+10	related	0-7	tests/unittest/_torch/thop/test_fp4_calculate_global_scale.py	39-51	Accuracy inputs match but the test skips pre-Blackwell. Remaining rows from performance sweep.
+17	none	-	infra.py	41-43	GPT example geometry only.
+18	none	-	infra.py	46-48	Grouped-linear benchmark operands.
+33	tuple	0-8	tests/utils/test_norm.py	96-124	QK RMSNorm FP16, contiguous or sliced doubled-head storage. PDL disabled is available on A100.
+36	tuple	11	tests/utils/test_sampling.py	451-477	Top-k renorm, normal1, 99 x 32000, k=100 and FP32. Other rows use different vocabulary lengths.
+41	tuple	8-11	tests/utils/test_sampling.py	425-448	Scalar top-p cases with normalized uniform scores. The 152064 vocabulary in the PR table is absent.
+48	related	16	tests/test_page.py	7-57	The contiguous cache append parameters match. The test calls the op with no subsequent numeric assertion.
+49	tuple	0-15	tests/test_norm.py	83-102	All FP16 residual RMSNorm benchmark dimensions also occur in the functional product at eps=1e-6.
+50	related	4-6	tests/test_rope.py	139-149	Nonstandard dimensions and partial rotation crossed into the timing grid. The test has 8 or 16 query heads instead of 32.
+53	tuple	0	tests/test_mla_decode_kernel.py	385-477	Explicit MLA numerical self-check, FP16, 6 requests of length 640, 128 query heads, page 16.
+56	tuple	4-8	test/transformers/test_group_norm.py	10-35	All five GroupNorm test shapes with FP32, including 16 x 48 x 8192, 12 groups, epsilon 1e-6.
+59	tuple	8-11	test/transformers/test_dyt.py	43-61	Flatten B,T from the FP32 DyT correctness test. Both beta values supported.
+65	tuple	32-39	test/transformers/test_dyt.py	43-61	The four FP32 DyT configurations crossed with beta on/off, flatten B,T.
+67	none	-	infra.py	27-34	Block RMSNorm at large row counts from performance plots.
+78	related	1-2	cpp/test/sg/shap_kernel.cu	197-216	Both exact-only gtest shapes occur. The exact scatter assertion is commented out at the merge.
+79	tuple	0-18	python/sglang/jit_kernel/tests/test_store_cache.py	8-31	BF16, cache length 2^20, powers of two up to 2^14 crossed with the item widths.
+79	related	19-21	python/sglang/jit_kernel/tests/test_store_cache.py	8-18	The widths match, but the odd batch sizes 17,33,1025 are not in the 2^i + 1 + i list.
+80	tuple	8-14	test/srt/test_fla_layernorm_guard.py	151-208	Seven layer/RMSNorm, gating and grouping cases, 128 x 256 BF16.
+82	none	-	infra.py	23-32	RMS timing sweep only.
+83	tuple	0-2,5-7,10-12,15-17,20-22,25-27	python/sglang/jit_kernel/tests/test_rope.py	88-127	Full rope product, KV heads 1,2,8 and GQA ratio 8 or 4. Only 16,256,2048 tokens are in the test batch set.
+85	tuple	3-4,6,12-13	python/sglang/jit_kernel/tests/test_resolve_future_token_ids.py	18-50	Mixed IDs, 8192-entry map, matching int64 lengths including 127 and 4097.
+85	related	14-18	python/sglang/jit_kernel/tests/test_resolve_future_token_ids.py	18-59	Test-derived alternatives for dtype and patterns but lengths 4096 and 32768 do not occur.
+86	none	-	infra.py	34-39	Diffusion interleaved rotary workloads in 3D and 4D. No verified test attribution.
+88	tuple	0	python/sglang/jit_kernel/tests/diffusion/test_group_norm_silu.py	18-105	Large tile, 32 groups and eps 1e-5 in BF16.
+88	tuple	1	python/sglang/jit_kernel/benchmark/diffusion/bench_group_norm_silu.py	24-269	FP16 large tile at eps 1e-5 is checked inside run_case for both default dtypes, outside the BF16-only unit test.
+89	none	-	infra.py	35-39	AMD DeepSeek-V4 performance shapes.
+90	none	-	infra.py	42-45	Two entries of the H200 performance table.
+91	tuple	0-1,4,6	python/sglang/jit_kernel/tests/test_ngram_embedding.py	98-131	Decode update with batch 1,2,128,1024 and maximum context 4096. The remaining counts come from a benchmark.
+96	related	2	test/registered/layers/mamba/test_mamba2_mixer.py	23-144	Two ranks with hidden 100 and four groups, 8×128 rows, FP16. Mixer2RMSNormGated uses its default eps 1e-6 (mixer2_rms_norm_gated.py L25), the task uses 1e-5.
+98	tuple	0-7	test/registered/jit/diffusion/test_causal_conv3d_cat_pad.py	19-72	All eight Cosmos3 default shapes in BF16. CI range has only two shapes.
+100	tuple	0-8	sgl-kernel/tests/test_per_token_quant_fp8.py	33-47	FP16 input, three lengths crossed with three hidden sizes for the numerical check.
+102	none	-	infra.py	17-24	EP scatter shapes from a timing script.
+103	tuple	10	benchmark/kernels/fused_moe_triton/benchmark_sum_scale.py	168-195	Default verify_correctness call checks only 1024 tokens, K=9, width=4096 in BF16 and scaling 0.3.
+105	tuple	0-6	tests/kernels/test_moe.py	27-146	Complete WN16 layer. FP16, EP=1, test product includes all group sizes, bit widths, top-k and zero point choices. Up projection really has width 2n.
+106	tuple	1,3,5	tests/kernels/test_moe.py	28-200	EP=1 W4 up projections N=2048 from layer n=1024 or down N=1024 K=2048 from n=2048 k=1024. For down, top-k is folded into M.
+106	related	0,2,4	tests/kernels/test_moe.py	92-109	The extracted single up GEMM uses N rather than 2n. N=128,1024 require layer n=64,512 outside the test product.
+107	related	0-11	tests/kernels/test_prefix_prefill.py	20-313	Single-token decode for all sequences instead of nine long queries plus one decode. Three cases also use model heads. Test-derived BS, cache and window grids.
+108	tuple	3-6	tests/kernels/moe/test_moe_permute_unpermute.py	160-223	EP=1 unaligned permutations, both dtypes and four test cases. Mixtral E=8 comes from the PR benchmark.
+109	tuple	5-9	tests/v1/sample/test_rejection_sampler.py	22-196	Greedy test vocabulary 100. Matching bonus, middle mismatch, multiple sequences, single and empty draft cases.
+109	related	10-11	tests/v1/sample/test_rejection_sampler.py	198-235	The task forces the same mismatch depth for every sequence, unlike both heterogeneous greedy fixtures.
+109	related	0-4	infra.py	40-48	Benchmark vocabulary and batches with acceptance patterns attributed to greedy tests in the extraction.
+111	tuple	0-10	tests/kernels/test_triton_unified_attention.py	11-188	Both explicit query and KV length lists crossed with head pairs, head sizes, windows, block sizes, cache sizes, dtypes. No FP8, None maps to disabled.
+115	tuple	6-9	tests/kernels/attention/test_triton_unified_attention.py	12-194	Mixed lengths, soft cap and window cases with unquantized cache. Six long single-prefill rows come from the model benchmark.
+116	tuple	4-15	tests/kernels/quantization/test_int8_quant.py	12-101	Symmetric and asymmetric dynamic INT8 product. Includes 1024 to 1032 but not hidden 4096.
+117	related	2-3	infra.py	21-29	16×1024 by 2048 or 4096 attributed to a test in a different repository, mamba, without a pinned test revision.
+121	tuple	0,2	tests/kernels/test_mrope.py	42-105	Qwen2-VL-7B-Instruct TP=1, BF16 at 11 and 8192 tokens. AutoConfig unpinned, model parameters cross-checked against published config.
+121	related	5	tests/kernels/test_mrope.py	42-62	8192 tokens on Qwen2.5-VL-72B, TP=8 is outside the test product.
+126	none	-	infra.py	9-12	Mistral AWQ model projections and throughput lengths.
+128	tuple	8-9,13	tests/kernels/test_fla_layernorm_guard.py	77-193	Gated BF16 RMS at 8191 and 32767 tokens or basic FP32 RMS with no gate at 5789.
+128	related	10-12	tests/kernels/test_fla_layernorm_guard.py	77-203	Three test-derived variants at 16384 rows, missing from the test. Group and dtype products also differ.
+129	tuple	4,8-11	tests/kernels/core/test_layernorm.py	12-69	Non-strided, no residual. 4096×8192 FP16 occurs both in benchmark and test.
+131	tuple	6-10	tests/kernels/core/test_layernorm.py	12-69	Non-strided, no residual. FP16, FP32 and BF16 cases in the native comparison.
+133	related	0	tests/v1/sample/test_sampler.py	17-24	Small sampler limits are reused, not a verified 50% greedy test.
+133	related	1-6	tests/v1/sample/test_topk_topp_sampler.py	12-48	Vocabulary reused. The two-way mask disables top-k rather than selecting greedy requests.
+134	related	0-5	tests/v1/determinism/test_batch_invariance.py	27-189	Batch counts taken from or within determinism test ranges, combined with TP=8 MLA geometry from the benchmark. No verified kernel tuple.
+136	tuple	9-12	tests/kernels/core/test_activation.py	23-86	Activation-and-multiply shape product, d=512,13824 and token counts 7,83,2048.
+138	related	0	tests/v1/sample/test_sampler.py	17-24	Small sampler parameters. Three penalties combined instead of one at a time.
+138	related	1-7	tests/kernels/test_apply_repetition_penalties.py	13-70	The test uses two boolean masks and only repetition penalty. Task uses token lists and counts, usually with additional penalties.
+139	tuple	0-6	tests/kernels/attention.py	64-138	FP16 and FP32, context limit 4096, B=37, 3 heads, 1024 blocks. Explicit test loop and tolerance check.
+141	none	-	infra.py	9-15	Greedy benchmark plus additional algorithm branches.
+142	tuple	0-3	tests/kernels/test_fused_recurrent_packed_decode.py	13-98	Batch 32, H=4 HV=8, 128-wide K,V with three dtypes and also strided BF16.
+143	related	0-3	tests/v1/attention/test_mla_backends.py	101-127	Generic spec-decode lengths. The sparse subset in test_sparse_mla_backends.py L49–58 omits these cases. Extraction changes the window or table width for stress.
+146	tuple	2,6,9	benchmarks/kernels/benchmark_fused_moe_lora_one_shot.py	308-452	Every named model preset runs a printed numerical check M=256 rank=32 at default LoRA count. It does not assert or block on failure.
+148	related	0-3	tests/kernels/moe/test_flashinfer.py	46-69	E=16 top-1 shapes. Module skipped below SM90.
+148	related	4-6	tests/kernels/moe/test_flashinfer_moe.py	35-62	FP4 expert and batch shapes. Module skipped below SM100.
+151	tuple	10	tests/kernels/core/test_fused_silu_mul_block_quant.py	18-115	Only 512×5120 is paired in the tokens/hidden grid. FP16, INT8, g=128.
+151	related	8-9,11	tests/kernels/core/test_fused_silu_mul_block_quant.py	18-59	Group size, dtype and transposed scale variations attributed to tests. Shape products omit M=4096.
+153	tuple	2-6,8-9	tests/kernels/moe/test_moe.py	1250-1269	Contiguous, strided and sliced sums. Top-k 2,6,8. The k=5 spot check is not in the product.
+158	tuple	0-6	tests/kernels/test_awq_triton.py	66-110	AWQ dequantization product. Supported group sizes include 32,64 and 128.

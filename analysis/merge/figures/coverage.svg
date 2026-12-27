@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 776 232" font-family="Lato, Noto Sans CJK SC, sans-serif" role="img"><title>同一批 40 个 PR，随机抽查额外输入后能看到什么</title>
+<rect x="0.000" y="0.000" width="776.000" height="232.000" fill="#ffffff" opacity="1"/>
+<text x="3.00" y="18.00" font-size="15" fill="#516b7b" font-weight="600" text-anchor="start">每项 PR</text>
+<text x="99.00" y="18.00" font-size="16" fill="#00746c" font-weight="700" text-anchor="start">抽到的每项都加速　/　40</text>
+<text x="438.00" y="18.00" font-size="16" fill="#b44218" font-weight="700" text-anchor="start">看到至少一项回归　/　6</text>
+<text x="3.00" y="50.00" font-size="16" fill="#122b3b" font-weight="700" text-anchor="start">1 项</text>
+<rect x="99.000" y="36.000" width="247.000" height="18.000" fill="#e8eff3" opacity="1"/>
+<rect x="99.000" y="36.000" width="187.443" height="18.000" fill="#00746c" opacity="1"/>
+<text x="403.00" y="50.00" font-size="16" fill="#00746c" font-weight="700" text-anchor="end">30.36</text>
+<rect x="438.000" y="36.000" width="247.000" height="18.000" fill="#e8eff3" opacity="1"/>
+<rect x="438.000" y="36.000" width="43.443" height="18.000" fill="#b44218" opacity="1"/>
+<text x="742.00" y="50.00" font-size="16" fill="#b44218" font-weight="700" text-anchor="end">1.06</text>
+<text x="3.00" y="88.00" font-size="16" fill="#122b3b" font-weight="700" text-anchor="start">2 项</text>
+<rect x="99.000" y="74.000" width="247.000" height="18.000" fill="#e8eff3" opacity="1"/>
+<rect x="99.000" y="74.000" width="157.934" height="18.000" fill="#00746c" opacity="1"/>
+<text x="403.00" y="88.00" font-size="16" fill="#00746c" font-weight="700" text-anchor="end">25.58</text>
+<rect x="438.000" y="74.000" width="247.000" height="18.000" fill="#e8eff3" opacity="1"/>
+<rect x="438.000" y="74.000" width="79.152" height="18.000" fill="#b44218" opacity="1"/>
+<text x="742.00" y="88.00" font-size="16" fill="#b44218" font-weight="700" text-anchor="end">1.92</text>
+<text x="3.00" y="126.00" font-size="16" fill="#122b3b" font-weight="700" text-anchor="start">3 项</text>
+<rect x="99.000" y="112.000" width="247.000" height="18.000" fill="#e8eff3" opacity="1"/>
+<rect x="99.000" y="112.000" width="139.774" height="18.000" fill="#00746c" opacity="1"/>
+<text x="403.00" y="126.00" font-size="16" fill="#00746c" font-weight="700" text-anchor="end">22.64</text>
+<rect x="438.000" y="112.000" width="247.000" height="18.000" fill="#e8eff3" opacity="1"/>
+<rect x="438.000" y="112.000" width="108.749" height="18.000" fill="#b44218" opacity="1"/>
+<text x="742.00" y="126.00" font-size="16" fill="#b44218" font-weight="700" text-anchor="end">2.64</text>
+<text x="3.00" y="164.00" font-size="16" fill="#122b3b" font-weight="700" text-anchor="start">5 项</text>
+<rect x="99.000" y="150.000" width="247.000" height="18.000" fill="#e8eff3" opacity="1"/>
+<rect x="99.000" y="150.000" width="118.694" height="18.000" fill="#00746c" opacity="1"/>
+<text x="403.00" y="164.00" font-size="16" fill="#00746c" font-weight="700" text-anchor="end">19.22</text>
+<rect x="438.000" y="150.000" width="247.000" height="18.000" fill="#e8eff3" opacity="1"/>
+<rect x="438.000" y="150.000" width="155.110" height="18.000" fill="#b44218" opacity="1"/>
+<text x="742.00" y="164.00" font-size="16" fill="#b44218" font-weight="700" text-anchor="end">3.77</text>
+<text x="3.00" y="202.00" font-size="16" fill="#122b3b" font-weight="700" text-anchor="start">全部</text>
+<rect x="99.000" y="188.000" width="247.000" height="18.000" fill="#e8eff3" opacity="1"/>
+<rect x="99.000" y="188.000" width="104.975" height="18.000" fill="#00746c" opacity="1"/>
+<text x="403.00" y="202.00" font-size="16" fill="#00746c" font-weight="700" text-anchor="end">17</text>
+<rect x="438.000" y="188.000" width="247.000" height="18.000" fill="#e8eff3" opacity="1"/>
+<rect x="438.000" y="188.000" width="247.000" height="18.000" fill="#b44218" opacity="1"/>
+<text x="742.00" y="202.00" font-size="16" fill="#b44218" font-weight="700" text-anchor="end">6</text>
+</svg>

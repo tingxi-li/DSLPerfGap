@@ -1,0 +1,15 @@
+phase,file,file_sha,complete,used_for_timing,seed
+backend,backend/probe.jsonl.gz,16d0dd50552fdcac154020693c184b49595fdd08cd0e9e0ceea5dfc091f9a4b6,1,0,11532494
+backend,backend/qwen-0-partial.jsonl.gz,5907f3fc1ec5c59e2ab4d8a18a1af1337fc97e3fdd4321bbf60e2fdf96b073f3,0,0,11532494
+backend,backend/smoke/q3-0.jsonl.gz,4ce42cb02585902601a66a87f31a7fec33a3ac2e19ce30d5def56451393c3047,1,0,7360502
+backend,backend/smoke/qwen-0.jsonl.gz,dd281d043ed2ebe02c75cf4188df0bb0c649e5d20c4a94274dbc41c7a4c9230e,1,0,11532494
+backend,backend/smoke2/q3-0.jsonl.gz,496c1f2d34b674636a89b12c394cc4d31e24ec9ce5bbad8a57da2bbd20baa015,1,0,7360502
+backend,backend/smoke2/qwen-0.jsonl.gz,07807d6d783ec9885c82dca2ae650fe1adbe970d8d87144bc3d71f0a25821bf5,1,0,11532494
+backend,backend/smoke3/q3-0.jsonl.gz,df368c31bdacb50c8a422df8777bc1c8f120dfa8e059f8f3e162b5f9c37f57dc,1,0,7360502
+backend,backend/smoke3/qwen-0.jsonl.gz,5936fdcec92b9afb4a32eb2f255c09c6c3d054a57b7bd24797686f39925e16d9,1,0,11532494
+tuning,tuning/q3-0.jsonl.gz,b656c3ce556f99cb6341a0b5caa11931aaaeccca5d52c53b311f2993755e9de2,1,0,55342009
+tuning,tuning/qwen-0.jsonl.gz,e35ab40246bafa5a9ace01dd5e4a3ff628001de25f7229cb4299dc882ed9f565,1,0,55519122
+mix,mix/qwen-0.jsonl.gz,a46334475f991743269dbbab357ee1ce35b6cc716fc013fd0d9647da7f423a09,1,0,918033
+mix,mix/resnet-0.jsonl.gz,9bc68efe4f9ebd9a21785429078e486aecde50dda9873319a06276361e4d031a,1,0,903211
+mix,mix/tiny-0.jsonl.gz,0bfa1865ee7393d9735f3c34d78ac6d5a40439bbe1f17dee2f90557105282a1b,1,0,910622
+mix_decode,mix_decode/q3-0.jsonl.gz,eda59cfd8bc026347adbfd072b3a484efdcbe1240f773b608d20dc0135227e82,1,0,911885

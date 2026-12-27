@@ -1,0 +1,4 @@
+Markdown==3.11.4
+beautifulsoup4==4.15.0
+playwright==1.66.1
+PyMuPDF==2.3

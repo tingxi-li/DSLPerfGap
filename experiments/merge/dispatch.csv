@@ -1,0 +1,7 @@
+pr,url,before,after,date,operation
+974,https://github.com/flashinfer-ai/flashinfer/pull/974,588c2fb1da9c41e9df867b56073ae589c179dc70,e19cb7bafbd7c426e0d563c30418cbe4a02230c6,2025-03-27T02:04:55-07:00,top_p_renorm_probs
+1483,https://github.com/flashinfer-ai/flashinfer/pull/1483,74b8785fa1d0f0a8a0ffbc4444c43cda4c13dd8c,cba02c4e9858eba08d26f97436e8fb42870492ef,2025-08-14T01:11:59-07:00,top_p_renorm_probs
+4733,https://github.com/flashinfer-ai/flashinfer/pull/4733,e4b7fa4b7c3ba5e17286d9c59f2bcf2ca07e0a6d,9caa4488a485bb34ac05a065b694b28ca21b2b4e,2026-08-26T16:08:54-07:00,silu_and_mul
+5614,https://github.com/flashinfer-ai/flashinfer/pull/5614,b2b2bfe89219717751e8d1f93d5e6cb6d7fb4bdc,84fb433aaec9ef3e978fbb7874c729257626d599,2026-10-26T10:58:18-07:00,silu_and_mul
+6794,https://github.com/flashinfer-ai/flashinfer/pull/6794,0a811d7bae26fd2a7aeeb9e3ca8ee5f8982dc9b9,c4785a52b06f46fd9b57b55852a703744d4f8095,2026-10-28T00:23:15-07:00,apply_rope_pos_ids
+8935,https://github.com/flashinfer-ai/flashinfer/pull/8935,a26df10c81a30998c5ac604a55122c1ff3aad9cb,823173dc4e94e3606cfe4aa19b0f9727c7a2e03c,2026-11-10T16:47:36-05:00,layernorm

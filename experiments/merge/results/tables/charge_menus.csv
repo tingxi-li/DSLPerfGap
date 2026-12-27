@@ -1,0 +1,625 @@
+frame,pr,url,repository,mode,repeated,tier,index,op,alarm,harmed,alarm2,harm2,cost_ns0,cost_ns1,cost_ns2,minimum,maximum,extremes,boundary,path
+I,10441,https://github.com/ggml-org/llama.cpp/pull/10441,ggml-org/llama.cpp,direct,1,body,1,argmax,0,0,0,0,56485849,56323666,56172734,1,16,1,1,3
+I,10441,https://github.com/ggml-org/llama.cpp/pull/10441,ggml-org/llama.cpp,direct,1,body,2,argmax,0,0,0,0,59397369,59336447,59279567,4,13,7,4,7
+I,10441,https://github.com/ggml-org/llama.cpp/pull/10441,ggml-org/llama.cpp,direct,1,body,3,argmax,0,0,0,0,56205093,56392437,56296846,2,15,3,9,4
+I,10441,https://github.com/ggml-org/llama.cpp/pull/10441,ggml-org/llama.cpp,direct,1,body,4,argmax,0,0,0,0,59141863,59257056,59244685,6,10,11,12,11
+I,10441,https://github.com/ggml-org/llama.cpp/pull/10441,ggml-org/llama.cpp,direct,1,body,5,argmax,0,0,0,0,56320485,56508319,56402289,3,14,5,2,2
+I,10441,https://github.com/ggml-org/llama.cpp/pull/10441,ggml-org/llama.cpp,direct,1,body,6,argmax,0,0,0,0,59917910,59940750,59893989,9,8,16,8,16
+I,10441,https://github.com/ggml-org/llama.cpp/pull/10441,ggml-org/llama.cpp,direct,1,body,7,argmax,0,0,0,0,58796047,58559721,58400698,5,12,9,5,9
+I,10441,https://github.com/ggml-org/llama.cpp/pull/10441,ggml-org/llama.cpp,direct,1,body,8,argmax,0,0,0,0,120147585,119874289,119871410,12,5,10,6,10
+I,10441,https://github.com/ggml-org/llama.cpp/pull/10441,ggml-org/llama.cpp,direct,1,body,9,argmax,0,0,0,0,58521441,58709605,58619062,7,11,13,13,13
+I,10441,https://github.com/ggml-org/llama.cpp/pull/10441,ggml-org/llama.cpp,direct,1,body,10,argmax,0,0,0,0,120983213,120950722,121060143,13,4,8,11,8
+I,10441,https://github.com/ggml-org/llama.cpp/pull/10441,ggml-org/llama.cpp,direct,1,body,11,argmax,0,0,0,0,58572432,58817627,58615003,8,9,15,7,15
+I,10441,https://github.com/ggml-org/llama.cpp/pull/10441,ggml-org/llama.cpp,direct,1,body,12,argmax,0,0,0,0,120496923,120659857,120845919,14,3,6,3,6
+I,10441,https://github.com/ggml-org/llama.cpp/pull/10441,ggml-org/llama.cpp,direct,1,body,13,argmax,0,0,0,0,64441492,64471584,64892961,10,7,14,14,14
+I,10441,https://github.com/ggml-org/llama.cpp/pull/10441,ggml-org/llama.cpp,direct,1,body,14,argmax,0,0,0,0,316854802,316917664,316687259,15,2,4,10,5
+I,10441,https://github.com/ggml-org/llama.cpp/pull/10441,ggml-org/llama.cpp,direct,1,body,15,argmax,0,0,0,0,121244198,121133277,121252788,11,6,12,16,12
+I,10441,https://github.com/ggml-org/llama.cpp/pull/10441,ggml-org/llama.cpp,direct,1,body,16,argmax,0,0,0,0,2115901921,2114041752,2115655377,16,1,2,15,1
+I,15132,https://github.com/ggml-org/llama.cpp/pull/15132,ggml-org/llama.cpp,direct,1,proxy,1,sumrows,0,0,0,0,58933988,59192454,58914549,1,16,1,9,3
+I,15132,https://github.com/ggml-org/llama.cpp/pull/15132,ggml-org/llama.cpp,direct,1,proxy,2,sumrows,0,0,0,0,58813677,58962229,58897750,5,12,9,12,9
+I,15132,https://github.com/ggml-org/llama.cpp/pull/15132,ggml-org/llama.cpp,direct,1,proxy,3,sumrows,0,0,0,0,58825827,58979681,58875168,6,11,11,14,11
+I,15132,https://github.com/ggml-org/llama.cpp/pull/15132,ggml-org/llama.cpp,direct,1,proxy,4,sumrows,0,0,0,0,58914849,58959391,58863528,7,10,13,15,13
+I,15132,https://github.com/ggml-org/llama.cpp/pull/15132,ggml-org/llama.cpp,direct,1,proxy,5,sumrows,0,0,0,0,61040112,61253678,61220266,2,15,3,2,4
+I,15132,https://github.com/ggml-org/llama.cpp/pull/15132,ggml-org/llama.cpp,direct,1,proxy,6,sumrows,0,0,0,0,61215856,61590064,61584183,8,9,15,8,15
+I,15132,https://github.com/ggml-org/llama.cpp/pull/15132,ggml-org/llama.cpp,direct,1,proxy,7,sumrows,0,0,0,0,61327959,61478961,61520623,11,6,12,6,12
+I,15132,https://github.com/ggml-org/llama.cpp/pull/15132,ggml-org/llama.cpp,direct,1,proxy,8,sumrows,0,0,0,0,61276337,61537084,61624695,14,3,6,3,2
+I,15132,https://github.com/ggml-org/llama.cpp/pull/15132,ggml-org/llama.cpp,direct,1,proxy,9,sumrows,0,0,0,0,61029052,61098374,61096653,3,14,5,11,6
+I,15132,https://github.com/ggml-org/llama.cpp/pull/15132,ggml-org/llama.cpp,direct,1,proxy,10,sumrows,0,0,0,0,61178916,61665525,61347819,9,8,16,16,16
+I,15132,https://github.com/ggml-org/llama.cpp/pull/15132,ggml-org/llama.cpp,direct,1,proxy,11,sumrows,0,0,0,0,61293037,61486752,61637755,12,5,10,13,10
+I,15132,https://github.com/ggml-org/llama.cpp/pull/15132,ggml-org/llama.cpp,direct,1,proxy,12,sumrows,0,0,0,0,61531953,61431441,61369659,15,2,4,10,5
+I,15132,https://github.com/ggml-org/llama.cpp/pull/15132,ggml-org/llama.cpp,direct,1,proxy,13,sumrows,0,0,0,0,61170285,61220636,61119084,4,13,7,4,7
+I,15132,https://github.com/ggml-org/llama.cpp/pull/15132,ggml-org/llama.cpp,direct,1,proxy,14,sumrows,0,0,0,0,61216007,61758798,61344959,10,7,14,7,14
+I,15132,https://github.com/ggml-org/llama.cpp/pull/15132,ggml-org/llama.cpp,direct,1,proxy,15,sumrows,0,0,0,0,61193095,61484462,61345779,13,4,8,5,8
+I,15132,https://github.com/ggml-org/llama.cpp/pull/15132,ggml-org/llama.cpp,direct,1,proxy,16,sumrows,0,0,0,0,61262347,61442132,61325498,16,1,2,1,1
+I,25929,https://github.com/ggml-org/llama.cpp/pull/25929,ggml-org/llama.cpp,direct,1,proxy,1,getrows,0,0,0,0,56659353,56642633,56789925,1,15,1,9,1
+I,25929,https://github.com/ggml-org/llama.cpp/pull/25929,ggml-org/llama.cpp,direct,1,proxy,2,getrows,0,0,0,0,56732903,56921249,56773233,2,16,3,10,3
+I,25929,https://github.com/ggml-org/llama.cpp/pull/25929,ggml-org/llama.cpp,direct,1,proxy,3,getrows,0,0,0,0,58308686,58485460,58400319,5,11,9,13,9
+I,25929,https://github.com/ggml-org/llama.cpp/pull/25929,ggml-org/llama.cpp,direct,1,proxy,4,getrows,0,0,0,0,58598563,58275456,58233645,6,12,11,14,11
+I,25929,https://github.com/ggml-org/llama.cpp/pull/25929,ggml-org/llama.cpp,direct,1,proxy,5,getrows,0,0,0,0,57762025,57660774,57678314,9,7,14,15,14
+I,25929,https://github.com/ggml-org/llama.cpp/pull/25929,ggml-org/llama.cpp,direct,1,proxy,6,getrows,0,0,0,0,57597682,57847597,57625451,10,8,16,16,16
+I,25929,https://github.com/ggml-org/llama.cpp/pull/25929,ggml-org/llama.cpp,direct,1,proxy,7,getrows,0,0,0,0,57629183,57709404,57979459,13,3,6,11,6
+I,25929,https://github.com/ggml-org/llama.cpp/pull/25929,ggml-org/llama.cpp,direct,1,proxy,8,getrows,0,0,0,0,57670063,57638933,57615201,14,4,8,12,8
+I,25929,https://github.com/ggml-org/llama.cpp/pull/25929,ggml-org/llama.cpp,direct,1,proxy,9,getrows,0,0,0,0,116923749,117813578,116590133,3,13,5,3,5
+I,25929,https://github.com/ggml-org/llama.cpp/pull/25929,ggml-org/llama.cpp,direct,1,proxy,10,getrows,0,0,0,0,56886048,56720724,56787875,4,14,7,4,7
+I,25929,https://github.com/ggml-org/llama.cpp/pull/25929,ggml-org/llama.cpp,direct,1,proxy,11,getrows,0,0,0,0,58369168,58470210,58480690,7,9,13,7,13
+I,25929,https://github.com/ggml-org/llama.cpp/pull/25929,ggml-org/llama.cpp,direct,1,proxy,12,getrows,0,0,0,0,58181585,58276095,58312937,8,10,15,8,15
+I,25929,https://github.com/ggml-org/llama.cpp/pull/25929,ggml-org/llama.cpp,direct,1,proxy,13,getrows,0,0,0,0,57881069,57687023,57877997,11,5,10,5,10
+I,25929,https://github.com/ggml-org/llama.cpp/pull/25929,ggml-org/llama.cpp,direct,1,proxy,14,getrows,0,0,0,0,71726501,57808746,57667674,12,6,12,6,12
+I,25929,https://github.com/ggml-org/llama.cpp/pull/25929,ggml-org/llama.cpp,direct,1,proxy,15,getrows,0,0,0,0,57793014,57808126,57708585,15,1,2,1,2
+I,25929,https://github.com/ggml-org/llama.cpp/pull/25929,ggml-org/llama.cpp,direct,1,proxy,16,getrows,0,0,0,0,57664563,71958446,72220781,16,2,4,2,4
+I,28713,https://github.com/ggml-org/llama.cpp/pull/28713,ggml-org/llama.cpp,direct,1,repository,1,top-k,0,0,0,0,63068434,62909111,63182437,1,16,1,9,1
+I,28713,https://github.com/ggml-org/llama.cpp/pull/28713,ggml-org/llama.cpp,direct,1,repository,2,top-k,0,0,0,0,62965612,63160326,63178238,3,13,5,11,5
+I,28713,https://github.com/ggml-org/llama.cpp/pull/28713,ggml-org/llama.cpp,direct,1,repository,3,top-k,0,0,0,0,63180856,63067404,63205928,9,8,16,16,16
+I,28713,https://github.com/ggml-org/llama.cpp/pull/28713,ggml-org/llama.cpp,direct,1,repository,4,top-k,0,0,0,0,64151147,64527594,64331210,11,6,12,14,12
+I,28713,https://github.com/ggml-org/llama.cpp/pull/28713,ggml-org/llama.cpp,direct,1,repository,5,top-k,0,0,0,0,63905111,63898772,64039405,2,15,3,2,2
+I,28713,https://github.com/ggml-org/llama.cpp/pull/28713,ggml-org/llama.cpp,direct,1,repository,6,top-k,0,0,0,0,64774829,68107508,64700819,6,11,11,6,11
+I,28713,https://github.com/ggml-org/llama.cpp/pull/28713,ggml-org/llama.cpp,direct,1,repository,7,top-k,0,0,0,0,67313151,64644296,67668199,10,7,14,7,14
+I,28713,https://github.com/ggml-org/llama.cpp/pull/28713,ggml-org/llama.cpp,direct,1,repository,8,top-k,1,1,1,1,68913555,68807522,69108530,12,5,10,5,10
+I,28713,https://github.com/ggml-org/llama.cpp/pull/28713,ggml-org/llama.cpp,direct,1,repository,9,top-k,0,0,0,0,64486994,64563054,64567996,4,14,7,12,7
+I,28713,https://github.com/ggml-org/llama.cpp/pull/28713,ggml-org/llama.cpp,direct,1,repository,10,top-k,0,0,0,0,65895622,65501976,65800051,7,10,13,15,13
+I,28713,https://github.com/ggml-org/llama.cpp/pull/28713,ggml-org/llama.cpp,direct,1,repository,11,top-k,0,0,0,0,65837691,65743419,65934053,13,4,8,13,8
+I,28713,https://github.com/ggml-org/llama.cpp/pull/28713,ggml-org/llama.cpp,direct,1,repository,12,top-k,0,0,0,0,70614859,70469067,70546948,15,2,4,10,4
+I,28713,https://github.com/ggml-org/llama.cpp/pull/28713,ggml-org/llama.cpp,direct,1,repository,13,top-k,0,0,0,0,63108326,62854081,63308430,5,12,9,4,9
+I,28713,https://github.com/ggml-org/llama.cpp/pull/28713,ggml-org/llama.cpp,direct,1,repository,14,top-k,1,1,1,1,32929916,32926935,33119560,8,9,15,8,15
+I,28713,https://github.com/ggml-org/llama.cpp/pull/28713,ggml-org/llama.cpp,direct,1,repository,15,top-k,1,1,1,1,33564970,33608630,33298192,14,3,6,3,6
+I,28713,https://github.com/ggml-org/llama.cpp/pull/28713,ggml-org/llama.cpp,direct,1,repository,16,top-k,0,0,0,0,34586550,34585819,35064269,16,1,2,1,3
+J,2624,https://github.com/microsoft/onnxruntime/pull/2624,microsoft/onnxruntime,graph,1,proxy,1,expand,0,0,0,0,55988671,55955330,55949630,3,14,5,11,5
+J,2624,https://github.com/microsoft/onnxruntime/pull/2624,microsoft/onnxruntime,graph,1,proxy,2,expand,0,0,0,0,56006071,55987931,55989302,1,15,1,8,1
+J,2624,https://github.com/microsoft/onnxruntime/pull/2624,microsoft/onnxruntime,graph,1,proxy,3,expand,0,0,0,0,55952621,55825718,55933190,2,16,3,10,3
+J,2624,https://github.com/microsoft/onnxruntime/pull/2624,microsoft/onnxruntime,graph,1,proxy,4,expand,0,0,0,0,56560444,56454861,56584143,9,7,14,15,14
+J,2624,https://github.com/microsoft/onnxruntime/pull/2624,microsoft/onnxruntime,graph,1,proxy,5,expand,0,0,0,0,56566845,56403920,56470670,7,10,13,6,13
+J,2624,https://github.com/microsoft/onnxruntime/pull/2624,microsoft/onnxruntime,graph,1,proxy,6,expand,0,0,0,0,57393600,57318070,57428240,13,3,6,12,6
+J,2624,https://github.com/microsoft/onnxruntime/pull/2624,microsoft/onnxruntime,graph,1,proxy,7,expand,0,0,0,0,60883172,60755219,61024685,16,1,2,9,2
+J,2624,https://github.com/microsoft/onnxruntime/pull/2624,microsoft/onnxruntime,graph,1,proxy,8,expand,0,0,0,0,56933320,56791158,56907590,12,5,10,3,10
+J,2624,https://github.com/microsoft/onnxruntime/pull/2624,microsoft/onnxruntime,graph,1,proxy,9,expand,0,0,0,0,56864688,56829299,56925890,14,4,8,13,8
+J,2624,https://github.com/microsoft/onnxruntime/pull/2624,microsoft/onnxruntime,graph,1,proxy,10,expand,0,0,0,0,56940331,56980442,56960611,15,2,4,1,4
+J,2624,https://github.com/microsoft/onnxruntime/pull/2624,microsoft/onnxruntime,graph,1,proxy,11,expand,0,0,0,0,56133944,56111904,56152405,4,13,7,2,7
+J,2624,https://github.com/microsoft/onnxruntime/pull/2624,microsoft/onnxruntime,graph,1,proxy,12,expand,0,0,0,0,56242157,56023141,56226375,5,12,9,14,9
+J,2624,https://github.com/microsoft/onnxruntime/pull/2624,microsoft/onnxruntime,graph,1,proxy,13,expand,0,0,0,0,56238177,56126584,56227767,6,11,11,4,11
+J,2624,https://github.com/microsoft/onnxruntime/pull/2624,microsoft/onnxruntime,graph,1,proxy,14,expand,0,0,0,0,56611655,56491060,56834110,8,9,15,7,15
+J,2624,https://github.com/microsoft/onnxruntime/pull/2624,microsoft/onnxruntime,graph,1,proxy,15,expand,0,0,0,0,56546213,56479091,56575313,10,8,16,16,16
+J,2624,https://github.com/microsoft/onnxruntime/pull/2624,microsoft/onnxruntime,graph,1,proxy,16,expand,0,0,0,0,56576273,56460341,56659994,11,6,12,5,12
+J,2626,https://github.com/microsoft/onnxruntime/pull/2626,microsoft/onnxruntime,graph,1,proxy,1,resize,0,0,0,0,56746776,56686895,56506962,1,16,1,8,2
+J,2626,https://github.com/microsoft/onnxruntime/pull/2626,microsoft/onnxruntime,graph,1,proxy,2,resize,0,0,0,0,56724917,56664355,56557204,2,15,3,9,4
+J,2626,https://github.com/microsoft/onnxruntime/pull/2626,microsoft/onnxruntime,graph,1,proxy,3,resize,0,0,0,0,56933350,56698977,56671395,4,13,7,12,7
+J,2626,https://github.com/microsoft/onnxruntime/pull/2626,microsoft/onnxruntime,graph,1,proxy,4,resize,0,0,0,0,57655605,57626105,57529614,7,10,13,7,13
+J,2626,https://github.com/microsoft/onnxruntime/pull/2626,microsoft/onnxruntime,graph,1,proxy,5,resize,0,0,0,0,57031493,57030102,56901841,3,14,5,10,1
+J,2626,https://github.com/microsoft/onnxruntime/pull/2626,microsoft/onnxruntime,graph,1,proxy,6,resize,0,0,0,0,57663425,57697357,57623205,6,11,11,16,11
+J,2626,https://github.com/microsoft/onnxruntime/pull/2626,microsoft/onnxruntime,graph,1,proxy,7,resize,0,0,0,0,57628605,57542063,57447370,5,12,9,14,9
+J,2626,https://github.com/microsoft/onnxruntime/pull/2626,microsoft/onnxruntime,graph,1,proxy,8,resize,0,0,0,0,64688880,64616508,64505336,11,6,12,2,12
+J,2626,https://github.com/microsoft/onnxruntime/pull/2626,microsoft/onnxruntime,graph,1,proxy,9,resize,0,0,0,0,64592278,64643589,64691910,13,3,6,11,6
+J,2626,https://github.com/microsoft/onnxruntime/pull/2626,microsoft/onnxruntime,graph,1,proxy,10,resize,0,0,0,0,64785112,64830712,64747472,16,1,2,1,3
+J,2626,https://github.com/microsoft/onnxruntime/pull/2626,microsoft/onnxruntime,graph,1,proxy,11,resize,0,0,0,0,64590887,64560928,64484936,12,5,10,6,10
+J,2626,https://github.com/microsoft/onnxruntime/pull/2626,microsoft/onnxruntime,graph,1,proxy,12,resize,0,0,0,0,64749732,64626979,64621650,14,4,8,13,8
+J,2626,https://github.com/microsoft/onnxruntime/pull/2626,microsoft/onnxruntime,graph,1,proxy,13,resize,0,0,0,0,64753432,64603098,64622889,15,2,4,5,5
+J,2626,https://github.com/microsoft/onnxruntime/pull/2626,microsoft/onnxruntime,graph,1,proxy,14,resize,0,0,0,0,60836841,60809010,60795881,8,9,15,4,15
+J,2626,https://github.com/microsoft/onnxruntime/pull/2626,microsoft/onnxruntime,graph,1,proxy,15,resize,0,0,0,0,60952844,60922182,60832030,9,8,16,15,16
+J,2626,https://github.com/microsoft/onnxruntime/pull/2626,microsoft/onnxruntime,graph,1,proxy,16,resize,0,0,0,0,60997275,61004515,61078866,10,7,14,3,14
+J,3799,https://github.com/microsoft/onnxruntime/pull/3799,microsoft/onnxruntime,graph,1,proxy,1,where,0,0,0,0,55610854,55675904,55477752,1,16,1,7,7
+J,3799,https://github.com/microsoft/onnxruntime/pull/3799,microsoft/onnxruntime,graph,1,proxy,2,where,0,0,0,0,55542352,55848838,55798977,2,15,3,9,2
+J,3799,https://github.com/microsoft/onnxruntime/pull/3799,microsoft/onnxruntime,graph,1,proxy,3,where,0,0,0,0,55576404,55714696,55689746,3,14,5,11,4
+J,3799,https://github.com/microsoft/onnxruntime/pull/3799,microsoft/onnxruntime,graph,1,proxy,4,where,0,0,0,0,56581193,56675326,56590864,7,6,12,12,6
+J,3799,https://github.com/microsoft/onnxruntime/pull/3799,microsoft/onnxruntime,graph,1,proxy,5,where,0,0,0,0,61726829,61810772,61761790,16,1,2,8,1
+J,3799,https://github.com/microsoft/onnxruntime/pull/3799,microsoft/onnxruntime,graph,1,proxy,6,where,0,0,0,0,56409711,56447171,56388100,8,7,13,13,13
+J,3799,https://github.com/microsoft/onnxruntime/pull/3799,microsoft/onnxruntime,graph,1,proxy,7,where,0,0,0,0,57744688,57868430,57763329,15,2,4,10,3
+J,3799,https://github.com/microsoft/onnxruntime/pull/3799,microsoft/onnxruntime,graph,1,proxy,8,where,0,0,0,0,57288688,56750307,56702807,4,11,7,2,9
+J,3799,https://github.com/microsoft/onnxruntime/pull/3799,microsoft/onnxruntime,graph,1,proxy,9,where,0,0,0,0,56525952,56584603,56523752,5,12,9,4,11
+J,3799,https://github.com/microsoft/onnxruntime/pull/3799,microsoft/onnxruntime,graph,1,proxy,10,where,0,0,0,0,56786308,56425210,56504822,6,13,11,6,12
+J,3799,https://github.com/microsoft/onnxruntime/pull/3799,microsoft/onnxruntime,graph,1,proxy,11,where,0,0,0,0,56665315,56820479,56607794,9,8,14,14,14
+J,3799,https://github.com/microsoft/onnxruntime/pull/3799,microsoft/onnxruntime,graph,1,proxy,12,where,0,0,0,0,56460881,56562573,56544732,10,9,15,15,15
+J,3799,https://github.com/microsoft/onnxruntime/pull/3799,microsoft/onnxruntime,graph,1,proxy,13,where,0,0,0,0,56357859,56380549,56240487,11,10,16,16,16
+J,3799,https://github.com/microsoft/onnxruntime/pull/3799,microsoft/onnxruntime,graph,1,proxy,14,where,0,0,0,0,56620336,56670596,56516732,12,3,6,1,8
+J,3799,https://github.com/microsoft/onnxruntime/pull/3799,microsoft/onnxruntime,graph,1,proxy,15,where,0,0,0,0,56814508,56635744,56594014,13,4,8,3,10
+J,3799,https://github.com/microsoft/onnxruntime/pull/3799,microsoft/onnxruntime,graph,1,proxy,16,where,0,0,0,0,56436801,56552613,56522792,14,5,10,5,5
+J,4012,https://github.com/microsoft/onnxruntime/pull/4012,microsoft/onnxruntime,graph,1,proxy,1,onehot,1,1,1,1,55166235,55140584,55315287,1,16,1,7,4
+J,4012,https://github.com/microsoft/onnxruntime/pull/4012,microsoft/onnxruntime,graph,1,proxy,2,onehot,1,0,1,0,55307617,55424050,55381189,2,14,3,10,1
+J,4012,https://github.com/microsoft/onnxruntime/pull/4012,microsoft/onnxruntime,graph,1,proxy,3,onehot,1,0,1,0,55239026,55240717,55298748,3,15,5,8,6
+J,4012,https://github.com/microsoft/onnxruntime/pull/4012,microsoft/onnxruntime,graph,1,proxy,4,onehot,0,0,0,0,55352938,55347879,55511781,4,13,7,11,3
+J,4012,https://github.com/microsoft/onnxruntime/pull/4012,microsoft/onnxruntime,graph,1,proxy,5,onehot,0,0,0,0,60254388,60318810,60264449,16,1,2,15,5
+J,4012,https://github.com/microsoft/onnxruntime/pull/4012,microsoft/onnxruntime,graph,1,proxy,6,onehot,0,0,0,0,57838569,57968783,57858459,15,2,4,16,2
+J,4012,https://github.com/microsoft/onnxruntime/pull/4012,microsoft/onnxruntime,graph,1,proxy,7,onehot,0,0,0,0,56064323,56062254,56227447,5,11,9,2,9
+J,4012,https://github.com/microsoft/onnxruntime/pull/4012,microsoft/onnxruntime,graph,1,proxy,8,onehot,0,0,0,0,76733117,64616889,56282787,6,12,11,3,11
+J,4012,https://github.com/microsoft/onnxruntime/pull/4012,microsoft/onnxruntime,graph,1,proxy,9,onehot,0,0,0,0,56412880,56057353,56244187,7,9,13,13,13
+J,4012,https://github.com/microsoft/onnxruntime/pull/4012,microsoft/onnxruntime,graph,1,proxy,10,onehot,0,0,0,0,56046762,56022363,56121675,8,10,15,14,15
+J,4012,https://github.com/microsoft/onnxruntime/pull/4012,microsoft/onnxruntime,graph,1,proxy,11,onehot,0,0,0,0,56028381,56210137,56158175,9,7,14,5,14
+J,4012,https://github.com/microsoft/onnxruntime/pull/4012,microsoft/onnxruntime,graph,1,proxy,12,onehot,0,0,0,0,56051172,56053373,56108244,10,8,16,6,16
+J,4012,https://github.com/microsoft/onnxruntime/pull/4012,microsoft/onnxruntime,graph,1,proxy,13,onehot,0,0,0,0,56889661,56886680,56966141,11,6,12,4,12
+J,4012,https://github.com/microsoft/onnxruntime/pull/4012,microsoft/onnxruntime,graph,1,proxy,14,onehot,0,0,0,0,56865480,56824448,56871099,12,4,8,12,8
+J,4012,https://github.com/microsoft/onnxruntime/pull/4012,microsoft/onnxruntime,graph,1,proxy,15,onehot,0,0,0,0,56735057,56728057,56791818,14,3,6,1,7
+J,4012,https://github.com/microsoft/onnxruntime/pull/4012,microsoft/onnxruntime,graph,1,proxy,16,onehot,0,0,0,0,56967322,56934881,57011153,13,5,10,9,10
+J,4233,https://github.com/microsoft/onnxruntime/pull/4233,microsoft/onnxruntime,graph,1,public,1,transpose,0,0,0,0,58301899,58230107,58060544,1,16,1,6,1
+J,4233,https://github.com/microsoft/onnxruntime/pull/4233,microsoft/onnxruntime,graph,1,public,2,transpose,0,0,0,0,58698987,58634926,58617085,3,13,5,8,3
+J,4233,https://github.com/microsoft/onnxruntime/pull/4233,microsoft/onnxruntime,graph,1,public,3,transpose,0,0,0,0,58835791,58897941,58960383,7,10,13,12,13
+J,4233,https://github.com/microsoft/onnxruntime/pull/4233,microsoft/onnxruntime,graph,1,public,4,transpose,0,0,0,0,60185688,60188347,63685550,8,9,15,14,15
+J,4233,https://github.com/microsoft/onnxruntime/pull/4233,microsoft/onnxruntime,graph,1,public,5,transpose,0,0,0,0,59750040,59868972,59560365,9,7,14,13,14
+J,4233,https://github.com/microsoft/onnxruntime/pull/4233,microsoft/onnxruntime,graph,1,public,6,transpose,0,0,0,0,63363483,63634808,63312362,12,4,8,10,9
+J,4233,https://github.com/microsoft/onnxruntime/pull/4233,microsoft/onnxruntime,graph,1,public,7,transpose,0,0,0,0,59407941,59278449,59206017,10,8,16,15,16
+J,4233,https://github.com/microsoft/onnxruntime/pull/4233,microsoft/onnxruntime,graph,1,public,8,transpose,0,0,0,0,58553734,58527514,58398241,2,15,3,2,2
+J,4233,https://github.com/microsoft/onnxruntime/pull/4233,microsoft/onnxruntime,graph,1,public,9,transpose,0,0,0,0,58564816,58471933,62082367,4,14,7,9,4
+J,4233,https://github.com/microsoft/onnxruntime/pull/4233,microsoft/onnxruntime,graph,1,public,10,transpose,0,0,0,0,58439182,60213359,58306539,5,12,9,4,10
+J,4233,https://github.com/microsoft/onnxruntime/pull/4233,microsoft/onnxruntime,graph,1,public,11,transpose,0,0,0,0,58795599,58743498,58457382,6,11,11,16,5
+J,4233,https://github.com/microsoft/onnxruntime/pull/4233,microsoft/onnxruntime,graph,1,public,12,transpose,0,0,0,0,61549456,61516515,64756811,11,6,12,5,12
+J,4233,https://github.com/microsoft/onnxruntime/pull/4233,microsoft/onnxruntime,graph,1,public,13,transpose,0,0,0,0,61345221,61189697,61227958,13,5,10,11,11
+J,4233,https://github.com/microsoft/onnxruntime/pull/4233,microsoft/onnxruntime,graph,1,public,14,transpose,0,0,0,0,61632936,61575866,61718410,14,3,6,3,8
+J,4233,https://github.com/microsoft/onnxruntime/pull/4233,microsoft/onnxruntime,graph,1,public,15,transpose,0,0,0,0,70657802,70397697,70390577,15,2,4,7,7
+J,4233,https://github.com/microsoft/onnxruntime/pull/4233,microsoft/onnxruntime,graph,1,public,16,transpose,0,0,0,0,71360917,71349248,71072283,16,1,2,1,6
+J,4753,https://github.com/microsoft/onnxruntime/pull/4753,microsoft/onnxruntime,graph,1,proxy,1,slice,0,0,0,0,55027382,54992721,54904510,1,16,1,10,1
+J,4753,https://github.com/microsoft/onnxruntime/pull/4753,microsoft/onnxruntime,graph,1,proxy,2,slice,0,0,0,0,59516784,59423353,59434392,11,6,12,9,12
+J,4753,https://github.com/microsoft/onnxruntime/pull/4753,microsoft/onnxruntime,graph,1,proxy,3,slice,0,0,0,0,61394412,61523105,61328871,12,5,10,8,10
+J,4753,https://github.com/microsoft/onnxruntime/pull/4753,microsoft/onnxruntime,graph,1,proxy,4,slice,0,0,0,0,55223405,55284476,55027702,2,15,3,12,3
+J,4753,https://github.com/microsoft/onnxruntime/pull/4753,microsoft/onnxruntime,graph,1,proxy,5,slice,0,0,0,0,122248304,122223094,122136822,16,1,2,11,2
+J,4753,https://github.com/microsoft/onnxruntime/pull/4753,microsoft/onnxruntime,graph,1,proxy,6,slice,0,0,0,0,56029182,55772308,55866588,4,13,7,7,8
+J,4753,https://github.com/microsoft/onnxruntime/pull/4753,microsoft/onnxruntime,graph,1,proxy,7,slice,0,0,0,0,55785576,55848158,55719777,3,14,5,13,4
+J,4753,https://github.com/microsoft/onnxruntime/pull/4753,microsoft/onnxruntime,graph,1,proxy,8,slice,0,0,0,0,57366921,57244478,57436821,6,11,11,4,11
+J,4753,https://github.com/microsoft/onnxruntime/pull/4753,microsoft/onnxruntime,graph,1,proxy,9,slice,0,0,0,0,57311550,57456121,57255396,7,9,13,15,13
+J,4753,https://github.com/microsoft/onnxruntime/pull/4753,microsoft/onnxruntime,graph,1,proxy,10,slice,0,0,0,0,57365419,57274528,57223137,9,8,16,6,16
+J,4753,https://github.com/microsoft/onnxruntime/pull/4753,microsoft/onnxruntime,graph,1,proxy,11,slice,0,0,0,0,71110892,70884427,71131903,13,4,8,2,9
+J,4753,https://github.com/microsoft/onnxruntime/pull/4753,microsoft/onnxruntime,graph,1,proxy,12,slice,0,0,0,0,71088381,71197005,71018141,14,3,6,14,7
+J,4753,https://github.com/microsoft/onnxruntime/pull/4753,microsoft/onnxruntime,graph,1,proxy,13,slice,0,0,0,0,71189415,71171663,71169703,15,2,4,1,6
+J,4753,https://github.com/microsoft/onnxruntime/pull/4753,microsoft/onnxruntime,graph,1,proxy,14,slice,0,0,0,0,57472852,57430421,57362708,5,12,9,3,5
+J,4753,https://github.com/microsoft/onnxruntime/pull/4753,microsoft/onnxruntime,graph,1,proxy,15,slice,0,0,0,0,57352529,57372050,57223157,8,10,15,16,15
+J,4753,https://github.com/microsoft/onnxruntime/pull/4753,microsoft/onnxruntime,graph,1,proxy,16,slice,0,0,0,0,57452701,57408111,57201806,10,7,14,5,14
+J,4989,https://github.com/microsoft/onnxruntime/pull/4989,microsoft/onnxruntime,graph,1,proxy,1,gather_elements,0,0,0,0,55499751,55485621,55489802,1,15,1,6,6
+J,4989,https://github.com/microsoft/onnxruntime/pull/4989,microsoft/onnxruntime,graph,1,proxy,2,gather_elements,1,1,1,1,55984791,56149174,55904110,3,14,5,7,2
+J,4989,https://github.com/microsoft/onnxruntime/pull/4989,microsoft/onnxruntime,graph,1,proxy,3,gather_elements,0,0,0,0,55584113,55551022,55683055,2,16,3,5,7
+J,4989,https://github.com/microsoft/onnxruntime/pull/4989,microsoft/onnxruntime,graph,1,proxy,4,gather_elements,0,0,0,0,85571820,85532590,85490619,11,5,10,10,3
+J,4989,https://github.com/microsoft/onnxruntime/pull/4989,microsoft/onnxruntime,graph,1,proxy,5,gather_elements,0,0,0,0,402491787,402662029,403335843,16,1,2,16,1
+J,4989,https://github.com/microsoft/onnxruntime/pull/4989,microsoft/onnxruntime,graph,1,proxy,6,gather_elements,0,0,0,0,72085513,72010761,71817107,9,7,14,14,5
+J,4989,https://github.com/microsoft/onnxruntime/pull/4989,microsoft/onnxruntime,graph,1,proxy,7,gather_elements,0,0,0,0,71589111,71791906,71674614,10,8,16,15,16
+J,4989,https://github.com/microsoft/onnxruntime/pull/4989,microsoft/onnxruntime,graph,1,proxy,8,gather_elements,0,0,0,0,81499376,81640658,81748171,12,6,12,12,4
+J,4989,https://github.com/microsoft/onnxruntime/pull/4989,microsoft/onnxruntime,graph,1,proxy,9,gather_elements,0,0,0,0,63199740,63324862,63477485,4,13,7,2,10
+J,4989,https://github.com/microsoft/onnxruntime/pull/4989,microsoft/onnxruntime,graph,1,proxy,10,gather_elements,0,0,0,0,63206270,63261901,63095827,5,10,9,9,12
+J,4989,https://github.com/microsoft/onnxruntime/pull/4989,microsoft/onnxruntime,graph,1,proxy,11,gather_elements,0,0,0,0,63419354,63398034,63386673,8,9,15,4,15
+J,4989,https://github.com/microsoft/onnxruntime/pull/4989,microsoft/onnxruntime,graph,1,proxy,12,gather_elements,0,0,0,0,113503643,113416712,113487773,13,4,8,3,11
+J,4989,https://github.com/microsoft/onnxruntime/pull/4989,microsoft/onnxruntime,graph,1,proxy,13,gather_elements,0,0,0,0,113208398,113371682,113415372,14,3,6,8,9
+J,4989,https://github.com/microsoft/onnxruntime/pull/4989,microsoft/onnxruntime,graph,1,proxy,14,gather_elements,0,0,0,0,114164328,114261119,114336881,15,2,4,1,8
+J,4989,https://github.com/microsoft/onnxruntime/pull/4989,microsoft/onnxruntime,graph,1,proxy,15,gather_elements,0,0,0,0,62318882,62359022,74228746,6,11,11,11,13
+J,4989,https://github.com/microsoft/onnxruntime/pull/4989,microsoft/onnxruntime,graph,1,proxy,16,gather_elements,0,0,0,0,63190119,63056236,62949096,7,12,13,13,14
+J,6376,https://github.com/microsoft/onnxruntime/pull/6376,microsoft/onnxruntime,graph,1,public,1,tile,0,0,0,0,55021661,55030872,54965270,2,15,3,6,4
+J,6376,https://github.com/microsoft/onnxruntime/pull/6376,microsoft/onnxruntime,graph,1,public,2,tile,0,0,0,0,55013640,55134744,55199906,1,16,1,5,1
+J,6376,https://github.com/microsoft/onnxruntime/pull/6376,microsoft/onnxruntime,graph,1,public,3,tile,0,0,0,0,55202106,55384670,55146974,3,14,5,8,6
+J,6376,https://github.com/microsoft/onnxruntime/pull/6376,microsoft/onnxruntime,graph,1,public,4,tile,0,0,0,0,57044214,57060563,57174616,5,12,9,11,9
+J,6376,https://github.com/microsoft/onnxruntime/pull/6376,microsoft/onnxruntime,graph,1,public,5,tile,0,0,0,0,68336625,68004048,67879566,6,11,11,13,11
+J,6376,https://github.com/microsoft/onnxruntime/pull/6376,microsoft/onnxruntime,graph,1,public,6,tile,0,0,0,0,56300598,56384069,56386429,4,13,7,10,2
+J,6376,https://github.com/microsoft/onnxruntime/pull/6376,microsoft/onnxruntime,graph,1,public,7,tile,0,0,0,0,73976151,73850229,73751217,7,9,13,14,13
+J,6376,https://github.com/microsoft/onnxruntime/pull/6376,microsoft/onnxruntime,graph,1,public,8,tile,0,0,0,0,81755482,81823051,81758010,12,5,10,12,10
+J,6376,https://github.com/microsoft/onnxruntime/pull/6376,microsoft/onnxruntime,graph,1,public,9,tile,0,0,0,0,74245347,74238197,74197266,8,10,15,16,15
+J,6376,https://github.com/microsoft/onnxruntime/pull/6376,microsoft/onnxruntime,graph,1,public,10,tile,0,0,0,0,71555731,71522121,71584042,9,8,16,4,16
+J,6376,https://github.com/microsoft/onnxruntime/pull/6376,microsoft/onnxruntime,graph,1,public,11,tile,0,0,0,0,71463679,71577993,71427718,10,7,14,15,14
+J,6376,https://github.com/microsoft/onnxruntime/pull/6376,microsoft/onnxruntime,graph,1,public,12,tile,0,0,0,0,71589832,71568381,71685774,11,6,12,3,12
+J,6376,https://github.com/microsoft/onnxruntime/pull/6376,microsoft/onnxruntime,graph,1,public,13,tile,0,0,0,0,104469108,104778164,104590340,13,4,8,2,8
+J,6376,https://github.com/microsoft/onnxruntime/pull/6376,microsoft/onnxruntime,graph,1,public,14,tile,0,0,0,0,104145592,104749055,104345446,14,2,4,7,5
+J,6376,https://github.com/microsoft/onnxruntime/pull/6376,microsoft/onnxruntime,graph,1,public,15,tile,0,0,0,0,104564741,105070690,104469998,16,1,2,1,3
+J,6376,https://github.com/microsoft/onnxruntime/pull/6376,microsoft/onnxruntime,graph,1,public,16,tile,0,0,0,0,88368818,88043801,87879657,15,3,6,9,7
+J,6561,https://github.com/microsoft/onnxruntime/pull/6561,microsoft/onnxruntime,graph,1,public,1,tile,0,0,0,0,54660634,54807946,54855828,2,15,3,6,1
+J,6561,https://github.com/microsoft/onnxruntime/pull/6561,microsoft/onnxruntime,graph,1,public,2,tile,0,0,0,0,54920070,55107733,55077062,1,16,1,5,3
+J,6561,https://github.com/microsoft/onnxruntime/pull/6561,microsoft/onnxruntime,graph,1,public,3,tile,0,0,0,0,55001312,55213114,55180615,3,14,5,8,6
+J,6561,https://github.com/microsoft/onnxruntime/pull/6561,microsoft/onnxruntime,graph,1,public,4,tile,0,0,0,0,55171986,55107093,55438791,5,12,9,11,9
+J,6561,https://github.com/microsoft/onnxruntime/pull/6561,microsoft/onnxruntime,graph,1,public,5,tile,0,0,0,0,63953814,63867094,64011926,6,11,11,13,11
+J,6561,https://github.com/microsoft/onnxruntime/pull/6561,microsoft/onnxruntime,graph,1,public,6,tile,0,0,0,0,56246066,56755358,56541722,4,13,7,10,2
+J,6561,https://github.com/microsoft/onnxruntime/pull/6561,microsoft/onnxruntime,graph,1,public,7,tile,0,0,0,0,73686144,73915949,74340319,7,9,13,14,13
+J,6561,https://github.com/microsoft/onnxruntime/pull/6561,microsoft/onnxruntime,graph,1,public,8,tile,0,0,0,0,81648768,81797721,81767962,12,5,10,12,10
+J,6561,https://github.com/microsoft/onnxruntime/pull/6561,microsoft/onnxruntime,graph,1,public,9,tile,0,0,0,0,74106973,74470272,74202886,8,10,15,16,15
+J,6561,https://github.com/microsoft/onnxruntime/pull/6561,microsoft/onnxruntime,graph,1,public,10,tile,0,0,0,0,55366109,55546493,55595084,9,8,16,4,16
+J,6561,https://github.com/microsoft/onnxruntime/pull/6561,microsoft/onnxruntime,graph,1,public,11,tile,0,0,0,0,55459371,55587891,55503322,10,7,14,15,14
+J,6561,https://github.com/microsoft/onnxruntime/pull/6561,microsoft/onnxruntime,graph,1,public,12,tile,0,0,0,0,55403840,55604153,55674316,11,6,12,3,12
+J,6561,https://github.com/microsoft/onnxruntime/pull/6561,microsoft/onnxruntime,graph,1,public,13,tile,0,0,0,0,88549372,88691604,88440398,13,4,8,2,8
+J,6561,https://github.com/microsoft/onnxruntime/pull/6561,microsoft/onnxruntime,graph,1,public,14,tile,0,0,0,0,88516840,88639034,88526150,14,2,4,7,5
+J,6561,https://github.com/microsoft/onnxruntime/pull/6561,microsoft/onnxruntime,graph,1,public,15,tile,0,0,0,0,88670373,88817207,88624273,16,1,2,1,4
+J,6561,https://github.com/microsoft/onnxruntime/pull/6561,microsoft/onnxruntime,graph,1,public,16,tile,0,0,0,0,55704235,56018822,55817528,15,3,6,9,7
+J,7592,https://github.com/microsoft/onnxruntime/pull/7592,microsoft/onnxruntime,graph,1,proxy,1,upsample,0,0,0,0,55072813,54967330,55056352,1,16,1,8,1
+J,7592,https://github.com/microsoft/onnxruntime/pull/7592,microsoft/onnxruntime,graph,1,proxy,2,upsample,0,0,0,0,54916369,55121684,55244206,2,15,3,9,4
+J,7592,https://github.com/microsoft/onnxruntime/pull/7592,microsoft/onnxruntime,graph,1,proxy,3,upsample,0,0,0,0,55292737,55356478,55446420,4,13,7,12,7
+J,7592,https://github.com/microsoft/onnxruntime/pull/7592,microsoft/onnxruntime,graph,1,proxy,4,upsample,0,0,0,0,59432343,59197187,59507504,7,10,13,7,13
+J,7592,https://github.com/microsoft/onnxruntime/pull/7592,microsoft/onnxruntime,graph,1,proxy,5,upsample,0,0,0,0,55061521,55129733,55268807,3,14,5,10,2
+J,7592,https://github.com/microsoft/onnxruntime/pull/7592,microsoft/onnxruntime,graph,1,proxy,6,upsample,0,0,0,0,58161007,58090474,58398921,6,11,11,16,11
+J,7592,https://github.com/microsoft/onnxruntime/pull/7592,microsoft/onnxruntime,graph,1,proxy,7,upsample,0,0,0,0,56402770,56298716,56399190,5,12,9,14,9
+J,7592,https://github.com/microsoft/onnxruntime/pull/7592,microsoft/onnxruntime,graph,1,proxy,8,upsample,0,0,0,0,88944228,88933890,88980890,11,6,12,2,12
+J,7592,https://github.com/microsoft/onnxruntime/pull/7592,microsoft/onnxruntime,graph,1,proxy,9,upsample,0,0,0,0,88936910,89046181,89185014,13,3,6,11,6
+J,7592,https://github.com/microsoft/onnxruntime/pull/7592,microsoft/onnxruntime,graph,1,proxy,10,upsample,0,0,0,0,89482281,89642435,89699646,16,1,2,1,3
+J,7592,https://github.com/microsoft/onnxruntime/pull/7592,microsoft/onnxruntime,graph,1,proxy,11,upsample,0,0,0,0,88817156,88562442,88806035,12,5,10,6,10
+J,7592,https://github.com/microsoft/onnxruntime/pull/7592,microsoft/onnxruntime,graph,1,proxy,12,upsample,0,0,0,0,88961869,88923049,88961550,14,4,8,13,8
+J,7592,https://github.com/microsoft/onnxruntime/pull/7592,microsoft/onnxruntime,graph,1,proxy,13,upsample,0,0,0,0,88899718,89005021,89043041,15,2,4,5,5
+J,7592,https://github.com/microsoft/onnxruntime/pull/7592,microsoft/onnxruntime,graph,1,proxy,14,upsample,0,0,0,0,72073982,72014540,72467650,8,9,15,4,15
+J,7592,https://github.com/microsoft/onnxruntime/pull/7592,microsoft/onnxruntime,graph,1,proxy,15,upsample,0,0,0,0,72857958,72621553,72716995,9,8,16,15,16
+J,7592,https://github.com/microsoft/onnxruntime/pull/7592,microsoft/onnxruntime,graph,1,proxy,16,upsample,0,0,0,0,73087862,73491681,73138424,10,7,14,3,14
+J,8154,https://github.com/microsoft/onnxruntime/pull/8154,microsoft/onnxruntime,graph,1,proxy,1,gather_elements,0,0,0,0,55718726,55692144,55818719,1,15,1,6,6
+J,8154,https://github.com/microsoft/onnxruntime/pull/8154,microsoft/onnxruntime,graph,1,proxy,2,gather_elements,0,0,0,0,56752057,56681064,56767157,3,14,5,7,2
+J,8154,https://github.com/microsoft/onnxruntime/pull/8154,microsoft/onnxruntime,graph,1,proxy,3,gather_elements,0,0,0,0,55777247,55776726,55862500,2,16,3,5,7
+J,8154,https://github.com/microsoft/onnxruntime/pull/8154,microsoft/onnxruntime,graph,1,proxy,4,gather_elements,0,0,0,0,65840453,65590210,65762482,11,5,10,10,3
+J,8154,https://github.com/microsoft/onnxruntime/pull/8154,microsoft/onnxruntime,graph,1,proxy,5,gather_elements,0,0,0,0,188885473,188474356,188879294,16,1,2,16,1
+J,8154,https://github.com/microsoft/onnxruntime/pull/8154,microsoft/onnxruntime,graph,1,proxy,6,gather_elements,0,0,0,0,62385243,62317981,62269851,9,7,14,14,5
+J,8154,https://github.com/microsoft/onnxruntime/pull/8154,microsoft/onnxruntime,graph,1,proxy,7,gather_elements,0,0,0,0,61941404,62015175,61956825,10,8,16,15,16
+J,8154,https://github.com/microsoft/onnxruntime/pull/8154,microsoft/onnxruntime,graph,1,proxy,8,gather_elements,0,0,0,0,63563637,63470104,63451825,12,6,12,12,4
+J,8154,https://github.com/microsoft/onnxruntime/pull/8154,microsoft/onnxruntime,graph,1,proxy,9,gather_elements,0,0,0,0,59955543,59889031,59970463,4,13,7,2,10
+J,8154,https://github.com/microsoft/onnxruntime/pull/8154,microsoft/onnxruntime,graph,1,proxy,10,gather_elements,0,0,0,0,59826620,59813320,59648597,5,10,9,9,12
+J,8154,https://github.com/microsoft/onnxruntime/pull/8154,microsoft/onnxruntime,graph,1,proxy,11,gather_elements,0,0,0,0,59926323,59812450,59980153,8,9,15,4,15
+J,8154,https://github.com/microsoft/onnxruntime/pull/8154,microsoft/onnxruntime,graph,1,proxy,12,gather_elements,0,0,0,0,73665336,73357189,73541632,13,4,8,3,11
+J,8154,https://github.com/microsoft/onnxruntime/pull/8154,microsoft/onnxruntime,graph,1,proxy,13,gather_elements,0,0,0,0,73388400,73201266,73371799,14,3,6,8,9
+J,8154,https://github.com/microsoft/onnxruntime/pull/8154,microsoft/onnxruntime,graph,1,proxy,14,gather_elements,0,0,0,0,73617985,73701026,73684415,15,2,4,1,8
+J,8154,https://github.com/microsoft/onnxruntime/pull/8154,microsoft/onnxruntime,graph,1,proxy,15,gather_elements,0,0,0,0,58978374,58844730,58985444,6,11,11,11,13
+J,8154,https://github.com/microsoft/onnxruntime/pull/8154,microsoft/onnxruntime,graph,1,proxy,16,gather_elements,0,0,0,0,59983164,59839741,60039815,7,12,13,13,14
+J,8408,https://github.com/microsoft/onnxruntime/pull/8408,microsoft/onnxruntime,graph,1,proxy,1,pad,0,0,0,0,67351135,67445166,67455638,1,16,1,7,2
+J,8408,https://github.com/microsoft/onnxruntime/pull/8408,microsoft/onnxruntime,graph,1,proxy,2,pad,0,0,0,0,70970879,71156153,71170994,2,15,3,9,4
+J,8408,https://github.com/microsoft/onnxruntime/pull/8408,microsoft/onnxruntime,graph,1,proxy,3,pad,0,0,0,0,76592035,76872712,76660317,5,12,9,12,9
+J,8408,https://github.com/microsoft/onnxruntime/pull/8408,microsoft/onnxruntime,graph,1,proxy,4,pad,0,0,0,0,59350701,59583556,59490694,3,14,5,10,5
+J,8408,https://github.com/microsoft/onnxruntime/pull/8408,microsoft/onnxruntime,graph,1,proxy,5,pad,0,0,0,0,65664030,65946927,65610330,6,11,11,13,11
+J,8408,https://github.com/microsoft/onnxruntime/pull/8408,microsoft/onnxruntime,graph,1,proxy,6,pad,0,0,0,0,64195600,64377314,64214730,4,13,7,11,7
+J,8408,https://github.com/microsoft/onnxruntime/pull/8408,microsoft/onnxruntime,graph,1,proxy,7,pad,0,0,0,0,374576132,375605724,374590723,16,1,2,8,3
+J,8408,https://github.com/microsoft/onnxruntime/pull/8408,microsoft/onnxruntime,graph,1,proxy,8,pad,0,0,0,0,85064080,85297344,85247873,7,10,13,4,13
+J,8408,https://github.com/microsoft/onnxruntime/pull/8408,microsoft/onnxruntime,graph,1,proxy,9,pad,0,0,0,0,85303774,85500209,85488708,8,9,15,16,15
+J,8408,https://github.com/microsoft/onnxruntime/pull/8408,microsoft/onnxruntime,graph,1,proxy,10,pad,0,0,0,0,85707581,85832795,85512889,9,8,16,6,16
+J,8408,https://github.com/microsoft/onnxruntime/pull/8408,microsoft/onnxruntime,graph,1,proxy,11,pad,0,0,0,0,103858465,104198073,104196453,10,7,14,5,14
+J,8408,https://github.com/microsoft/onnxruntime/pull/8408,microsoft/onnxruntime,graph,1,proxy,12,pad,0,0,0,0,104321255,104431467,104262384,11,6,12,15,12
+J,8408,https://github.com/microsoft/onnxruntime/pull/8408,microsoft/onnxruntime,graph,1,proxy,13,pad,0,0,0,0,104605972,104747475,104771595,12,5,10,3,10
+J,8408,https://github.com/microsoft/onnxruntime/pull/8408,microsoft/onnxruntime,graph,1,proxy,14,pad,0,0,0,0,130171516,130359021,130353771,13,4,8,2,8
+J,8408,https://github.com/microsoft/onnxruntime/pull/8408,microsoft/onnxruntime,graph,1,proxy,15,pad,0,0,0,0,130880502,130932422,130802030,14,3,6,14,6
+J,8408,https://github.com/microsoft/onnxruntime/pull/8408,microsoft/onnxruntime,graph,1,proxy,16,pad,0,0,0,0,131420984,131615297,131566586,15,2,4,1,1
+J,9648,https://github.com/microsoft/onnxruntime/pull/9648,microsoft/onnxruntime,graph,1,public,1,tile,0,0,0,0,54705225,54739546,54685665,2,15,3,6,2
+J,9648,https://github.com/microsoft/onnxruntime/pull/9648,microsoft/onnxruntime,graph,1,public,2,tile,0,0,0,0,54765026,54813307,54953179,1,16,1,5,1
+J,9648,https://github.com/microsoft/onnxruntime/pull/9648,microsoft/onnxruntime,graph,1,public,3,tile,0,0,0,0,54886340,54793977,54812556,3,14,5,8,5
+J,9648,https://github.com/microsoft/onnxruntime/pull/9648,microsoft/onnxruntime,graph,1,public,4,tile,0,0,0,0,55042831,54954710,55054993,5,12,9,11,9
+J,9648,https://github.com/microsoft/onnxruntime/pull/9648,microsoft/onnxruntime,graph,1,public,5,tile,0,0,0,0,55580992,55647834,55421950,6,11,11,13,11
+J,9648,https://github.com/microsoft/onnxruntime/pull/9648,microsoft/onnxruntime,graph,1,public,6,tile,0,0,0,0,55992252,55839999,55979231,4,13,7,10,7
+J,9648,https://github.com/microsoft/onnxruntime/pull/9648,microsoft/onnxruntime,graph,1,public,7,tile,0,0,0,0,67794614,67648010,67811754,7,9,13,14,13
+J,9648,https://github.com/microsoft/onnxruntime/pull/9648,microsoft/onnxruntime,graph,1,public,8,tile,0,0,0,0,73114193,73037472,73043911,12,5,10,12,10
+J,9648,https://github.com/microsoft/onnxruntime/pull/9648,microsoft/onnxruntime,graph,1,public,9,tile,0,0,0,0,68117761,67827735,67878967,8,10,15,16,15
+J,9648,https://github.com/microsoft/onnxruntime/pull/9648,microsoft/onnxruntime,graph,1,public,10,tile,0,0,0,0,55557102,55369199,55511762,9,8,16,4,16
+J,9648,https://github.com/microsoft/onnxruntime/pull/9648,microsoft/onnxruntime,graph,1,public,11,tile,0,0,0,0,55600504,55347728,55431481,10,7,14,15,14
+J,9648,https://github.com/microsoft/onnxruntime/pull/9648,microsoft/onnxruntime,graph,1,public,12,tile,0,0,0,0,55625054,55430349,55716855,11,6,12,3,12
+J,9648,https://github.com/microsoft/onnxruntime/pull/9648,microsoft/onnxruntime,graph,1,public,13,tile,0,0,0,0,56608884,56500742,56590024,13,4,8,2,8
+J,9648,https://github.com/microsoft/onnxruntime/pull/9648,microsoft/onnxruntime,graph,1,public,14,tile,0,0,0,0,56565984,56745256,56715757,14,2,4,7,4
+J,9648,https://github.com/microsoft/onnxruntime/pull/9648,microsoft/onnxruntime,graph,1,public,15,tile,0,0,0,0,56653725,56478041,56720427,16,1,2,1,3
+J,9648,https://github.com/microsoft/onnxruntime/pull/9648,microsoft/onnxruntime,graph,1,public,16,tile,0,0,0,0,56095423,55780747,55894149,15,3,6,9,6
+J,10891,https://github.com/microsoft/onnxruntime/pull/10891,microsoft/onnxruntime,graph,1,public,1,transpose,0,0,0,0,58156116,58248138,58256929,1,16,1,1,1
+J,10891,https://github.com/microsoft/onnxruntime/pull/10891,microsoft/onnxruntime,graph,1,public,2,transpose,0,0,0,0,58053854,59022534,58173067,2,15,3,7,4
+J,10891,https://github.com/microsoft/onnxruntime/pull/10891,microsoft/onnxruntime,graph,1,public,3,transpose,0,0,0,0,58092984,58113576,58100975,3,14,5,2,6
+J,10891,https://github.com/microsoft/onnxruntime/pull/10891,microsoft/onnxruntime,graph,1,public,4,transpose,0,0,0,0,58505222,58620926,58654827,4,12,7,3,8
+J,10891,https://github.com/microsoft/onnxruntime/pull/10891,microsoft/onnxruntime,graph,1,public,5,transpose,0,0,0,0,58847149,59019613,59038855,5,13,9,4,10
+J,10891,https://github.com/microsoft/onnxruntime/pull/10891,microsoft/onnxruntime,graph,1,public,6,transpose,0,0,0,0,71954700,71992950,71939169,6,10,11,10,12
+J,10891,https://github.com/microsoft/onnxruntime/pull/10891,microsoft/onnxruntime,graph,1,public,7,transpose,0,0,0,0,72027561,72234565,72306957,7,11,13,11,14
+J,10891,https://github.com/microsoft/onnxruntime/pull/10891,microsoft/onnxruntime,graph,1,public,8,transpose,0,0,0,0,58782168,58847970,58847501,8,8,15,5,15
+J,10891,https://github.com/microsoft/onnxruntime/pull/10891,microsoft/onnxruntime,graph,1,public,9,transpose,0,0,0,0,59014564,58836670,58982212,9,9,16,6,16
+J,10891,https://github.com/microsoft/onnxruntime/pull/10891,microsoft/onnxruntime,graph,1,public,10,transpose,0,0,0,0,62639188,62757801,62720610,11,5,10,15,11
+J,10891,https://github.com/microsoft/onnxruntime/pull/10891,microsoft/onnxruntime,graph,1,public,11,transpose,0,0,0,0,64382744,64506547,64597509,12,6,12,16,13
+J,10891,https://github.com/microsoft/onnxruntime/pull/10891,microsoft/onnxruntime,graph,1,public,12,transpose,0,0,0,0,77358481,77551045,77501814,13,3,6,8,7
+J,10891,https://github.com/microsoft/onnxruntime/pull/10891,microsoft/onnxruntime,graph,1,public,13,transpose,0,0,0,0,80348423,80063567,80119657,14,4,8,9,9
+J,10891,https://github.com/microsoft/onnxruntime/pull/10891,microsoft/onnxruntime,graph,1,public,14,transpose,0,0,0,0,62854502,63015846,63005346,15,1,2,13,2
+J,10891,https://github.com/microsoft/onnxruntime/pull/10891,microsoft/onnxruntime,graph,1,public,15,transpose,0,0,0,0,64984736,65060098,65091339,16,2,4,14,5
+J,10891,https://github.com/microsoft/onnxruntime/pull/10891,microsoft/onnxruntime,graph,1,public,16,transpose,0,0,0,0,59636757,59530554,59555734,10,7,14,12,3
+J,11053,https://github.com/microsoft/onnxruntime/pull/11053,microsoft/onnxruntime,graph,1,public,1,tile,0,0,0,0,54649874,54825007,54754065,2,15,3,6,2
+J,11053,https://github.com/microsoft/onnxruntime/pull/11053,microsoft/onnxruntime,graph,1,public,2,tile,0,0,0,0,54812426,54809147,54790226,1,16,1,5,1
+J,11053,https://github.com/microsoft/onnxruntime/pull/11053,microsoft/onnxruntime,graph,1,public,3,tile,0,0,0,0,54833648,54791597,54943530,3,14,5,8,5
+J,11053,https://github.com/microsoft/onnxruntime/pull/11053,microsoft/onnxruntime,graph,1,public,4,tile,0,0,0,0,55088842,55104762,55133974,5,12,9,11,9
+J,11053,https://github.com/microsoft/onnxruntime/pull/11053,microsoft/onnxruntime,graph,1,public,5,tile,0,0,0,0,55311167,55453791,55524151,6,11,11,13,11
+J,11053,https://github.com/microsoft/onnxruntime/pull/11053,microsoft/onnxruntime,graph,1,public,6,tile,0,0,0,0,55045172,55048742,55140925,4,13,7,10,7
+J,11053,https://github.com/microsoft/onnxruntime/pull/11053,microsoft/onnxruntime,graph,1,public,7,tile,0,0,0,0,55625044,55723105,55713935,7,9,13,14,13
+J,11053,https://github.com/microsoft/onnxruntime/pull/11053,microsoft/onnxruntime,graph,1,public,8,tile,0,0,0,0,55939100,56063132,55889269,12,5,10,12,10
+J,11053,https://github.com/microsoft/onnxruntime/pull/11053,microsoft/onnxruntime,graph,1,public,9,tile,0,0,0,0,55630795,55666155,55799557,8,10,15,16,15
+J,11053,https://github.com/microsoft/onnxruntime/pull/11053,microsoft/onnxruntime,graph,1,public,10,tile,1,1,1,1,56708387,56699266,56863410,9,8,16,4,16
+J,11053,https://github.com/microsoft/onnxruntime/pull/11053,microsoft/onnxruntime,graph,1,public,11,tile,1,1,1,1,59085475,58986062,59080295,10,7,14,15,14
+J,11053,https://github.com/microsoft/onnxruntime/pull/11053,microsoft/onnxruntime,graph,1,public,12,tile,1,1,1,1,56715355,56770916,58475073,11,6,12,3,12
+J,11053,https://github.com/microsoft/onnxruntime/pull/11053,microsoft/onnxruntime,graph,1,public,13,tile,0,0,0,0,56292078,56356018,56343499,13,4,8,2,8
+J,11053,https://github.com/microsoft/onnxruntime/pull/11053,microsoft/onnxruntime,graph,1,public,14,tile,0,0,0,0,56230536,56306848,56319978,14,2,4,7,4
+J,11053,https://github.com/microsoft/onnxruntime/pull/11053,microsoft/onnxruntime,graph,1,public,15,tile,0,0,0,0,56308488,56403640,56257967,16,1,2,1,3
+J,11053,https://github.com/microsoft/onnxruntime/pull/11053,microsoft/onnxruntime,graph,1,public,16,tile,1,1,1,1,107652334,107747096,107687205,15,3,6,9,6
+K,38557,https://github.com/pytorch/pytorch/pull/38557,pytorch/pytorch,graph,1,predecessor,1,softmax,0,0,0,0,59401281,59374300,59373118,1,15,1,9,1
+K,38557,https://github.com/pytorch/pytorch/pull/38557,pytorch/pytorch,graph,1,predecessor,2,softmax,0,0,0,0,60820540,60879862,61095334,2,16,3,11,3
+K,38557,https://github.com/pytorch/pytorch/pull/38557,pytorch/pytorch,graph,1,predecessor,3,softmax,0,0,0,0,352359813,351566155,350880210,16,1,2,10,2
+K,38557,https://github.com/pytorch/pytorch/pull/38557,pytorch/pytorch,graph,1,predecessor,4,softmax,0,0,0,0,77347210,71938789,70900954,4,12,7,12,7
+K,38557,https://github.com/pytorch/pytorch/pull/38557,pytorch/pytorch,graph,1,predecessor,5,softmax,0,0,0,0,70190763,68674871,68641538,3,14,5,1,5
+K,38557,https://github.com/pytorch/pytorch/pull/38557,pytorch/pytorch,graph,1,predecessor,6,softmax,0,0,0,0,69311416,75042262,68587328,5,13,9,13,9
+K,38557,https://github.com/pytorch/pytorch/pull/38557,pytorch/pytorch,graph,1,predecessor,7,softmax,0,0,0,0,70671202,76394451,71700451,6,11,11,2,11
+K,38557,https://github.com/pytorch/pytorch/pull/38557,pytorch/pytorch,graph,1,predecessor,8,softmax,0,0,0,0,94040143,88847456,91418745,7,10,13,3,13
+K,38557,https://github.com/pytorch/pytorch/pull/38557,pytorch/pytorch,graph,1,predecessor,9,softmax,0,0,0,0,84327474,85066048,84964634,8,9,15,14,15
+K,38557,https://github.com/pytorch/pytorch/pull/38557,pytorch/pytorch,graph,1,predecessor,10,softmax,0,0,0,0,98825261,86628931,93544380,9,8,16,4,16
+K,38557,https://github.com/pytorch/pytorch/pull/38557,pytorch/pytorch,graph,1,predecessor,11,softmax,0,0,0,0,100663149,97204818,93650802,13,4,8,6,8
+K,38557,https://github.com/pytorch/pytorch/pull/38557,pytorch/pytorch,graph,1,predecessor,12,softmax,0,0,0,0,94604655,106460688,99573324,14,3,6,15,6
+K,38557,https://github.com/pytorch/pytorch/pull/38557,pytorch/pytorch,graph,1,predecessor,13,softmax,0,0,0,0,94617363,94726166,99121053,15,2,4,5,4
+K,38557,https://github.com/pytorch/pytorch/pull/38557,pytorch/pytorch,graph,1,predecessor,14,softmax,0,0,0,0,93564453,94532493,112072340,10,7,14,8,14
+K,38557,https://github.com/pytorch/pytorch/pull/38557,pytorch/pytorch,graph,1,predecessor,15,softmax,0,0,0,0,113036365,96240797,95666933,11,6,12,16,12
+K,38557,https://github.com/pytorch/pytorch/pull/38557,pytorch/pytorch,graph,1,predecessor,16,softmax,0,0,0,0,94811438,108171143,111109469,12,5,10,7,10
+K,46170,https://github.com/pytorch/pytorch/pull/46170,pytorch/pytorch,graph,1,body,1,group,0,0,0,0,61726978,61257979,64069614,1,16,1,1,4
+K,46170,https://github.com/pytorch/pytorch/pull/46170,pytorch/pytorch,graph,1,body,2,group,0,0,0,0,62437503,62203358,62077284,2,15,3,2,5
+K,46170,https://github.com/pytorch/pytorch/pull/46170,pytorch/pytorch,graph,1,body,3,group,0,0,0,0,62917953,63611037,63042083,5,12,9,7,9
+K,46170,https://github.com/pytorch/pytorch/pull/46170,pytorch/pytorch,graph,1,body,4,group,0,0,0,0,64221880,64846653,67691689,12,5,10,12,10
+K,46170,https://github.com/pytorch/pytorch/pull/46170,pytorch/pytorch,graph,1,body,5,group,0,0,0,0,65250072,62139978,61879609,3,14,5,4,7
+K,46170,https://github.com/pytorch/pytorch/pull/46170,pytorch/pytorch,graph,1,body,6,group,0,0,0,0,62293861,65769091,64700278,4,13,7,6,2
+K,46170,https://github.com/pytorch/pytorch/pull/46170,pytorch/pytorch,graph,1,body,7,group,1,1,1,1,63592417,65544458,63792699,6,11,11,13,11
+K,46170,https://github.com/pytorch/pytorch/pull/46170,pytorch/pytorch,graph,1,body,8,group,0,0,0,0,66610178,63178759,63298228,8,8,15,8,15
+K,46170,https://github.com/pytorch/pytorch/pull/46170,pytorch/pytorch,graph,1,body,9,group,0,0,0,0,63675349,63755550,66311351,11,6,12,14,12
+K,46170,https://github.com/pytorch/pytorch/pull/46170,pytorch/pytorch,graph,1,body,10,group,0,0,0,0,86948377,99638717,91808794,13,4,8,11,3
+K,46170,https://github.com/pytorch/pytorch/pull/46170,pytorch/pytorch,graph,1,body,11,group,0,0,0,0,96991554,100800781,86818622,14,2,4,3,6
+K,46170,https://github.com/pytorch/pytorch/pull/46170,pytorch/pytorch,graph,1,body,12,group,0,0,0,0,99098547,92693946,88077856,16,1,2,10,1
+K,46170,https://github.com/pytorch/pytorch/pull/46170,pytorch/pytorch,graph,1,body,13,group,1,1,1,1,66375196,63599017,63932801,7,10,13,15,13
+K,46170,https://github.com/pytorch/pytorch/pull/46170,pytorch/pytorch,graph,1,body,14,group,0,0,0,0,62967184,65782432,68085147,9,9,16,9,16
+K,46170,https://github.com/pytorch/pytorch/pull/46170,pytorch/pytorch,graph,1,body,15,group,0,0,0,0,67416557,65558797,65154857,10,7,14,16,14
+K,46170,https://github.com/pytorch/pytorch/pull/46170,pytorch/pytorch,graph,1,body,16,group,0,0,0,0,77972934,78146207,79697384,15,3,6,5,8
+K,67977,https://github.com/pytorch/pytorch/pull/67977,pytorch/pytorch,graph,1,partial,1,layer,0,0,0,0,61049524,63351531,63313079,1,16,1,5,2
+K,67977,https://github.com/pytorch/pytorch/pull/67977,pytorch/pytorch,graph,1,partial,2,layer,0,0,0,0,63606796,61212929,61274497,2,15,3,15,4
+K,67977,https://github.com/pytorch/pytorch/pull/67977,pytorch/pytorch,graph,1,partial,3,layer,0,0,0,0,65290142,65262881,65370821,6,11,11,16,11
+K,67977,https://github.com/pytorch/pytorch/pull/67977,pytorch/pytorch,graph,1,partial,4,layer,0,0,0,0,308627134,307865487,304017209,16,1,2,6,3
+K,67977,https://github.com/pytorch/pytorch/pull/67977,pytorch/pytorch,graph,1,partial,5,layer,0,0,0,0,91084871,91156503,86089566,8,4,8,9,8
+K,67977,https://github.com/pytorch/pytorch/pull/67977,pytorch/pytorch,graph,1,partial,6,layer,0,0,0,0,99401723,99075477,93317324,15,2,4,7,5
+K,67977,https://github.com/pytorch/pytorch/pull/67977,pytorch/pytorch,graph,1,partial,7,layer,0,0,0,0,95981963,95915761,95796995,7,10,13,4,13
+K,67977,https://github.com/pytorch/pytorch/pull/67977,pytorch/pytorch,graph,1,partial,8,layer,0,0,0,0,92640014,87557510,92649421,9,5,10,10,10
+K,67977,https://github.com/pytorch/pytorch/pull/67977,pytorch/pytorch,graph,1,partial,9,layer,0,0,0,0,91675584,91602642,96821167,14,3,6,2,6
+K,67977,https://github.com/pytorch/pytorch/pull/67977,pytorch/pytorch,graph,1,partial,10,layer,0,0,0,0,62743879,65162589,66486874,3,14,5,1,1
+K,67977,https://github.com/pytorch/pytorch/pull/67977,pytorch/pytorch,graph,1,partial,11,layer,0,0,0,0,65149019,67033648,64844459,4,13,7,8,7
+K,67977,https://github.com/pytorch/pytorch/pull/67977,pytorch/pytorch,graph,1,partial,12,layer,0,0,0,0,62725129,62730249,62686036,5,12,9,3,9
+K,67977,https://github.com/pytorch/pytorch/pull/67977,pytorch/pytorch,graph,1,partial,13,layer,0,0,0,0,95810969,90623002,90599399,10,6,12,11,12
+K,67977,https://github.com/pytorch/pytorch/pull/67977,pytorch/pytorch,graph,1,partial,14,layer,0,0,0,0,87551390,87543960,92618421,11,7,14,12,14
+K,67977,https://github.com/pytorch/pytorch/pull/67977,pytorch/pytorch,graph,1,partial,15,layer,0,0,0,0,92719556,92464000,92586331,12,8,15,13,15
+K,67977,https://github.com/pytorch/pytorch/pull/67977,pytorch/pytorch,graph,1,partial,16,layer,0,0,0,0,92616014,92495182,87478005,13,9,16,14,16
+K,70271,https://github.com/pytorch/pytorch/pull/70271,pytorch/pytorch,graph,1,proxy,1,masked,0,0,0,0,58809709,57797688,59014371,1,16,1,9,1
+K,70271,https://github.com/pytorch/pytorch/pull/70271,pytorch/pytorch,graph,1,proxy,2,masked,0,0,0,0,59398012,58118875,58723085,2,15,3,2,3
+K,70271,https://github.com/pytorch/pytorch/pull/70271,pytorch/pytorch,graph,1,proxy,3,masked,0,0,0,0,61168537,58177996,58198933,3,14,5,11,5
+K,70271,https://github.com/pytorch/pytorch/pull/70271,pytorch/pytorch,graph,1,proxy,4,masked,0,0,0,0,60494513,60920842,60243827,4,13,7,4,7
+K,70271,https://github.com/pytorch/pytorch/pull/70271,pytorch/pytorch,graph,1,proxy,5,masked,0,0,0,0,60376000,60371581,60504621,5,12,9,16,9
+K,70271,https://github.com/pytorch/pytorch/pull/70271,pytorch/pytorch,graph,1,proxy,6,masked,0,0,0,0,61102417,61021895,61645985,6,11,11,6,11
+K,70271,https://github.com/pytorch/pytorch/pull/70271,pytorch/pytorch,graph,1,proxy,7,masked,0,0,0,0,61410152,61568616,61824378,7,10,13,13,13
+K,70271,https://github.com/pytorch/pytorch/pull/70271,pytorch/pytorch,graph,1,proxy,8,masked,0,0,0,0,61739829,61240889,61364299,8,9,15,8,15
+K,70271,https://github.com/pytorch/pytorch/pull/70271,pytorch/pytorch,graph,1,proxy,9,masked,0,0,0,0,60514824,65402183,60768278,9,8,16,14,16
+K,70271,https://github.com/pytorch/pytorch/pull/70271,pytorch/pytorch,graph,1,proxy,10,masked,0,0,0,0,66029617,68129129,66178808,10,7,14,7,14
+K,70271,https://github.com/pytorch/pytorch/pull/70271,pytorch/pytorch,graph,1,proxy,11,masked,0,0,0,0,66657211,72222624,66151568,11,6,12,12,12
+K,70271,https://github.com/pytorch/pytorch/pull/70271,pytorch/pytorch,graph,1,proxy,12,masked,0,0,0,0,73465209,72005670,70320751,12,5,10,5,10
+K,70271,https://github.com/pytorch/pytorch/pull/70271,pytorch/pytorch,graph,1,proxy,13,masked,0,0,0,0,76469521,78357760,77227365,13,4,8,15,8
+K,70271,https://github.com/pytorch/pytorch/pull/70271,pytorch/pytorch,graph,1,proxy,14,masked,0,0,0,0,86081330,82820072,82724957,14,3,6,3,6
+K,70271,https://github.com/pytorch/pytorch/pull/70271,pytorch/pytorch,graph,1,proxy,15,masked,0,0,0,0,81493065,81476064,86439774,15,2,4,10,4
+K,70271,https://github.com/pytorch/pytorch/pull/70271,pytorch/pytorch,graph,1,proxy,16,masked,0,0,0,0,93431530,91227124,87888844,16,1,2,1,2
+K,83971,https://github.com/pytorch/pytorch/pull/83971,pytorch/pytorch,graph,1,proxy,1,layer,0,0,0,0,60979344,60931562,63275048,1,16,1,5,2
+K,83971,https://github.com/pytorch/pytorch/pull/83971,pytorch/pytorch,graph,1,proxy,2,layer,0,0,0,0,61302220,61243690,64077564,2,15,3,15,4
+K,83971,https://github.com/pytorch/pytorch/pull/83971,pytorch/pytorch,graph,1,proxy,3,layer,0,0,0,0,65362253,62824771,65260069,6,11,11,16,11
+K,83971,https://github.com/pytorch/pytorch/pull/83971,pytorch/pytorch,graph,1,proxy,4,layer,0,0,0,0,321342365,320454156,309340240,16,1,2,6,3
+K,83971,https://github.com/pytorch/pytorch/pull/83971,pytorch/pytorch,graph,1,proxy,5,layer,0,0,0,0,82507425,82471755,82397112,8,4,8,9,8
+K,83971,https://github.com/pytorch/pytorch/pull/83971,pytorch/pytorch,graph,1,proxy,6,layer,0,0,0,0,93236356,99150168,105507156,15,2,4,7,5
+K,83971,https://github.com/pytorch/pytorch/pull/83971,pytorch/pytorch,graph,1,proxy,7,layer,0,0,0,0,82815833,87938058,82653416,7,10,13,4,13
+K,83971,https://github.com/pytorch/pytorch/pull/83971,pytorch/pytorch,graph,1,proxy,8,layer,0,0,0,0,84725411,84796782,84671427,9,5,10,10,10
+K,83971,https://github.com/pytorch/pytorch/pull/83971,pytorch/pytorch,graph,1,proxy,9,layer,0,0,0,0,88849637,88764015,88694380,14,3,6,2,6
+K,83971,https://github.com/pytorch/pytorch/pull/83971,pytorch/pytorch,graph,1,proxy,10,layer,0,0,0,0,62749610,65283372,62734057,3,14,5,1,1
+K,83971,https://github.com/pytorch/pytorch/pull/83971,pytorch/pytorch,graph,1,proxy,11,layer,0,0,0,0,64844113,62158717,62583644,4,13,7,8,7
+K,83971,https://github.com/pytorch/pytorch/pull/83971,pytorch/pytorch,graph,1,proxy,12,layer,0,0,0,0,65072827,64957115,62604754,5,12,9,3,9
+K,83971,https://github.com/pytorch/pytorch/pull/83971,pytorch/pytorch,graph,1,proxy,13,layer,0,0,0,0,87972648,82874712,87871753,10,6,12,11,12
+K,83971,https://github.com/pytorch/pytorch/pull/83971,pytorch/pytorch,graph,1,proxy,14,layer,0,0,0,0,84822202,84661169,84624037,11,7,14,12,14
+K,83971,https://github.com/pytorch/pytorch/pull/83971,pytorch/pytorch,graph,1,proxy,15,layer,0,0,0,0,84577198,84842084,79453840,12,8,15,13,15
+K,83971,https://github.com/pytorch/pytorch/pull/83971,pytorch/pytorch,graph,1,proxy,16,layer,0,0,0,0,79572186,79447094,79490922,13,9,16,14,16
+K,122970,https://github.com/pytorch/pytorch/pull/122970,pytorch/pytorch,graph,1,linked,1,softmax,0,0,0,0,60524844,60382891,59952810,1,15,1,9,1
+K,122970,https://github.com/pytorch/pytorch/pull/122970,pytorch/pytorch,graph,1,linked,2,softmax,0,0,0,0,61643838,61224608,62180916,2,16,3,11,3
+K,122970,https://github.com/pytorch/pytorch/pull/122970,pytorch/pytorch,graph,1,linked,3,softmax,0,0,0,0,348404262,348161196,350153535,16,1,2,10,2
+K,122970,https://github.com/pytorch/pytorch/pull/122970,pytorch/pytorch,graph,1,linked,4,softmax,0,0,0,0,71748225,78040135,78619613,4,12,7,12,7
+K,122970,https://github.com/pytorch/pytorch/pull/122970,pytorch/pytorch,graph,1,linked,5,softmax,0,0,0,0,76310440,69685371,76845287,3,14,5,1,5
+K,122970,https://github.com/pytorch/pytorch/pull/122970,pytorch/pytorch,graph,1,linked,6,softmax,0,0,0,0,76079774,76197966,69991667,5,13,9,13,9
+K,122970,https://github.com/pytorch/pytorch/pull/122970,pytorch/pytorch,graph,1,linked,7,softmax,1,1,1,1,78617647,72299316,79937870,6,11,11,2,11
+K,122970,https://github.com/pytorch/pytorch/pull/122970,pytorch/pytorch,graph,1,linked,8,softmax,1,1,1,1,84757851,91254656,86489495,7,10,13,3,13
+K,122970,https://github.com/pytorch/pytorch/pull/122970,pytorch/pytorch,graph,1,linked,9,softmax,0,0,0,0,90163932,90471430,82312629,8,9,15,14,15
+K,122970,https://github.com/pytorch/pytorch/pull/122970,pytorch/pytorch,graph,1,linked,10,softmax,1,1,1,1,85547898,93179965,93072809,9,8,16,4,16
+K,122970,https://github.com/pytorch/pytorch/pull/122970,pytorch/pytorch,graph,1,linked,11,softmax,0,0,0,0,96592046,95927311,90766623,13,4,8,6,8
+K,122970,https://github.com/pytorch/pytorch/pull/122970,pytorch/pytorch,graph,1,linked,12,softmax,0,0,0,0,97681028,98762550,98523052,14,3,6,15,6
+K,122970,https://github.com/pytorch/pytorch/pull/122970,pytorch/pytorch,graph,1,linked,13,softmax,0,0,0,0,97559735,91666364,91531548,15,2,4,5,4
+K,122970,https://github.com/pytorch/pytorch/pull/122970,pytorch/pytorch,graph,1,linked,14,softmax,0,0,0,0,102608258,101713041,102481533,10,7,14,8,14
+K,122970,https://github.com/pytorch/pytorch/pull/122970,pytorch/pytorch,graph,1,linked,15,softmax,0,0,0,0,102600609,102417315,93681933,11,6,12,16,12
+K,122970,https://github.com/pytorch/pytorch/pull/122970,pytorch/pytorch,graph,1,linked,16,softmax,0,0,0,0,102618579,94139345,101805569,12,5,10,7,10
+K,144679,https://github.com/pytorch/pytorch/pull/144679,pytorch/pytorch,graph,1,linked,1,softmax,0,0,0,0,58647855,61130106,59411389,1,15,1,9,1
+K,144679,https://github.com/pytorch/pytorch/pull/144679,pytorch/pytorch,graph,1,linked,2,softmax,0,0,0,0,62113766,61648667,61347188,2,16,3,11,3
+K,144679,https://github.com/pytorch/pytorch/pull/144679,pytorch/pytorch,graph,1,linked,3,softmax,0,0,0,0,253157114,342748054,252209785,16,1,2,10,2
+K,144679,https://github.com/pytorch/pytorch/pull/144679,pytorch/pytorch,graph,1,linked,4,softmax,0,0,0,0,75541013,72287625,70593049,4,12,7,12,5
+K,144679,https://github.com/pytorch/pytorch/pull/144679,pytorch/pytorch,graph,1,linked,5,softmax,0,0,0,0,69740734,76227987,69569517,3,14,5,1,8
+K,144679,https://github.com/pytorch/pytorch/pull/144679,pytorch/pytorch,graph,1,linked,6,softmax,0,0,0,0,68805814,75342138,69491475,5,13,9,13,10
+K,144679,https://github.com/pytorch/pytorch/pull/144679,pytorch/pytorch,graph,1,linked,7,softmax,0,0,0,0,80255231,75645944,79034153,6,11,11,2,12
+K,144679,https://github.com/pytorch/pytorch/pull/144679,pytorch/pytorch,graph,1,linked,8,softmax,0,0,0,0,85842284,93546092,85651699,7,10,13,3,14
+K,144679,https://github.com/pytorch/pytorch/pull/144679,pytorch/pytorch,graph,1,linked,9,softmax,0,0,0,0,81669669,81892664,87018676,8,9,15,14,6
+K,144679,https://github.com/pytorch/pytorch/pull/144679,pytorch/pytorch,graph,1,linked,10,softmax,0,0,0,0,87510070,92117964,86979345,9,8,16,4,16
+K,144679,https://github.com/pytorch/pytorch/pull/144679,pytorch/pytorch,graph,1,linked,11,softmax,1,1,1,1,93387260,92143722,93061780,13,4,8,6,9
+K,144679,https://github.com/pytorch/pytorch/pull/144679,pytorch/pytorch,graph,1,linked,12,softmax,1,1,1,1,104237012,93988211,93779693,14,3,6,15,4
+K,144679,https://github.com/pytorch/pytorch/pull/144679,pytorch/pytorch,graph,1,linked,13,softmax,0,0,0,0,92044453,92277168,95214194,15,2,4,5,7
+K,144679,https://github.com/pytorch/pytorch/pull/144679,pytorch/pytorch,graph,1,linked,14,softmax,0,0,0,0,93072913,110757796,93568161,10,7,14,8,15
+K,144679,https://github.com/pytorch/pytorch/pull/144679,pytorch/pytorch,graph,1,linked,15,softmax,0,0,0,0,93753456,99867822,90168511,11,6,12,16,13
+K,144679,https://github.com/pytorch/pytorch/pull/144679,pytorch/pytorch,graph,1,linked,16,softmax,0,0,0,0,93824169,111249447,93536699,12,5,10,7,11
+L,43354,https://github.com/pytorch/pytorch/pull/43354,pytorch/pytorch,graph,1,proxy,1,repeat,0,0,0,0,325374626,326748374,325914590,1,15,1,11,1
+L,43354,https://github.com/pytorch/pytorch/pull/43354,pytorch/pytorch,graph,1,proxy,2,repeat,0,0,0,0,1290910115,1290688314,1293398647,2,16,3,12,3
+L,43354,https://github.com/pytorch/pytorch/pull/43354,pytorch/pytorch,graph,1,proxy,3,repeat,0,0,0,0,66612280,66565533,66794120,7,9,13,14,13
+L,43354,https://github.com/pytorch/pytorch/pull/43354,pytorch/pytorch,graph,1,proxy,4,repeat,0,0,0,0,1292799744,1293118293,1292922157,8,10,15,16,15
+L,43354,https://github.com/pytorch/pytorch/pull/43354,pytorch/pytorch,graph,1,proxy,5,repeat,1,1,1,1,100103606,99888767,99975759,13,3,6,8,6
+L,43354,https://github.com/pytorch/pytorch/pull/43354,pytorch/pytorch,graph,1,proxy,6,repeat,0,0,0,0,1327162590,1325454885,1326539277,14,4,8,9,8
+L,43354,https://github.com/pytorch/pytorch/pull/43354,pytorch/pytorch,graph,1,proxy,7,repeat,1,1,1,1,142019519,140985029,143200226,15,1,2,5,2
+L,43354,https://github.com/pytorch/pytorch/pull/43354,pytorch/pytorch,graph,1,proxy,8,repeat,0,0,0,0,1361717260,1361205649,1361104305,16,2,4,6,4
+L,43354,https://github.com/pytorch/pytorch/pull/43354,pytorch/pytorch,graph,1,proxy,9,repeat,0,0,0,0,57068993,56888116,57166702,3,11,5,7,5
+L,43354,https://github.com/pytorch/pytorch/pull/43354,pytorch/pytorch,graph,1,proxy,10,repeat,0,0,0,0,61728868,61633014,62856858,4,12,7,1,7
+L,43354,https://github.com/pytorch/pytorch/pull/43354,pytorch/pytorch,graph,1,proxy,11,repeat,0,0,0,0,62214919,60875998,61263986,5,13,9,13,9
+L,43354,https://github.com/pytorch/pytorch/pull/43354,pytorch/pytorch,graph,1,proxy,12,repeat,0,0,0,0,61239628,61406198,61425130,6,14,11,2,11
+L,43354,https://github.com/pytorch/pytorch/pull/43354,pytorch/pytorch,graph,1,proxy,13,repeat,1,1,1,1,62016054,62041232,62260877,9,5,10,10,10
+L,43354,https://github.com/pytorch/pytorch/pull/43354,pytorch/pytorch,graph,1,proxy,14,repeat,0,0,0,0,84015717,81556460,84635255,10,6,12,3,12
+L,43354,https://github.com/pytorch/pytorch/pull/43354,pytorch/pytorch,graph,1,proxy,15,repeat,0,0,0,0,80105386,79966419,80439268,11,7,14,15,14
+L,43354,https://github.com/pytorch/pytorch/pull/43354,pytorch/pytorch,graph,1,proxy,16,repeat,0,0,0,0,82514896,82735686,82632545,12,8,16,4,16
+L,103314,https://github.com/pytorch/pytorch/pull/103314,pytorch/pytorch,graph,1,partial,1,cumsum,0,0,0,0,58068432,58034810,58038929,1,16,1,9,1
+L,103314,https://github.com/pytorch/pytorch/pull/103314,pytorch/pytorch,graph,1,partial,2,cumsum,0,0,0,0,58162334,57114031,56666643,2,15,3,1,3
+L,103314,https://github.com/pytorch/pytorch/pull/103314,pytorch/pytorch,graph,1,partial,3,cumsum,0,0,0,0,56513852,56386196,56657221,3,14,5,12,5
+L,103314,https://github.com/pytorch/pytorch/pull/103314,pytorch/pytorch,graph,1,partial,4,cumsum,0,0,0,0,58188226,56662621,58024829,4,13,7,3,7
+L,103314,https://github.com/pytorch/pytorch/pull/103314,pytorch/pytorch,graph,1,partial,5,cumsum,0,0,0,0,60821090,59165042,61112853,5,12,9,5,9
+L,103314,https://github.com/pytorch/pytorch/pull/103314,pytorch/pytorch,graph,1,partial,6,cumsum,0,0,0,0,58957222,60581842,59355506,6,11,11,14,11
+L,103314,https://github.com/pytorch/pytorch/pull/103314,pytorch/pytorch,graph,1,partial,7,cumsum,0,0,0,0,59488282,59168761,59118492,7,10,13,7,13
+L,103314,https://github.com/pytorch/pytorch/pull/103314,pytorch/pytorch,graph,1,partial,8,cumsum,0,0,0,0,68222091,68603036,68551285,8,8,15,16,15
+L,103314,https://github.com/pytorch/pytorch/pull/103314,pytorch/pytorch,graph,1,partial,9,cumsum,0,0,0,0,58494943,58642962,58758325,9,9,16,10,16
+L,103314,https://github.com/pytorch/pytorch/pull/103314,pytorch/pytorch,graph,1,partial,10,cumsum,0,0,0,0,59384460,59562270,59601392,10,7,14,8,14
+L,103314,https://github.com/pytorch/pytorch/pull/103314,pytorch/pytorch,graph,1,partial,11,cumsum,0,0,0,0,63139568,63161884,59656053,11,6,12,15,12
+L,103314,https://github.com/pytorch/pytorch/pull/103314,pytorch/pytorch,graph,1,partial,12,cumsum,0,0,0,0,65492916,65670626,65622344,12,5,10,6,10
+L,103314,https://github.com/pytorch/pytorch/pull/103314,pytorch/pytorch,graph,1,partial,13,cumsum,0,0,0,0,90186123,82165513,82404439,13,4,8,4,8
+L,103314,https://github.com/pytorch/pytorch/pull/103314,pytorch/pytorch,graph,1,partial,14,cumsum,0,0,0,0,81280841,81255475,81328417,14,3,6,13,6
+L,103314,https://github.com/pytorch/pytorch/pull/103314,pytorch/pytorch,graph,1,partial,15,cumsum,0,0,0,0,92643013,87351069,91855133,15,2,4,2,4
+L,103314,https://github.com/pytorch/pytorch/pull/103314,pytorch/pytorch,graph,1,partial,16,cumsum,0,0,0,0,153118436,153012875,153119419,16,1,2,11,2
+L,115013,https://github.com/pytorch/pytorch/pull/115013,pytorch/pytorch,graph,1,body,1,triangle,0,0,0,0,57672085,57357095,57096800,1,13,1,9,1
+L,115013,https://github.com/pytorch/pytorch/pull/115013,pytorch/pytorch,graph,1,body,2,triangle,0,0,0,0,57400620,57415646,57515589,2,14,3,10,2
+L,115013,https://github.com/pytorch/pytorch/pull/115013,pytorch/pytorch,graph,1,body,3,triangle,0,0,0,0,74347987,73808182,73834774,5,9,9,5,9
+L,115013,https://github.com/pytorch/pytorch/pull/115013,pytorch/pytorch,graph,1,body,4,triangle,0,0,0,0,75091593,75713952,73566339,6,10,11,6,11
+L,115013,https://github.com/pytorch/pytorch/pull/115013,pytorch/pytorch,graph,1,body,5,triangle,0,0,0,0,75197195,72839992,73830324,9,5,10,13,10
+L,115013,https://github.com/pytorch/pytorch/pull/115013,pytorch/pytorch,graph,1,body,6,triangle,0,0,0,0,73441940,73393523,74242143,10,6,12,14,12
+L,115013,https://github.com/pytorch/pytorch/pull/115013,pytorch/pytorch,graph,1,body,7,triangle,0,0,0,0,74108833,73684900,73323523,13,1,2,1,5
+L,115013,https://github.com/pytorch/pytorch/pull/115013,pytorch/pytorch,graph,1,body,8,triangle,0,0,0,0,76151675,74319962,74444305,14,2,4,2,6
+L,115013,https://github.com/pytorch/pytorch/pull/115013,pytorch/pytorch,graph,1,body,9,triangle,0,0,0,0,57171965,56631330,57401547,3,15,5,11,3
+L,115013,https://github.com/pytorch/pytorch/pull/115013,pytorch/pytorch,graph,1,body,10,triangle,0,0,0,0,57223057,57491788,57298625,4,16,7,12,4
+L,115013,https://github.com/pytorch/pytorch/pull/115013,pytorch/pytorch,graph,1,body,11,triangle,0,0,0,0,78867680,80392697,83471572,7,11,13,7,13
+L,115013,https://github.com/pytorch/pytorch/pull/115013,pytorch/pytorch,graph,1,body,12,triangle,0,0,0,0,85698991,84062552,82828648,8,12,15,8,15
+L,115013,https://github.com/pytorch/pytorch/pull/115013,pytorch/pytorch,graph,1,body,13,triangle,0,0,0,0,79412452,80844487,80488041,11,7,14,15,14
+L,115013,https://github.com/pytorch/pytorch/pull/115013,pytorch/pytorch,graph,1,body,14,triangle,0,0,0,0,82588728,83000401,82749666,12,8,16,16,16
+L,115013,https://github.com/pytorch/pytorch/pull/115013,pytorch/pytorch,graph,1,body,15,triangle,0,0,0,0,82462385,80581331,80115103,15,3,6,3,7
+L,115013,https://github.com/pytorch/pytorch/pull/115013,pytorch/pytorch,graph,1,body,16,triangle,0,0,0,0,84430275,94888694,82468531,16,4,8,4,8
+L,125362,https://github.com/pytorch/pytorch/pull/125362,pytorch/pytorch,graph,1,partial,1,depthwise,0,0,0,0,64819092,65980842,63676796,8,9,15,16,15
+L,125362,https://github.com/pytorch/pytorch/pull/125362,pytorch/pytorch,graph,1,partial,2,depthwise,0,0,0,0,66263513,67929772,67093575,7,10,13,15,13
+L,125362,https://github.com/pytorch/pytorch/pull/125362,pytorch/pytorch,graph,1,partial,3,depthwise,0,0,0,0,66630279,66402630,65810829,6,11,11,13,11
+L,125362,https://github.com/pytorch/pytorch/pull/125362,pytorch/pytorch,graph,1,partial,4,depthwise,0,0,0,0,75421909,74240432,72913055,5,12,9,11,9
+L,125362,https://github.com/pytorch/pytorch/pull/125362,pytorch/pytorch,graph,1,partial,5,depthwise,0,0,0,0,75074423,75215300,75181492,4,13,7,9,7
+L,125362,https://github.com/pytorch/pytorch/pull/125362,pytorch/pytorch,graph,1,partial,6,depthwise,0,0,0,0,83595158,81135662,82195166,3,14,5,7,6
+L,125362,https://github.com/pytorch/pytorch/pull/125362,pytorch/pytorch,graph,1,partial,7,depthwise,0,0,0,0,84908536,85437561,84929731,2,15,3,2,4
+L,125362,https://github.com/pytorch/pytorch/pull/125362,pytorch/pytorch,graph,1,partial,8,depthwise,0,0,0,0,95237007,93960694,94598739,1,16,1,1,1
+L,125362,https://github.com/pytorch/pytorch/pull/125362,pytorch/pytorch,graph,1,partial,9,depthwise,0,0,0,0,103087798,103539762,102261967,16,1,2,5,2
+L,125362,https://github.com/pytorch/pytorch/pull/125362,pytorch/pytorch,graph,1,partial,10,depthwise,0,0,0,0,114968331,118876346,114525117,15,2,4,6,5
+L,125362,https://github.com/pytorch/pytorch/pull/125362,pytorch/pytorch,graph,1,partial,11,depthwise,0,0,0,0,103809313,103755926,105336000,14,3,6,8,3
+L,125362,https://github.com/pytorch/pytorch/pull/125362,pytorch/pytorch,graph,1,partial,12,depthwise,0,0,0,0,150372340,131347922,131763601,13,4,8,10,8
+L,125362,https://github.com/pytorch/pytorch/pull/125362,pytorch/pytorch,graph,1,partial,13,depthwise,0,0,0,0,148133064,144720504,142417620,12,5,10,12,10
+L,125362,https://github.com/pytorch/pytorch/pull/125362,pytorch/pytorch,graph,1,partial,14,depthwise,0,0,0,0,168804838,171040544,166658756,11,6,12,14,12
+L,125362,https://github.com/pytorch/pytorch/pull/125362,pytorch/pytorch,graph,1,partial,15,depthwise,0,0,0,0,181818006,182309896,202089793,10,7,14,3,14
+L,125362,https://github.com/pytorch/pytorch/pull/125362,pytorch/pytorch,graph,1,partial,16,depthwise,0,0,0,0,215051589,221825295,215545089,9,8,16,4,16
+L,151917,https://github.com/pytorch/pytorch/pull/151917,pytorch/pytorch,graph,1,proxy,1,gather,1,1,1,1,59772448,59782865,60183194,1,15,1,9,2
+L,151917,https://github.com/pytorch/pytorch/pull/151917,pytorch/pytorch,graph,1,proxy,2,gather,0,0,0,0,59531953,59809265,59747745,2,16,3,10,3
+L,151917,https://github.com/pytorch/pytorch/pull/151917,pytorch/pytorch,graph,1,proxy,3,gather,0,0,0,0,60359480,60519549,60413199,3,13,5,3,5
+L,151917,https://github.com/pytorch/pytorch/pull/151917,pytorch/pytorch,graph,1,proxy,4,gather,0,0,0,0,60731677,60738735,60993490,4,14,7,4,7
+L,151917,https://github.com/pytorch/pytorch/pull/151917,pytorch/pytorch,graph,1,proxy,5,gather,1,1,1,1,61150878,60985770,60275856,5,11,9,13,9
+L,151917,https://github.com/pytorch/pytorch/pull/151917,pytorch/pytorch,graph,1,proxy,6,gather,0,0,0,0,60551225,60184484,59583421,6,12,11,14,11
+L,151917,https://github.com/pytorch/pytorch/pull/151917,pytorch/pytorch,graph,1,proxy,7,gather,0,0,0,0,61290050,59983729,60730405,7,9,13,7,13
+L,151917,https://github.com/pytorch/pytorch/pull/151917,pytorch/pytorch,graph,1,proxy,8,gather,0,0,0,0,60907892,59915098,60845987,8,10,15,8,15
+L,151917,https://github.com/pytorch/pytorch/pull/151917,pytorch/pytorch,graph,1,proxy,9,gather,0,0,0,0,64235081,63677604,63432619,9,7,14,15,14
+L,151917,https://github.com/pytorch/pytorch/pull/151917,pytorch/pytorch,graph,1,proxy,10,gather,0,0,0,0,67119320,66850680,67461353,10,8,16,16,16
+L,151917,https://github.com/pytorch/pytorch/pull/151917,pytorch/pytorch,graph,1,proxy,11,gather,0,0,0,0,67261421,67992322,66688348,11,5,10,5,10
+L,151917,https://github.com/pytorch/pytorch/pull/151917,pytorch/pytorch,graph,1,proxy,12,gather,0,0,0,0,73324197,73927395,73952797,12,6,12,6,12
+L,151917,https://github.com/pytorch/pytorch/pull/151917,pytorch/pytorch,graph,1,proxy,13,gather,0,0,0,0,66461556,67729418,66887051,13,3,6,11,6
+L,151917,https://github.com/pytorch/pytorch/pull/151917,pytorch/pytorch,graph,1,proxy,14,gather,0,0,0,0,74647183,74357724,74020318,14,4,8,12,8
+L,151917,https://github.com/pytorch/pytorch/pull/151917,pytorch/pytorch,graph,1,proxy,15,gather,0,0,0,0,67788413,68851181,68930632,15,1,2,1,1
+L,151917,https://github.com/pytorch/pytorch/pull/151917,pytorch/pytorch,graph,1,proxy,16,gather,0,0,0,0,75855058,75259581,74537807,16,2,4,2,4
+L,152380,https://github.com/pytorch/pytorch/pull/152380,pytorch/pytorch,graph,1,script,1,select,0,0,0,0,73174673,71563747,71688310,1,16,1,9,1
+L,152380,https://github.com/pytorch/pytorch/pull/152380,pytorch/pytorch,graph,1,script,2,select,0,0,0,0,71669842,71773751,72225991,2,15,3,10,4
+L,152380,https://github.com/pytorch/pytorch/pull/152380,pytorch/pytorch,graph,1,script,3,select,0,0,0,0,69301843,71116507,71287330,3,14,5,11,6
+L,152380,https://github.com/pytorch/pytorch/pull/152380,pytorch/pytorch,graph,1,script,4,select,0,0,0,0,71187512,72131188,71381954,4,13,7,13,8
+L,152380,https://github.com/pytorch/pytorch/pull/152380,pytorch/pytorch,graph,1,script,5,select,0,0,0,0,62165428,61947899,61887389,5,11,9,3,9
+L,152380,https://github.com/pytorch/pytorch/pull/152380,pytorch/pytorch,graph,1,script,6,select,0,0,0,0,62266491,62989231,63403980,6,12,11,5,11
+L,152380,https://github.com/pytorch/pytorch/pull/152380,pytorch/pytorch,graph,1,script,7,select,0,0,0,0,63250991,62524241,61857428,7,9,13,15,13
+L,152380,https://github.com/pytorch/pytorch/pull/152380,pytorch/pytorch,graph,1,script,8,select,0,0,0,0,62217879,62926560,63107674,8,10,15,16,15
+L,152380,https://github.com/pytorch/pytorch/pull/152380,pytorch/pytorch,graph,1,script,9,select,0,0,0,0,61996734,62107553,62030101,9,7,14,7,14
+L,152380,https://github.com/pytorch/pytorch/pull/152380,pytorch/pytorch,graph,1,script,10,select,0,0,0,0,63515046,63368418,62613444,10,8,16,8,16
+L,152380,https://github.com/pytorch/pytorch/pull/152380,pytorch/pytorch,graph,1,script,11,select,0,0,0,0,98933273,105699426,95514748,11,5,10,4,10
+L,152380,https://github.com/pytorch/pytorch/pull/152380,pytorch/pytorch,graph,1,script,12,select,0,0,0,0,94922760,94861765,94926816,12,6,12,6,12
+L,152380,https://github.com/pytorch/pytorch/pull/152380,pytorch/pytorch,graph,1,script,13,select,0,0,0,0,91346477,91079756,92267312,13,3,6,12,7
+L,152380,https://github.com/pytorch/pytorch/pull/152380,pytorch/pytorch,graph,1,script,14,select,0,0,0,0,95698777,96640919,96262504,14,4,8,14,3
+L,152380,https://github.com/pytorch/pytorch/pull/152380,pytorch/pytorch,graph,1,script,15,select,0,0,0,0,95922931,94567227,98727244,15,1,2,1,2
+L,152380,https://github.com/pytorch/pytorch/pull/152380,pytorch/pytorch,graph,1,script,16,select,0,0,0,0,95008832,107058373,95164211,16,2,4,2,5
+M,3356,https://github.com/InternLM/lmdeploy/pull/3356,InternLM/lmdeploy,graph,1,intent proxy,1,expert,0,0,0,0,69994879,71269249,70083408,1,16,1,1,4
+M,3356,https://github.com/InternLM/lmdeploy/pull/3356,InternLM/lmdeploy,graph,1,intent proxy,2,expert,0,0,0,0,71273384,71213139,72204422,2,14,3,3,1
+M,3356,https://github.com/InternLM/lmdeploy/pull/3356,InternLM/lmdeploy,graph,1,intent proxy,3,expert,0,0,0,0,71083881,72001425,70803502,3,15,5,5,2
+M,3356,https://github.com/InternLM/lmdeploy/pull/3356,InternLM/lmdeploy,graph,1,intent proxy,4,expert,0,0,0,0,68076239,70647777,70884405,4,13,7,7,3
+M,3356,https://github.com/InternLM/lmdeploy/pull/3356,InternLM/lmdeploy,graph,1,intent proxy,5,expert,0,0,0,0,72917548,73353522,73349465,5,12,9,9,9
+M,3356,https://github.com/InternLM/lmdeploy/pull/3356,InternLM/lmdeploy,graph,1,intent proxy,6,expert,0,0,0,0,73119322,72967515,73602660,6,11,11,11,11
+M,3356,https://github.com/InternLM/lmdeploy/pull/3356,InternLM/lmdeploy,graph,1,intent proxy,7,expert,0,0,0,0,73572261,73397162,74851155,7,10,13,13,13
+M,3356,https://github.com/InternLM/lmdeploy/pull/3356,InternLM/lmdeploy,graph,1,intent proxy,8,expert,0,0,0,0,78405801,74510965,74915796,8,9,15,15,15
+M,3356,https://github.com/InternLM/lmdeploy/pull/3356,InternLM/lmdeploy,graph,1,intent proxy,9,expert,0,0,0,0,78170466,75096487,75361447,9,8,16,16,16
+M,3356,https://github.com/InternLM/lmdeploy/pull/3356,InternLM/lmdeploy,graph,1,intent proxy,10,expert,0,0,0,0,76016613,79660771,78558132,10,7,14,14,14
+M,3356,https://github.com/InternLM/lmdeploy/pull/3356,InternLM/lmdeploy,graph,1,intent proxy,11,expert,0,0,0,0,93826278,95527497,93826835,11,5,10,10,10
+M,3356,https://github.com/InternLM/lmdeploy/pull/3356,InternLM/lmdeploy,graph,1,intent proxy,12,expert,0,0,0,0,96701367,92818901,97288737,12,6,12,12,12
+M,3356,https://github.com/InternLM/lmdeploy/pull/3356,InternLM/lmdeploy,graph,1,intent proxy,13,expert,0,0,0,0,96289858,96009937,96294075,13,4,8,8,8
+M,3356,https://github.com/InternLM/lmdeploy/pull/3356,InternLM/lmdeploy,graph,1,intent proxy,14,expert,0,0,0,0,118882293,118837414,119994711,14,3,6,6,7
+M,3356,https://github.com/InternLM/lmdeploy/pull/3356,InternLM/lmdeploy,graph,1,intent proxy,15,expert,0,0,0,0,162559170,161654702,164152408,15,2,4,4,6
+M,3356,https://github.com/InternLM/lmdeploy/pull/3356,InternLM/lmdeploy,graph,1,intent proxy,16,expert,0,0,0,0,184244005,183916366,184834812,16,1,2,2,5
+M,3465,https://github.com/InternLM/lmdeploy/pull/3465,InternLM/lmdeploy,graph,1,intent proxy,1,prefill,0,0,0,0,68901045,71522885,68597727,1,16,1,7,3
+M,3465,https://github.com/InternLM/lmdeploy/pull/3465,InternLM/lmdeploy,graph,1,intent proxy,2,prefill,0,0,0,0,71209083,69909951,70298592,2,15,3,1,5
+M,3465,https://github.com/InternLM/lmdeploy/pull/3465,InternLM/lmdeploy,graph,1,intent proxy,3,prefill,1,0,1,0,69873936,69896482,69795182,3,13,5,9,6
+M,3465,https://github.com/InternLM/lmdeploy/pull/3465,InternLM/lmdeploy,graph,1,intent proxy,4,prefill,0,0,0,0,71017779,71186727,70644450,5,12,9,2,9
+M,3465,https://github.com/InternLM/lmdeploy/pull/3465,InternLM/lmdeploy,graph,1,intent proxy,5,prefill,0,0,0,0,72029070,72208499,71968187,6,11,11,4,11
+M,3465,https://github.com/InternLM/lmdeploy/pull/3465,InternLM/lmdeploy,graph,1,intent proxy,6,prefill,0,0,0,0,71777105,71559985,71279682,7,10,13,14,13
+M,3465,https://github.com/InternLM/lmdeploy/pull/3465,InternLM/lmdeploy,graph,1,intent proxy,7,prefill,0,0,0,0,73543241,72602767,72545067,8,9,15,5,15
+M,3465,https://github.com/InternLM/lmdeploy/pull/3465,InternLM/lmdeploy,graph,1,intent proxy,8,prefill,0,0,0,0,74391499,74098558,74465058,9,8,16,6,16
+M,3465,https://github.com/InternLM/lmdeploy/pull/3465,InternLM/lmdeploy,graph,1,intent proxy,9,prefill,0,0,0,0,74612893,74655878,74012198,10,6,12,13,12
+M,3465,https://github.com/InternLM/lmdeploy/pull/3465,InternLM/lmdeploy,graph,1,intent proxy,10,prefill,0,0,0,0,75673094,76785704,75451317,12,5,10,3,10
+M,3465,https://github.com/InternLM/lmdeploy/pull/3465,InternLM/lmdeploy,graph,1,intent proxy,11,prefill,0,0,0,0,91642082,90902622,91799393,13,3,6,10,7
+M,3465,https://github.com/InternLM/lmdeploy/pull/3465,InternLM/lmdeploy,graph,1,intent proxy,12,prefill,0,0,0,0,68185702,68929032,68179079,4,14,7,11,2
+M,3465,https://github.com/InternLM/lmdeploy/pull/3465,InternLM/lmdeploy,graph,1,intent proxy,13,prefill,0,0,0,0,77177325,77698332,77665114,11,7,14,15,14
+M,3465,https://github.com/InternLM/lmdeploy/pull/3465,InternLM/lmdeploy,graph,1,intent proxy,14,prefill,0,0,0,0,92704005,98169940,92134141,14,4,8,12,8
+M,3465,https://github.com/InternLM/lmdeploy/pull/3465,InternLM/lmdeploy,graph,1,intent proxy,15,prefill,0,0,0,0,155069195,155808760,154596942,15,2,4,8,1
+M,3465,https://github.com/InternLM/lmdeploy/pull/3465,InternLM/lmdeploy,graph,1,intent proxy,16,prefill,0,0,0,0,215524127,216072564,212605512,16,1,2,16,4
+M,3510,https://github.com/InternLM/lmdeploy/pull/3510,InternLM/lmdeploy,graph,1,intent proxy,1,decode,0,0,0,0,70526190,69040973,69499265,1,16,1,5,6
+M,3510,https://github.com/InternLM/lmdeploy/pull/3510,InternLM/lmdeploy,graph,1,intent proxy,2,decode,0,0,0,0,69250963,69556324,69414944,2,15,3,1,7
+M,3510,https://github.com/InternLM/lmdeploy/pull/3510,InternLM/lmdeploy,graph,1,intent proxy,3,decode,0,0,0,0,71624931,69114996,69303811,3,14,5,8,8
+M,3510,https://github.com/InternLM/lmdeploy/pull/3510,InternLM/lmdeploy,graph,1,intent proxy,4,decode,0,0,0,0,69425805,69892191,70049357,4,13,7,2,10
+M,3510,https://github.com/InternLM/lmdeploy/pull/3510,InternLM/lmdeploy,graph,1,intent proxy,5,decode,0,0,0,0,70572560,70595476,70613008,5,12,9,3,11
+M,3510,https://github.com/InternLM/lmdeploy/pull/3510,InternLM/lmdeploy,graph,1,intent proxy,6,decode,0,0,0,0,74869698,74735120,71771042,6,11,11,12,13
+M,3510,https://github.com/InternLM/lmdeploy/pull/3510,InternLM/lmdeploy,graph,1,intent proxy,7,decode,0,0,0,0,73837898,70771200,71454976,7,10,13,4,14
+M,3510,https://github.com/InternLM/lmdeploy/pull/3510,InternLM/lmdeploy,graph,1,intent proxy,8,decode,0,0,0,0,82610638,82152832,82603084,8,7,14,14,15
+M,3510,https://github.com/InternLM/lmdeploy/pull/3510,InternLM/lmdeploy,graph,1,intent proxy,9,decode,0,0,0,0,125391866,125037240,124527764,13,3,6,9,9
+M,3510,https://github.com/InternLM/lmdeploy/pull/3510,InternLM/lmdeploy,graph,1,intent proxy,10,decode,0,0,0,0,89078380,89745628,90665050,11,6,12,13,4
+M,3510,https://github.com/InternLM/lmdeploy/pull/3510,InternLM/lmdeploy,graph,1,intent proxy,11,decode,0,0,0,0,97625296,114856842,96543361,12,5,10,11,12
+M,3510,https://github.com/InternLM/lmdeploy/pull/3510,InternLM/lmdeploy,graph,1,intent proxy,12,decode,0,0,0,0,110852737,104038221,106202978,14,4,8,10,3
+M,3510,https://github.com/InternLM/lmdeploy/pull/3510,InternLM/lmdeploy,graph,1,intent proxy,13,decode,0,0,0,0,111835617,112437333,111284194,15,2,4,7,2
+M,3510,https://github.com/InternLM/lmdeploy/pull/3510,InternLM/lmdeploy,graph,1,intent proxy,14,decode,0,0,0,0,198379226,195658578,189915448,16,1,2,6,1
+M,3510,https://github.com/InternLM/lmdeploy/pull/3510,InternLM/lmdeploy,graph,1,intent proxy,15,decode,0,0,0,0,87119400,88510002,87121357,9,8,15,15,16
+M,3510,https://github.com/InternLM/lmdeploy/pull/3510,InternLM/lmdeploy,graph,1,intent proxy,16,decode,0,0,0,0,94052493,96208730,95027270,10,9,16,16,5
+M,4056,https://github.com/InternLM/lmdeploy/pull/4056,InternLM/lmdeploy,graph,1,intent proxy,1,sample,0,0,0,0,60420632,63455340,60611614,1,16,1,3,1
+M,4056,https://github.com/InternLM/lmdeploy/pull/4056,InternLM/lmdeploy,graph,1,intent proxy,2,sample,0,0,0,0,62195968,60456809,62293447,2,15,3,1,3
+M,4056,https://github.com/InternLM/lmdeploy/pull/4056,InternLM/lmdeploy,graph,1,intent proxy,3,sample,0,0,0,0,60191246,60508688,60179504,3,14,5,6,5
+M,4056,https://github.com/InternLM/lmdeploy/pull/4056,InternLM/lmdeploy,graph,1,intent proxy,4,sample,0,0,0,0,60967993,60782215,60901519,4,13,7,2,7
+M,4056,https://github.com/InternLM/lmdeploy/pull/4056,InternLM/lmdeploy,graph,1,intent proxy,5,sample,0,0,0,0,60799418,60569291,60705806,5,12,9,9,9
+M,4056,https://github.com/InternLM/lmdeploy/pull/4056,InternLM/lmdeploy,graph,1,intent proxy,6,sample,0,0,0,0,60711139,60620922,60871499,6,11,11,11,11
+M,4056,https://github.com/InternLM/lmdeploy/pull/4056,InternLM/lmdeploy,graph,1,intent proxy,7,sample,0,0,0,0,62031735,62211785,60729386,7,10,13,13,13
+M,4056,https://github.com/InternLM/lmdeploy/pull/4056,InternLM/lmdeploy,graph,1,intent proxy,8,sample,0,0,0,0,63478793,63280816,63572323,8,9,15,15,15
+M,4056,https://github.com/InternLM/lmdeploy/pull/4056,InternLM/lmdeploy,graph,1,intent proxy,9,sample,0,0,0,0,65215349,64724576,65161227,9,7,14,14,14
+M,4056,https://github.com/InternLM/lmdeploy/pull/4056,InternLM/lmdeploy,graph,1,intent proxy,10,sample,0,0,0,0,64388122,64213305,64572274,10,8,16,16,16
+M,4056,https://github.com/InternLM/lmdeploy/pull/4056,InternLM/lmdeploy,graph,1,intent proxy,11,sample,0,0,0,0,83296312,83548581,83415711,11,5,10,10,10
+M,4056,https://github.com/InternLM/lmdeploy/pull/4056,InternLM/lmdeploy,graph,1,intent proxy,12,sample,0,0,0,0,83299771,83045511,83656578,12,6,12,12,12
+M,4056,https://github.com/InternLM/lmdeploy/pull/4056,InternLM/lmdeploy,graph,1,intent proxy,13,sample,0,0,0,0,96819419,94760630,95171713,13,3,6,7,6
+M,4056,https://github.com/InternLM/lmdeploy/pull/4056,InternLM/lmdeploy,graph,1,intent proxy,14,sample,0,0,0,0,102078037,96634449,102349730,14,4,8,8,8
+M,4056,https://github.com/InternLM/lmdeploy/pull/4056,InternLM/lmdeploy,graph,1,intent proxy,15,sample,0,0,0,0,460042241,464006992,463026840,15,1,2,4,2
+M,4056,https://github.com/InternLM/lmdeploy/pull/4056,InternLM/lmdeploy,graph,1,intent proxy,16,sample,0,0,0,0,446128116,448825881,451949552,16,2,4,5,4
+M,4140,https://github.com/InternLM/lmdeploy/pull/4140,InternLM/lmdeploy,graph,1,intent proxy,1,fill,0,0,0,0,65600058,65569273,65670127,1,16,1,7,1
+M,4140,https://github.com/InternLM/lmdeploy/pull/4140,InternLM/lmdeploy,graph,1,intent proxy,2,fill,0,0,0,0,65815973,65616194,69877673,2,15,3,8,4
+M,4140,https://github.com/InternLM/lmdeploy/pull/4140,InternLM/lmdeploy,graph,1,intent proxy,3,fill,0,0,0,0,69193002,69149516,69314782,3,14,5,1,6
+M,4140,https://github.com/InternLM/lmdeploy/pull/4140,InternLM/lmdeploy,graph,1,intent proxy,4,fill,0,0,0,0,69610070,69540283,70576897,4,13,7,13,8
+M,4140,https://github.com/InternLM/lmdeploy/pull/4140,InternLM/lmdeploy,graph,1,intent proxy,5,fill,0,0,0,0,69954277,69807589,70392525,5,12,9,3,10
+M,4140,https://github.com/InternLM/lmdeploy/pull/4140,InternLM/lmdeploy,graph,1,intent proxy,6,fill,0,0,0,0,70083741,70353382,70549888,6,11,11,5,12
+M,4140,https://github.com/InternLM/lmdeploy/pull/4140,InternLM/lmdeploy,graph,1,intent proxy,7,fill,0,0,0,0,70589540,69852262,70129290,7,9,13,16,14
+M,4140,https://github.com/InternLM/lmdeploy/pull/4140,InternLM/lmdeploy,graph,1,intent proxy,8,fill,0,0,0,0,70722643,70474813,70252212,9,8,16,6,16
+M,4140,https://github.com/InternLM/lmdeploy/pull/4140,InternLM/lmdeploy,graph,1,intent proxy,9,fill,0,0,0,0,73072632,71949562,72258942,12,5,10,4,11
+M,4140,https://github.com/InternLM/lmdeploy/pull/4140,InternLM/lmdeploy,graph,1,intent proxy,10,fill,0,0,0,0,74128543,72095956,72219642,13,4,8,14,9
+M,4140,https://github.com/InternLM/lmdeploy/pull/4140,InternLM/lmdeploy,graph,1,intent proxy,11,fill,0,0,0,0,72626212,72298670,73171742,14,3,6,2,7
+M,4140,https://github.com/InternLM/lmdeploy/pull/4140,InternLM/lmdeploy,graph,1,intent proxy,12,fill,0,0,0,0,68590979,68460132,68556098,8,10,15,10,15
+M,4140,https://github.com/InternLM/lmdeploy/pull/4140,InternLM/lmdeploy,graph,1,intent proxy,13,fill,0,0,0,0,71395016,71345932,71183360,10,7,14,9,3
+M,4140,https://github.com/InternLM/lmdeploy/pull/4140,InternLM/lmdeploy,graph,1,intent proxy,14,fill,0,0,0,0,75700825,71543004,71668470,11,6,12,15,13
+M,4140,https://github.com/InternLM/lmdeploy/pull/4140,InternLM/lmdeploy,graph,1,intent proxy,15,fill,0,0,0,0,87720371,88745637,85788729,15,2,4,12,5
+M,4140,https://github.com/InternLM/lmdeploy/pull/4140,InternLM/lmdeploy,graph,1,intent proxy,16,fill,0,0,0,0,104870605,104300465,107213189,16,1,2,11,2
+M,4153,https://github.com/InternLM/lmdeploy/pull/4153,InternLM/lmdeploy,graph,1,intent proxy,1,rms,0,0,0,0,66123779,65907509,66499955,1,16,1,3,1
+M,4153,https://github.com/InternLM/lmdeploy/pull/4153,InternLM/lmdeploy,graph,1,intent proxy,2,rms,0,0,0,0,62915502,62614132,62728007,2,15,3,5,9
+M,4153,https://github.com/InternLM/lmdeploy/pull/4153,InternLM/lmdeploy,graph,1,intent proxy,3,rms,0,0,0,0,65743931,63053851,66029274,3,14,5,1,10
+M,4153,https://github.com/InternLM/lmdeploy/pull/4153,InternLM/lmdeploy,graph,1,intent proxy,4,rms,0,0,0,0,66712730,66031532,68349892,4,13,7,2,5
+M,4153,https://github.com/InternLM/lmdeploy/pull/4153,InternLM/lmdeploy,graph,1,intent proxy,5,rms,0,0,0,0,65130028,65652775,63491273,5,12,9,9,12
+M,4153,https://github.com/InternLM/lmdeploy/pull/4153,InternLM/lmdeploy,graph,1,intent proxy,6,rms,0,0,0,0,66468805,66088273,67433094,8,9,15,15,15
+M,4153,https://github.com/InternLM/lmdeploy/pull/4153,InternLM/lmdeploy,graph,1,intent proxy,7,rms,0,0,0,0,70981157,67813949,66333550,12,5,10,10,6
+M,4153,https://github.com/InternLM/lmdeploy/pull/4153,InternLM/lmdeploy,graph,1,intent proxy,8,rms,0,0,0,0,77277367,77064758,77583553,13,3,6,7,4
+M,4153,https://github.com/InternLM/lmdeploy/pull/4153,InternLM/lmdeploy,graph,1,intent proxy,9,rms,0,0,0,0,64899422,65402700,70031047,9,8,16,16,16
+M,4153,https://github.com/InternLM/lmdeploy/pull/4153,InternLM/lmdeploy,graph,1,intent proxy,10,rms,0,0,0,0,67006077,67065173,65149596,10,7,14,14,14
+M,4153,https://github.com/InternLM/lmdeploy/pull/4153,InternLM/lmdeploy,graph,1,intent proxy,11,rms,0,0,0,0,66313251,68381811,68449243,11,6,12,12,8
+M,4153,https://github.com/InternLM/lmdeploy/pull/4153,InternLM/lmdeploy,graph,1,intent proxy,12,rms,0,0,0,0,169232628,169732375,171796365,16,1,2,4,2
+M,4153,https://github.com/InternLM/lmdeploy/pull/4153,InternLM/lmdeploy,graph,1,intent proxy,13,rms,0,0,0,0,72356636,66518631,68145508,7,10,13,13,13
+M,4153,https://github.com/InternLM/lmdeploy/pull/4153,InternLM/lmdeploy,graph,1,intent proxy,14,rms,0,0,0,0,67445225,67146636,70595048,6,11,11,11,7
+M,4153,https://github.com/InternLM/lmdeploy/pull/4153,InternLM/lmdeploy,graph,1,intent proxy,15,rms,0,0,0,0,95138644,95336393,94364386,15,2,4,6,3
+M,4153,https://github.com/InternLM/lmdeploy/pull/4153,InternLM/lmdeploy,graph,1,intent proxy,16,rms,0,0,0,0,80087166,83259985,79739937,14,4,8,8,11
+M,4529,https://github.com/InternLM/lmdeploy/pull/4529,InternLM/lmdeploy,graph,1,intent proxy,1,expert,1,1,1,1,72682983,69166267,69924745,1,16,1,1,1
+M,4529,https://github.com/InternLM/lmdeploy/pull/4529,InternLM/lmdeploy,graph,1,intent proxy,2,expert,0,0,0,0,70137810,69667847,69549147,2,14,3,3,5
+M,4529,https://github.com/InternLM/lmdeploy/pull/4529,InternLM/lmdeploy,graph,1,intent proxy,3,expert,0,0,0,0,69686302,69212226,71930567,3,15,5,5,2
+M,4529,https://github.com/InternLM/lmdeploy/pull/4529,InternLM/lmdeploy,graph,1,intent proxy,4,expert,0,0,0,0,69837025,69605745,69424665,4,13,7,7,3
+M,4529,https://github.com/InternLM/lmdeploy/pull/4529,InternLM/lmdeploy,graph,1,intent proxy,5,expert,0,0,0,0,68037847,67464242,67207348,5,12,9,9,9
+M,4529,https://github.com/InternLM/lmdeploy/pull/4529,InternLM/lmdeploy,graph,1,intent proxy,6,expert,0,0,0,0,70235244,67400561,67345762,6,11,11,11,11
+M,4529,https://github.com/InternLM/lmdeploy/pull/4529,InternLM/lmdeploy,graph,1,intent proxy,7,expert,0,0,0,0,68290773,67855131,67463314,7,10,13,13,13
+M,4529,https://github.com/InternLM/lmdeploy/pull/4529,InternLM/lmdeploy,graph,1,intent proxy,8,expert,0,0,0,0,71119210,68261268,68391754,8,9,15,15,15
+M,4529,https://github.com/InternLM/lmdeploy/pull/4529,InternLM/lmdeploy,graph,1,intent proxy,9,expert,0,0,0,0,68381544,68409531,68062306,9,8,16,16,16
+M,4529,https://github.com/InternLM/lmdeploy/pull/4529,InternLM/lmdeploy,graph,1,intent proxy,10,expert,0,0,0,0,68524407,74446675,70843724,10,7,14,14,14
+M,4529,https://github.com/InternLM/lmdeploy/pull/4529,InternLM/lmdeploy,graph,1,intent proxy,11,expert,0,0,0,0,72847097,73298141,72567479,11,5,10,10,10
+M,4529,https://github.com/InternLM/lmdeploy/pull/4529,InternLM/lmdeploy,graph,1,intent proxy,12,expert,0,0,0,0,73506170,73439003,72935226,12,6,12,12,12
+M,4529,https://github.com/InternLM/lmdeploy/pull/4529,InternLM/lmdeploy,graph,1,intent proxy,13,expert,0,0,0,0,71806924,71689278,71448296,13,4,8,8,8
+M,4529,https://github.com/InternLM/lmdeploy/pull/4529,InternLM/lmdeploy,graph,1,intent proxy,14,expert,0,0,0,0,82325790,81972019,82196646,14,3,6,6,7
+M,4529,https://github.com/InternLM/lmdeploy/pull/4529,InternLM/lmdeploy,graph,1,intent proxy,15,expert,0,0,0,0,99746210,99584799,99293107,15,2,4,4,6
+M,4529,https://github.com/InternLM/lmdeploy/pull/4529,InternLM/lmdeploy,graph,1,intent proxy,16,expert,0,0,0,0,86396584,86406819,88805473,16,1,2,2,4

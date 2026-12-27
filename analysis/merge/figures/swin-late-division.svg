@@ -1,0 +1,191 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 776 327" font-family="Lato, Noto Sans CJK SC, sans-serif" role="img"><title>保持输入、指数和求和不动，只改变最终分子</title>
+<rect x="0.000" y="0.000" width="776.000" height="327.000" fill="#ffffff" opacity="1"/>
+<text x="4.00" y="16.00" font-size="15" fill="#122b3b" font-weight="700" text-anchor="start">对 2⁻⁶⁴ 耗时比</text>
+<rect x="440.510" y="44.000" width="317.490" height="229.000" fill="#e8eff3" opacity="1"/>
+<line x1="426.706" y1="44.000" x2="426.706" y2="273.000" stroke="#516b7b" stroke-width="1" stroke-dasharray="4 2"/>
+<text x="592.35" y="135.00" font-size="14" fill="#122b3b" font-weight="700" text-anchor="middle">分子为 FP32 次正规数</text>
+<text x="41.00" y="277.00" font-size="14" fill="#516b7b" font-weight="400" text-anchor="end">0.8</text>
+<line x1="51.000" y1="273.000" x2="762.000" y2="273.000" stroke="#b8c9d0" stroke-width="1"/>
+<text x="41.00" y="245.41" font-size="14" fill="#516b7b" font-weight="400" text-anchor="end">1.0</text>
+<line x1="51.000" y1="241.414" x2="762.000" y2="241.414" stroke="#516b7b" stroke-width="1"/>
+<text x="41.00" y="213.83" font-size="14" fill="#516b7b" font-weight="400" text-anchor="end">1.2</text>
+<line x1="51.000" y1="209.828" x2="762.000" y2="209.828" stroke="#b8c9d0" stroke-width="1"/>
+<text x="41.00" y="182.24" font-size="14" fill="#516b7b" font-weight="400" text-anchor="end">1.4</text>
+<line x1="51.000" y1="178.241" x2="762.000" y2="178.241" stroke="#b8c9d0" stroke-width="1"/>
+<text x="41.00" y="150.66" font-size="14" fill="#516b7b" font-weight="400" text-anchor="end">1.6</text>
+<line x1="51.000" y1="146.655" x2="762.000" y2="146.655" stroke="#b8c9d0" stroke-width="1"/>
+<text x="41.00" y="119.07" font-size="14" fill="#516b7b" font-weight="400" text-anchor="end">1.8</text>
+<line x1="51.000" y1="115.069" x2="762.000" y2="115.069" stroke="#b8c9d0" stroke-width="1"/>
+<text x="41.00" y="87.48" font-size="14" fill="#516b7b" font-weight="400" text-anchor="end">2.0</text>
+<line x1="51.000" y1="83.483" x2="762.000" y2="83.483" stroke="#b8c9d0" stroke-width="1"/>
+<line x1="67.804" y1="273.000" x2="67.804" y2="278.000" stroke="#122b3b" stroke-width="1"/>
+<text x="67.80" y="294.00" font-size="14" fill="#516b7b" font-weight="400" text-anchor="middle">100</text>
+<line x1="178.235" y1="273.000" x2="178.235" y2="278.000" stroke="#122b3b" stroke-width="1"/>
+<text x="178.24" y="294.00" font-size="14" fill="#516b7b" font-weight="400" text-anchor="middle">108</text>
+<line x1="233.451" y1="273.000" x2="233.451" y2="278.000" stroke="#122b3b" stroke-width="1"/>
+<text x="233.45" y="294.00" font-size="14" fill="#516b7b" font-weight="400" text-anchor="middle">112</text>
+<line x1="288.667" y1="273.000" x2="288.667" y2="278.000" stroke="#122b3b" stroke-width="1"/>
+<text x="288.67" y="294.00" font-size="14" fill="#516b7b" font-weight="400" text-anchor="middle">116</text>
+<line x1="343.882" y1="273.000" x2="343.882" y2="278.000" stroke="#122b3b" stroke-width="1"/>
+<text x="343.88" y="294.00" font-size="14" fill="#516b7b" font-weight="400" text-anchor="middle">120</text>
+<line x1="426.706" y1="273.000" x2="426.706" y2="278.000" stroke="#122b3b" stroke-width="1"/>
+<text x="426.71" y="294.00" font-size="14" fill="#516b7b" font-weight="400" text-anchor="middle">126</text>
+<line x1="509.529" y1="273.000" x2="509.529" y2="278.000" stroke="#122b3b" stroke-width="1"/>
+<text x="509.53" y="294.00" font-size="14" fill="#516b7b" font-weight="400" text-anchor="middle">132</text>
+<line x1="564.745" y1="273.000" x2="564.745" y2="278.000" stroke="#122b3b" stroke-width="1"/>
+<text x="564.75" y="294.00" font-size="14" fill="#516b7b" font-weight="400" text-anchor="middle">136</text>
+<line x1="619.961" y1="273.000" x2="619.961" y2="278.000" stroke="#122b3b" stroke-width="1"/>
+<text x="619.96" y="294.00" font-size="14" fill="#516b7b" font-weight="400" text-anchor="middle">140</text>
+<line x1="675.176" y1="273.000" x2="675.176" y2="278.000" stroke="#122b3b" stroke-width="1"/>
+<text x="675.18" y="294.00" font-size="14" fill="#516b7b" font-weight="400" text-anchor="middle">144</text>
+<line x1="744.196" y1="273.000" x2="744.196" y2="278.000" stroke="#122b3b" stroke-width="1"/>
+<text x="744.20" y="294.00" font-size="14" fill="#516b7b" font-weight="400" text-anchor="middle">149</text>
+<text x="403.00" y="320.00" font-size="15" fill="#122b3b" font-weight="700" text-anchor="middle">横轴 d，替代分子取 2 的负 d 次幂</text>
+<circle cx="232.000" cy="11.000" r="5" fill="#b44218"/>
+<text x="244.00" y="16.00" font-size="15" fill="#b44218" font-weight="700" text-anchor="start">#30217 直接除</text>
+<line x1="67.804" y1="251.943" x2="67.804" y2="230.133" stroke="#b44218" stroke-width="1.4"/>
+<circle cx="67.804" cy="241.414" r="4" fill="#b44218"/>
+<line x1="67.804" y1="241.414" x2="233.451" y2="209.828" stroke="#b44218" stroke-width="1.5"/>
+<line x1="233.451" y1="220.356" x2="233.451" y2="196.291" stroke="#b44218" stroke-width="1.4"/>
+<circle cx="233.451" cy="209.828" r="4" fill="#b44218"/>
+<line x1="233.451" y1="209.828" x2="288.667" y2="209.828" stroke="#b44218" stroke-width="1.5"/>
+<line x1="288.667" y1="220.356" x2="288.667" y2="196.291" stroke="#b44218" stroke-width="1.4"/>
+<circle cx="288.667" cy="209.828" r="4" fill="#b44218"/>
+<line x1="288.667" y1="209.828" x2="343.882" y2="209.828" stroke="#b44218" stroke-width="1.5"/>
+<line x1="343.882" y1="220.356" x2="343.882" y2="196.291" stroke="#b44218" stroke-width="1.4"/>
+<circle cx="343.882" cy="209.828" r="4" fill="#b44218"/>
+<line x1="343.882" y1="209.828" x2="371.490" y2="209.828" stroke="#b44218" stroke-width="1.5"/>
+<line x1="371.490" y1="220.356" x2="371.490" y2="196.291" stroke="#b44218" stroke-width="1.4"/>
+<circle cx="371.490" cy="209.828" r="4" fill="#b44218"/>
+<line x1="371.490" y1="209.828" x2="399.098" y2="199.299" stroke="#b44218" stroke-width="1.5"/>
+<line x1="399.098" y1="209.828" x2="399.098" y2="185.010" stroke="#b44218" stroke-width="1.4"/>
+<circle cx="399.098" cy="199.299" r="4" fill="#b44218"/>
+<line x1="399.098" y1="199.299" x2="412.902" y2="199.299" stroke="#b44218" stroke-width="1.5"/>
+<line x1="412.902" y1="199.299" x2="412.902" y2="185.010" stroke="#b44218" stroke-width="1.4"/>
+<circle cx="412.902" cy="199.299" r="4" fill="#b44218"/>
+<line x1="412.902" y1="199.299" x2="426.706" y2="188.770" stroke="#b44218" stroke-width="1.5"/>
+<line x1="426.706" y1="199.299" x2="426.706" y2="185.010" stroke="#b44218" stroke-width="1.4"/>
+<circle cx="426.706" cy="188.770" r="4" fill="#b44218"/>
+<line x1="426.706" y1="188.770" x2="440.510" y2="178.241" stroke="#b44218" stroke-width="1.5"/>
+<line x1="440.510" y1="178.241" x2="440.510" y2="162.448" stroke="#b44218" stroke-width="1.4"/>
+<circle cx="440.510" cy="178.241" r="4" fill="#b44218"/>
+<line x1="440.510" y1="178.241" x2="454.314" y2="178.241" stroke="#b44218" stroke-width="1.5"/>
+<line x1="454.314" y1="188.770" x2="454.314" y2="162.448" stroke="#b44218" stroke-width="1.4"/>
+<circle cx="454.314" cy="178.241" r="4" fill="#b44218"/>
+<line x1="454.314" y1="178.241" x2="509.529" y2="178.241" stroke="#b44218" stroke-width="1.5"/>
+<line x1="509.529" y1="178.241" x2="509.529" y2="162.448" stroke="#b44218" stroke-width="1.4"/>
+<circle cx="509.529" cy="178.241" r="4" fill="#b44218"/>
+<line x1="509.529" y1="178.241" x2="564.745" y2="178.241" stroke="#b44218" stroke-width="1.5"/>
+<line x1="564.745" y1="178.241" x2="564.745" y2="162.448" stroke="#b44218" stroke-width="1.4"/>
+<circle cx="564.745" cy="178.241" r="4" fill="#b44218"/>
+<line x1="564.745" y1="178.241" x2="619.961" y2="178.241" stroke="#b44218" stroke-width="1.5"/>
+<line x1="619.961" y1="178.241" x2="619.961" y2="162.448" stroke="#b44218" stroke-width="1.4"/>
+<circle cx="619.961" cy="178.241" r="4" fill="#b44218"/>
+<line x1="619.961" y1="178.241" x2="675.176" y2="178.241" stroke="#b44218" stroke-width="1.5"/>
+<line x1="675.176" y1="178.241" x2="675.176" y2="162.448" stroke="#b44218" stroke-width="1.4"/>
+<circle cx="675.176" cy="178.241" r="4" fill="#b44218"/>
+<line x1="675.176" y1="178.241" x2="730.392" y2="178.241" stroke="#b44218" stroke-width="1.5"/>
+<line x1="730.392" y1="188.770" x2="730.392" y2="162.448" stroke="#b44218" stroke-width="1.4"/>
+<circle cx="730.392" cy="178.241" r="4" fill="#b44218"/>
+<line x1="730.392" y1="178.241" x2="744.196" y2="188.770" stroke="#b44218" stroke-width="1.5"/>
+<line x1="744.196" y1="188.770" x2="744.196" y2="173.729" stroke="#b44218" stroke-width="1.4"/>
+<circle cx="744.196" cy="188.770" r="4" fill="#b44218"/>
+<path fill="#325a91" d="M413.00 6.00l5 5l-5 5l-5 -5z"/>
+<text x="425.00" y="16.00" font-size="15" fill="#325a91" font-weight="700" text-anchor="start">#31821 直接除</text>
+<line x1="67.804" y1="251.943" x2="67.804" y2="230.133" stroke="#325a91" stroke-width="1.4"/>
+<path fill="#325a91" d="M67.80 237.41l4 4l-4 4l-4 -4z"/>
+<line x1="67.804" y1="241.414" x2="233.451" y2="178.241" stroke="#325a91" stroke-width="1.5"/>
+<line x1="233.451" y1="178.241" x2="233.451" y2="162.448" stroke="#325a91" stroke-width="1.4"/>
+<path fill="#325a91" d="M233.45 174.24l4 4l-4 4l-4 -4z"/>
+<line x1="233.451" y1="178.241" x2="288.667" y2="178.241" stroke="#325a91" stroke-width="1.5"/>
+<line x1="288.667" y1="182.190" x2="288.667" y2="162.448" stroke="#325a91" stroke-width="1.4"/>
+<path fill="#325a91" d="M288.67 174.24l4 4l-4 4l-4 -4z"/>
+<line x1="288.667" y1="178.241" x2="343.882" y2="178.241" stroke="#325a91" stroke-width="1.5"/>
+<line x1="343.882" y1="188.770" x2="343.882" y2="162.448" stroke="#325a91" stroke-width="1.4"/>
+<path fill="#325a91" d="M343.88 174.24l4 4l-4 4l-4 -4z"/>
+<line x1="343.882" y1="178.241" x2="371.490" y2="167.713" stroke="#325a91" stroke-width="1.5"/>
+<line x1="371.490" y1="178.241" x2="371.490" y2="151.167" stroke="#325a91" stroke-width="1.4"/>
+<path fill="#325a91" d="M371.49 163.71l4 4l-4 4l-4 -4z"/>
+<line x1="371.490" y1="167.713" x2="399.098" y2="136.126" stroke="#325a91" stroke-width="1.5"/>
+<line x1="399.098" y1="146.655" x2="399.098" y2="117.325" stroke="#325a91" stroke-width="1.4"/>
+<path fill="#325a91" d="M399.10 132.13l4 4l-4 4l-4 -4z"/>
+<line x1="399.098" y1="136.126" x2="412.902" y2="125.598" stroke="#325a91" stroke-width="1.5"/>
+<line x1="412.902" y1="136.126" x2="412.902" y2="106.044" stroke="#325a91" stroke-width="1.4"/>
+<path fill="#325a91" d="M412.90 121.60l4 4l-4 4l-4 -4z"/>
+<line x1="412.902" y1="125.598" x2="426.706" y2="125.598" stroke="#325a91" stroke-width="1.5"/>
+<line x1="426.706" y1="136.126" x2="426.706" y2="106.044" stroke="#325a91" stroke-width="1.4"/>
+<path fill="#325a91" d="M426.71 121.60l4 4l-4 4l-4 -4z"/>
+<line x1="426.706" y1="125.598" x2="440.510" y2="83.483" stroke="#325a91" stroke-width="1.5"/>
+<line x1="440.510" y1="94.011" x2="440.510" y2="60.921" stroke="#325a91" stroke-width="1.4"/>
+<path fill="#325a91" d="M440.51 79.48l4 4l-4 4l-4 -4z"/>
+<line x1="440.510" y1="83.483" x2="454.314" y2="83.483" stroke="#325a91" stroke-width="1.5"/>
+<line x1="454.314" y1="94.011" x2="454.314" y2="60.921" stroke="#325a91" stroke-width="1.4"/>
+<path fill="#325a91" d="M454.31 79.48l4 4l-4 4l-4 -4z"/>
+<line x1="454.314" y1="83.483" x2="509.529" y2="83.483" stroke="#325a91" stroke-width="1.5"/>
+<line x1="509.529" y1="94.011" x2="509.529" y2="60.921" stroke="#325a91" stroke-width="1.4"/>
+<path fill="#325a91" d="M509.53 79.48l4 4l-4 4l-4 -4z"/>
+<line x1="509.529" y1="83.483" x2="564.745" y2="83.483" stroke="#325a91" stroke-width="1.5"/>
+<line x1="564.745" y1="94.011" x2="564.745" y2="60.921" stroke="#325a91" stroke-width="1.4"/>
+<path fill="#325a91" d="M564.75 79.48l4 4l-4 4l-4 -4z"/>
+<line x1="564.745" y1="83.483" x2="619.961" y2="83.483" stroke="#325a91" stroke-width="1.5"/>
+<line x1="619.961" y1="94.011" x2="619.961" y2="60.921" stroke="#325a91" stroke-width="1.4"/>
+<path fill="#325a91" d="M619.96 79.48l4 4l-4 4l-4 -4z"/>
+<line x1="619.961" y1="83.483" x2="675.176" y2="83.483" stroke="#325a91" stroke-width="1.5"/>
+<line x1="675.176" y1="94.011" x2="675.176" y2="60.921" stroke="#325a91" stroke-width="1.4"/>
+<path fill="#325a91" d="M675.18 79.48l4 4l-4 4l-4 -4z"/>
+<line x1="675.176" y1="83.483" x2="730.392" y2="94.011" stroke="#325a91" stroke-width="1.5"/>
+<line x1="730.392" y1="104.540" x2="730.392" y2="72.202" stroke="#325a91" stroke-width="1.4"/>
+<path fill="#325a91" d="M730.39 90.01l4 4l-4 4l-4 -4z"/>
+<line x1="730.392" y1="94.011" x2="744.196" y2="104.540" stroke="#325a91" stroke-width="1.5"/>
+<line x1="744.196" y1="115.069" x2="744.196" y2="83.483" stroke="#325a91" stroke-width="1.4"/>
+<path fill="#325a91" d="M744.20 100.54l4 4l-4 4l-4 -4z"/>
+<circle cx="594.000" cy="11.000" r="5" fill="#00746c"/>
+<text x="606.00" y="16.00" font-size="15" fill="#00746c" font-weight="700" text-anchor="start">#31821 乘倒数</text>
+<line x1="67.804" y1="252.695" x2="67.804" y2="229.265" stroke="#00746c" stroke-width="1.4"/>
+<circle cx="67.804" cy="241.414" r="4" fill="#00746c"/>
+<line x1="67.804" y1="241.414" x2="233.451" y2="241.414" stroke="#00746c" stroke-width="1.5"/>
+<line x1="233.451" y1="252.695" x2="233.451" y2="229.265" stroke="#00746c" stroke-width="1.4"/>
+<circle cx="233.451" cy="241.414" r="4" fill="#00746c"/>
+<line x1="233.451" y1="241.414" x2="288.667" y2="241.414" stroke="#00746c" stroke-width="1.5"/>
+<line x1="288.667" y1="252.695" x2="288.667" y2="229.265" stroke="#00746c" stroke-width="1.4"/>
+<circle cx="288.667" cy="241.414" r="4" fill="#00746c"/>
+<line x1="288.667" y1="241.414" x2="343.882" y2="241.414" stroke="#00746c" stroke-width="1.5"/>
+<line x1="343.882" y1="252.695" x2="343.882" y2="229.265" stroke="#00746c" stroke-width="1.4"/>
+<circle cx="343.882" cy="241.414" r="4" fill="#00746c"/>
+<line x1="343.882" y1="241.414" x2="371.490" y2="241.414" stroke="#00746c" stroke-width="1.5"/>
+<line x1="371.490" y1="252.695" x2="371.490" y2="229.265" stroke="#00746c" stroke-width="1.4"/>
+<circle cx="371.490" cy="241.414" r="4" fill="#00746c"/>
+<line x1="371.490" y1="241.414" x2="399.098" y2="241.414" stroke="#00746c" stroke-width="1.5"/>
+<line x1="399.098" y1="252.695" x2="399.098" y2="229.265" stroke="#00746c" stroke-width="1.4"/>
+<circle cx="399.098" cy="241.414" r="4" fill="#00746c"/>
+<line x1="399.098" y1="241.414" x2="412.902" y2="241.414" stroke="#00746c" stroke-width="1.5"/>
+<line x1="412.902" y1="252.695" x2="412.902" y2="229.265" stroke="#00746c" stroke-width="1.4"/>
+<circle cx="412.902" cy="241.414" r="4" fill="#00746c"/>
+<line x1="412.902" y1="241.414" x2="426.706" y2="241.414" stroke="#00746c" stroke-width="1.5"/>
+<line x1="426.706" y1="252.695" x2="426.706" y2="229.265" stroke="#00746c" stroke-width="1.4"/>
+<circle cx="426.706" cy="241.414" r="4" fill="#00746c"/>
+<line x1="426.706" y1="241.414" x2="440.510" y2="241.414" stroke="#00746c" stroke-width="1.5"/>
+<line x1="440.510" y1="252.695" x2="440.510" y2="229.265" stroke="#00746c" stroke-width="1.4"/>
+<circle cx="440.510" cy="241.414" r="4" fill="#00746c"/>
+<line x1="440.510" y1="241.414" x2="454.314" y2="241.414" stroke="#00746c" stroke-width="1.5"/>
+<line x1="454.314" y1="252.695" x2="454.314" y2="229.265" stroke="#00746c" stroke-width="1.4"/>
+<circle cx="454.314" cy="241.414" r="4" fill="#00746c"/>
+<line x1="454.314" y1="241.414" x2="509.529" y2="241.414" stroke="#00746c" stroke-width="1.5"/>
+<line x1="509.529" y1="252.695" x2="509.529" y2="229.265" stroke="#00746c" stroke-width="1.4"/>
+<circle cx="509.529" cy="241.414" r="4" fill="#00746c"/>
+<line x1="509.529" y1="241.414" x2="564.745" y2="241.414" stroke="#00746c" stroke-width="1.5"/>
+<line x1="564.745" y1="252.695" x2="564.745" y2="229.265" stroke="#00746c" stroke-width="1.4"/>
+<circle cx="564.745" cy="241.414" r="4" fill="#00746c"/>
+<line x1="564.745" y1="241.414" x2="619.961" y2="241.414" stroke="#00746c" stroke-width="1.5"/>
+<line x1="619.961" y1="252.695" x2="619.961" y2="229.265" stroke="#00746c" stroke-width="1.4"/>
+<circle cx="619.961" cy="241.414" r="4" fill="#00746c"/>
+<line x1="619.961" y1="241.414" x2="675.176" y2="241.414" stroke="#00746c" stroke-width="1.5"/>
+<line x1="675.176" y1="252.695" x2="675.176" y2="229.265" stroke="#00746c" stroke-width="1.4"/>
+<circle cx="675.176" cy="241.414" r="4" fill="#00746c"/>
+<line x1="675.176" y1="241.414" x2="730.392" y2="241.414" stroke="#00746c" stroke-width="1.5"/>
+<line x1="730.392" y1="252.695" x2="730.392" y2="229.265" stroke="#00746c" stroke-width="1.4"/>
+<circle cx="730.392" cy="241.414" r="4" fill="#00746c"/>
+<line x1="730.392" y1="241.414" x2="744.196" y2="241.414" stroke="#00746c" stroke-width="1.5"/>
+<line x1="744.196" y1="252.695" x2="744.196" y2="229.265" stroke="#00746c" stroke-width="1.4"/>
+<circle cx="744.196" cy="241.414" r="4" fill="#00746c"/>
+</svg>

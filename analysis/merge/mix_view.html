@@ -1,0 +1,74 @@
+<div id="mix-study" hidden>
+  <form id="mix-options" autocomplete="off">
+    <label>模型与改动<select id="mix-model"></select></label>
+    <label>比较的两种做法
+      <select id="mix-arm">
+        <option value="new">全部用新版 vs 全部用旧版</option>
+        <option value="route">按输入选择 vs 全部用旧版</option>
+        <option value="route_vs_new">按输入选择 vs 全部用新版</option>
+        <option value="aa">两份旧版互比</option>
+        <option value="order_new">新版中集中 vs 分散</option>
+        <option value="order_old">旧版中集中 vs 分散</option>
+        <option value="order_aa">旧版副本中集中 vs 分散</option>
+        <option value="order_route">按输入选择时集中 vs 分散</option>
+        <option value="order_effect">集中与分散的优化效果之差</option>
+      </select>
+    </label>
+    <label>调用顺序
+      <select id="mix-style">
+        <option value="spread">尽量分散</option>
+        <option value="group">同类集中</option>
+      </select>
+    </label>
+    <label>判定门槛
+      <select id="mix-test">
+        <option value="material">±1% · 幅度</option>
+        <option value="sign">0% · 方向</option>
+      </select>
+    </label>
+  </form>
+  <article>
+    <div class="bar">
+      <h2 id="mix-title">8 次完整前向的合计耗时</h2>
+      <a id="mix-pr" target="_blank" rel="noopener noreferrer"></a>
+    </div>
+    <p id="mix-note"></p>
+    <div id="mix-cue" hidden></div>
+    <div id="mix-display">
+      <div id="mix-main">
+        <div id="mix-key" class="caption">
+          <span><i class="pin"></i> 实测与包络</span><span><i id="mix-rule"></i> 事前估计</span>
+          <span><i id="mix-excluded"></i> 未通过</span><span id="mix-scale"></span>
+        </div>
+        <div id="mix-curves"></div>
+        <div id="mix-picks" role="group" aria-label="选择第二类调用的次数"></div>
+        <div class="caption" id="mix-axis"></div>
+      </div>
+      <aside id="mix-point" aria-live="polite">
+        <div class="cap" id="mix-clock"></div>
+        <strong id="mix-change"></strong><span id="mix-state"></span>
+        <p id="mix-band"></p><p id="mix-delta"></p>
+        <div id="mix-slots" aria-hidden="true"></div>
+        <div id="mix-recipe"></div>
+        <p class="caption" id="mix-order"></p>
+      </aside>
+    </div>
+    <div id="mix-reading"></div>
+    <details id="mix-method">
+      <summary>如何预估合计耗时</summary>
+      <p id="mix-explain"></p>
+      <p>两类的调用次数分别乘以先前测得的新版与旧版配对时间差，再相加。百分比的分母为相应的旧版总耗时。按输入选择时，第一类采用新版，第二类保留旧版。此时第二类对旧版的预计时间差为零。顺序对照的预期差为零。</p>
+    </details>
+  </article>
+  <section>
+    <div class="bar"><h2>逐项核对</h2><button type="button" id="download-mix">导出本组 CSV</button></div>
+    <p class="caption" id="mix-compare"></p>
+    <div id="mix-numbers"></div>
+    <p id="mix-source" class="caption"></p>
+  </section>
+  <footer>
+    <p>每个点独立实测。每轮有 4 组常驻输入，各组轮换 8 次，保证每个槽位同样多次接收第二类请求。按配对次数取中位数，再取四组的中位数，最后平均两轮确认值。包络覆盖两轮确认中各组在原旧版和重复旧版下的全部中位数。它描述本次观测的范围。实际变化和区间按原始精度判定。</p>
+    <p>参与该点的输入在三轮中均需通过原定数值检查。两轮确认中，旧版与其副本的漂移都需小于 1%。判定跨线表示尚不确定。未通过的点仍展示耗时，但不能用来确认性能变化。</p>
+    <p>这四项改动按先前结果有目的地选取，使用新的输入检验。一个调用单位是一批完整前向。采用预先选好的图、权重和缓存，GPU 事件包住连续八次调用。未计入请求排队、缓存搬迁、动态选择或模型准备，不能据此推断线上吞吐量。</p>
+  </footer>
+</div>

@@ -1,0 +1,7 @@
+arm,n,identical,binary,host
+read,13,13,0,1
+write,13,13,0,1
+width4,13,13,0,0
+width8,13,13,0,0
+consecutive,13,13,0,1
+striped,13,13,0,1
