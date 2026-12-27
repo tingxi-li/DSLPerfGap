@@ -1,0 +1,320 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; img-src data:; base-uri 'none'">
+<title>哪些分工效应可以跨算子复验？ · RQ2</title>
+<style>
+:root{--ink:#15344a;--darker:#09283f;--mute:#506779;--green:#08675f;--teal:#0a8076;--rust:#b04318;--blue:#2867a2;--line:#d6e2e7;--wash:#f1f6f7;--ok:#e1f3ec;--no:#fff0e5;--neutral:#f1f3f6}
+*{box-sizing:border-box}
+body{margin:0;font:15px/1.64 "Lato","Noto Sans CJK SC","Microsoft YaHei",system-ui,sans-serif;color:var(--ink);background:#eef3f5;font-variant-numeric:tabular-nums}
+main,header>div,footer{max-width:1170px;padding:0 26px;margin:auto}
+header{background:var(--darker);color:#fff;border-top:5px solid #38b8a1}
+header>div{padding-block:23px 26px}
+.meta,.label{font-size:12px;letter-spacing:.145em;font-weight:800;text-transform:uppercase}
+.meta{display:flex;gap:6px 24px;justify-content:space-between;flex-wrap:wrap;color:#9fddcf}
+.label{color:var(--green)}
+h1,h2,h3,p,dl,dd{margin:0}
+h1{font-size:clamp(23px,2.7vw,35px);line-height:1.42;margin:8px 0 9px;font-weight:750}
+h2{font-size:21px;line-height:1.5}
+h3{font-size:17px;font-weight:700}
+header p{color:#d6e8f0;max-width:72em}
+main{padding-top:20px}
+section,.section{background:white;border-radius:13px;box-shadow:0 2px 6px #0e394909;border:1px solid var(--line);padding:21px 24px;margin-bottom:15px;min-width:0}
+a{color:var(--green);text-underline-offset:3px}
+button,select,input{color:var(--ink);font:inherit;cursor:pointer}
+select,button{display:block;width:100%;padding:8px 10px;border-radius:6px;background:#fff;border:1px solid #c3d2d9;min-width:0;font-size:14px;line-height:22px;height:41px}
+button{font-weight:700}
+button:hover,select:hover{border-color:var(--teal);background:var(--wash)}
+:focus-visible{outline:3px solid #2e92d0;outline-offset:2px}
+input{accent-color:var(--teal)}
+/* selector */
+.controls{display:grid;grid-template-columns:1.22fr 1.45fr 1fr 1fr;gap:14px;margin:0 0 12px}
+.controls label{color:var(--mute);font-size:13px;font-weight:600;min-width:0}
+.controls select{margin-top:5px}
+nav{display:flex;gap:10px;align-items:center;flex-wrap:wrap}
+nav label{display:flex;align-items:center;gap:6px;flex:auto;font-size:14px}
+nav button{width:auto;height:auto;font-size:13px;padding:4px 12px;line-height:1.6;color:var(--green)}
+#status{font-size:13px;color:var(--green);font-weight:700}
+.tag{display:inline-block;font-size:13px;font-weight:700;border-radius:4px;line-height:1.6;padding:1px 8px;background:var(--neutral);color:var(--mute);white-space:nowrap}
+.gain,.support{color:var(--green);background:var(--ok)}
+.loss,.refute{color:var(--rust);background:var(--no)}
+.parity{color:var(--blue);background:#e5f0fb}
+.unresolved{color:#765303;background:#fff5ce}
+.muted,small,footer{color:var(--mute);font-size:13px}
+p+p{margin-top:7px}
+.headline{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:6px 15px;margin-bottom:9px}
+.headline h2 a{color:var(--ink);text-decoration:none;border-bottom:1px solid var(--teal)}
+.headline h2 a::after{content:' ↗';font-size:15px;color:var(--teal)}
+#verdict{display:grid;grid-template-columns:repeat(auto-fit,minmax(176px,1fr));gap:8px;margin:14px 0 6px}
+.score{padding:10px 13px;border:1px solid var(--line);border-radius:7px}
+.score b{display:block;margin-bottom:4px;font-size:13px}
+.twin{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:15px}
+.twin section{padding:19px 21px 16px}
+.rule{padding:11px 13px;border-left:3px solid var(--teal);background:var(--wash);font-size:14px;margin-top:12px}
+table{width:100%;border-collapse:collapse;text-align:right;white-space:nowrap}
+td,th{padding:7px 10px 7px 6px;font-size:14px;vertical-align:middle;border-bottom:1px solid #e4eced}
+th{font-size:13px;font-weight:700;color:var(--mute);background:var(--wash)}
+td:first-child,th:first-child{text-align:left}
+tr:last-child td{border-bottom:0}
+.scroller{max-width:100%;overflow-x:auto;margin:10px 0;scrollbar-width:thin}
+td small{display:block;font-size:12px}
+.bars{margin:15px 2px}
+.marker{font-size:13px;display:grid;grid-template-columns:20px 1fr 148px;gap:9px;align-items:center;margin-top:8px;white-space:nowrap}
+.marker>span:last-child{text-align:right}
+.marker strong{font-size:16px;margin-right:6px}
+.marker .range{height:22px;position:relative;background:linear-gradient(90deg,#edf8f4 0 var(--fast),#f7f8fb var(--fast) var(--slow),#fff1ea var(--slow));border-radius:4px}
+.range:before{content:"";position:absolute;top:-2px;bottom:-2px;left:50%;border-left:1px dashed #51667a}
+.range>i{position:absolute;top:9px;border-bottom:4px solid currentColor}
+.range em{position:absolute;top:5px;width:12px;height:12px;transform:translateX(-50%);background:currentColor;box-shadow:0 0 0 1px #fff7;border-radius:50%}
+.marker:first-child{color:var(--blue)}
+.marker:nth-child(2){color:var(--rust)}
+.marker:nth-child(2) em{transform:translateX(-50%) rotate(45deg);width:10px;height:10px;top:6px;border-radius:0}
+.axis>div{display:flex;justify-content:space-between;color:var(--mute);font-size:11px}
+.axis{margin-top:3px}
+.formula{font-weight:700;border-top:1px solid var(--line);padding-top:9px;display:flex;justify-content:space-between;flex-wrap:wrap;gap:2px 10px}
+.formula span:last-child{font-variant-numeric:tabular-nums}
+#prediction{font-size:14px;color:var(--mute)}
+summary{cursor:pointer;font-weight:700}
+details+details{margin-top:10px}
+details>p{margin-top:8px}
+.pin{background:#e9f2f7;font-weight:700;color:#194e76}
+.twin .scroller table{min-width:365px}
+#breakdown .scroller table{min-width:665px}
+#grid .scroller table{min-width:690px}
+footer{padding-bottom:22px;line-height:1.7}
+@media(max-width:950px){
+ .controls{grid-template-columns:1fr 1fr}
+ .twin{grid-template-columns:minmax(0,1fr);gap:0}
+ #verdict{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@media(max-width:540px){
+ body{font-size:14px}
+ main,header>div,footer{padding-inline:12px}
+ header>div{padding-block:16px}
+ main{padding-top:13px}
+ section,.twin section{padding:14px 12px}
+ .controls{grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:10px}
+ .controls label:nth-child(-n+2){grid-column:1/-1}
+ .controls select{padding:5px;font-size:13px}
+ h2{font-size:18px}
+ .meta,.label{letter-spacing:.08em;font-size:11px}
+ .score{padding:7px 8px}
+ .score b{font-size:12px}
+ .marker{grid-template-columns:14px 1fr 121px;font-size:11px;gap:6px}
+ .marker strong{font-size:13px;margin-right:3px}
+ .twin .scroller table{min-width:302px}
+ td,th{padding:6px 4px;font-size:12px}
+ .tag{font-size:12px}
+}
+@media print{body{background:white}section{break-inside:avoid}#controls{display:none}}
+</style>
+</head>
+<body>
+<header><div>
+<div class="meta"><span>When GPU Kernel Optimizations Regress</span><span>RQ2 &nbsp;/&nbsp; A100 · SM80</span></div>
+<h1>哪些分工效应可以跨算子复验？</h1>
+<p>9 项新增改动中，8 项通过受控干预检验，5 项符合原始改动的完整预测，2 项在指定负载上确认从加速转为回归。下面可以逐项查看这三个判断为何不同。</p>
+</div></header>
+<main>
+<section id="controls">
+<div class="controls">
+<label>上游改动<select id="case"></select></label>
+<label>负载 A → B<select id="pair"></select></label>
+<label>计时前准备<select id="prep"><option value="evict">写入 256 MiB</option><option value="immediate">立即复用</option></select></label>
+<label>顺位区间<select id="method"><option value="joint">3 / 29　同时</option><option value="sign">10 / 22</option><option value="ordinary">11 / 21</option></select></label>
+</div>
+<nav><label><input id="absolute" type="checkbox">加速和回归另要求绝对变化超过 2 µs</label>
+<span id="status" aria-live="polite"></span><button id="reset">恢复本项主口径</button></nav>
+</section>
+<section id="context"><div id="heading"></div><div id="verdict"></div><p id="prediction"></p></section>
+<div class="twin" id="detail"></div>
+<div id="breakdown"></div>
+<section id="grid"></section>
+<section>
+<details><summary>如何读这些数字？</summary>
+<p>比值低于 1 表示分子更快。A 与 B 使用同一对实现。每个计时块内先计算比值、差值和交互，再汇总确认进程的中位数。父版本使用两次独立捕获，均列出耗时，两者等权进入配对统计。因此，绝对耗时的商或差可能与配对量不同。</p>
+<p>主判据取两个独立确认进程各 31 个随机计时块的第 3 与 29 顺位，用最小下界与最大上界合并。每端加速要求上界小于 1/1.10，回归要求下界大于 1.20。等效要求整个比值区间落在 [1/1.10, 1.10]。交互和比值均无单位。附加的 2 µs 限制仅用于必须加速或回归的端点。</p>
+<p>一项必要条件的区间完全落在失败侧即可反驳复合预测。未决表示区间不足以判断。排除反转只是排除了这两个端点跨过上述两条界线，同时包含加速与回归的情况。更换负载、放宽判据后得到的结果不得替换主检验。</p>
+<p>工作块数与 SM 编号来自另一次不计时的插桩运行。访问过的 SM 个数无法代表同时驻留情况。单卡的区间描述本轮计时，不能用来估计新项目的命中率。</p>
+</details>
+<details><summary>样本、数据来源和范围</summary>
+<p>11 个仓库各一项，冻结 171 个负载与 106 个对照。实际测量为共同接口下的历史代码路径。原研究的 174 项登记表中已包含 FlashInfer #5614，故单列重测。GoAI #647 是负对照。Tona 仅覆盖状态更新，Foundry 仅覆盖可选排序阶段。9 项新增主检验中，6 项来自原样本未涉及的仓库。</p>
+<p>此文件内嵌离线数据，点击上游 PR 链接才会访问网络。原始计时、固定源码哈希、重建脚本和完整区间位于复现包 experiments/transfer/ 下。界面使用 results/tables/ 的 evidence、effects、settings、alignment、steps、guard_paths、visits 与 placement 表。</p>
+</details>
+</section>
+<noscript>请在浏览器中启用 JavaScript，或阅读配套 PDF。</noscript>
+</main>
+<footer>RQ2 · Workload sensitivity and model-level impact　/　单次 CUDA 图回放，推理前向，A100-SXM4-40GB　/　图表可离线使用</footer>
+<script>
+"use strict";
+const db=/*EMBEDDED_TABLES*/;
+
+const el=id=>document.getElementById(id);
+const label={
+  ferrum:["Softmax","元素","早期的单线程实现可以在同一线程束内同时处理多行。"],
+  luminal:["末维求和","元素","只测动态末维。常量尺寸另有一套线程宽度规则。"],
+  locus:["Q8_0 矩阵向量乘","点积组","每组含 32 个量化值。历史改动同时改变暂存方式。"],
+  scx:["CSR 归一化","非零项","只测归一化。平均每行不超过 8 项时，仍用旧版单线程分工。"],
+  ggml:["二维最大池化","窗口元素","每通道一个输出。窗口小于 32 项时，仍用旧版单线程分工。"],
+  goai:["专家选择","候选专家","取第一名后归一化。旧版已为每行预留 32 个线程，只有一个线程做选择。"],
+  flash:["SiLU 与乘法","工作片","每个工作片产生 2,048 个输出。原研究 C 组已经测过同一提交。"],
+  sgl:["mHC 后混合","工作片","每个工作片处理 1,024 个隐藏值。历史路径在任务数不超过 256 时拆分。"],
+  ort:["末维 ArgMax","工作片","每个工作片扫描 1,024 个元素。原始旧版逐行串行扫描。受控版本的单块基线已使用协作归约。"],
+  tona:["DeltaNet 状态更新","工作片","只测单步状态更新。原始新版最多拆为 4 块。受控实验含 8 块。"],
+  foundry:["Top-K 排序阶段","工作片","只测可选路径的候选排名。固定 2,048 个候选，k 为 257。"]
+};
+const names={primary:"主对照",equal_work:"总项数固定",double_rows:"行数翻倍",few_rows:"仅 4,096 行",interior:"行长 64 → 4",
+many_interior:"双倍行数，64 → 4",scale_short:"只改行数，短行",scale_long:"只改行数，长行",threshold8:"行长 9 → 8",
+threshold32:"行长 32 → 31",longer:"行长 128 → 8",low:"任务 512 → 4",low32:"任务 512 → 32",low64:"任务 512 → 64",
+low128:"任务 512 → 128",high:"任务 1,024 → 512",high256:"任务 512 → 256",fixed_work:"总工作片数固定",fixed_steps:"固定 128 片"};
+const statuses={gain:"加速",loss:"回归",parity:"等效",other:"其他",outside:"其他",support:"支持",refute:"反驳",unresolved:"未决",invalid:"无效"};
+const f=(n,d=3)=>Number(n).toFixed(d).replace("-","−");
+const pretty=n=>Number(n).toLocaleString("en-US");
+const sign=(n,d=2)=>Math.abs(n)<.5*(.1**d)?f(0,d):(n>0?"+":"")+f(n,d);
+const ci=(a,d=3)=>`[${f(a[1],d)}, ${f(a[2],d)}]`;
+const cell=(a,d=3)=>`<b>${f(a[0],d)}</b><small>${ci(a,d)}</small>`;
+const chip=(state,words=statuses)=>`<span class="tag ${state}">${words[state]||statuses[state]}</span>`;
+const flip={support:"确认反转",refute:"排除反转",unresolved:"未决"};
+const opt=(v,t)=>`<option value="${v}">${t}</option>`;
+function table(head,rows){
+  return '<div class="scroller" tabindex="0"><table><thead><tr>'+head.map(x=>'<th scope="col">'+x+'</th>').join("")+'</tr></thead><tbody>'+
+    rows.map(row=>'<tr>'+row.map(item=>'<td>'+item+'</td>').join("")+'</tr>').join("")+'</tbody></table></div>';
+}
+function bars(a,b) {
+  const bound=Math.max(1,Math.ceil(Math.max(...a.concat(b).map(v=>Math.abs(Math.log2(v))))+.15));
+  const x=v=>(.5+Math.log2(v)/(2*bound))*100;
+  const point=(p,letter)=>`<div class="marker"><b>${letter}</b><div class="range" style="--fast:${x(1/1.10)}%;--slow:${x(1.20)}%">
+   <i style="left:${x(p[1])}%;width:${x(p[2])-x(p[1])}%"></i><em style="left:${x(p[0])}%"></em></div>
+   <span><strong>${f(p[0])}</strong>${ci(p)}</span></div>`;
+  return `<div class="bars">${point(a,"A")}${point(b,"B")}<div class="marker axis"><span></span>
+    <div><span>1/${2**bound}</span><span>1</span><span>${2**bound}</span></div><span>耗时比 · 对数刻度</span></div></div>`;
+}
+function choose(k, pair="primary") {
+  el("case").value=k;
+  const d=db[k];
+  el("pair").innerHTML=Object.keys(d.pairs).map(key=>{
+    let more=key==="primary"?(d.family==="G"?"512 → 16 项任务":"行长 32 → 1"):"";
+    return opt(key,names[key]+(more?" · "+more:""));
+  }).join("");
+  el("pair").value=Object.hasOwn(d.pairs,pair)?pair:"primary";
+}
+function render(update=true){
+  const k=el("case").value, d=db[k], key=el("pair").value, prep=el("prep").value,
+        method=el("method").value, abs=el("absolute").checked?2:0, p=d.pairs[key], s=p.scores[prep+"/"+method],
+        v=s[abs], a=d.configs[p.a], b=d.configs[p.b], x=a[prep], y=b[prep], A=x.times,B=y.times,
+        L=d.family==="L", G=d.family==="G", zero=d.family==="L0", legacy=a.panel==="legacy", main=key==="primary";
+  const sensitivity=abs>0||method!=="joint"||prep!=="evict";
+  if(update) history.replaceState(null,"", "#"+[k,key,prep,method,abs].join("/"));
+  const tag=zero?"负对照":d.role==="retest"?"已测 PR 重测":d.fresh==="1"?"新增 PR · 新仓库":"新增 PR · 已有仓库";
+  el("status").textContent=(main?"主对照":"次要负载对")+(sensitivity?" · 敏感性分析":" · 同时区间");
+  const dims=u=>`${pretty(u.m)} ${G?"项任务":"行"} × ${pretty(u.l)} ${label[k][1]}`;
+  el("heading").innerHTML=`<div class="headline"><h2><a href="${d.url}" target="_blank" rel="noopener noreferrer">${d.name} #${d.pr}</a> &nbsp; ${label[k][0]}</h2>
+     <span class="tag">${tag}</span></div><p>${label[k][2]}</p>
+     <p class="muted">A　${dims(a)}　 →　 B　${dims(b)}　 ·　合并前 ${d.parent.slice(0,8)}　合并后 ${d.landing.slice(0,8)}</p>`;
+  const card=(title,state,words)=>`<div class="score"><b>${title}</b>${chip(state,words)}</div>`;
+  el("verdict").innerHTML=(!zero?card(main?"受控干预":"沿用受控判据",v.component)+card(main?"历史交互幅度":"沿用交互判据",v.native_direction):"")+
+    (main?card(zero?"排除 B 回归":"历史完整预测",v.native_prediction):"")+card("原始路径反转",v.reversal,flip);
+  const predict=zero?"负对照只要求 B 排除超过 20% 的回归。":
+    L?"原始路径要求 I > 1.20，A 加速，"+(d.stratum==="guarded"?"B 等效，且 B 强制宽路径相对旧版和实际新版均回归。":"B 回归。"):
+    "原始路径要求 I < 1/1.20，B 加速，"+(k==="ort"?"A 也加速。":k==="foundry"?"A 不限方向。":"A 等效。");
+  el("prediction").textContent=(main?predict:"该负载对不参与主预测计数。展示沿用数值判据的结果，主端点的目标检查条件不一定适用。")+
+    (sensitivity?" 此处已改变主口径。":"");
+  const outcome=j=>v["native_"+j+"_gain"]==="support"?"gain":v["native_"+j+"_loss"]==="support"?"loss":s["endpoint_"+j]==="parity"?"parity":"other";
+  const formula=(title,r)=>`<div class="formula"><span>${title}</span><span>${f(r[0])}　${ci(r)}</span></div>`;
+  function historical(){
+    const row=(l,w)=>[l,w.old===undefined?"—":f(w.old,2),f(w.aa,2),f(w.new,2),sign(s["delta_"+l][0]),chip(outcome(l))];
+    return `<section><div class="label">01 &nbsp; Historical change</div><h2>原始改动 · 新版 / 父版本</h2>
+     ${bars(s.native_A,s.native_B)}${formula("I = r(B) / r(A)",s.native_I)}
+     ${table(["µs","父版 1","父版 2","新版","配对增时","判定"],[row("A",A),row("B",B)])}
+     <p>从 A 换到 B，父版耗时变为 <b>${f(s.old_BA[0])}</b> 倍，新版为 <b>${f(s.new_BA[0])}</b> 倍。</p>
+     <p class="muted">绝对耗时单独汇总。每个计时块内先配对，再求比值或增时的中位数。</p></section>`;
+  }
+  function controlled(){
+    if(zero) return `<section><div class="label">02 &nbsp; Negative control</div><h2>旧版已经预留整束</h2><p class="rule">在 GoAI 旧版中，每行占用一个 32 线程块。使用一个线程做选择时，其余位置也不能供其他行使用。此项只检验原始改动，不运行 W 或 P 控制。</p>
+      <p>当前 B 的耗时比区间为 ${ci(s.native_B)}。${main?"主检验只问上界能否排除 1.20 以上的损失。":"当前为其他输入。"}</p></section>`;
+    const small=L?"w32":legacy?"y2":"y1",big=L?"w4":legacy?"y32":"y8",name=big.toUpperCase()+" / "+small.toUpperCase();
+    const row=(l,w)=>[l,f(w[small],2),f(w[big],2),sign(s["recover_"+l+"_us"][0]),ci(s["recover_"+l+"_us"],2)];
+    return `<section><div class="label">02 &nbsp; Controlled intervention</div><h2>受控分工 · ${name}</h2>
+      ${bars(s.recover_A,s.recover_B)}${formula("Q = R(B) / R(A)",s.Q)}
+      ${table(["µs",small.toUpperCase(),big.toUpperCase(),"配对增时","区间"],[row("A",A),row("B",B)])}
+      <p>${L?"缩窄每行宽度，同时把其他行放进同一线程束。":"在同一任务内增加有实际工作的线程块。"}</p>
+      <p class="muted">B 的干预比与 Q 的上界均须低于 1/1.10。另见下方配套条件。负增时表示节省。</p></section>`;
+  }
+  el("detail").innerHTML=historical()+controlled();
+
+  function breakdown() {
+    if (zero) return "";
+    const split=legacy?"32":"8",original=legacy?"2":"1",pad="idle"+original;
+    const metrics=L?[["B 的 W32 / W1",s.wide_B,"> 1.20"],["W32 / W1 的交互",s.wide_I,"> 1.20"],
+                    ["B 的 W4 / P4",s.pack4_B,"同宽度对照"],["B 的 W1 / P1",s.pack1_B,"同宽度对照"],
+                    ...(d.stratum==="guarded"?[["B 强制宽路径 / 实际新版",s.guard_cost,main?"> 1.20":"诊断比值"]]:[])]:
+       [["B 的 Y"+split+" / 空块对照",s.sham_B,"< 1/1.10"],["B 的空块对照 / Y"+original,s.idle_B,"诊断比值"]];
+    const titles=L?["W1","W4","W32","P1","P4"]:legacy?["Y2","Y32","idle2"]:["Y1","Y2","Y4","Y8","idle1"];
+    function measured(t){
+      const arm=t.toLowerCase(), stats=b.probes[arm];
+      const print=n=>stats[0][n]===stats[1][n]?stats[0][n]:stats.map(v=>v[n]).join(" / ");
+      return [arm===pad?"空块对照":t,f(A[arm],2),f(B[arm],2),print(0),print(1),
+        ...(L?[f(stats[0][2]*100,2)+"%",f(stats[0][3]*100,2)+"%"]:[print(2)])];
+    }
+    const head=["方案","A 耗时 µs","B 耗时 µs","B 工作块","B 访问的 SM",...(L?["进入循环","有效位置"]:["B 启动块"])];
+    const controlled=L?"Wn 每行用 n 个线程且可打包其他行。Pn 同样只用 n 个线程，却预留 32 个位置。另检验同宽度下 W4/P4 与 W1/P1 能否都在 B 加速。":
+       `Yn 让每项任务有 n 个工作块。空块对照每项启动 ${split} 个块，仅 ${original} 个工作。工作块数与访问过的 SM 来自两次计时外的探针。`;
+    const parts=L?[["W32 → P4","narrow_us"],["P4 → W4","pack_us"],["W32 → W4","total_us"]]:
+                  [["Y1 → Y2","first_us"],["Y2 → Y8","further_us"],["Y1 → Y8","total_us"]];
+    const steps=legacy?"":`<h3>事后拆分 · 正数表示节省</h3>
+      ${table(["分工变化","A 节省 µs","A 区间","B 节省 µs","B 区间"],parts.map(([title,name])=>{
+        const av=x.split[name][method],bv=y.split[name][method];
+        return [title,sign(av[0]),ci(av,2),sign(bv[0]),ci(bv,2)];
+      }))}
+      <p class="muted">步骤与总计分别求配对中位数，两步相加可能与总计有差异。${L?"打包会改变线程访问地址的次序。":"同一输入的首次拆分可能引入额外合并成本。"}</p>`;
+    return `<section><div class="label">03 &nbsp; Mechanism checks</div><h2>同一输入上，哪些执行行为改变了？</h2>
+      <p>${controlled}</p>
+      ${table(head,titles.map(measured))}
+      <p class="muted">${L?"B 的进入循环比例按至少处理过一项的线程计。有效位置按实际循环次数与每束最大循环次数乘以 32 之比汇总。":"两轮探针数值不同时并列显示。"} SM 编号只表示执行期间访问过该 SM。</p>
+      ${table(["配套比较","比值","区间","用途或要求"],metrics.map(([title,ratio,note])=>[title,f(ratio[0]),ci(ratio),note]))}
+      ${L?'<h3>绕开共用控制代码 · 项目原有宽路径</h3>'+table(["宽路径 / 父版","比值","区间","实际新版是否使用"],[
+        ["B 的耗时比",f(s.forced_B[0]),ci(s.forced_B),y.warp==="1"?"是":"否，需绕过保护"],
+        ["从 A 到 B 的交互",f(s.always_I[0]),ci(s.always_I),"A "+(x.warp==="1"?"是":"否")+"　B "+(y.warp==="1"?"是":"否")]])+
+        '<p class="muted">这里调用项目自己的宽路径。保护分支未选中时，强制调用只作诊断。即使路径相同，单独捕获的计时也可略有差异。</p>':""}
+      ${steps}</section>`;
+  }
+  el("breakdown").innerHTML=breakdown();
+  const grid=[];
+  for (const [id,c] of Object.entries(d.configs)){
+    const t=c[prep], path=t.warp==="1"?"宽路径":"单线程", agreement=(abs?t.match2:t.match)==="1";
+    grid.push([id===p.a?'<span class="tag pin">A</span>':id===p.b?'<span class="tag pin">B</span>':"·",pretty(c.m),pretty(c.l),
+      pretty(c.size),cell(t.effect),sign(t.delta),chip(abs?t.state2:t.state),
+      ...(L?[path,agreement?"两项均满足":"—",cell(t.force)]:[])]);
+  }
+  el("grid").innerHTML=`<details><summary>展开本项全部 ${grid.length} 个负载 · 事后核对</summary>
+   <p class="muted">此表固定使用同时区间 3 / 29，沿用当前计时准备和绝对变化要求。${L?"双重信号要求 W32 比 W1 慢逾 20%，且 W4 比 W32 加速逾 1.10 倍。":""}大小按每项任务的元素或候选数记录。</p>
+   ${table(["选中","任务数",label[k][1],"大小","新版 / 父版","增时 µs","判定",...(L?["历史新版","双重信号","宽路径 / 实际新版"]:[])],grid)}
+   <p class="muted">同一 PR 中的输入共享代码与计时过程。这里的快慢组合不得补入指定端点的复验数。</p>
+  </details>`;
+}
+function reset(){
+  choose(el("case").value);
+  el("prep").value="evict";
+  el("method").value="joint";
+  el("absolute").checked=false;
+  render();
+}
+el("case").innerHTML=Object.entries(db).map(([k,v])=>opt(k,v.name+" #"+v.pr+" · "+v.tag)).join("");
+el("case").onchange=()=>{choose(el("case").value);render()};
+for(const key of ["pair","prep","method","absolute"]) el(key).onchange=()=>render();
+el("reset").onclick=reset;
+function loadHash(){
+  const [k,key,prep,method,ab]=location.hash.slice(1).split("/");
+  choose(Object.hasOwn(db,k)?k:"ferrum",key);
+  el("prep").value=prep==="immediate"?"immediate":"evict";
+  el("method").value=["joint","sign","ordinary"].includes(method)?method:"joint";
+  el("absolute").checked=ab==="2";
+  render(false);
+}
+window.addEventListener("hashchange",loadHash);
+loadHash();
+</script>
+</body>
+</html>

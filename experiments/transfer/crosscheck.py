@@ -293,6 +293,39 @@ def compare(table):
         assert (sum(count.values()),sum(positive.values()))==(int(t["n"]),int(t["matches"]))
         same(mean(positive[k]/n for k,n in count.items()),t["per_pr"])
     print("Reconciled all PR endpoint sets and study-wide alignment counts")
+    path_rows=read(table/"guard_paths.csv")
+    wide=read(table/"wide_paths.csv")
+    assert len(path_rows)==200 and len(wide)==10
+    for t in path_rows:
+        k,s,i=t["case"],t["scope"],t["index"]
+        n=int(t["length"])
+        guarded=(k=="scx" and n<=8 or k=="ggml" and n<32)
+        assert int(t["uses_warp"])==int(not guarded)
+        for margin,name in ((0,"dual"),(2,"dual2")):
+            expected=(endpoint(k,s,i,"w32/w1",margin)=="loss" and endpoint(k,s,i,"w4/w32",margin)=="gain")
+            assert int(t[name])==int(expected)
+        assert (t["loss2"]=="1")==(endpoint(k,s,i,"always/new",2)=="loss")
+        assert (t["state"]=="loss")==(endpoint(k,s,i,"always/new",0)=="loss")
+        for u,field in (("ratio","wide"),("delta_us","delta_us")):
+            lo,hi=bounds[k,s,"joint",i,"always/new",u]
+            same(lo,t[field+"_lo"])
+            same(hi,t[field+"_hi"])
+    for t in wide:
+        k,s=t["case"],t["scope"]
+        a,b=map(str,pairs[k,"primary"])
+        for key,field,u in ((a,"a","ratio"),(b,"b","ratio"),("primary","I","I"),
+                            (a,"a_delta","delta_us"),(b,"b_delta","delta_us")):
+            lo,hi=bounds[k,s,"joint",key,"always/base",u]
+            same(lo,t[field+"_lo"])
+            same(hi,t[field+"_hi"])
+        assert int(t["a_gain"])==int(endpoint(k,s,a,"always/base",0)=="gain")
+        assert int(t["b_loss"])==int(endpoint(k,s,b,"always/base",0)=="loss")
+        assert int(t["large_I"])==int(float(t["I_lo"])>1.20)
+        assert t["a_same_as_landing"]=="1" and int(t["b_same_as_landing"])==int(k not in {"scx","ggml"})
+        assert t["b_wide_code"]!=t["b_control_code"]
+        full=all(t[x]=="1" for x in ("a_gain","b_loss","large_I"))
+        assert full==(t["conjunction"]=="support")
+    print("Reconciled the five original wide branches and 200 comparisons with actual paths")
 
 
 if __name__=="__main__":

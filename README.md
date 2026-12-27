@@ -13,6 +13,19 @@ the recorded workloads. They do not estimate a project-wide failure rate.
 - [Matched interventions in four implementations](experiments/merge/MAPPING.md) and [the FBGEMM study](work/sparse-study.pdf)
 - [Reproduce the A100 analysis](experiments/merge/RQ_EVIDENCE.md), [inspect the final queue](experiments/merge/a100_close.csv) or [browse earlier reports](analysis/merge/README.md)
 
+## RQ2 follow-up on transfer across implementations
+
+The [16-page supplement](work/rq2-transfer.pdf) tests two predictions about
+short rows and task splitting. In nine additional changes, eight met the
+controlled intervention criteria, five met the full historical prediction,
+and two reversed at the specified endpoints. These are separate tests on
+a purposive panel. A repeat and a negative control are reported separately.
+The original 18/125 result is unchanged.
+
+- Compare the [nine changes in one figure](work/transfer-evidence.pdf). Read the [English account](analysis/rq2_transfer_en.md) or the [Chinese edition with table links](analysis/rq2_transfer_zh.md).
+- Save the [offline explorer](work/rq2-transfer.html) locally to compare the original paths and interventions across 171 workloads.
+- See the [recorded plan and correction](experiments/transfer/PR_OVERLAP.md) and [reproduction guide](experiments/transfer/README.md). Run `python -m experiments.transfer.verify` to regenerate and check the 21 tables on CPU.
+
 The A100 measurements for this paper are closed. Further measurements are
 paused. The compiler stack was fixed throughout the primary comparison.
 

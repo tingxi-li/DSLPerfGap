@@ -1,0 +1,152 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 776 544" font-family="Lato, Noto Sans CJK SC, sans-serif" role="img"><title>Which workload effects transfer across implementations?</title>
+<rect x="0.000" y="0.000" width="776.000" height="544.000" fill="#ffffff" opacity="1"/>
+<text x="7.00" y="20.00" font-size="16" fill="#122b3b" font-weight="900" text-anchor="start">Nine additional upstream changes</text>
+<text x="769.00" y="20.00" font-size="14" fill="#516b7b" font-weight="700" text-anchor="end">A100    /    Primary workloads and simultaneous bounds</text>
+<line x1="0.000" y1="30.000" x2="776.000" y2="30.000" stroke="#122b3b" stroke-width="1.2"/>
+<text x="7.00" y="50.00" font-size="14" fill="#516b7b" font-weight="700" text-anchor="start">Implementation</text>
+<text x="7.00" y="70.00" font-size="13" fill="#122b3b" font-weight="700" text-anchor="start">Repository and PR</text>
+<text x="133.00" y="70.00" font-size="13" fill="#122b3b" font-weight="700" text-anchor="start">Operation</text>
+<text x="335.00" y="50.00" font-size="14" fill="#516b7b" font-weight="700" text-anchor="middle">Specified predictions</text>
+<text x="618.00" y="50.00" font-size="14" fill="#516b7b" font-weight="700" text-anchor="middle">Measured new / parent time</text>
+<text x="258.00" y="70.00" font-size="13" fill="#122b3b" font-weight="700" text-anchor="middle">Control</text>
+<text x="335.00" y="70.00" font-size="13" fill="#122b3b" font-weight="700" text-anchor="middle">Size of I</text>
+<text x="413.00" y="70.00" font-size="13" fill="#122b3b" font-weight="700" text-anchor="middle">Path test</text>
+<text x="494.00" y="70.00" font-size="13" fill="#122b3b" font-weight="700" text-anchor="middle">A</text>
+<text x="554.00" y="70.00" font-size="13" fill="#122b3b" font-weight="700" text-anchor="middle">B</text>
+<text x="613.00" y="70.00" font-size="13" fill="#122b3b" font-weight="700" text-anchor="middle">I</text>
+<text x="713.00" y="70.00" font-size="13" fill="#122b3b" font-weight="700" text-anchor="middle">Reversal</text>
+<rect x="0.000" y="80.000" width="776.000" height="24.000" fill="#e7f0f4" opacity="1"/>
+<text x="8.00" y="97.00" font-size="14" fill="#122b3b" font-weight="700" text-anchor="start">Fewer units per row    /    32 to 1 at 131,072 rows</text>
+<text x="768.00" y="97.00" font-size="13" fill="#122b3b" font-weight="700" text-anchor="end">Expected I &gt; 1.20</text>
+<text x="7.00" y="125.00" font-size="13" fill="#122b3b" font-weight="700" text-anchor="start">FERRUM #22</text>
+<text x="133.00" y="125.00" font-size="13" fill="#516b7b" font-weight="400" text-anchor="start">Softmax</text>
+<rect x="223.000" y="109.000" width="70.000" height="23.000" fill="#e5f4ee" opacity="1"/>
+<text x="258.00" y="125.00" font-size="13" fill="#00746c" font-weight="700" text-anchor="middle">Pass</text>
+<rect x="300.000" y="109.000" width="70.000" height="23.000" fill="#e5f4ee" opacity="1"/>
+<text x="335.00" y="125.00" font-size="13" fill="#00746c" font-weight="700" text-anchor="middle">Pass</text>
+<rect x="378.000" y="109.000" width="70.000" height="23.000" fill="#e5f4ee" opacity="1"/>
+<text x="413.00" y="125.00" font-size="13" fill="#00746c" font-weight="700" text-anchor="middle">Pass</text>
+<text x="494.00" y="125.00" font-size="14" fill="#122b3b" font-weight="400" text-anchor="middle">0.246</text>
+<text x="554.00" y="125.00" font-size="14" fill="#122b3b" font-weight="400" text-anchor="middle">5.889</text>
+<text x="613.00" y="125.00" font-size="14" fill="#122b3b" font-weight="700" text-anchor="middle">24.20</text>
+<text x="713.00" y="125.00" font-size="13" fill="#325a91" font-weight="700" text-anchor="middle">Observed</text>
+<line x1="0.000" y1="136.000" x2="776.000" y2="136.000" stroke="#b8c9d0" stroke-width="0.7"/>
+<text x="7.00" y="158.00" font-size="13" fill="#122b3b" font-weight="700" text-anchor="start">Luminal #713</text>
+<text x="133.00" y="158.00" font-size="13" fill="#516b7b" font-weight="400" text-anchor="start">Sum</text>
+<rect x="223.000" y="142.000" width="70.000" height="23.000" fill="#e5f4ee" opacity="1"/>
+<text x="258.00" y="158.00" font-size="13" fill="#00746c" font-weight="700" text-anchor="middle">Pass</text>
+<rect x="300.000" y="142.000" width="70.000" height="23.000" fill="#e5f4ee" opacity="1"/>
+<text x="335.00" y="158.00" font-size="13" fill="#00746c" font-weight="700" text-anchor="middle">Pass</text>
+<rect x="378.000" y="142.000" width="70.000" height="23.000" fill="#edf0f4" opacity="1"/>
+<text x="413.00" y="158.00" font-size="13" fill="#516b7b" font-weight="700" text-anchor="middle">Open</text>
+<text x="494.00" y="158.00" font-size="14" fill="#122b3b" font-weight="400" text-anchor="middle">0.884</text>
+<text x="554.00" y="158.00" font-size="14" fill="#122b3b" font-weight="400" text-anchor="middle">4.556</text>
+<text x="613.00" y="158.00" font-size="14" fill="#122b3b" font-weight="700" text-anchor="middle">5.18</text>
+<text x="713.00" y="158.00" font-size="13" fill="#516b7b" font-weight="700" text-anchor="middle">Open</text>
+<line x1="0.000" y1="169.000" x2="776.000" y2="169.000" stroke="#b8c9d0" stroke-width="0.7"/>
+<text x="7.00" y="191.00" font-size="13" fill="#122b3b" font-weight="700" text-anchor="start">Locus #334</text>
+<text x="133.00" y="191.00" font-size="13" fill="#516b7b" font-weight="400" text-anchor="start">Q8 matvec</text>
+<rect x="223.000" y="175.000" width="70.000" height="23.000" fill="#e5f4ee" opacity="1"/>
+<text x="258.00" y="191.00" font-size="13" fill="#00746c" font-weight="700" text-anchor="middle">Pass</text>
+<rect x="300.000" y="175.000" width="70.000" height="23.000" fill="#e5f4ee" opacity="1"/>
+<text x="335.00" y="191.00" font-size="13" fill="#00746c" font-weight="700" text-anchor="middle">Pass</text>
+<rect x="378.000" y="175.000" width="70.000" height="23.000" fill="#e5f4ee" opacity="1"/>
+<text x="413.00" y="191.00" font-size="13" fill="#00746c" font-weight="700" text-anchor="middle">Pass</text>
+<text x="494.00" y="191.00" font-size="14" fill="#122b3b" font-weight="400" text-anchor="middle">0.484</text>
+<text x="554.00" y="191.00" font-size="14" fill="#122b3b" font-weight="400" text-anchor="middle">5.400</text>
+<text x="613.00" y="191.00" font-size="14" fill="#122b3b" font-weight="700" text-anchor="middle">11.16</text>
+<text x="713.00" y="191.00" font-size="13" fill="#325a91" font-weight="700" text-anchor="middle">Observed</text>
+<line x1="0.000" y1="202.000" x2="776.000" y2="202.000" stroke="#b8c9d0" stroke-width="0.7"/>
+<text x="7.00" y="224.00" font-size="13" fill="#122b3b" font-weight="700" text-anchor="start">scx #176</text>
+<text x="133.00" y="224.00" font-size="13" fill="#516b7b" font-weight="400" text-anchor="start">CSR norm</text>
+<rect x="223.000" y="208.000" width="70.000" height="23.000" fill="#e5f4ee" opacity="1"/>
+<text x="258.00" y="224.00" font-size="13" fill="#00746c" font-weight="700" text-anchor="middle">Pass</text>
+<rect x="300.000" y="208.000" width="70.000" height="23.000" fill="#e5f4ee" opacity="1"/>
+<text x="335.00" y="224.00" font-size="13" fill="#00746c" font-weight="700" text-anchor="middle">Pass</text>
+<rect x="378.000" y="208.000" width="70.000" height="23.000" fill="#edf0f4" opacity="1"/>
+<text x="413.00" y="224.00" font-size="13" fill="#516b7b" font-weight="700" text-anchor="middle">Open</text>
+<text x="494.00" y="224.00" font-size="14" fill="#122b3b" font-weight="400" text-anchor="middle">0.386</text>
+<text x="554.00" y="224.00" font-size="14" fill="#122b3b" font-weight="400" text-anchor="middle">1.000</text>
+<text x="613.00" y="224.00" font-size="14" fill="#122b3b" font-weight="700" text-anchor="middle">2.57</text>
+<text x="713.00" y="224.00" font-size="13" fill="#516b7b" font-weight="700" text-anchor="middle">Excluded</text>
+<line x1="0.000" y1="235.000" x2="776.000" y2="235.000" stroke="#b8c9d0" stroke-width="0.7"/>
+<text x="7.00" y="257.00" font-size="13" fill="#122b3b" font-weight="700" text-anchor="start">llama.cpp #29425</text>
+<text x="133.00" y="257.00" font-size="13" fill="#516b7b" font-weight="400" text-anchor="start">Max pool</text>
+<rect x="223.000" y="241.000" width="70.000" height="23.000" fill="#e5f4ee" opacity="1"/>
+<text x="258.00" y="257.00" font-size="13" fill="#00746c" font-weight="700" text-anchor="middle">Pass</text>
+<rect x="300.000" y="241.000" width="70.000" height="23.000" fill="#ffefe6" opacity="1"/>
+<text x="335.00" y="257.00" font-size="13" fill="#b44218" font-weight="700" text-anchor="middle">Fail</text>
+<rect x="378.000" y="241.000" width="70.000" height="23.000" fill="#ffefe6" opacity="1"/>
+<text x="413.00" y="257.00" font-size="13" fill="#b44218" font-weight="700" text-anchor="middle">Fail</text>
+<text x="494.00" y="257.00" font-size="14" fill="#122b3b" font-weight="400" text-anchor="middle">1.093</text>
+<text x="554.00" y="257.00" font-size="14" fill="#122b3b" font-weight="400" text-anchor="middle">1.000</text>
+<text x="613.00" y="257.00" font-size="14" fill="#122b3b" font-weight="700" text-anchor="middle">0.91</text>
+<text x="713.00" y="257.00" font-size="13" fill="#516b7b" font-weight="700" text-anchor="middle">Excluded</text>
+<line x1="0.000" y1="268.000" x2="776.000" y2="268.000" stroke="#b8c9d0" stroke-width="0.7"/>
+<rect x="0.000" y="270.000" width="776.000" height="24.000" fill="#e7f0f4" opacity="1"/>
+<text x="8.00" y="287.00" font-size="14" fill="#122b3b" font-weight="700" text-anchor="start">Fewer tasks    /    512 to 16 at eight chunks each</text>
+<text x="768.00" y="287.00" font-size="13" fill="#122b3b" font-weight="700" text-anchor="end">Expected I &lt; 1/1.20</text>
+<text x="7.00" y="315.00" font-size="13" fill="#122b3b" font-weight="700" text-anchor="start">SGLang #44906</text>
+<text x="133.00" y="315.00" font-size="13" fill="#516b7b" font-weight="400" text-anchor="start">mHC</text>
+<rect x="223.000" y="299.000" width="70.000" height="23.000" fill="#e5f4ee" opacity="1"/>
+<text x="258.00" y="315.00" font-size="13" fill="#00746c" font-weight="700" text-anchor="middle">Pass</text>
+<rect x="300.000" y="299.000" width="70.000" height="23.000" fill="#e5f4ee" opacity="1"/>
+<text x="335.00" y="315.00" font-size="13" fill="#00746c" font-weight="700" text-anchor="middle">Pass</text>
+<rect x="378.000" y="299.000" width="70.000" height="23.000" fill="#e5f4ee" opacity="1"/>
+<text x="413.00" y="315.00" font-size="13" fill="#00746c" font-weight="700" text-anchor="middle">Pass</text>
+<text x="494.00" y="315.00" font-size="14" fill="#122b3b" font-weight="400" text-anchor="middle">0.996</text>
+<text x="554.00" y="315.00" font-size="14" fill="#122b3b" font-weight="400" text-anchor="middle">0.677</text>
+<text x="613.00" y="315.00" font-size="14" fill="#122b3b" font-weight="700" text-anchor="middle">0.68</text>
+<text x="713.00" y="315.00" font-size="13" fill="#516b7b" font-weight="700" text-anchor="middle">Excluded</text>
+<line x1="0.000" y1="326.000" x2="776.000" y2="326.000" stroke="#b8c9d0" stroke-width="0.7"/>
+<text x="7.00" y="348.00" font-size="13" fill="#122b3b" font-weight="700" text-anchor="start">ORT #32092</text>
+<text x="133.00" y="348.00" font-size="13" fill="#516b7b" font-weight="400" text-anchor="start">ArgMax</text>
+<rect x="223.000" y="332.000" width="70.000" height="23.000" fill="#ffefe6" opacity="1"/>
+<text x="258.00" y="348.00" font-size="13" fill="#b44218" font-weight="700" text-anchor="middle">Fail</text>
+<rect x="300.000" y="332.000" width="70.000" height="23.000" fill="#ffefe6" opacity="1"/>
+<text x="335.00" y="348.00" font-size="13" fill="#b44218" font-weight="700" text-anchor="middle">Fail</text>
+<rect x="378.000" y="332.000" width="70.000" height="23.000" fill="#ffefe6" opacity="1"/>
+<text x="413.00" y="348.00" font-size="13" fill="#b44218" font-weight="700" text-anchor="middle">Fail</text>
+<text x="494.00" y="348.00" font-size="14" fill="#122b3b" font-weight="400" text-anchor="middle">0.016</text>
+<text x="554.00" y="348.00" font-size="14" fill="#122b3b" font-weight="400" text-anchor="middle">0.028</text>
+<text x="613.00" y="348.00" font-size="14" fill="#122b3b" font-weight="700" text-anchor="middle">1.78</text>
+<text x="713.00" y="348.00" font-size="13" fill="#516b7b" font-weight="700" text-anchor="middle">Excluded</text>
+<line x1="0.000" y1="359.000" x2="776.000" y2="359.000" stroke="#b8c9d0" stroke-width="0.7"/>
+<text x="7.00" y="381.00" font-size="13" fill="#122b3b" font-weight="700" text-anchor="start">Tona #234</text>
+<text x="133.00" y="381.00" font-size="13" fill="#516b7b" font-weight="400" text-anchor="start">State*</text>
+<rect x="223.000" y="365.000" width="70.000" height="23.000" fill="#e5f4ee" opacity="1"/>
+<text x="258.00" y="381.00" font-size="13" fill="#00746c" font-weight="700" text-anchor="middle">Pass</text>
+<rect x="300.000" y="365.000" width="70.000" height="23.000" fill="#e5f4ee" opacity="1"/>
+<text x="335.00" y="381.00" font-size="13" fill="#00746c" font-weight="700" text-anchor="middle">Pass</text>
+<rect x="378.000" y="365.000" width="70.000" height="23.000" fill="#e5f4ee" opacity="1"/>
+<text x="413.00" y="381.00" font-size="13" fill="#00746c" font-weight="700" text-anchor="middle">Pass</text>
+<text x="494.00" y="381.00" font-size="14" fill="#122b3b" font-weight="400" text-anchor="middle">0.992</text>
+<text x="554.00" y="381.00" font-size="14" fill="#122b3b" font-weight="400" text-anchor="middle">0.646</text>
+<text x="613.00" y="381.00" font-size="14" fill="#122b3b" font-weight="700" text-anchor="middle">0.65</text>
+<text x="713.00" y="381.00" font-size="13" fill="#516b7b" font-weight="700" text-anchor="middle">Excluded</text>
+<line x1="0.000" y1="392.000" x2="776.000" y2="392.000" stroke="#b8c9d0" stroke-width="0.7"/>
+<text x="7.00" y="414.00" font-size="13" fill="#122b3b" font-weight="700" text-anchor="start">Foundry #21</text>
+<text x="133.00" y="414.00" font-size="13" fill="#516b7b" font-weight="400" text-anchor="start">Rank*</text>
+<rect x="223.000" y="398.000" width="70.000" height="23.000" fill="#e5f4ee" opacity="1"/>
+<text x="258.00" y="414.00" font-size="13" fill="#00746c" font-weight="700" text-anchor="middle">Pass</text>
+<rect x="300.000" y="398.000" width="70.000" height="23.000" fill="#e5f4ee" opacity="1"/>
+<text x="335.00" y="414.00" font-size="13" fill="#00746c" font-weight="700" text-anchor="middle">Pass</text>
+<rect x="378.000" y="398.000" width="70.000" height="23.000" fill="#e5f4ee" opacity="1"/>
+<text x="413.00" y="414.00" font-size="13" fill="#00746c" font-weight="700" text-anchor="middle">Pass</text>
+<text x="494.00" y="414.00" font-size="14" fill="#122b3b" font-weight="400" text-anchor="middle">0.930</text>
+<text x="554.00" y="414.00" font-size="14" fill="#122b3b" font-weight="400" text-anchor="middle">0.271</text>
+<text x="613.00" y="414.00" font-size="14" fill="#122b3b" font-weight="700" text-anchor="middle">0.29</text>
+<text x="713.00" y="414.00" font-size="13" fill="#516b7b" font-weight="700" text-anchor="middle">Excluded</text>
+<line x1="0.000" y1="425.000" x2="776.000" y2="425.000" stroke="#b8c9d0" stroke-width="0.7"/>
+<line x1="0.000" y1="427.000" x2="776.000" y2="427.000" stroke="#122b3b" stroke-width="1"/>
+<text x="7.00" y="450.00" font-size="14" fill="#122b3b" font-weight="900" text-anchor="start">Supported or observed</text>
+<text x="258.00" y="450.00" font-size="16" fill="#00746c" font-weight="900" text-anchor="middle">8 / 9</text>
+<text x="335.00" y="450.00" font-size="16" fill="#00746c" font-weight="900" text-anchor="middle">7 / 9</text>
+<text x="413.00" y="450.00" font-size="16" fill="#00746c" font-weight="900" text-anchor="middle">5 / 9</text>
+<text x="713.00" y="450.00" font-size="16" fill="#325a91" font-weight="900" text-anchor="middle">2 / 9</text>
+<line x1="0.000" y1="460.000" x2="776.000" y2="460.000" stroke="#122b3b" stroke-width="1"/>
+<text x="7.00" y="480.00" font-size="13" fill="#122b3b" font-weight="400" text-anchor="start">Control tests the schedule. The path test includes historical endpoint predictions and applicable guard checks.</text>
+<text x="7.00" y="498.00" font-size="13" fill="#122b3b" font-weight="400" text-anchor="start">I compares B to A within each block. A reversal requires a gain (&gt;1.10×) and a loss (&gt;20%) on the same change.</text>
+<text x="7.00" y="516.00" font-size="13" fill="#516b7b" font-weight="400" text-anchor="start">Open denotes an inconclusive interval. The split prediction did not require a reversal.</text>
+<text x="7.00" y="534.00" font-size="13" fill="#516b7b" font-weight="400" text-anchor="start">* Stage only. Tona covers the state update and Foundry the optional ranking step. All rows are forward calls.</text>
+</svg>
