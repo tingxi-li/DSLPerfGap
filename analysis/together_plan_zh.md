@@ -10,7 +10,7 @@
 
 ## 仓库里已有的证据
 
-[AKO4ALL 的提示](../AKO4ALL/HINTS.md#L5) 明确优先大输入。用 [A100](../ViperBench/results/profile.A100-SXM4-40GB.csv) 和 [GH200](../ViperBench/results/profile.GH200-480GB.csv) 的已有计时模拟一个决定。每个算子先在大输入上选 PyTorch、Triton、TileLang 中最快的后端。如果它比现用 PyTorch 快到指定门槛，就在小输入沿用该后端。表中的分母是通过门槛的替换数，分子是其中小输入耗时达到 PyTorch 的 1.20 倍或以上的数量。平局保留 PyTorch。
+[本仓库的实验配置](../AKO4ALL/HINTS.md#L5) 明确优先大输入。受此启发，用 ViperBench 的 [A100](../ViperBench/results/profile.A100-SXM4-40GB.csv) 和 [GH200](../ViperBench/results/profile.GH200-480GB.csv) 历史计时模拟选型，无需运行生成工具。每个算子先在大输入上选 PyTorch、Triton、TileLang 中最快的后端。如果它比现用 PyTorch 快到指定门槛，就在小输入沿用该后端。表中的分母是通过门槛的替换数，分子是其中小输入耗时达到 PyTorch 的 1.20 倍或以上的数量。平局保留 PyTorch。
 
 | GPU | 两个形状的赢家不同 | 门槛 1.00× | 门槛 1.10× | 门槛 1.25× |
 |---|---:|---:|---:|---:|
@@ -37,7 +37,7 @@
 
 **两处会影响结论的实现细节**
 
-1. [AKO4ALL](../AKO4ALL/bench/kernelbench/bench.py#L107) 在 CUDA Event 前主动扰动 L2。[ViperBench](../ViperBench/benchmark.py#L26) 预热后用主机计时并同步。单独测试缓存时，统一计时器与汇总方法，再切换是否扰动 L2。另设真实上游算子作为对照。不要直接用两套历史计时之差估算缓存效应。复用 [输入转换](../AKO4ALL/bench/kernelbench/bench.py#L268) 时保留整数索引，为各实现分配独立输出。
+1. [仓库中的优化计时脚本](../AKO4ALL/bench/kernelbench/bench.py#L107) 在 CUDA Event 前主动扰动 L2。[ViperBench](../ViperBench/benchmark.py#L26) 预热后用主机计时并同步。单独测试缓存时，统一计时器与汇总方法，再切换是否扰动 L2。另设真实上游算子作为对照。不要直接用两套历史计时之差估算缓存效应。复用 [输入转换](../AKO4ALL/bench/kernelbench/bench.py#L268) 时保留整数索引，为各实现分配独立输出。
 2. 原稿图 1 和 §IV-C 把 4.685× 解释为单次启动的融合收益。当前 [TileLang 路径](../ViperBench/linear_activation/tilelang_impl.py#L93) 包含两次权重转置与连续化、两次 GEMM 和 PyTorch 运算。[PyTorch 基线](../ViperBench/linear_activation/pytorch_impl.py#L43) 在矩阵乘前转 FP32，TileLang 的 GEMM 写出 FP16 中间结果。先核对计时版本和实际启动轨迹，并在论文形状上补数值检查。[现有测试](../ViperBench/linear_activation/test.py#L21) 只覆盖宽度 64 和 128。现阶段删除单次启动的归因。
 
 ## 怎样形成独立贡献
@@ -47,6 +47,10 @@
 1. 在现有 22 个算子上设计规则。例如改了索引访存，先回放真实 ID。改了融合边界或分配，先测原模块。改了 tile，先测尺寸边界或另一张卡。用 [已有跨卡反转](project_assessment.md) 检验只测形状的盲点。
 2. 冻结规则，再从 [SWE-KERNEL-BENCH](https://arxiv.org/abs/2612.21630) 筛选能放回原调用方的 Triton 前后版本，按项目留出验证集。它收录已合并的优化，不能据此推断全部 PR 的回归率。若保留跨语言结论，单独补外部 TileLang 改动。
 3. 在同等预算下对比单点门槛、最小加最大形状、随机补测、直接抽样真实前向及按改动选测试。计入编译、调优、采集与回放成本。用未参与选型的请求独立复测。完整前向的回归阈值根据部署容忍度和重复噪声预先确定，报告配对置信区间。不要沿用上表的算子级 20% 门槛。
-4. 按补丁报告漏检、误报、最严重漏检和 GPU 分钟。另报所选实现耗时除以同场景最快候选耗时再减一，表示错失收益。先固定候选验证测量方法，后续再固定模型、初始代码与预算，只改变 AKO4ALL 收到的计时反馈。
+4. 按补丁报告漏检、误报、最严重漏检和 GPU 分钟。另报所选实现耗时除以同场景最快候选耗时再减一，表示错失收益。让所有测试策略从同一批固定候选中选择，排除生成质量差异。主实验无需重新运行生成框架。
 
 若简单的大小形状补测已经达到同样效果，就报告其适用范围，撤下新检测方法的主张。若同形状下的误选跨项目复现，且针对性补测在相同成本下稳定减少漏检，再扩成完整的性能回归测试论文。
+
+**原稿 §III-D 的候选来源可以用一句话交代。** 将匿名占位条目 [20] 换成[上游推荐的文献](https://github.com/TongmingLAIC/AKO4ALL#citation)，在复现材料中记录实际版本、配置和[适配脚本](../AKO4ALL/prepare_kernel.py)。
+
+> For selected kernels, we used an existing LLM-based optimization tool [20] to generate variants in the original DSL, checking correctness at each iteration and prioritizing performance on large inputs.
