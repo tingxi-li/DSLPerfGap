@@ -49,6 +49,7 @@ link back to their timing blocks and clock records.
 
 - Read the [28-page Chinese report](work/ada-675.pdf) or [follow its links to the data](experiments/ada/REPORT.md).
 - Use the [offline explorer](work/ada-675.html) to compare individual boards and inspect the [excluded measurements and replacements](experiments/ada/results/tables/host_replays.csv).
+- See the [four-card clock tests](work/rtx6000/README.md) for how we chose and verified 675 MHz. These preliminary samples are excluded from the timing analysis.
 - Run `python3.12 -S -m experiments.ada.verify` for an offline check with the standard library. The [reproduction guide](experiments/ada/README.md) also covers the complete CPU analysis and a fresh GPU run.
 
 ---
