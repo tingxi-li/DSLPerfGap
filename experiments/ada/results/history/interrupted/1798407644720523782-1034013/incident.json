@@ -1,0 +1,27 @@
+{
+  "gpu": 0,
+  "uuid": "GPU-45af34ad-0c74-74d0-ef3a-652090d837ae",
+  "panel": "coat/suite",
+  "stage": "time",
+  "monitor": "monitors/GPU-45af34ad-0c74-74d0-ef3a-652090d837ae/1798407644720523782-1034013.csv.gz",
+  "reason": "monitor_interrupted",
+  "status": null,
+  "files": [
+    "source/experiments/merge/results/coat/lite_medium-0.jsonl.gz",
+    "source/experiments/merge/results/coat/lite_medium_384-0.jsonl.gz",
+    "source/experiments/merge/results/coat/lite_mini-0.jsonl.gz",
+    "source/experiments/merge/results/coat/lite_small-0.jsonl.gz",
+    "source/experiments/merge/results/coat/lite_tiny-0.jsonl.gz",
+    "source/experiments/merge/results/coat/lite_medium-1.jsonl.gz",
+    "source/experiments/merge/results/coat/lite_medium_384-1.jsonl.gz",
+    "source/experiments/merge/results/coat/lite_mini-1.jsonl.gz",
+    "source/experiments/merge/results/coat/lite_small-1.jsonl.gz",
+    "source/experiments/merge/results/coat/lite_tiny-1.jsonl.gz",
+    "source/experiments/merge/results/coat/lite_medium-2.jsonl.gz",
+    "source/experiments/merge/results/coat/lite_medium_384-2.jsonl.gz",
+    "source/experiments/merge/results/coat/lite_mini-2.jsonl.gz",
+    "source/experiments/merge/results/coat/lite_small-2.jsonl.gz",
+    "source/experiments/merge/results/coat/lite_tiny-2.jsonl.gz"
+  ],
+  "error": "Launcher session terminated (143), incomplete monitor with no completion sidecar"
+}

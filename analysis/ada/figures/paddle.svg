@@ -1,0 +1,138 @@
+<svg viewBox="0 0 680 267" xmlns="http://www.w3.org/2000/svg" font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif">
+<rect x="0" y="0" width="680" height="267" fill="#fff"/>
+<text x="4" y="19" fill="#112c43" font-size="14" font-weight="500" text-anchor="start">重放前</text>
+<text x="164" y="19" fill="#112c43" font-size="14" font-weight="500" text-anchor="end">宽度</text>
+<text x="198" y="19" fill="#475f75" font-size="13" font-weight="500" text-anchor="middle">k=1</text>
+<text x="239" y="19" fill="#475f75" font-size="13" font-weight="500" text-anchor="middle">k=2</text>
+<text x="280" y="19" fill="#475f75" font-size="13" font-weight="500" text-anchor="middle">k=3</text>
+<text x="321" y="19" fill="#475f75" font-size="13" font-weight="500" text-anchor="middle">k=4</text>
+<text x="362" y="19" fill="#475f75" font-size="13" font-weight="500" text-anchor="middle">k=5</text>
+<text x="403" y="19" fill="#475f75" font-size="13" font-weight="500" text-anchor="middle">k=6</text>
+<text x="444" y="19" fill="#475f75" font-size="13" font-weight="500" text-anchor="middle">k=7</text>
+<text x="485" y="19" fill="#475f75" font-size="13" font-weight="500" text-anchor="middle">k=8</text>
+<text x="526" y="19" fill="#475f75" font-size="13" font-weight="500" text-anchor="middle">k=9</text>
+<text x="567" y="19" fill="#475f75" font-size="13" font-weight="500" text-anchor="middle">k=25</text>
+<text x="608" y="19" fill="#475f75" font-size="13" font-weight="500" text-anchor="middle">k=32</text>
+<text x="649" y="19" fill="#475f75" font-size="13" font-weight="500" text-anchor="middle">k=64</text>
+<rect x="1" y="30" width="89" height="110" fill="#ecf3f5"/>
+<text x="45" y="90" fill="#112c43" font-size="15" font-weight="700" text-anchor="middle">另写数据</text>
+<text x="164" y="48" fill="#112c43" font-size="14" font-weight="550" text-anchor="end">8,192</text>
+<rect x="178.5" y="30" width="39" height="26" fill="#eef2f5"/>
+<rect x="219.5" y="30" width="39" height="26" fill="#eef2f5"/>
+<rect x="260.5" y="30" width="39" height="26" fill="#eef2f5"/>
+<rect x="301.5" y="30" width="39" height="26" fill="#eef2f5"/>
+<rect x="342.5" y="30" width="39" height="26" fill="#eef2f5"/>
+<rect x="383.5" y="30" width="39" height="26" fill="#eef2f5"/>
+<rect x="424.5" y="30" width="39" height="26" fill="#eef2f5"/>
+<rect x="465.5" y="30" width="39" height="26" fill="#eef2f5"/>
+<rect x="506.5" y="30" width="39" height="26" fill="#eef2f5"/>
+<rect x="547.5" y="30" width="39" height="26" fill="#eef2f5"/>
+<rect x="588.5" y="30" width="39" height="26" fill="#eef2f5"/>
+<rect x="629.5" y="30" width="39" height="26" fill="#bc4925"/>
+<text x="649" y="48" fill="#fff" font-size="13" font-weight="700" text-anchor="middle">Ada</text>
+<text x="164" y="76" fill="#112c43" font-size="14" font-weight="550" text-anchor="end">32,768</text>
+<rect x="178.5" y="58" width="39" height="26" fill="#eef2f5"/>
+<rect x="219.5" y="58" width="39" height="26" fill="#eef2f5"/>
+<rect x="260.5" y="58" width="39" height="26" fill="#eef2f5"/>
+<rect x="301.5" y="58" width="39" height="26" fill="#eef2f5"/>
+<rect x="342.5" y="58" width="39" height="26" fill="#eef2f5"/>
+<rect x="383.5" y="58" width="39" height="26" fill="#eef2f5"/>
+<rect x="424.5" y="58" width="39" height="26" fill="#eef2f5"/>
+<rect x="465.5" y="58" width="39" height="26" fill="#eef2f5"/>
+<rect x="506.5" y="58" width="39" height="26" fill="#eef2f5"/>
+<rect x="547.5" y="58" width="39" height="26" fill="#eef2f5"/>
+<rect x="588.5" y="58" width="39" height="26" fill="#eef2f5"/>
+<rect x="629.5" y="58" width="39" height="26" fill="#bc4925"/>
+<text x="649" y="76" fill="#fff" font-size="13" font-weight="700" text-anchor="middle">Ada</text>
+<text x="164" y="104" fill="#112c43" font-size="14" font-weight="550" text-anchor="end">131,072</text>
+<rect x="178.5" y="86" width="39" height="26" fill="#eef2f5"/>
+<rect x="219.5" y="86" width="39" height="26" fill="#eef2f5"/>
+<rect x="260.5" y="86" width="39" height="26" fill="#eef2f5"/>
+<rect x="301.5" y="86" width="39" height="26" fill="#bc4925"/>
+<text x="321" y="104" fill="#fff" font-size="13" font-weight="700" text-anchor="middle">Ada</text>
+<rect x="342.5" y="86" width="39" height="26" fill="#bc4925"/>
+<text x="362" y="104" fill="#fff" font-size="13" font-weight="700" text-anchor="middle">Ada</text>
+<rect x="383.5" y="86" width="39" height="26" fill="#eef2f5"/>
+<rect x="424.5" y="86" width="39" height="26" fill="#eef2f5"/>
+<rect x="465.5" y="86" width="39" height="26" fill="#eef2f5"/>
+<rect x="506.5" y="86" width="39" height="26" fill="#eef2f5"/>
+<rect x="547.5" y="86" width="39" height="26" fill="#eef2f5"/>
+<rect x="588.5" y="86" width="39" height="26" fill="#eef2f5"/>
+<rect x="629.5" y="86" width="39" height="26" fill="#eef2f5"/>
+<text x="164" y="132" fill="#112c43" font-size="14" font-weight="550" text-anchor="end">262,144</text>
+<rect x="178.5" y="114" width="39" height="26" fill="#eef2f5"/>
+<rect x="219.5" y="114" width="39" height="26" fill="#eef2f5"/>
+<rect x="260.5" y="114" width="39" height="26" fill="#eef2f5"/>
+<rect x="301.5" y="114" width="39" height="26" fill="#bc4925"/>
+<text x="321" y="132" fill="#fff" font-size="13" font-weight="700" text-anchor="middle">Ada</text>
+<rect x="342.5" y="114" width="39" height="26" fill="#525d93"/>
+<text x="362" y="132" fill="#fff" font-size="13" font-weight="700" text-anchor="middle">A100</text>
+<rect x="383.5" y="114" width="39" height="26" fill="#eef2f5"/>
+<rect x="424.5" y="114" width="39" height="26" fill="#eef2f5"/>
+<rect x="465.5" y="114" width="39" height="26" fill="#eef2f5"/>
+<rect x="506.5" y="114" width="39" height="26" fill="#eef2f5"/>
+<rect x="547.5" y="114" width="39" height="26" fill="#eef2f5"/>
+<rect x="588.5" y="114" width="39" height="26" fill="#eef2f5"/>
+<rect x="629.5" y="114" width="39" height="26" fill="#eef2f5"/>
+<rect x="1" y="153" width="89" height="110" fill="#ecf3f5"/>
+<text x="45" y="213" fill="#112c43" font-size="15" font-weight="700" text-anchor="middle">立即复用</text>
+<text x="164" y="171" fill="#112c43" font-size="14" font-weight="550" text-anchor="end">8,192</text>
+<rect x="178.5" y="153" width="39" height="26" fill="#eef2f5"/>
+<rect x="219.5" y="153" width="39" height="26" fill="#eef2f5"/>
+<rect x="260.5" y="153" width="39" height="26" fill="#eef2f5"/>
+<rect x="301.5" y="153" width="39" height="26" fill="#eef2f5"/>
+<rect x="342.5" y="153" width="39" height="26" fill="#eef2f5"/>
+<rect x="383.5" y="153" width="39" height="26" fill="#eef2f5"/>
+<rect x="424.5" y="153" width="39" height="26" fill="#eef2f5"/>
+<rect x="465.5" y="153" width="39" height="26" fill="#eef2f5"/>
+<rect x="506.5" y="153" width="39" height="26" fill="#eef2f5"/>
+<rect x="547.5" y="153" width="39" height="26" fill="#eef2f5"/>
+<rect x="588.5" y="153" width="39" height="26" fill="#eef2f5"/>
+<rect x="629.5" y="153" width="39" height="26" fill="#08736a"/>
+<text x="649" y="171" fill="#fff" font-size="13" font-weight="700" text-anchor="middle">两卡</text>
+<text x="164" y="199" fill="#112c43" font-size="14" font-weight="550" text-anchor="end">32,768</text>
+<rect x="178.5" y="181" width="39" height="26" fill="#eef2f5"/>
+<rect x="219.5" y="181" width="39" height="26" fill="#eef2f5"/>
+<rect x="260.5" y="181" width="39" height="26" fill="#eef2f5"/>
+<rect x="301.5" y="181" width="39" height="26" fill="#eef2f5"/>
+<rect x="342.5" y="181" width="39" height="26" fill="#eef2f5"/>
+<rect x="383.5" y="181" width="39" height="26" fill="#eef2f5"/>
+<rect x="424.5" y="181" width="39" height="26" fill="#eef2f5"/>
+<rect x="465.5" y="181" width="39" height="26" fill="#eef2f5"/>
+<rect x="506.5" y="181" width="39" height="26" fill="#eef2f5"/>
+<rect x="547.5" y="181" width="39" height="26" fill="#eef2f5"/>
+<rect x="588.5" y="181" width="39" height="26" fill="#eef2f5"/>
+<rect x="629.5" y="181" width="39" height="26" fill="#eef2f5"/>
+<text x="164" y="227" fill="#112c43" font-size="14" font-weight="550" text-anchor="end">131,072</text>
+<rect x="178.5" y="209" width="39" height="26" fill="#eef2f5"/>
+<rect x="219.5" y="209" width="39" height="26" fill="#eef2f5"/>
+<rect x="260.5" y="209" width="39" height="26" fill="#08736a"/>
+<text x="280" y="227" fill="#fff" font-size="13" font-weight="700" text-anchor="middle">两卡</text>
+<rect x="301.5" y="209" width="39" height="26" fill="#08736a"/>
+<text x="321" y="227" fill="#fff" font-size="13" font-weight="700" text-anchor="middle">两卡</text>
+<rect x="342.5" y="209" width="39" height="26" fill="#08736a"/>
+<text x="362" y="227" fill="#fff" font-size="13" font-weight="700" text-anchor="middle">两卡</text>
+<rect x="383.5" y="209" width="39" height="26" fill="#eef2f5"/>
+<rect x="424.5" y="209" width="39" height="26" fill="#eef2f5"/>
+<rect x="465.5" y="209" width="39" height="26" fill="#eef2f5"/>
+<rect x="506.5" y="209" width="39" height="26" fill="#eef2f5"/>
+<rect x="547.5" y="209" width="39" height="26" fill="#eef2f5"/>
+<rect x="588.5" y="209" width="39" height="26" fill="#eef2f5"/>
+<rect x="629.5" y="209" width="39" height="26" fill="#eef2f5"/>
+<text x="164" y="255" fill="#112c43" font-size="14" font-weight="550" text-anchor="end">262,144</text>
+<rect x="178.5" y="237" width="39" height="26" fill="#eef2f5"/>
+<rect x="219.5" y="237" width="39" height="26" fill="#eef2f5"/>
+<rect x="260.5" y="237" width="39" height="26" fill="#08736a"/>
+<text x="280" y="255" fill="#fff" font-size="13" font-weight="700" text-anchor="middle">两卡</text>
+<rect x="301.5" y="237" width="39" height="26" fill="#08736a"/>
+<text x="321" y="255" fill="#fff" font-size="13" font-weight="700" text-anchor="middle">两卡</text>
+<rect x="342.5" y="237" width="39" height="26" fill="#bc4925"/>
+<text x="362" y="255" fill="#fff" font-size="13" font-weight="700" text-anchor="middle">Ada</text>
+<rect x="383.5" y="237" width="39" height="26" fill="#eef2f5"/>
+<rect x="424.5" y="237" width="39" height="26" fill="#eef2f5"/>
+<rect x="465.5" y="237" width="39" height="26" fill="#eef2f5"/>
+<rect x="506.5" y="237" width="39" height="26" fill="#eef2f5"/>
+<rect x="547.5" y="237" width="39" height="26" fill="#eef2f5"/>
+<rect x="588.5" y="237" width="39" height="26" fill="#eef2f5"/>
+<rect x="629.5" y="237" width="39" height="26" fill="#eef2f5"/>
+</svg>

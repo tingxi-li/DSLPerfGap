@@ -1,0 +1,10 @@
+GPU 1 GPU-91b61ae6-d21e-485e-43b3-7505d62149b1 monitor=monitors/GPU-91b61ae6-d21e-485e-43b3-7505d62149b1/1798404591770323648-982353.csv.gz
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "/home/lxt230026/dsl-ada-675/source/experiments/ada/fixture.py", line 176, in <module>
+    run(opt.group, opt.pr, opt.run, opt.smoke)
+  File "/home/lxt230026/dsl-ada-675/source/experiments/ada/fixture.py", line 137, in run
+    assert match, (pr, q["index"], hashes, ref[q["index"]])
+           ^^^^^
+AssertionError: (70271, 67, ['06ae44ef303c91d1d5a8c9dbeaf7ffb63babc84372477d7c7c1f767b3f9cf7f3', '0804a83794e8f902962f091d057cbb380b062c73b8e113e6c70b5d7c2c3a5aa1', 'e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855'], ['d6296e56c239f7f7f7e243b8f6677cbc0be1ecde77964495134922a6ed8d5fed', '0804a83794e8f902962f091d057cbb380b062c73b8e113e6c70b5d7c2c3a5aa1', 'e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855'])

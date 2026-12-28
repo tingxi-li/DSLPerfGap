@@ -22,7 +22,12 @@ def sha(path):
 
 @lru_cache(maxsize=None)
 def source(name, digest):
-    paths = [HERE / name, HERE.parent / "pilot" / name, *(HERE/"provenance").glob("*/"+name)]
+    # Two pairs of historical files are byte-identical. The published
+    # protocol ledger names residency1 in both cases. Directory enumeration
+    # order differs across filesystems, including the Ada host's XFS volume.
+    archived = sorted((HERE/"provenance").glob("*/"+name),
+                      key=lambda p: (p.parent.name != "residency1", p))
+    paths = [HERE / name, HERE.parent / "pilot" / name, *archived]
     return next((p for p in paths if p.is_file() and sha(p) == digest), None)
 
 

@@ -1,0 +1,19 @@
+GPU 2 GPU-3ed448f2-f23a-09fc-e18b-f580523c4a3f monitor=monitors/GPU-3ed448f2-f23a-09fc-e18b-f580523c4a3f/1798435752578113454-1318298.csv.gz
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "/home/lxt230026/dsl-ada-675/source/experiments/merge/review_fix.py", line 314, in <module>
+    main(opt.run,opt.out,opt.smoke)
+  File "/home/lxt230026/dsl-ada-675/env/lib/python3.12/site-packages/torch/utils/_contextlib.py", line 120, in decorate_context
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "/home/lxt230026/dsl-ada-675/source/experiments/merge/review_fix.py", line 277, in main
+    info,modules,scheduler,source=load()
+                                  ^^^^^^
+  File "/home/lxt230026/dsl-ada-675/source/experiments/merge/review_fix.py", line 31, in load
+    info=check()
+         ^^^^^^^
+  File "/home/lxt230026/dsl-ada-675/source/experiments/merge/review_fix_source.py", line 85, in check
+    assert verified==read(ROWS)
+           ^^^^^^^^^^^^^^^^^^^^
+AssertionError

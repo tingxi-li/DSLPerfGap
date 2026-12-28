@@ -1,0 +1,20 @@
+GPU 1 GPU-91b61ae6-d21e-485e-43b3-7505d62149b1 monitor=monitors/GPU-91b61ae6-d21e-485e-43b3-7505d62149b1/1798404758590198025-985546.csv.gz
+83971 1 1 65 []
+83971 1 21 65 []
+83971 1 41 65 []
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "/home/lxt230026/dsl-ada-675/source/experiments/ada/fixture.py", line 176, in <module>
+    run(opt.group, opt.pr, opt.run, opt.smoke)
+  File "/home/lxt230026/dsl-ada-675/source/experiments/ada/fixture.py", line 160, in run
+    bench.main(SimpleNamespace(pr=pr, run=trial, smoke=False, out=RESULTS / dest))
+  File "/home/lxt230026/dsl-ada-675/source/experiments/merge/aten.py", line 230, in main
+    if not case(run,q,r,ops,args.smoke):
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/lxt230026/dsl-ada-675/source/experiments/merge/aten.py", line 153, in case
+    run.write("case",params=q,draw=draw(q,r),layout=layout,hashes=[fingerprint(x) for x in inp])
+  File "/home/lxt230026/dsl-ada-675/source/experiments/ada/fixture.py", line 153, in checked
+    assert i not in seen and actual == ref[i], (group, pr, trial, i, actual, ref[i])
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: ('aten', 83971, 1, 4, ['0131d61b06adfc3aec68ac34ae0599d643c5e7d24429de0df06cdb092b162c3a', '604eec62a79939ae630b51da811693679c5a9ed3c7fbf49e6699628ad44c1eda', '4fe7b59af6de3b665b67788cc2f99892ab827efae3a467342b3bb4e3bc8e5bfe'], ['e29522f0d3de95fb714a19721485bbe082e5abf8d104cd3bd70cfe097100eeda', '604eec62a79939ae630b51da811693679c5a9ed3c7fbf49e6699628ad44c1eda', '4fe7b59af6de3b665b67788cc2f99892ab827efae3a467342b3bb4e3bc8e5bfe'])

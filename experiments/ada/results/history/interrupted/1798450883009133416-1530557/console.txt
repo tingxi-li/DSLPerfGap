@@ -1,0 +1,22 @@
+GPU 1 GPU-91b61ae6-d21e-485e-43b3-7505d62149b1 monitor=monitors/GPU-91b61ae6-d21e-485e-43b3-7505d62149b1/1798450883009133416-1530557.csv.gz
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "/home/lxt230026/dsl-ada-675/source/experiments/merge/nms_offset.py", line 132, in <module>
+    main(cli.parse_args())
+  File "/home/lxt230026/dsl-ada-675/source/experiments/merge/nms_offset.py", line 91, in main
+    tasks=list(plan(label,args.smoke))
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/lxt230026/dsl-ada-675/source/experiments/merge/nms_offset_plan.py", line 23, in plan
+    rows=data(folder/f"{model}-{r}.jsonl.gz")
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/lxt230026/dsl-ada-675/source/experiments/merge/stats.py", line 13, in data
+    with gzip.open(path, "rt") as f:
+         ^^^^^^^^^^^^^^^^^^^^^
+  File "/home/lxt230026/.local/share/uv/python/cpython-3.12.3-linux-x86_64-gnu/lib/python3.12/gzip.py", line 61, in open
+    binary_file = GzipFile(filename, gz_mode, compresslevel)
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/lxt230026/.local/share/uv/python/cpython-3.12.3-linux-x86_64-gnu/lib/python3.12/gzip.py", line 192, in __init__
+    fileobj = self.myfileobj = builtins.open(filename, mode or 'rb')
+                               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/home/lxt230026/dsl-ada-675/source/experiments/merge/results/nms_models/lite-0.jsonl.gz'

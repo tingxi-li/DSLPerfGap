@@ -1,0 +1,18 @@
+{
+  "uuid": "GPU-91b61ae6-d21e-485e-43b3-7505d62149b1",
+  "index": 1,
+  "start": 1798424113134789153,
+  "end": 1798424114164983087,
+  "command": [
+    "/home/lxt230026/dsl-ada-675/env/bin/python",
+    "-u",
+    "-m",
+    "experiments.merge.suite",
+    "--pr",
+    "33137",
+    "--run",
+    "1"
+  ],
+  "status": 1,
+  "monitor": "monitors/GPU-91b61ae6-d21e-485e-43b3-7505d62149b1/1798424113127856249-1191397.csv.gz"
+}

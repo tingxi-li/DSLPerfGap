@@ -1,0 +1,2 @@
+merged,requested,cmake,cuda_release_flags,minimal_ndebug,compiler
+c7269ea93a473ed016904179d0592eba73a42d13,Release,cmake version 3.31.6,-O3 -DNDEBUG,1,c++ (GCC) 11.5.0 20240719 (Red Hat 11.5.0-14)

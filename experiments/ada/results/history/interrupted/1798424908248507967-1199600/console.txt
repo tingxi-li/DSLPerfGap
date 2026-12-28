@@ -1,0 +1,18 @@
+GPU 0 GPU-45af34ad-0c74-74d0-ef3a-652090d837ae monitor=monitors/GPU-45af34ad-0c74-74d0-ef3a-652090d837ae/1798424908248507967-1199600.csv.gz
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards:  50%|█████     | 1/2 [00:00<00:00,  1.08it/s]Loading checkpoint shards: 100%|██████████| 2/2 [00:01<00:00,  1.46it/s]Loading checkpoint shards: 100%|██████████| 2/2 [00:01<00:00,  1.39it/s]
+case q25_3 1 0 prefill 16
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "/home/lxt230026/dsl-ada-675/source/experiments/ada/guard.py", line 102, in <module>
+    main()
+  File "/home/lxt230026/dsl-ada-675/source/experiments/ada/guard.py", line 98, in main
+    sys.exit(run(opt.gpu, opt.command))
+             ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/lxt230026/dsl-ada-675/source/experiments/ada/guard.py", line 72, in run
+    sample(job.pid)
+  File "/home/lxt230026/dsl-ada-675/source/experiments/ada/guard.py", line 65, in sample
+    runtime.validate(snap, active=snap["util"] >= 95 and bool(pids))
+  File "/home/lxt230026/dsl-ada-675/source/experiments/ada/runtime.py", line 24, in validate
+    raise RuntimeError(f"Unsafe or contended GPU {sample}")
+RuntimeError: Unsafe or contended GPU {'sm': 675, 'gr': 675, 'mem': 9501, 'watts': 230.13, 'temp': 74, 'other': 1, 'util': 100, 'flags': 0}

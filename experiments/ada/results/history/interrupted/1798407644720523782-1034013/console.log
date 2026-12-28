@@ -1,0 +1,37 @@
+GPU 0 GPU-45af34ad-0c74-74d0-ef3a-652090d837ae monitor=monitors/GPU-45af34ad-0c74-74d0-ef3a-652090d837ae/1798407644720523782-1034013.csv.gz
+BEGIN lite_medium 0 2026-12-27T21:40:45+00:00
+start lite_medium 0 8 f16
+lite_medium 0 8 f16 complete 98.4 peak MiB 2355
+start lite_medium 0 1 f32
+lite_medium 0 1 f32 complete 86.0 peak MiB 1909
+start lite_medium 0 1 f16
+lite_medium 0 1 f16 complete 58.6 peak MiB 1735
+start lite_medium 0 8 f32
+lite_medium 0 8 f32 complete 155.2 peak MiB 3038
+END lite_medium 0 2026-12-27T21:47:30+00:00 invalid 0
+BEGIN lite_tiny 0 2026-12-27T21:47:30+00:00
+start lite_tiny 0 8 f32
+lite_tiny 0 8 f32 complete 51.9 peak MiB 1092
+start lite_tiny 0 1 f16
+lite_tiny 0 1 f16 complete 16.9 peak MiB 687
+start lite_tiny 0 8 f16
+lite_tiny 0 8 f16 complete 34.2 peak MiB 884
+start lite_tiny 0 1 f32
+lite_tiny 0 1 f32 complete 27.5 peak MiB 722
+END lite_tiny 0 2026-12-27T21:49:45+00:00 invalid 0
+BEGIN lite_mini 0 2026-12-27T21:49:45+00:00
+start lite_mini 0 1 f32
+lite_mini 0 1 f32 complete 29.3 peak MiB 745
+start lite_mini 0 8 f16
+lite_mini 0 8 f16 complete 35.2 peak MiB 900
+start lite_mini 0 8 f32
+lite_mini 0 8 f32 complete 54.1 peak MiB 1126
+start lite_mini 0 1 f16
+lite_mini 0 1 f16 complete 17.5 peak MiB 699
+END lite_mini 0 2026-12-27T21:52:05+00:00 invalid 0
+BEGIN lite_medium_384 0 2026-12-27T21:52:05+00:00
+start lite_medium_384 0 8 f32
+lite_medium_384 0 8 f32 complete 386.5 peak MiB 5558
+start lite_medium_384 0 1 f32
+lite_medium_384 0 1 f32 complete 189.2 peak MiB 2218
+start lite_medium_384 0 8 f16

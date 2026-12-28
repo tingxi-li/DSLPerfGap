@@ -1,0 +1,13 @@
+{
+  "gpu": 0,
+  "uuid": "GPU-45af34ad-0c74-74d0-ef3a-652090d837ae",
+  "panel": "bias_local/g02p",
+  "stage": "1",
+  "monitor": "monitors/GPU-45af34ad-0c74-74d0-ef3a-652090d837ae/1798421474785548329-1165770.csv.gz",
+  "reason": "busy_before_launch",
+  "status": null,
+  "files": [
+    "source/experiments/merge/results/bias_local/g02p-1.jsonl.gz"
+  ],
+  "error": "RuntimeError: Unsafe or contended GPU {'sm': 675, 'gr': 675, 'mem': 9501, 'watts': 57.51, 'temp': 60, 'other': 1, 'util': 0, 'flags': 0}"
+}

@@ -1,0 +1,26 @@
+{
+  "gpu": 1,
+  "sid": 1045288,
+  "uuid": "GPU-91b61ae6-d21e-485e-43b3-7505d62149b1",
+  "monitor": "monitors/GPU-91b61ae6-d21e-485e-43b3-7505d62149b1/1798408780109783066-1045286.csv.gz",
+  "console": "runs/gpu1/qwen-1-1798408780064732651.log",
+  "trace_last_write": 1798408883832214121,
+  "observed": 1798408924748442287,
+  "command": [
+    "/home/lxt230026/dsl-ada-675/env/bin/python",
+    "-u",
+    "-m",
+    "experiments.merge.score_path",
+    "--model",
+    "qwen",
+    "--run",
+    "1"
+  ],
+  "members": [
+    [
+      1045288,
+      "experiments.merge.score_path"
+    ]
+  ],
+  "orphaned": true
+}

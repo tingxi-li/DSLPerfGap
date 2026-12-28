@@ -1,0 +1,18 @@
+GPU 0 GPU-45af34ad-0c74-74d0-ef3a-652090d837ae monitor=monitors/GPU-45af34ad-0c74-74d0-ef3a-652090d837ae/1798418142556774645-1133831.csv.gz
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "/home/lxt230026/dsl-ada-675/source/experiments/merge/topk_switch.py", line 181, in <module>
+    main(a.run,a.smoke,a.out)
+  File "/home/lxt230026/dsl-ada-675/env/lib/python3.12/site-packages/torch/utils/_contextlib.py", line 120, in decorate_context
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "/home/lxt230026/dsl-ada-675/source/experiments/merge/topk_switch.py", line 163, in main
+    bank,keepalive=obtain(run,r,stream,handle)
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/lxt230026/dsl-ada-675/source/experiments/merge/topk_switch.py", line 77, in obtain
+    valid_node(nodes[name],*SPECIAL[name])
+  File "/home/lxt230026/dsl-ada-675/source/experiments/merge/topk_switch_design.py", line 56, in valid_node
+    assert z==dict(kind=0,kernel=symbol(b,s),status=0,grid=[1,1,1],block=[b,1,1],shared=0)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError

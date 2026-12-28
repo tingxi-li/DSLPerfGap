@@ -1,0 +1,289 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<title>A100 与 RTX 6000 Ada 的性能回归对照</title>
+<style>%%css%%</style>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <div class="kicker"><span class="signal"></span> GPU KERNEL STUDY <i></i> A100 / RTX 6000 ADA <i></i> 675 MHz</div>
+    <h1>换一张卡，同一输入还会变慢吗？</h1>
+    <p>在各自设备上比较合并前后的耗时。每个 PR 只计一次，四张 Ada 卡的结果单独保留。</p>
+    <nav aria-label="研究视图">
+      <button data-tab="main" aria-pressed="true">逐输入对照</button>
+      <button data-tab="changes">开发集筛选</button>
+      <button data-tab="alerts">首轮预警</button>
+      <button data-tab="matched">单参数反转</button>
+      <button data-tab="neighbors">公开样例</button>
+      <button data-tab="transfer">RQ2 预测</button>
+      <button data-tab="models">模型延迟</button>
+      <button data-tab="coverage">覆盖与时钟</button>
+      <button data-tab="isolation">隔离与重跑</button>
+    </nav>
+  </div>
+</header>
+<main class="wrap">
+  <noscript>请启用 JavaScript 查看本地内嵌的测量结果。</noscript>
+  <section id="main">
+    <div class="filters">
+      <label>比较范围<select id="scope">
+        <option value="frozen">固定 A100 开发集筛选</option>
+        <option value="both">两台设备都通过筛选</option>
+        <option value="common">两台设备都有完整资格</option>
+        <option value="all">全部留出输入，含不可比项</option>
+      </select></label>
+      <label class="grow">定位 PR、算子或输入<input id="find" type="search" placeholder="例如 6818、top-k、num_tokens"></label>
+      <label id="repeatLabel">四卡判定<select id="repeatFilter">
+        <option value="">全部输入</option>
+        <option value="same">四卡一致</option><option value="vary">四卡有分歧</option>
+        <option value="partLoss">仅部分卡确认回退</option>
+        <option value="loss4">四卡都回退</option><option value="gain4">四卡都加速</option>
+        <option value="reverse">四卡均与 A100 反向</option>
+      </select></label>
+      <label>显示的计时轮次<select id="round"><option value="0">验证第 1 轮</option><option value="1">验证第 2 轮</option></select></label>
+      <button id="reset" class="secondary">重置</button>
+    </div>
+    <div id="counts" class="counts" aria-live="polite"></div>
+    <div class="split">
+      <article>
+        <div class="heading"><h2>同一输入的新版 / 旧版耗时比</h2><button id="zoom" class="small" aria-pressed="false">全范围</button></div>
+        <div class="legend"><span class="dot gain">两卡均加速</span><span class="dot loss">两卡均回退</span><span class="dot reverse">回退转加速</span><span class="dot new">仅 Ada 回退</span><span class="dot rest">其他</span></div>
+        <div id="plot"></div>
+        <div class="note" id="plotNote"></div>
+      </article>
+      <div class="stack">
+        <article>
+          <div class="heading"><h2>两轮合并判定</h2><button class="small" id="clear">全部格子</button></div>
+          <p class="note">行对应 A100，列对应 Ada。点击格子查看输入。</p>
+          <div id="matrix" class="matrix"></div>
+          <div id="noPair"></div>
+        </article>
+        <article id="details" aria-live="polite"></article>
+      </div>
+    </div>
+    <article class="block">
+      <div class="heading"><h2 id="listTitle">输入清单</h2><button class="small" id="csv">导出筛选结果 CSV</button></div>
+      <div class="scroller" id="rows"></div><div id="more"></div>
+    </article>
+    <details class="block">
+      <summary>阈值、分母与复测说明</summary>
+      <p>主对照只保留两台设备都有资格，且在 A100 上通过开发集筛选的 PR。资格要求正确性检查和规定测量完整。点击“开发集筛选”可单独查看各设备的结果。全量清单还包含未通过筛选、数值检查失败、硬件资源不足和撤回的行。</p>
+      <p>图中每个点表示一条留出输入。横轴和纵轴分别是该轮 31 个新版 / 旧版配对耗时比的中位数。小于 1 代表新版更快。灰色对角线表示两台设备的相对变化相同。图中的点估计不能单独判定回退。</p>
+      <p>若两个独立验证轮次的区间下界都大于 1.20，判定回退。若上界都小于 1 / 1.10，判定加速，A–F 组还接受边界相等。其余有效输入记为“未定”，其中也包括接近持平的情况。表内数字经过舍入，判定使用原始精度。</p>
+      <p>每个 PR 先固定到一张 Ada 卡，附加复测覆盖另三张卡。四卡筛选只考虑各卡都完整可判的 PR。反向指 A100 回退而四卡均加速，或 A100 加速而四卡均回退。散点和转移表始终显示首次分配的 Ada 卡。可展开输入详情核对每张卡的计时。K 和 M 组还单独复现了原始随机张量，用于检查相同种子在两种 GPU 上生成不同输入的影响。</p>
+    </details>
+  </section>
+  <section id="changes" hidden>
+    <div id="gates"></div>
+    <article class="block">
+      <div class="heading"><h2>每个 PR 的开发集筛选与留出回退</h2><label>显示<select id="prFilter">
+        <option value="diff">设备间判定有变化</option>
+        <option value="loss">至少一台设备确认回退</option>
+        <option value="disagree">四张 Ada 卡判定有分歧</option>
+        <option value="all">全部 PR</option>
+      </select></label></div>
+      <p class="note">开发集加速比使用旧版 / 新版。至少加速 1.10 倍且单条输入的新版 / 旧版不超过 1.20 才能通过。表中“确认”要求已通过筛选，且至少一条留出输入回退。</p>
+      <div id="prs" class="scroller"></div>
+    </article>
+  </section>
+  <section id="alerts" hidden>
+    <div class="filters">
+      <label class="grow">首轮预警设备 → 后两轮验证设备<select id="alertPlan">
+        <option value="frozen_a100_ada">A100 → Ada · 固定 A100 筛选</option>
+        <option value="frozen_ada_ada">Ada → Ada · 固定 A100 筛选</option>
+        <option value="frozen_a100_a100">A100 → A100 · 固定 A100 筛选</option>
+        <option value="frozen_ada_a100">Ada → A100 · 固定 A100 筛选</option>
+        <option value="own_ada_ada">Ada → Ada · 本机筛选</option>
+        <option value="own_a100_a100">A100 → A100 · 本机筛选</option>
+      </select></label>
+      <label>首轮增时超过<select id="alertCap">
+        <option>0%</option><option>5%</option><option>10%</option><option>15%</option>
+        <option selected>20%</option><option>25%</option><option>50%</option><option>100%</option>
+      </select></label>
+      <button id="alertReset" class="secondary">重置</button>
+    </div>
+    <div class="counts" id="alertStats" aria-live="polite"></div>
+    <article>
+      <h2>预警线如何影响漏报？</h2>
+      <p class="note">点选一行改变预警线。首轮只看每条留出输入的新版 / 旧版中位耗时比。后两轮仍要求两个区间下界均大于 1.20 才确认回退。同一 PR 的其他输入可能触发预警，因此漏报输入不一定意味着漏报整个 PR。</p>
+      <div class="scroller" id="alertCurve"></div>
+      <p id="alertNote" class="note"></p>
+    </article>
+    <article class="block">
+      <div class="heading"><h2 id="alertTitle">逐条核对</h2>
+        <label>显示<select id="alertKind">
+          <option value="miss">漏报的回退输入</option>
+          <option value="other">报警后未确认回退</option>
+          <option value="hit">报警且确认回退</option>
+          <option value="any">全部报警或确认回退</option>
+        </select></label>
+        <button class="small" id="alertCSV">导出 CSV</button>
+      </div>
+      <p class="note">点击输入查看参数与区间。两轮上界均不超过 1.20 时，记为排除超过 20% 的回退。既未确认又无法排除的输入记为未定。</p>
+      <div class="scroller" id="alertRows"></div>
+    </article>
+  </section>
+  <section id="matched" hidden>
+    <div class="filters">
+      <label>比较范围<select id="pairScope">
+        <option value="frozen">固定 A100 开发集筛选</option>
+        <option value="both">两台设备都通过筛选</option>
+        <option value="common">两台设备都有完整资格</option>
+      </select></label>
+      <label>判据<select id="pairMetric">
+        <option value="flip">一端加速，一端回退</option>
+        <option value="stable">同时区间仍有反转</option>
+        <option value="sensitive">耗时比相差超过 20%</option>
+      </select></label>
+      <label class="grow">定位 PR、算子或参数<input type="search" id="pairFind" placeholder="例如 3510、prefix、shape"></label>
+      <button class="secondary" id="pairReset">重置</button>
+    </div>
+    <div class="counts" id="pairCounts" aria-live="polite"></div>
+    <article>
+      <div class="heading"><h2>只改一个标量的留出输入</h2>
+        <label>满足判据的设备<select id="pairShow">
+          <option value="either">至少一台</option><option value="same">双方同向</option>
+          <option value="opposite">双方反向</option><option value="left">仅 A100</option>
+          <option value="right">仅 Ada</option><option value="all">全部输入对</option>
+        </select></label>
+        <button id="pairCSV" class="small">导出 CSV</button>
+      </div>
+      <p class="note">每对输入来自同一 PR。点击编号可回看两轮测量。按编号从小到大排列，箭头对应两端的普通区间判定。符合所选判据的设备标有 ●。同一输入可以参与多对比较。</p>
+      <p class="note" id="pairExplanation"></p>
+      <div class="scroller" id="pairRows"></div>
+      <div id="pairMore"></div>
+    </article>
+  </section>
+  <section id="neighbors" hidden>
+    <div class="filters">
+      <label>公开基准筛选<select id="editScope">
+        <option value="all">固定 A100 的 17 个 PR</option>
+        <option value="pass">两台设备复测都通过</option>
+        <option value="fail">Ada 复测未通过</option>
+      </select></label>
+      <label>整数改动<select id="editKind">
+        <option value="all">全部改动</option><option value="unit">只增减 1</option>
+        <option value="shape">张量尺寸</option><option value="arity">k 或重复次数</option>
+      </select></label>
+      <label class="grow">定位 PR 或参数<input type="search" id="editFind" placeholder="例如 77098 m=1024 n=40960"></label>
+      <button id="editReset" class="secondary">重置</button>
+    </div>
+    <div class="counts" id="editCounts" aria-live="polite"></div>
+    <article>
+      <div class="heading"><h2>从公开输入出发，只改一个整数</h2>
+        <label>查看路径<select id="editMetric">
+          <option value="loss">改后回退</option><option value="reversal">从加速到回退</option>
+          <option value="joint_reversal">同时区间仍反转</option><option value="all">全部路径</option>
+        </select></label>
+        <label>满足条件的设备<select id="editDevice">
+          <option value="either">至少一台</option><option value="both">两台</option>
+          <option value="left">仅 A100</option><option value="right">仅 Ada</option>
+        </select></label>
+        <button id="editCSV" class="small">导出 CSV</button>
+      </div>
+      <p class="note">上方统计按修改后的输入去重。下表逐条列出修改路径，● 标记满足条件的设备。反转要求公开报告加速至少 1.10 倍，起点复测确认加速，终点确认增时超过 20%。点击参数可核对区间。</p>
+      <div id="editInspect" aria-live="polite"></div>
+      <p class="note" id="editCaption"></p>
+      <div class="scroller" id="editRows"></div>
+      <div id="editMore"></div>
+    </article>
+  </section>
+  <section id="transfer" hidden>
+    <h2>跨实现预测 · 主组 9 个变更</h2>
+    <p class="sub">GPU 1 是预先指定的 Ada 主卡。点击一行可查看 4 张卡的判定及该实现的每个输入。复测和负对照单列。</p>
+    <div class="counts" id="predictions"></div>
+    <article>
+      <div class="scroller" id="rq"></div>
+      <p class="note">箭头左侧为 A100，右侧为 Ada 主卡。四项检验各有独立条件。</p>
+    </article>
+    <article class="block">
+      <div class="heading"><h2 id="caseTitle"></h2><label>输入计时场景<select id="mode">
+        <option value="evict">缓存驱逐后</option><option value="immediate">紧接上次调用</option></select></label></div>
+      <div id="caseDetail"></div>
+    </article>
+  </section>
+  <section id="models" hidden>
+    <div class="filters">
+      <label>研究范围<select id="modelPanel">
+        <option value="models">首批模型 · 281 项</option>
+        <option value="later_models">后续模型 · 314 项</option>
+      </select></label>
+      <label>全部替换后的延迟<select id="modelFilter">
+        <option value="endpoint">共同可比，含未定</option>
+        <option value="changed">双方判定不同</option>
+        <option value="opposite">加速与变慢互换</option>
+        <option value="slower">至少一方变慢</option>
+        <option value="unavailable">Ada 共享内存不足</option>
+        <option value="all">全部，含排除项</option>
+      </select></label>
+      <label class="grow">定位 PR、模型或请求<input type="search" id="modelFind" placeholder="例如 1112、resnet、batch=16"></label>
+      <button id="modelReset">重置</button>
+    </div>
+    <div class="counts" id="modelCounts"></div>
+    <article id="modelDetail"></article>
+    <article class="block">
+      <div class="heading"><h2 id="modelTitle"></h2><button class="small" id="modelCSV">导出筛选结果 CSV</button></div>
+      <p class="note">点击模型查看该请求的三种计时范围。整模以两份全旧基线的验证区间为准。首批按原始表中的双基线判定统计，后续表还要求局部和单处测量通过检查。不同配置可能来自同一 PR。</p>
+      <div class="scroller" id="modelRows"></div>
+    </article>
+  </section>
+  <section id="coverage" hidden>
+    <h2>物理显卡与实测频率</h2>
+    <article class="block">
+      <div id="hardware" class="scroller"></div>
+      <p class="note">每个进程只看到一张物理卡。监控时长包含启动、预热和正确性检查。图形和 SM 时钟由用户锁定在 675 MHz，实验未改频。温度和功率为外部监控观测值。</p>
+      <p class="note">两列读数分别列出通过显存频率检查的高负载点数与全部点数。监控约每 200 毫秒采样一次，进程内另在测量事件中记录。两者分别检查，不合并计数。高负载指利用率至少 95%，外部监控还要求有计算进程。这些点的显存频率均为 9,501 MHz。</p>
+    </article>
+    <article class="block" id="clockBlock" hidden>
+      <div class="heading"><h2>时钟与功率异常的处理</h2><button class="small" id="clockCSV">导出异常与复测 CSV</button></div>
+      <p class="note">表中每行是一次被排除的尝试。任务启动前检测到功率限制时没有运行计时。若一项任务被排除多次，各行指向同一次合格复测。导出可查被排除和正式复测的监控编号。</p>
+      <div class="scroller" id="clockRows"></div>
+    </article>
+    <article class="block">
+      <div class="heading"><h2>跨设备键的覆盖范围</h2><label>所用记录<select id="panelScope">
+        <option value="all">全部行</option><option value="primary">有主选择器的表 · 仅主行</option></select></label></div>
+      <p class="note">一行可以是输入、模型、执行阶段或对照。各表的单位不同，不能把它们相加作为独立 PR 数。点击表名可展开原始标签的转移次数。</p>
+      <div class="scroller" id="panels"></div>
+      <div id="panelDetail"></div>
+    </article>
+  </section>
+  <section id="isolation" hidden>
+    <div class="filters">
+      <label>全机排除区间 · UTC<select id="hostWindow"><option value="">全部区间</option></select></label>
+      <label>测量所在卡<select id="hostGPU"><option value="">全部显卡</option>
+        <option value="0">GPU 0</option><option value="1">GPU 1</option>
+        <option value="2">GPU 2</option><option value="3">GPU 3</option>
+      </select></label>
+      <label>排除原因<select id="hostReason">
+        <option value="">全部原因</option><option value="foreign_compute">本卡检测到其他进程</option>
+        <option value="host_overlap">仅有全机时间重叠</option>
+      </select></label>
+      <button id="hostReset">重置</button>
+    </div>
+    <div class="counts" id="hostCounts" aria-live="polite"></div>
+    <article>
+      <div class="heading"><h2>被排除的尝试与最终复测</h2><button class="small" id="hostCSV">导出筛选结果 CSV</button></div>
+      <div class="legend"><span class="dot loss">本卡中止</span><span class="dot new">同机重叠</span>
+        <span class="dot gain">正式复测</span><span class="dot reverse">全机排除区间</span></div>
+      <p class="note">每行对应一次排除的一个输出。点选任务查看原始路径与监控编号。同一路径可能被排除多次，最终文件只保留一次。横条表示进程起止时间，极短任务显示为细线。点击导出可查纳秒时间戳。</p>
+      <div id="hostDetail" aria-live="polite"></div>
+      <div class="scroller" id="hostRows"></div>
+    </article>
+    <article class="block">
+      <h2>外部进程与保守排除区间</h2>
+      <p class="note">区间从受影响卡上最后一次干净采样或被拒启动算起，到各受影响卡下一次监控确认空闲为止。检测到占用时，只终止本实验的进程。在其他卡上与该区间相交的完整任务也全部重新执行。表中只列外部占用，未包含本实验刚退出的进程。</p>
+      <div class="scroller" id="hostWindows"></div>
+      <p class="note" id="hostWatch"></p>
+    </article>
+  </section>
+</main>
+<footer class="wrap"><span>基线版本 <code id="sha"></code></span><span>数据全部内嵌 · 无网络请求 · 外部链接仅指向原始 PR</span></footer>
+<script id="data" type="application/json">%%data%%</script>
+<script>%%js%%</script>
+</body>
+</html>
+

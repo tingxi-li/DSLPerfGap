@@ -1,0 +1,26 @@
+GPU 0 GPU-45af34ad-0c74-74d0-ef3a-652090d837ae monitor=monitors/GPU-45af34ad-0c74-74d0-ef3a-652090d837ae/1798402057780109470-945188.csv.gz
+BEGIN {'study': 'bnb_scope', 'name': '1949-q3', 'run': 1, 'smoke': False, 'start': '2026-12-27T20:07:37+00:00'}
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "/home/lxt230026/dsl-ada-675/source/experiments/merge/bnb_scope.py", line 301, in <module>
+    main(p.parse_args())
+  File "/home/lxt230026/dsl-ada-675/env/lib/python3.12/site-packages/torch/utils/_contextlib.py", line 120, in decorate_context
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "/home/lxt230026/dsl-ada-675/source/experiments/merge/bnb_scope.py", line 264, in main
+    raw=data(args.out/f"{name}-0.jsonl.gz")
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/lxt230026/dsl-ada-675/source/experiments/merge/stats.py", line 16, in data
+    assert records[0]["kind"] == "env" and records[-1]["kind"] == "done", path
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: /home/lxt230026/dsl-ada-675/source/experiments/merge/results/bnb_scope/1949-q3-0.jsonl.gz
+END {'study': 'bnb_scope', 'name': '1949-q3', 'run': 1, 'smoke': False, 'start': '2026-12-27T20:07:37+00:00', 'exit': 1, 'elapsed_s': 1.817, 'error': "RuntimeError('failed /home/lxt230026/dsl-ada-675/source/experiments/merge/results/bnb_scope/1949-q3-1.jsonl.gz')"}
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "/home/lxt230026/dsl-ada-675/source/experiments/merge/extras.py", line 76, in <module>
+    main(p.parse_args())
+  File "/home/lxt230026/dsl-ada-675/source/experiments/merge/extras.py", line 65, in main
+    raise RuntimeError(failures)
+RuntimeError: [('bnb_scope', '1949-q3', 1, "RuntimeError('failed /home/lxt230026/dsl-ada-675/source/experiments/merge/results/bnb_scope/1949-q3-1.jsonl.gz')")]

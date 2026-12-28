@@ -1,0 +1,29 @@
+GPU 2 GPU-3ed448f2-f23a-09fc-e18b-f580523c4a3f monitor=monitors/GPU-3ed448f2-f23a-09fc-e18b-f580523c4a3f/1798420744720931915-1158019.csv.gz
+q3 1 full 0 1612 5.14 0
+q3 1 full 100 2753 64.11 0
+q3 1 full 200 3020 122.37 0
+q3 1 full 300 5291 182.19 0
+q3 1 full 400 3667 241.07 0
+q3 1 full 500 1140 300.97 0
+q3 1 full 600 6998 359.45 0
+q3 1 full 700 7462 418.34 0
+q3 1 full 800 1025 477.67 0
+q3 1 full 900 2010 536.34 1
+q3 1 full 1000 2496 595.5 1
+q3 1 full 1100 1347 654.23 1
+q3 1 full 1200 7243 713.53 1
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "/home/lxt230026/dsl-ada-675/source/experiments/ada/guard.py", line 102, in <module>
+    main()
+  File "/home/lxt230026/dsl-ada-675/source/experiments/ada/guard.py", line 98, in main
+    sys.exit(run(opt.gpu, opt.command))
+             ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/lxt230026/dsl-ada-675/source/experiments/ada/guard.py", line 72, in run
+    sample(job.pid)
+  File "/home/lxt230026/dsl-ada-675/source/experiments/ada/guard.py", line 65, in sample
+    runtime.validate(snap, active=snap["util"] >= 95 and bool(pids))
+  File "/home/lxt230026/dsl-ada-675/source/experiments/ada/runtime.py", line 24, in validate
+    raise RuntimeError(f"Unsafe or contended GPU {sample}")
+RuntimeError: Unsafe or contended GPU {'sm': 675, 'gr': 675, 'mem': 9501, 'watts': 105.39, 'temp': 67, 'other': 1, 'util': 100, 'flags': 0}

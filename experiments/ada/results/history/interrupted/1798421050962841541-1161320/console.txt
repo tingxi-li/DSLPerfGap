@@ -1,0 +1,36 @@
+GPU 1 GPU-91b61ae6-d21e-485e-43b3-7505d62149b1 monitor=monitors/GPU-91b61ae6-d21e-485e-43b3-7505d62149b1/1798421050962841541-1161320.csv.gz
+Begin {'model': 'unet', 'pr': 1112, 'run': 1, 'size': 32, 'batch': 1}
+Request unet 32 1 0 20.03
+Request unet 32 1 1 35.88
+Request unet 32 1 2 51.74
+Request unet 32 1 3 67.6
+Request unet 32 1 4 83.46
+Request unet 32 1 5 99.31
+Request unet 32 1 6 115.17
+Request unet 32 1 7 131.03
+Request unet 32 1 8 146.88
+Request unet 32 1 9 162.74
+Request unet 32 1 10 178.6
+Begin {'model': 'unet', 'pr': 1112, 'run': 1, 'size': 32, 'batch': 16}
+Request unet 32 16 0 35.62
+Request unet 32 16 1 65.64
+Request unet 32 16 2 95.66
+Request unet 32 16 3 125.68
+Request unet 32 16 4 155.7
+Request unet 32 16 5 185.72
+Request unet 32 16 6 215.74
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "/home/lxt230026/dsl-ada-675/source/experiments/ada/guard.py", line 102, in <module>
+    main()
+  File "/home/lxt230026/dsl-ada-675/source/experiments/ada/guard.py", line 98, in main
+    sys.exit(run(opt.gpu, opt.command))
+             ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/lxt230026/dsl-ada-675/source/experiments/ada/guard.py", line 72, in run
+    sample(job.pid)
+  File "/home/lxt230026/dsl-ada-675/source/experiments/ada/guard.py", line 65, in sample
+    runtime.validate(snap, active=snap["util"] >= 95 and bool(pids))
+  File "/home/lxt230026/dsl-ada-675/source/experiments/ada/runtime.py", line 24, in validate
+    raise RuntimeError(f"Unsafe or contended GPU {sample}")
+RuntimeError: Unsafe or contended GPU {'sm': 675, 'gr': 675, 'mem': 9501, 'watts': 149.91, 'temp': 75, 'other': 1, 'util': 100, 'flags': 0}

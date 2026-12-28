@@ -1,0 +1,18 @@
+GPU 0 GPU-45af34ad-0c74-74d0-ef3a-652090d837ae monitor=monitors/GPU-45af34ad-0c74-74d0-ef3a-652090d837ae/1798415648064472022-1106068.csv.gz
+start cap 1 new ['perf', '-b', 'CUDA0', '-o', 'TOP_K', '--output', 'sql', '-p', 'ne=\\[(?:(?:520|1000|2048|3000|4096),(?:2|16|32|48|64|128|256|512),1,1\\],k=16,|151936,1,1,1\\],k=(?:20|40),)']
+finished 127 new 0 0.001 -graphs/new/build/bin/test-1024: error while loading shared libraries: libcudart.so.12: cannot open shared object file: No such file or directory
+
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "/home/lxt230026/dsl-ada-675/source/experiments/merge/topk.py", line 181, in <module>
+    main(p.parse_args())
+  File "/home/lxt230026/dsl-ada-675/env/lib/python3.12/site-packages/torch/utils/_contextlib.py", line 120, in decorate_context
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "/home/lxt230026/dsl-ada-675/source/experiments/merge/topk.py", line 171, in main
+    native(run,mode,trial,args.smoke)
+  File "/home/lxt230026/dsl-ada-675/source/experiments/merge/topk.py", line 62, in native
+    assert n>0
+           ^^^
+AssertionError

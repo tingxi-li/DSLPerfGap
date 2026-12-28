@@ -1,0 +1,4 @@
+arm,series,id,url,pr,operation,level,basis,dev_source,planned,complete,valid,admitted,repeated,confirmed,confirmed_inputs,held,confirmed_repeat,ci_runs,ci_success,job_match_success
+F,replication,368,https://github.com/fla-org/flash-linear-attention/pull/368,368,l2norm,-,-,grid,13,1,13,0,0,0,0,0,0,,,
+F,replication,371,https://github.com/fla-org/flash-linear-attention/pull/371,371,group normalization,-,-,grid,13,1,13,0,0,0,0,0,0,,,
+F,replication,1746,https://github.com/bitsandbytes-foundation/bitsandbytes/pull/1746,1746,4bit dequantization,both,gain,dimensions,13,1,13,1,1,0,0,12,0,,,

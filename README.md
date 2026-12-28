@@ -26,8 +26,30 @@ The original 18/125 result is unchanged.
 - Save the [offline explorer](work/rq2-transfer.html) locally to compare the original paths and interventions across 171 workloads.
 - See the [recorded plan and correction](experiments/transfer/PR_OVERLAP.md) and [reproduction guide](experiments/transfer/README.md). Run `python -m experiments.transfer.verify` to regenerate and check the 21 tables on CPU.
 
-The A100 measurements for this paper are closed. Further measurements are
-paused. The compiler stack was fixed throughout the primary comparison.
+The A100 measurements for this paper are closed. The remaining A100 queue
+is paused. The compiler stack was fixed throughout the primary comparison.
+
+## Replication on four RTX 6000 Ada GPUs
+
+The [SM89 replication](experiments/ada/README.md) runs at a user-set
+675 MHz graphics and SM clock. It keeps the A100 archive intact, matches
+inputs by their original identifiers and checks eligibility on each device.
+With each device's own development screen, 14 of 121 changes regressed on
+Ada and 18 of 125 regressed on A100. Holding the A100 screen fixed on the
+123 jointly eligible changes gives 1,507 matched held-out inputs. Of the
+34 A100 regressions, 25 recurred, four became speedups and five were
+inconclusive on Ada. Twelve other inputs regressed on Ada.
+
+Each change kept its original board assignment for that comparison. In
+[separate replays](experiments/ada/BOARD_REPEATS.md), all four cards
+confirmed the same 14 regressions under their own screens. GPU 3 confirmed
+two more. With the A100 screen fixed, the four cards agreed on 1,471 of
+1,507 input labels. The [four inputs with differing regression decisions](experiments/ada/results/tables/replica_boundaries.csv)
+link back to their timing blocks and clock records.
+
+- Read the [28-page Chinese report](work/ada-675.pdf) or [follow its links to the data](experiments/ada/REPORT.md).
+- Use the [offline explorer](work/ada-675.html) to compare individual boards and inspect the [excluded measurements and replacements](experiments/ada/results/tables/host_replays.csv).
+- Run `python3.12 -S -m experiments.ada.verify` for an offline check with the standard library. The [reproduction guide](experiments/ada/README.md) also covers the complete CPU analysis and a fresh GPU run.
 
 ---
 

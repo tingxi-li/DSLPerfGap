@@ -1,0 +1,26 @@
+{
+  "gpu": 0,
+  "sid": 1034015,
+  "uuid": "GPU-45af34ad-0c74-74d0-ef3a-652090d837ae",
+  "monitor": "monitors/GPU-45af34ad-0c74-74d0-ef3a-652090d837ae/1798407644720523782-1034013.csv.gz",
+  "console": "runs/gpu0/lite_medium-0-1798407644673349721.log",
+  "trace_last_write": 1798408883881213927,
+  "observed": 1798408924742695398,
+  "command": [
+    "/home/lxt230026/dsl-ada-675/env/bin/python",
+    "-u",
+    "-m",
+    "experiments.merge.coat_suite"
+  ],
+  "members": [
+    [
+      1034015,
+      "experiments.merge.coat_suite"
+    ],
+    [
+      1040349,
+      "experiments.merge.coat"
+    ]
+  ],
+  "orphaned": true
+}

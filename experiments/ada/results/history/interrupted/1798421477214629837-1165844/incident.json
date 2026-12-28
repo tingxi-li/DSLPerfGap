@@ -1,0 +1,13 @@
+{
+  "gpu": 3,
+  "uuid": "GPU-eafdd6ce-8857-40fd-f494-47a7240bf6b5",
+  "panel": "author_orders/77098-path",
+  "stage": "2",
+  "monitor": "monitors/GPU-eafdd6ce-8857-40fd-f494-47a7240bf6b5/1798421477214629837-1165844.csv.gz",
+  "reason": "busy_before_launch",
+  "status": null,
+  "files": [
+    "source/experiments/merge/results/author_orders/77098-2-path.jsonl.gz"
+  ],
+  "error": "RuntimeError: Unsafe or contended GPU {'sm': 675, 'gr': 675, 'mem': 9501, 'watts': 97.28, 'temp': 67, 'other': 1, 'util': 21, 'flags': 0}"
+}

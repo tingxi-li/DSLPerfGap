@@ -1,0 +1,41 @@
+GPU 0 GPU-45af34ad-0c74-74d0-ef3a-652090d837ae monitor=monitors/GPU-45af34ad-0c74-74d0-ef3a-652090d837ae/1798420796160823230-1158585.csv.gz
+g06n 2 f32 1 76 / 76 seconds 48.94 {'ready': 755}
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "/home/lxt230026/dsl-ada-675/source/experiments/merge/vtrace.py", line 151, in <module>
+    main(a.model,a.run,a.smoke,a.out)
+  File "/home/lxt230026/dsl-ada-675/env/lib/python3.12/site-packages/torch/utils/_contextlib.py", line 120, in decorate_context
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "/home/lxt230026/dsl-ada-675/source/experiments/merge/vtrace.py", line 137, in main
+    observe_settings(run,model,r,dt,b,net,xs[0],smoke,stream,handle,statuses)
+  File "/home/lxt230026/dsl-ada-675/source/experiments/merge/vtrace.py", line 110, in observe_settings
+    workload(run,group,site,tests,observed,r,dt,b,smoke,stream,handle,counters)
+  File "/home/lxt230026/dsl-ada-675/source/experiments/merge/vtrace.py", line 75, in workload
+    replay(run,config(site,pr,dt,b),inputs,handle,stream,smoke,counters)
+  File "/home/lxt230026/dsl-ada-675/source/experiments/merge/vtrace.py", line 52, in replay
+    run.bench(funcs,phase,prep=PHASES[phase],blocks=31)
+  File "/home/lxt230026/dsl-ada-675/source/experiments/pilot/common.py", line 132, in bench
+    order=schedule, wall_s=t1-t0, hw=telemetry(), **tags)
+                                     ^^^^^^^^^^^
+  File "/home/lxt230026/dsl-ada-675/source/experiments/ada/runtime.py", line 56, in telemetry
+    validate(sample)
+  File "/home/lxt230026/dsl-ada-675/source/experiments/ada/runtime.py", line 24, in validate
+    raise RuntimeError(f"Unsafe or contended GPU {sample}")
+RuntimeError: Unsafe or contended GPU {'sm': 675, 'gr': 675, 'mem': 9501, 'watts': 228.18, 'temp': 77, 'other': 0, 'util': 100, 'flags': 4}
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "/home/lxt230026/dsl-ada-675/source/experiments/ada/guard.py", line 102, in <module>
+    main()
+  File "/home/lxt230026/dsl-ada-675/source/experiments/ada/guard.py", line 98, in main
+    sys.exit(run(opt.gpu, opt.command))
+             ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/lxt230026/dsl-ada-675/source/experiments/ada/guard.py", line 72, in run
+    sample(job.pid)
+  File "/home/lxt230026/dsl-ada-675/source/experiments/ada/guard.py", line 65, in sample
+    runtime.validate(snap, active=snap["util"] >= 95 and bool(pids))
+  File "/home/lxt230026/dsl-ada-675/source/experiments/ada/runtime.py", line 24, in validate
+    raise RuntimeError(f"Unsafe or contended GPU {sample}")
+RuntimeError: Unsafe or contended GPU {'sm': 675, 'gr': 675, 'mem': 9501, 'watts': 228.18, 'temp': 77, 'other': 0, 'util': 100, 'flags': 4}

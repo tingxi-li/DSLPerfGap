@@ -1,0 +1,22 @@
+<svg viewBox="0 0 680 146" xmlns="http://www.w3.org/2000/svg" font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif">
+<rect x="0" y="0" width="680" height="146" fill="#fff"/>
+<text x="9" y="30" fill="#112c43" font-size="14" font-weight="500" text-anchor="start">A100 的回退</text>
+<text x="9" y="58" fill="#112c43" font-size="18" font-weight="750" text-anchor="start">34 条</text>
+<rect x="138" y="13" width="338.0" height="28" fill="#bc4925"/>
+<text x="308.0" y="33" fill="white" font-size="16" font-weight="700" text-anchor="middle">25</text>
+<text x="308.0" y="60" fill="#475f75" font-size="12" font-weight="500" text-anchor="middle">两边均回退</text>
+<rect x="478.0" y="13" width="66.0" height="28" fill="#71869b"/>
+<text x="512.0" y="33" fill="white" font-size="16" font-weight="700" text-anchor="middle">5</text>
+<text x="512.0" y="60" fill="#475f75" font-size="12" font-weight="500" text-anchor="middle">Ada 未定</text>
+<rect x="546.0" y="13" width="52.4" height="28" fill="#08736a"/>
+<text x="573.2" y="33" fill="white" font-size="16" font-weight="700" text-anchor="middle">4</text>
+<text x="573.2" y="60" fill="#475f75" font-size="12" font-weight="500" text-anchor="middle">Ada 加速</text>
+<text x="9" y="103" fill="#112c43" font-size="14" font-weight="500" text-anchor="start">Ada 的回退</text>
+<text x="9" y="131" fill="#112c43" font-size="18" font-weight="750" text-anchor="start">37 条</text>
+<rect x="138" y="86" width="338.0" height="28" fill="#bc4925"/>
+<text x="308.0" y="106" fill="white" font-size="16" font-weight="700" text-anchor="middle">25</text>
+<text x="308.0" y="133" fill="#475f75" font-size="12" font-weight="500" text-anchor="middle">两边均回退</text>
+<rect x="478.0" y="86" width="161.2" height="28" fill="#71869b"/>
+<text x="559.6" y="106" fill="white" font-size="16" font-weight="700" text-anchor="middle">12</text>
+<text x="559.6" y="133" fill="#475f75" font-size="12" font-weight="500" text-anchor="middle">A100 未定</text>
+</svg>

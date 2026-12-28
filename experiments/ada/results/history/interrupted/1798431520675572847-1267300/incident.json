@@ -1,0 +1,13 @@
+{
+  "gpu": 0,
+  "uuid": "GPU-45af34ad-0c74-74d0-ef3a-652090d837ae",
+  "panel": "bias_full/g06p",
+  "stage": "0",
+  "monitor": "monitors/GPU-45af34ad-0c74-74d0-ef3a-652090d837ae/1798431520675572847-1267300.csv.gz",
+  "reason": "bias_local_dependency",
+  "status": 1,
+  "files": [
+    "source/experiments/merge/results/bias_full/g06p-0.jsonl.gz"
+  ],
+  "error": "FileNotFoundError: [Errno 2] No such file or directory: '/home/lxt230026/dsl-ada-675/source/experiments/merge/results/bias_local/g06p-0.jsonl.gz'"
+}

@@ -1,0 +1,67 @@
+case,family,stratum,repo,pr,extra,fresh,scope,absolute,settings,gains,losses,reversal,same_m_reversal,fast_ids,slow_ids
+ferrum,L,packed,pratikacharya1234/FERRUM,22,1,1,evict,0,20,10,8,1,131072 262144,5 6 7 8 9 10 13 14 17 18,0 1 2 3 4 11 12 19
+ferrum,L,packed,pratikacharya1234/FERRUM,22,1,1,evict,2,20,10,8,1,131072 262144,5 6 7 8 9 10 13 14 17 18,0 1 2 3 4 11 12 19
+ferrum,L,packed,pratikacharya1234/FERRUM,22,1,1,immediate,0,20,10,8,1,131072 262144,5 6 7 8 9 10 13 14 17 18,0 1 2 3 4 11 12 19
+ferrum,L,packed,pratikacharya1234/FERRUM,22,1,1,immediate,2,20,10,8,1,131072 262144,5 6 7 8 9 10 13 14 17 18,0 1 2 3 4 11 12 19
+ferrum,L,packed,pratikacharya1234/FERRUM,22,1,1,both,0,20,10,8,1,131072 262144,5 6 7 8 9 10 13 14 17 18,0 1 2 3 4 11 12 19
+ferrum,L,packed,pratikacharya1234/FERRUM,22,1,1,both,2,20,10,8,1,131072 262144,5 6 7 8 9 10 13 14 17 18,0 1 2 3 4 11 12 19
+luminal,L,packed,luminal-ai/luminal,713,1,1,evict,0,20,5,9,1,131072 262144,9 10 14 17 18,0 1 2 3 4 5 11 12 19
+luminal,L,packed,luminal-ai/luminal,713,1,1,evict,2,20,5,9,1,131072 262144,9 10 14 17 18,0 1 2 3 4 5 11 12 19
+luminal,L,packed,luminal-ai/luminal,713,1,1,immediate,0,20,5,11,1,131072 262144,9 10 14 17 18,0 1 2 3 4 5 6 8 11 12 19
+luminal,L,packed,luminal-ai/luminal,713,1,1,immediate,2,20,5,11,1,131072 262144,9 10 14 17 18,0 1 2 3 4 5 6 8 11 12 19
+luminal,L,packed,luminal-ai/luminal,713,1,1,both,0,20,5,9,1,131072 262144,9 10 14 17 18,0 1 2 3 4 5 11 12 19
+luminal,L,packed,luminal-ai/luminal,713,1,1,both,2,20,5,9,1,131072 262144,9 10 14 17 18,0 1 2 3 4 5 11 12 19
+locus,L,packed,garana/locus,334,1,1,evict,0,20,12,6,1,131072 262144,4 5 6 7 8 9 10 13 14 16 17 18,0 1 2 11 12 19
+locus,L,packed,garana/locus,334,1,1,evict,2,20,12,6,1,131072 262144,4 5 6 7 8 9 10 13 14 16 17 18,0 1 2 11 12 19
+locus,L,packed,garana/locus,334,1,1,immediate,0,20,11,7,1,4096 131072 262144,5 6 7 8 9 10 13 14 16 17 18,0 1 2 11 12 15 19
+locus,L,packed,garana/locus,334,1,1,immediate,2,20,11,7,1,4096 131072 262144,5 6 7 8 9 10 13 14 16 17 18,0 1 2 11 12 15 19
+locus,L,packed,garana/locus,334,1,1,both,0,20,11,6,1,131072 262144,5 6 7 8 9 10 13 14 16 17 18,0 1 2 11 12 19
+locus,L,packed,garana/locus,334,1,1,both,2,20,11,6,1,131072 262144,5 6 7 8 9 10 13 14 16 17 18,0 1 2 11 12 19
+scx,L,guarded,ArcInstitute/scx,176,1,1,evict,0,20,10,1,1,131072,5 6 7 8 9 10 13 14 17 18,4
+scx,L,guarded,ArcInstitute/scx,176,1,1,evict,2,20,10,1,1,131072,5 6 7 8 9 10 13 14 17 18,4
+scx,L,guarded,ArcInstitute/scx,176,1,1,immediate,0,20,9,1,1,131072,6 7 8 9 10 13 14 17 18,4
+scx,L,guarded,ArcInstitute/scx,176,1,1,immediate,2,20,9,1,1,131072,6 7 8 9 10 13 14 17 18,4
+scx,L,guarded,ArcInstitute/scx,176,1,1,both,0,20,9,1,1,131072,6 7 8 9 10 13 14 17 18,4
+scx,L,guarded,ArcInstitute/scx,176,1,1,both,2,20,9,1,1,131072,6 7 8 9 10 13 14 17 18,4
+ggml,L,guarded,ggml-org/llama.cpp,29425,1,0,evict,0,20,6,1,1,131072,9 10 13 14 17 18,7
+ggml,L,guarded,ggml-org/llama.cpp,29425,1,0,evict,2,20,6,1,1,131072,9 10 13 14 17 18,7
+ggml,L,guarded,ggml-org/llama.cpp,29425,1,0,immediate,0,20,6,2,1,131072,9 10 13 14 17 18,7 8
+ggml,L,guarded,ggml-org/llama.cpp,29425,1,0,immediate,2,20,6,2,1,131072,9 10 13 14 17 18,7 8
+ggml,L,guarded,ggml-org/llama.cpp,29425,1,0,both,0,20,6,1,1,131072,9 10 13 14 17 18,7
+ggml,L,guarded,ggml-org/llama.cpp,29425,1,0,both,2,20,6,1,1,131072,9 10 13 14 17 18,7
+goai,L0,reserved,jxsl13/goai,647,1,1,evict,0,19,12,0,0,,3 4 5 6 7 8 9 10 13 14 17 18,
+goai,L0,reserved,jxsl13/goai,647,1,1,evict,2,19,12,0,0,,3 4 5 6 7 8 9 10 13 14 17 18,
+goai,L0,reserved,jxsl13/goai,647,1,1,immediate,0,19,12,0,0,,3 4 5 6 7 8 9 10 13 14 17 18,
+goai,L0,reserved,jxsl13/goai,647,1,1,immediate,2,19,12,0,0,,3 4 5 6 7 8 9 10 13 14 17 18,
+goai,L0,reserved,jxsl13/goai,647,1,1,both,0,19,12,0,0,,3 4 5 6 7 8 9 10 13 14 17 18,
+goai,L0,reserved,jxsl13/goai,647,1,1,both,2,19,12,0,0,,3 4 5 6 7 8 9 10 13 14 17 18,
+flash,G,piece,flashinfer-ai/flashinfer,5614,0,0,evict,0,12,7,0,0,,0 1 2 3 4 9 11,
+flash,G,piece,flashinfer-ai/flashinfer,5614,0,0,evict,2,12,7,0,0,,0 1 2 3 4 9 11,
+flash,G,piece,flashinfer-ai/flashinfer,5614,0,0,immediate,0,12,8,0,0,,0 1 2 3 4 5 9 11,
+flash,G,piece,flashinfer-ai/flashinfer,5614,0,0,immediate,2,12,8,0,0,,0 1 2 3 4 5 9 11,
+flash,G,piece,flashinfer-ai/flashinfer,5614,0,0,both,0,12,7,0,0,,0 1 2 3 4 9 11,
+flash,G,piece,flashinfer-ai/flashinfer,5614,0,0,both,2,12,7,0,0,,0 1 2 3 4 9 11,
+sgl,G,piece,sgl-project/sglang,44906,1,0,evict,0,12,6,0,0,,0 1 2 3 9 11,
+sgl,G,piece,sgl-project/sglang,44906,1,0,evict,2,12,6,0,0,,0 1 2 3 9 11,
+sgl,G,piece,sgl-project/sglang,44906,1,0,immediate,0,12,8,0,0,,0 1 2 3 4 5 9 11,
+sgl,G,piece,sgl-project/sglang,44906,1,0,immediate,2,12,8,0,0,,0 1 2 3 4 5 9 11,
+sgl,G,piece,sgl-project/sglang,44906,1,0,both,0,12,6,0,0,,0 1 2 3 9 11,
+sgl,G,piece,sgl-project/sglang,44906,1,0,both,2,12,6,0,0,,0 1 2 3 9 11,
+ort,G,piece,microsoft/onnxruntime,32092,1,0,evict,0,12,12,0,0,,0 1 2 3 4 5 6 7 8 9 10 11,
+ort,G,piece,microsoft/onnxruntime,32092,1,0,evict,2,12,12,0,0,,0 1 2 3 4 5 6 7 8 9 10 11,
+ort,G,piece,microsoft/onnxruntime,32092,1,0,immediate,0,12,12,0,0,,0 1 2 3 4 5 6 7 8 9 10 11,
+ort,G,piece,microsoft/onnxruntime,32092,1,0,immediate,2,12,12,0,0,,0 1 2 3 4 5 6 7 8 9 10 11,
+ort,G,piece,microsoft/onnxruntime,32092,1,0,both,0,12,12,0,0,,0 1 2 3 4 5 6 7 8 9 10 11,
+ort,G,piece,microsoft/onnxruntime,32092,1,0,both,2,12,12,0,0,,0 1 2 3 4 5 6 7 8 9 10 11,
+tona,G,fixed,tobias-nawa/tona,234,1,1,evict,0,8,4,0,0,,0 1 2 3,
+tona,G,fixed,tobias-nawa/tona,234,1,1,evict,2,8,4,0,0,,0 1 2 3,
+tona,G,fixed,tobias-nawa/tona,234,1,1,immediate,0,8,4,0,0,,0 1 2 3,
+tona,G,fixed,tobias-nawa/tona,234,1,1,immediate,2,8,4,0,0,,0 1 2 3,
+tona,G,fixed,tobias-nawa/tona,234,1,1,both,0,8,4,0,0,,0 1 2 3,
+tona,G,fixed,tobias-nawa/tona,234,1,1,both,2,8,4,0,0,,0 1 2 3,
+foundry,G,fixed,dcherrera/Foundry,21,1,1,evict,0,8,8,0,0,,0 1 2 3 4 5 6 7,
+foundry,G,fixed,dcherrera/Foundry,21,1,1,evict,2,8,8,0,0,,0 1 2 3 4 5 6 7,
+foundry,G,fixed,dcherrera/Foundry,21,1,1,immediate,0,8,8,0,0,,0 1 2 3 4 5 6 7,
+foundry,G,fixed,dcherrera/Foundry,21,1,1,immediate,2,8,8,0,0,,0 1 2 3 4 5 6 7,
+foundry,G,fixed,dcherrera/Foundry,21,1,1,both,0,8,8,0,0,,0 1 2 3 4 5 6 7,
+foundry,G,fixed,dcherrera/Foundry,21,1,1,both,2,8,8,0,0,,0 1 2 3 4 5 6 7,

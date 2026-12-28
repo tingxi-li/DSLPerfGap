@@ -1,0 +1,13 @@
+{
+  "gpu": 0,
+  "uuid": "GPU-45af34ad-0c74-74d0-ef3a-652090d837ae",
+  "panel": "shift_full/swin",
+  "stage": "0",
+  "monitor": "monitors/GPU-45af34ad-0c74-74d0-ef3a-652090d837ae/1798420635612357984-1157076.csv.gz",
+  "reason": "power_cap_before_launch",
+  "status": null,
+  "files": [
+    "source/experiments/merge/results/shift_full/swin-0.jsonl.gz"
+  ],
+  "error": "RuntimeError: Unsafe or contended GPU {'sm': 675, 'gr': 675, 'mem': 10001, 'watts': 166.37, 'temp': 71, 'other': 0, 'util': 99, 'flags': 4}"
+}

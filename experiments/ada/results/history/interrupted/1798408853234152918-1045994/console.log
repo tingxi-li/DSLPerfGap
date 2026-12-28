@@ -1,0 +1,9 @@
+GPU 2 GPU-3ed448f2-f23a-09fc-e18b-f580523c4a3f monitor=monitors/GPU-3ed448f2-f23a-09fc-e18b-f580523c4a3f/1798408853234152918-1045994.csv.gz
+p70 2 0 1025 1025 bf16 outside tolerance 0
+p70 2 1 1024 1024 bf16 outside tolerance 0
+p70 2 2 1025 128 bf16 outside tolerance 0
+p70 2 3 1028 1028 bf16 outside tolerance 0
+p70 2 4 1025 1 bf16 outside tolerance 0
+p70 2 5 1152 1152 bf16 outside tolerance 0
+p70 2 6 1025 1025 fp32 outside tolerance 0
+Complete p70 2 7 outside tolerance 0

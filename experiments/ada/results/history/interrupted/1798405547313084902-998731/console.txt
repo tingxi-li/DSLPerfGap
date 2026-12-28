@@ -1,0 +1,19 @@
+GPU 2 GPU-3ed448f2-f23a-09fc-e18b-f580523c4a3f monitor=monitors/GPU-3ed448f2-f23a-09fc-e18b-f580523c4a3f/1798405547313084902-998731.csv.gz
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "/home/lxt230026/dsl-ada-675/source/experiments/merge/router_ties.py", line 78, in <module>
+    run()
+  File "/home/lxt230026/dsl-ada-675/source/experiments/merge/router_ties.py", line 44, in run
+    raw=data(RESULTS/"ci_router"/f"router-{r}.jsonl.gz")
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/lxt230026/dsl-ada-675/source/experiments/merge/stats.py", line 13, in data
+    with gzip.open(path, "rt") as f:
+         ^^^^^^^^^^^^^^^^^^^^^
+  File "/home/lxt230026/.local/share/uv/python/cpython-3.12.3-linux-x86_64-gnu/lib/python3.12/gzip.py", line 61, in open
+    binary_file = GzipFile(filename, gz_mode, compresslevel)
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/lxt230026/.local/share/uv/python/cpython-3.12.3-linux-x86_64-gnu/lib/python3.12/gzip.py", line 192, in __init__
+    fileobj = self.myfileobj = builtins.open(filename, mode or 'rb')
+                               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/home/lxt230026/dsl-ada-675/source/experiments/merge/results/ci_router/router-0.jsonl.gz'

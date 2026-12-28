@@ -1,0 +1,31 @@
+{
+  "gpu": 3,
+  "uuid": "GPU-eafdd6ce-8857-40fd-f494-47a7240bf6b5",
+  "panel": "fw_dispatch/38602",
+  "stage": "0",
+  "monitor": "monitors/GPU-eafdd6ce-8857-40fd-f494-47a7240bf6b5/1798439123357958082-1366807.csv.gz",
+  "status": 0,
+  "reason": "memory_clock_in_process",
+  "files": [
+    "source/experiments/merge/results/fw_dispatch/38602-0.jsonl.gz"
+  ],
+  "readings": [
+    {
+      "path": "source/experiments/merge/results/fw_dispatch/38602-0.jsonl.gz",
+      "line": 412,
+      "field": "hw",
+      "kind": "time",
+      "seconds": 30.49766,
+      "hw": {
+        "sm": 675,
+        "gr": 675,
+        "mem": 9500,
+        "watts": 88.92,
+        "temp": 68,
+        "other": 0,
+        "util": 100,
+        "flags": 0
+      }
+    }
+  ]
+}

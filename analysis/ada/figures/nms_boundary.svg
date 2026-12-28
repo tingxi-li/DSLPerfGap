@@ -1,0 +1,63 @@
+<svg viewBox="0 0 680 243" xmlns="http://www.w3.org/2000/svg" font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif">
+<rect x="0" y="0" width="680" height="243" fill="#fff"/>
+<text x="4" y="18" fill="#112c43" font-size="14" font-weight="650" text-anchor="start">主机分配</text>
+<text x="142" y="18" fill="#112c43" font-size="14" font-weight="650" text-anchor="end">框数</text>
+<text x="167" y="18" fill="#112c43" font-size="15" font-weight="700" text-anchor="start">A100</text>
+<text x="428" y="18" fill="#112c43" font-size="15" font-weight="700" text-anchor="start">RTX 6000 Ada</text>
+<rect x="3" y="27" width="673" height="1" fill="#e8edf1"/>
+<text x="4" y="55" fill="#112c43" font-size="14" font-weight="550" text-anchor="start">默认</text>
+<text x="142" y="45" fill="#475f75" font-size="13" font-weight="500" text-anchor="end">16,383</text>
+<rect x="167" y="36" width="127.23" height="10" fill="#bc4925"/>
+<text x="394" y="46" fill="#bc4925" font-size="14" font-weight="650" text-anchor="end">3.26</text>
+<rect x="428" y="36" width="163.72" height="10" fill="#bc4925"/>
+<text x="655" y="46" fill="#bc4925" font-size="14" font-weight="650" text-anchor="end">4.20</text>
+<text x="142" y="63" fill="#475f75" font-size="13" font-weight="500" text-anchor="end">16,384</text>
+<rect x="167" y="54" width="23.08" height="10" fill="#08736a"/>
+<text x="394" y="64" fill="#08736a" font-size="14" font-weight="650" text-anchor="end">0.59</text>
+<rect x="428" y="54" width="83.23" height="10" fill="#bc4925"/>
+<text x="655" y="64" fill="#bc4925" font-size="14" font-weight="650" text-anchor="end">2.13</text>
+<rect x="3" y="74" width="673" height="1" fill="#e8edf1"/>
+<text x="4" y="102" fill="#112c43" font-size="14" font-weight="550" text-anchor="start">提前</text>
+<text x="142" y="92" fill="#475f75" font-size="13" font-weight="500" text-anchor="end">16,319</text>
+<rect x="167" y="83" width="130.26" height="10" fill="#bc4925"/>
+<text x="394" y="93" fill="#bc4925" font-size="14" font-weight="650" text-anchor="end">3.34</text>
+<rect x="428" y="83" width="171.85" height="10" fill="#bc4925"/>
+<text x="655" y="93" fill="#bc4925" font-size="14" font-weight="650" text-anchor="end">4.41</text>
+<text x="142" y="110" fill="#475f75" font-size="13" font-weight="500" text-anchor="end">16,320</text>
+<rect x="167" y="101" width="23.64" height="10" fill="#08736a"/>
+<text x="394" y="111" fill="#08736a" font-size="14" font-weight="650" text-anchor="end">0.61</text>
+<rect x="428" y="101" width="84.73" height="10" fill="#bc4925"/>
+<text x="655" y="111" fill="#bc4925" font-size="14" font-weight="650" text-anchor="end">2.17</text>
+<rect x="3" y="121" width="673" height="1" fill="#e8edf1"/>
+<text x="4" y="149" fill="#112c43" font-size="14" font-weight="550" text-anchor="start">中央</text>
+<text x="142" y="139" fill="#475f75" font-size="13" font-weight="500" text-anchor="end">16,383</text>
+<rect x="167" y="130" width="126.15" height="10" fill="#bc4925"/>
+<text x="394" y="140" fill="#bc4925" font-size="14" font-weight="650" text-anchor="end">3.23</text>
+<rect x="428" y="130" width="170.04" height="10" fill="#bc4925"/>
+<text x="655" y="140" fill="#bc4925" font-size="14" font-weight="650" text-anchor="end">4.36</text>
+<text x="142" y="157" fill="#475f75" font-size="13" font-weight="500" text-anchor="end">16,384</text>
+<rect x="167" y="148" width="23.18" height="10" fill="#08736a"/>
+<text x="394" y="158" fill="#08736a" font-size="14" font-weight="650" text-anchor="end">0.59</text>
+<rect x="428" y="148" width="129.7" height="10" fill="#bc4925"/>
+<text x="655" y="158" fill="#bc4925" font-size="14" font-weight="650" text-anchor="end">3.33</text>
+<rect x="3" y="168" width="673" height="1" fill="#e8edf1"/>
+<text x="4" y="196" fill="#112c43" font-size="14" font-weight="550" text-anchor="start">延后</text>
+<text x="142" y="186" fill="#475f75" font-size="13" font-weight="500" text-anchor="end">16,447</text>
+<rect x="167" y="177" width="137.68" height="10" fill="#bc4925"/>
+<text x="394" y="187" fill="#bc4925" font-size="14" font-weight="650" text-anchor="end">3.53</text>
+<rect x="428" y="177" width="93.28" height="10" fill="#bc4925"/>
+<text x="655" y="187" fill="#bc4925" font-size="14" font-weight="650" text-anchor="end">2.39</text>
+<text x="142" y="204" fill="#475f75" font-size="13" font-weight="500" text-anchor="end">16,448</text>
+<rect x="167" y="195" width="25.12" height="10" fill="#08736a"/>
+<text x="394" y="205" fill="#08736a" font-size="14" font-weight="650" text-anchor="end">0.64</text>
+<rect x="428" y="195" width="91.93" height="10" fill="#bc4925"/>
+<text x="655" y="205" fill="#bc4925" font-size="14" font-weight="650" text-anchor="end">2.36</text>
+<path d="M206 28V213" stroke="#253946" stroke-dasharray="3 3" stroke-width="1.4"/>
+<path d="M467 28V213" stroke="#253946" stroke-dasharray="3 3" stroke-width="1.4"/>
+<rect x="3" y="215" width="673" height="1" fill="#e8edf1"/>
+<text x="4" y="236" fill="#475f75" font-size="13" font-weight="500" text-anchor="start">新版 / 旧版耗时比　虚线为 1</text>
+<rect x="473" y="225" width="13" height="11" fill="#bc4925"/>
+<text x="492" y="236" fill="#112c43" font-size="13" font-weight="500" text-anchor="start">变慢</text>
+<rect x="551" y="225" width="13" height="11" fill="#08736a"/>
+<text x="570" y="236" fill="#112c43" font-size="13" font-weight="500" text-anchor="start">加速</text>
+</svg>

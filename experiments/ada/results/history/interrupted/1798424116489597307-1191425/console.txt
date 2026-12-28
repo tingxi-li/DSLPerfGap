@@ -1,0 +1,21 @@
+GPU 1 GPU-91b61ae6-d21e-485e-43b3-7505d62149b1 monitor=monitors/GPU-91b61ae6-d21e-485e-43b3-7505d62149b1/1798424116489597307-1191425.csv.gz
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "/home/lxt230026/dsl-ada-675/source/experiments/merge/suite.py", line 224, in <module>
+    main(parser.parse_args())
+  File "/home/lxt230026/dsl-ada-675/env/lib/python3.12/site-packages/torch/utils/_contextlib.py", line 120, in decorate_context
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "/home/lxt230026/dsl-ada-675/source/experiments/merge/suite.py", line 198, in main
+    check()
+  File "/home/lxt230026/dsl-ada-675/source/experiments/merge/suite_design.py", line 85, in check
+    rows=design()
+         ^^^^^^^^
+  File "/home/lxt230026/dsl-ada-675/source/experiments/merge/suite_design.py", line 76, in design
+    rows=[v for p in PLANS for v in grid(p)]
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/lxt230026/dsl-ada-675/source/experiments/merge/suite_design.py", line 68, in grid
+    assert p!=TOP or after==route(width,r)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError

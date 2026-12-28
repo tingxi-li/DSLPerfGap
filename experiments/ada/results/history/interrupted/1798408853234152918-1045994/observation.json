@@ -1,0 +1,10 @@
+{
+  "gpu": 2,
+  "sid": 1045996,
+  "uuid": "GPU-3ed448f2-f23a-09fc-e18b-f580523c4a3f",
+  "monitor": "monitors/GPU-3ed448f2-f23a-09fc-e18b-f580523c4a3f/1798408853234152918-1045994.csv.gz",
+  "console": "runs/gpu2/p70-2-1798408853186930950.log",
+  "trace_last_write": 1798408883794214272,
+  "observed": 1798408924751695160,
+  "already_exited": true
+}

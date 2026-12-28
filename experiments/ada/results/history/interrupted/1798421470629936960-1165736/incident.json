@@ -1,0 +1,13 @@
+{
+  "gpu": 1,
+  "uuid": "GPU-91b61ae6-d21e-485e-43b3-7505d62149b1",
+  "panel": "gn_prefix/unet",
+  "stage": "2",
+  "monitor": "monitors/GPU-91b61ae6-d21e-485e-43b3-7505d62149b1/1798421470629936960-1165736.csv.gz",
+  "reason": "busy_before_launch",
+  "status": null,
+  "files": [
+    "source/experiments/merge/results/gn_prefix/unet-2.jsonl.gz"
+  ],
+  "error": "RuntimeError: Unsafe or contended GPU {'sm': 675, 'gr': 675, 'mem': 9501, 'watts': 118.77, 'temp': 71, 'other': 1, 'util': 0, 'flags': 0}"
+}

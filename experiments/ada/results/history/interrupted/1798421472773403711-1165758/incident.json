@@ -1,0 +1,13 @@
+{
+  "gpu": 2,
+  "uuid": "GPU-3ed448f2-f23a-09fc-e18b-f580523c4a3f",
+  "panel": "traffic/full-q3",
+  "stage": "2",
+  "monitor": "monitors/GPU-3ed448f2-f23a-09fc-e18b-f580523c4a3f/1798421472773403711-1165758.csv.gz",
+  "reason": "busy_before_launch",
+  "status": null,
+  "files": [
+    "source/experiments/merge/results/traffic/full-q3-2.jsonl.gz"
+  ],
+  "error": "RuntimeError: Unsafe or contended GPU {'sm': 675, 'gr': 675, 'mem': 9501, 'watts': 58.1, 'temp': 66, 'other': 1, 'util': 0, 'flags': 0}"
+}

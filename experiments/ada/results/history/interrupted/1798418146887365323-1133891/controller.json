@@ -1,0 +1,16 @@
+{
+  "uuid": "GPU-45af34ad-0c74-74d0-ef3a-652090d837ae",
+  "index": 0,
+  "start": 1798418146892451471,
+  "end": 1798418148823195832,
+  "command": [
+    "/home/lxt230026/dsl-ada-675/env/bin/python",
+    "-u",
+    "-m",
+    "experiments.merge.topk_switch",
+    "--run",
+    "2"
+  ],
+  "status": 1,
+  "monitor": "monitors/GPU-45af34ad-0c74-74d0-ef3a-652090d837ae/1798418146887365323-1133891.csv.gz"
+}

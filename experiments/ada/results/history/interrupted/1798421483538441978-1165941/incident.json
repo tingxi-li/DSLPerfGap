@@ -1,0 +1,13 @@
+{
+  "gpu": 3,
+  "uuid": "GPU-eafdd6ce-8857-40fd-f494-47a7240bf6b5",
+  "panel": "author_orders/10891-boundary",
+  "stage": "2",
+  "monitor": "monitors/GPU-eafdd6ce-8857-40fd-f494-47a7240bf6b5/1798421483538441978-1165941.csv.gz",
+  "reason": "busy_before_launch",
+  "status": null,
+  "files": [
+    "source/experiments/merge/results/author_orders/10891-2-boundary.jsonl.gz"
+  ],
+  "error": "RuntimeError: Unsafe or contended GPU {'sm': 675, 'gr': 675, 'mem': 9501, 'watts': 93.43, 'temp': 67, 'other': 1, 'util': 24, 'flags': 0}"
+}

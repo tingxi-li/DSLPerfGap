@@ -1,0 +1,69 @@
+<svg viewBox="0 0 680 151" xmlns="http://www.w3.org/2000/svg" font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif">
+<rect x="0" y="0" width="680" height="151" fill="#fff"/>
+<text x="0" y="21" fill="#112c43" font-size="14" font-weight="500" text-anchor="start">前缀长度</text>
+<text x="0" y="66" fill="#112c43" font-size="16" font-weight="700" text-anchor="start">A100</text>
+<text x="0" y="127" fill="#112c43" font-size="16" font-weight="700" text-anchor="start">Ada</text>
+<text x="109" y="21" fill="#112c43" font-size="14" font-weight="600" text-anchor="middle">15</text>
+<rect x="78" y="32" width="63" height="56" fill="#edf1f5"/>
+<text x="109" y="55" fill="#112c43" font-size="15" font-weight="700" text-anchor="middle">1.167</text>
+<text x="109" y="76" fill="#475f75" font-size="13" font-weight="600" text-anchor="middle">未定</text>
+<rect x="78" y="93" width="63" height="56" fill="#ffe6d9"/>
+<text x="109" y="116" fill="#112c43" font-size="15" font-weight="700" text-anchor="middle">1.417</text>
+<text x="109" y="137" fill="#bc4925" font-size="13" font-weight="600" text-anchor="middle">回退</text>
+<text x="176" y="21" fill="#112c43" font-size="14" font-weight="600" text-anchor="middle">62</text>
+<rect x="145" y="32" width="63" height="56" fill="#edf1f5"/>
+<text x="176" y="55" fill="#112c43" font-size="15" font-weight="700" text-anchor="middle">1.167</text>
+<text x="176" y="76" fill="#475f75" font-size="13" font-weight="600" text-anchor="middle">未定</text>
+<rect x="145" y="93" width="63" height="56" fill="#ffe6d9"/>
+<text x="176" y="116" fill="#112c43" font-size="15" font-weight="700" text-anchor="middle">1.500</text>
+<text x="176" y="137" fill="#bc4925" font-size="13" font-weight="600" text-anchor="middle">回退</text>
+<text x="243" y="21" fill="#112c43" font-size="14" font-weight="600" text-anchor="middle">63</text>
+<rect x="212" y="32" width="63" height="56" fill="#edf1f5"/>
+<text x="243" y="55" fill="#112c43" font-size="15" font-weight="700" text-anchor="middle">1.167</text>
+<text x="243" y="76" fill="#475f75" font-size="13" font-weight="600" text-anchor="middle">未定</text>
+<rect x="212" y="93" width="63" height="56" fill="#ffe6d9"/>
+<text x="243" y="116" fill="#112c43" font-size="15" font-weight="700" text-anchor="middle">1.458</text>
+<text x="243" y="137" fill="#bc4925" font-size="13" font-weight="600" text-anchor="middle">回退</text>
+<text x="310" y="21" fill="#112c43" font-size="14" font-weight="600" text-anchor="middle">64</text>
+<rect x="279" y="32" width="63" height="56" fill="#edf1f5"/>
+<text x="310" y="55" fill="#112c43" font-size="15" font-weight="700" text-anchor="middle">1.036</text>
+<text x="310" y="76" fill="#475f75" font-size="13" font-weight="600" text-anchor="middle">未定</text>
+<rect x="279" y="93" width="63" height="56" fill="#ffe6d9"/>
+<text x="310" y="116" fill="#112c43" font-size="15" font-weight="700" text-anchor="middle">1.214</text>
+<text x="310" y="137" fill="#bc4925" font-size="13" font-weight="600" text-anchor="middle">回退</text>
+<text x="377" y="21" fill="#112c43" font-size="14" font-weight="600" text-anchor="middle">254</text>
+<rect x="346" y="32" width="63" height="56" fill="#dcf1ed"/>
+<text x="377" y="55" fill="#112c43" font-size="15" font-weight="700" text-anchor="middle">0.882</text>
+<text x="377" y="76" fill="#08736a" font-size="13" font-weight="600" text-anchor="middle">加速</text>
+<rect x="346" y="93" width="63" height="56" fill="#edf1f5"/>
+<text x="377" y="116" fill="#112c43" font-size="15" font-weight="700" text-anchor="middle">0.900</text>
+<text x="377" y="137" fill="#475f75" font-size="13" font-weight="600" text-anchor="middle">未定</text>
+<text x="444" y="21" fill="#112c43" font-size="14" font-weight="600" text-anchor="middle">255</text>
+<rect x="413" y="32" width="63" height="56" fill="#dcf1ed"/>
+<text x="444" y="55" fill="#112c43" font-size="15" font-weight="700" text-anchor="middle">0.882</text>
+<text x="444" y="76" fill="#08736a" font-size="13" font-weight="600" text-anchor="middle">加速</text>
+<rect x="413" y="93" width="63" height="56" fill="#edf1f5"/>
+<text x="444" y="116" fill="#112c43" font-size="15" font-weight="700" text-anchor="middle">0.900</text>
+<text x="444" y="137" fill="#475f75" font-size="13" font-weight="600" text-anchor="middle">未定</text>
+<text x="511" y="21" fill="#112c43" font-size="14" font-weight="600" text-anchor="middle">256</text>
+<rect x="480" y="32" width="63" height="56" fill="#dcf1ed"/>
+<text x="511" y="55" fill="#112c43" font-size="15" font-weight="700" text-anchor="middle">0.795</text>
+<text x="511" y="76" fill="#08736a" font-size="13" font-weight="600" text-anchor="middle">加速</text>
+<rect x="480" y="93" width="63" height="56" fill="#dcf1ed"/>
+<text x="511" y="116" fill="#112c43" font-size="15" font-weight="700" text-anchor="middle">0.818</text>
+<text x="511" y="137" fill="#08736a" font-size="13" font-weight="600" text-anchor="middle">加速</text>
+<text x="578" y="21" fill="#112c43" font-size="14" font-weight="600" text-anchor="middle">2,047</text>
+<rect x="547" y="32" width="63" height="56" fill="#dcf1ed"/>
+<text x="578" y="55" fill="#112c43" font-size="15" font-weight="700" text-anchor="middle">0.354</text>
+<text x="578" y="76" fill="#08736a" font-size="13" font-weight="600" text-anchor="middle">加速</text>
+<rect x="547" y="93" width="63" height="56" fill="#dcf1ed"/>
+<text x="578" y="116" fill="#112c43" font-size="15" font-weight="700" text-anchor="middle">0.326</text>
+<text x="578" y="137" fill="#08736a" font-size="13" font-weight="600" text-anchor="middle">加速</text>
+<text x="645" y="21" fill="#112c43" font-size="14" font-weight="600" text-anchor="middle">8,191</text>
+<rect x="614" y="32" width="63" height="56" fill="#dcf1ed"/>
+<text x="645" y="55" fill="#112c43" font-size="15" font-weight="700" text-anchor="middle">0.216</text>
+<text x="645" y="76" fill="#08736a" font-size="13" font-weight="600" text-anchor="middle">加速</text>
+<rect x="614" y="93" width="63" height="56" fill="#dcf1ed"/>
+<text x="645" y="116" fill="#112c43" font-size="15" font-weight="700" text-anchor="middle">0.207</text>
+<text x="645" y="137" fill="#08736a" font-size="13" font-weight="600" text-anchor="middle">加速</text>
+</svg>

@@ -1,0 +1,18 @@
+{
+  "uuid": "GPU-3ed448f2-f23a-09fc-e18b-f580523c4a3f",
+  "index": 2,
+  "start": 1798432362608059403,
+  "end": 1798432497621031617,
+  "command": [
+    "/home/lxt230026/dsl-ada-675/env/bin/python",
+    "-u",
+    "-m",
+    "experiments.merge.bias_full",
+    "--model",
+    "g02p",
+    "--run",
+    "0"
+  ],
+  "status": 0,
+  "monitor": "monitors/GPU-3ed448f2-f23a-09fc-e18b-f580523c4a3f/1798432362603163008-1280255.csv.gz"
+}

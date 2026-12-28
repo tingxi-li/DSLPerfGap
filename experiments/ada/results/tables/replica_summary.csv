@@ -1,0 +1,10 @@
+population,prs,inputs,confirmed_prs,confirmed_inputs,plus2_prs,plus2_inputs,joint_prs,joint_inputs,joint2_prs,joint2_inputs,gain_inputs
+gpu0_own,123,1489,14,32,14,32,13,28,13,28,915
+gpu1_own,120,1445,14,32,14,32,14,29,14,29,894
+gpu2_own,123,1489,14,32,14,32,13,28,13,28,917
+gpu3_own,121,1461,16,34,16,34,14,29,14,29,906
+a100_frozen_all,123,1507,17,34,17,34,16,33,16,33,899
+gpu0_frozen_all,123,1507,15,38,15,38,14,33,14,33,889
+gpu1_frozen_all,123,1507,15,38,15,38,15,34,15,34,889
+gpu2_frozen_all,123,1507,15,37,15,37,14,32,14,32,892
+gpu3_frozen_all,123,1507,16,39,16,39,14,32,14,32,900

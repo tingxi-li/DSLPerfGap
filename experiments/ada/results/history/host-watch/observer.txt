@@ -1,0 +1,38 @@
+"""Read-only live notice for possible outside compute between guarded jobs."""
+import os, time, sys, pathlib
+import pynvml as nv
+root=pathlib.Path(os.environ['D'])
+proc=pathlib.Path('/proc')
+def running_as_guard_session(g,pid):
+ try:
+  sid=os.getsid(pid)
+  leader=proc/str(sid)
+  if leader.stat().st_uid!=os.getuid():return False
+  parent=next(line.split()[1] for line in (leader/'status').read_text().splitlines() if line.startswith("PPid:"))
+  parent=proc/parent
+  if parent.stat().st_uid!=os.getuid():return False
+  args=(parent/'cmdline').read_bytes().split(b'\0')
+  return args[1:4]==[b'-m',b'experiments.ada.guard',str(g).encode()] and (parent/'cwd').resolve()==root/'source'
+ except (FileNotFoundError,ProcessLookupError):return not (proc/str(pid)).exists()
+ except PermissionError:return False
+def message(txt):print(time.time_ns(),time.strftime("%Y-%m-%dT%H:%M:%SZ",time.gmtime()),txt,flush=True)
+controllers=[1167539,1167541,1167545,1167554]
+nv.nvmlInit()
+try:
+ cards=[nv.nvmlDeviceGetHandleByIndex(g) for g in range(4)]
+ seen=set()
+ start=time.monotonic();n=0;previous=0
+ message("Guard boundary watch started")
+ while any((proc/str(x)).exists() for x in controllers):
+  foreign={(g,p.pid) for g,c in enumerate(cards) for p in nv.nvmlDeviceGetComputeRunningProcesses(c) if not running_as_guard_session(g,p.pid)}
+  n+=1
+  if foreign!=seen:
+   message("OUTSIDE "+repr(sorted(foreign)) if foreign else "CLEAR")
+   seen=foreign
+  if time.monotonic()-previous>300:
+   previous=time.monotonic()
+   message("scans="+str(n)+" outsiders="+str(len(seen)))
+  time.sleep(.3)
+ message("Complete scans="+str(n))
+finally:nv.nvmlShutdown()
+

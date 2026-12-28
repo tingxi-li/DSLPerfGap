@@ -1,0 +1,13 @@
+{
+  "gpu": 0,
+  "uuid": "GPU-45af34ad-0c74-74d0-ef3a-652090d837ae",
+  "panel": "chain/lm",
+  "stage": "0",
+  "monitor": "monitors/GPU-45af34ad-0c74-74d0-ef3a-652090d837ae/1798438546905474746-1354620.csv.gz",
+  "reason": "chain_shared_memory",
+  "status": 1,
+  "files": [
+    "source/experiments/merge/results/chain/lm-0.jsonl.gz"
+  ],
+  "error": "triton.runtime.errors.OutOfResources: out of resource: shared memory, Required: 131072, Hardware limit: 101376. Reducing block sizes or `num_stages` may help."
+}

@@ -1,0 +1,16 @@
+{
+  "uuid": "GPU-91b61ae6-d21e-485e-43b3-7505d62149b1",
+  "index": 1,
+  "start": 1798450883014291783,
+  "end": 1798450884838041270,
+  "command": [
+    "/home/lxt230026/dsl-ada-675/env/bin/python",
+    "-u",
+    "-m",
+    "experiments.merge.nms_offset",
+    "--study",
+    "lite"
+  ],
+  "status": 1,
+  "monitor": "monitors/GPU-91b61ae6-d21e-485e-43b3-7505d62149b1/1798450883009133416-1530557.csv.gz"
+}

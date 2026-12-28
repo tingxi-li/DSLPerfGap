@@ -1,0 +1,178 @@
+"""Additional frame K/M check on hash-identical tensors. Use the original timed kernels and guards."""
+from argparse import ArgumentParser
+import ctypes as C
+from functools import lru_cache
+from hashlib import sha256
+import json
+from pathlib import Path
+import subprocess
+from unittest.mock import patch
+
+from experiments.merge.build import CACHE, RESULTS
+
+HERE = Path(__file__).resolve().parent
+SOURCE = HERE / "fixture.cu"
+FOLDER = CACHE / "ada-inputs"
+BINARY = FOLDER / "fixture.so"
+FLAGS = ("--shared", "-Xcompiler=-fPIC", "-O3", "-std=c++17", "--cudart=shared", "-arch=sm_89")
+THREADS = 256
+CAP = 108 * 2048 // THREADS
+
+
+def sha(path):
+    return sha256(path.read_bytes()).hexdigest()
+
+
+def compile_library():
+    FOLDER.mkdir(parents=True, exist_ok=True)
+    subprocess.run(["nvcc", *FLAGS, SOURCE, "-o", BINARY], check=True)
+    sections = subprocess.check_output(["cuobjdump", "--list-elf", BINARY], text=True)
+    assert "sm_89" in sections
+    print("Input generator", sha(BINARY), sections, flush=True)
+
+
+@lru_cache(maxsize=1)
+def library():
+    handle = C.CDLL(str(BINARY))
+    call = handle.fill_aten_input
+    call.argtypes = [C.c_void_p, C.c_uint64, C.c_uint64, C.c_uint64, C.c_int, C.c_int, C.c_void_p]
+    call.restype = C.c_int
+    return call
+
+
+class Fixture:
+    """Override contiguous random draws only during input setup in the K and M runners."""
+    def __init__(self, torch):
+        self.torch = torch
+
+    def __getattr__(self, name):
+        return getattr(self.torch, name)
+
+    def draw(self, kind, shape, *, generator, dtype, device, scale=1):
+        torch = self.torch
+        assert device == "cuda" and generator.device.type == "cuda"
+        assert (kind in (0, 1) and dtype in (torch.float32, torch.float16, torch.bfloat16)) or (
+            kind in (16, 256) and dtype == torch.uint8)
+        result = torch.empty(shape, dtype=torch.float32, device=device)
+        n = result.numel()
+        assert 0 < n < 2 ** 31
+        blocks = min(CAP, (n + THREADS - 1) // THREADS)
+        step = THREADS * blocks * 4
+        start = generator.get_offset()
+        status = library()(result.data_ptr(), n, generator.initial_seed(), start, blocks, kind,
+                           torch.cuda.current_stream().cuda_stream)
+        if status:
+            raise RuntimeError(f"Input generation failed, CUDA {status}")
+        generator.set_offset(start + 4 * ((n + step - 1) // step))
+        if scale != 1:
+            result.mul_(scale)
+        result = result.to(dtype)
+        if kind == 0:
+            # ATen reverses the right endpoint *after* the output cast.
+            result.masked_fill_(result == 1, 0)
+        return result
+
+    def randn(self, shape, **kw):
+        return self.draw(1, shape, **kw)
+
+    def rand(self, shape, **kw):
+        return self.draw(0, shape, **kw)
+
+    def randint(self, low, high, shape, **kw):
+        if low == 0 and high in (16, 256):
+            return self.draw(high, shape, **kw)
+        # Sampling uses a small vector of seeds where both devices use the same grid.
+        assert (low, high) == (1000, 2000)
+        return self.torch.randint(low, high, shape, **kw)
+
+
+def expected(group, pr, trial):
+    path = HERE / "reference" / f"{group}-inputs-{pr}-{trial}.json"
+    items = json.loads(path.read_text())
+    return {int(i): v for i, v in items.items()}, path
+
+
+def generator(group, draws):
+    if group == "aten":
+        from experiments.merge import aten
+        original = aten.make_inputs
+        def generate(q, r):
+            with patch.object(aten, "torch", draws):
+                return original(q, r)
+        return aten, "make_inputs", generate
+    from experiments.merge import lm, lm_inputs
+    original = lm.Task
+    def normal(tensor, mean, std, *, generator):
+        assert (mean, std) == (0, .5) and tensor.is_contiguous() and tensor.is_cuda
+        return tensor.copy_(draws.draw(1, tuple(tensor.shape), generator=generator,
+                                      dtype=tensor.dtype, device="cuda", scale=std))
+    def make_task(q, r):
+        with patch.object(lm_inputs, "torch", draws), patch.object(draws.torch.Tensor, "normal_", normal):
+            return original(q, r)
+    return lm, "Task", make_task
+
+
+def run(group, pr, trial, smoke):
+    from contextlib import contextmanager
+    from types import SimpleNamespace
+    from experiments.pilot.common import session
+    import torch
+    assert "experiments.ada.guard" in (RESULTS.parent / "locked.sh").read_text()
+    ref, path = expected(group, pr, trial)
+    bench, hook, generate = generator(group, Fixture(torch))
+    code = [SOURCE, HERE / "fixture.py", path]
+    info = dict(binary=sha(BINARY), flags=FLAGS, block=THREADS, max_blocks=CAP, source=sha(SOURCE),
+                reference=sha(path), group=group, pr=pr, run=trial)
+    dest = group + "_fixed"
+    if smoke:
+        assert trial == 0
+        out = RESULTS.parent / "attempts" / (dest + "_preflight") / f"{pr}-3.jsonl.gz"
+        with session(out, bench.seed(pr, trial), [*code, *(RESULTS.parent / f for f in bench.FILES)]) as log:
+            log.write("fixture", smoke=True, **info)
+            for q in bench.sequence(pr, trial):
+                value = generate(q, trial)
+                hashes = [bench.fingerprint(t) for t in value[0]] if group == "aten" else value.meta["input"]
+                match = hashes == ref[q["index"]]
+                log.write("input", index=q["index"], hashes=hashes, matches=match)
+                assert match, (pr, q["index"], hashes, ref[q["index"]])
+                del value
+        print(group, pr, len(ref), "inputs match", flush=True)
+        return
+
+    @contextmanager
+    def tagged(out, seed, files):
+        with session(out, seed, [*files, *code]) as log:
+            seen = set()
+            write = log.write
+            def checked(kind, **kw):
+                if kind == "configuration":
+                    kw["fixture"] = info
+                if kind == "case":
+                    i = log.tags["index"]
+                    actual = kw["hashes"] if group == "aten" else kw["meta"]["input"]
+                    assert i not in seen and actual == ref[i], (group, pr, trial, i, actual, ref[i])
+                    seen.add(i)
+                write(kind, **kw)
+            with patch.object(log, "write", checked):
+                yield log
+                assert seen == set(ref)
+    with patch.multiple(bench, **{hook: generate, "session": tagged}):
+        bench.main(SimpleNamespace(pr=pr, run=trial, smoke=False, out=RESULTS / dest))
+
+
+if __name__ == "__main__":
+    cli = ArgumentParser(description=__doc__)
+    cli.add_argument("--build", action="store_true")
+    cli.add_argument("--group", choices=("aten", "lm"))
+    cli.add_argument("--pr", type=int)
+    cli.add_argument("--run", type=int, choices=range(3))
+    cli.add_argument("--smoke", action="store_true")
+    opt = cli.parse_args()
+    if not __debug__:
+        cli.error("Enable assertions")
+    if opt.build:
+        compile_library()
+    elif opt.group and opt.pr and opt.run is not None:
+        run(opt.group, opt.pr, opt.run, opt.smoke)
+    else:
+        cli.error("Specify --build or a group, PR and trial")

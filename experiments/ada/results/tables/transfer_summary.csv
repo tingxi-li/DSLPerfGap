@@ -1,0 +1,21 @@
+board,uuid,primary_replica,test,n,support,refute,unresolved,invalid,supported
+a100,,0,component,9,8,1,0,0,ferrum luminal locus scx ggml sgl tona foundry
+a100,,0,native_direction,9,7,2,0,0,ferrum luminal locus scx sgl tona foundry
+a100,,0,native_prediction,9,5,2,2,0,ferrum locus sgl tona foundry
+a100,,0,reversal,9,2,6,1,0,ferrum locus
+gpu0,GPU-45af34ad-0c74-74d0-ef3a-652090d837ae,0,component,9,8,1,0,0,ferrum luminal locus scx ggml sgl tona foundry
+gpu0,GPU-45af34ad-0c74-74d0-ef3a-652090d837ae,0,native_direction,9,7,2,0,0,ferrum luminal locus scx sgl tona foundry
+gpu0,GPU-45af34ad-0c74-74d0-ef3a-652090d837ae,0,native_prediction,9,5,3,1,0,ferrum locus sgl tona foundry
+gpu0,GPU-45af34ad-0c74-74d0-ef3a-652090d837ae,0,reversal,9,2,7,0,0,ferrum locus
+gpu1,GPU-91b61ae6-d21e-485e-43b3-7505d62149b1,1,component,9,8,1,0,0,ferrum luminal locus scx ggml sgl tona foundry
+gpu1,GPU-91b61ae6-d21e-485e-43b3-7505d62149b1,1,native_direction,9,7,2,0,0,ferrum luminal locus scx sgl tona foundry
+gpu1,GPU-91b61ae6-d21e-485e-43b3-7505d62149b1,1,native_prediction,9,5,3,1,0,ferrum locus sgl tona foundry
+gpu1,GPU-91b61ae6-d21e-485e-43b3-7505d62149b1,1,reversal,9,2,7,0,0,ferrum locus
+gpu2,GPU-3ed448f2-f23a-09fc-e18b-f580523c4a3f,0,component,9,8,1,0,0,ferrum luminal locus scx ggml sgl tona foundry
+gpu2,GPU-3ed448f2-f23a-09fc-e18b-f580523c4a3f,0,native_direction,9,7,2,0,0,ferrum luminal locus scx sgl tona foundry
+gpu2,GPU-3ed448f2-f23a-09fc-e18b-f580523c4a3f,0,native_prediction,9,5,3,1,0,ferrum locus sgl tona foundry
+gpu2,GPU-3ed448f2-f23a-09fc-e18b-f580523c4a3f,0,reversal,9,2,6,1,0,ferrum locus
+gpu3,GPU-eafdd6ce-8857-40fd-f494-47a7240bf6b5,0,component,9,8,1,0,0,ferrum luminal locus scx ggml sgl tona foundry
+gpu3,GPU-eafdd6ce-8857-40fd-f494-47a7240bf6b5,0,native_direction,9,7,2,0,0,ferrum luminal locus scx sgl tona foundry
+gpu3,GPU-eafdd6ce-8857-40fd-f494-47a7240bf6b5,0,native_prediction,9,5,3,1,0,ferrum locus sgl tona foundry
+gpu3,GPU-eafdd6ce-8857-40fd-f494-47a7240bf6b5,0,reversal,9,2,7,0,0,ferrum locus

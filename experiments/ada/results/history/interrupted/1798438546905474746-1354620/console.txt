@@ -1,0 +1,38 @@
+GPU 0 GPU-45af34ad-0c74-74d0-ef3a-652090d837ae monitor=monitors/GPU-45af34ad-0c74-74d0-ef3a-652090d837ae/1798438546905474746-1354620.csv.gz
+Group lm 0 1 136 4056 7 []
+Group lm 0 6 136 3814 7 []
+/home/lxt230026/dsl-ada-675/data/cache/mlm/lm_3465_old/kernel.py:221: UserWarning: Logical operators 'and' and 'or' are deprecated for non-scalar tensors; please use '&' or '|' instead
+  q = tl.load(q_ptrs, mask=(offs_m[:, None] < q_seqlen and mask_dk[None, :]))
+UserWarning: Enable tracemalloc to get the object allocation traceback
+/home/lxt230026/dsl-ada-675/data/cache/mlm/lm_3465_old/kernel.py:221: UserWarning: Logical operators 'and' and 'or' are deprecated for non-scalar tensors; please use '&' or '|' instead
+  q = tl.load(q_ptrs, mask=(offs_m[:, None] < q_seqlen and mask_dk[None, :]))
+UserWarning: Enable tracemalloc to get the object allocation traceback
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "/home/lxt230026/dsl-ada-675/source/experiments/merge/chain.py", line 133, in <module>
+    main(p.parse_args())
+  File "/home/lxt230026/dsl-ada-675/env/lib/python3.12/site-packages/torch/utils/_contextlib.py", line 120, in decorate_context
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "/home/lxt230026/dsl-ada-675/source/experiments/merge/chain.py", line 118, in main
+    if not setting(run,source,q,r,ops[q["pr"]],events,args.smoke):
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/lxt230026/dsl-ada-675/source/experiments/merge/chain.py", line 58, in setting
+    task.calls[k]()
+  File "/home/lxt230026/dsl-ada-675/source/experiments/merge/lm_inputs.py", line 217, in call
+    y=f(*self.args,**self.kw)
+      ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/lxt230026/dsl-ada-675/data/cache/mlm/lm_3465_old/kernel.py", line 443, in flash_attention_fwd
+    _flash_prefill_fwd_kernel[grid](
+  File "/home/lxt230026/dsl-ada-675/env/lib/python3.12/site-packages/triton/runtime/jit.py", line 390, in <lambda>
+    return lambda *args, **kwargs: self.run(grid=grid, warmup=False, *args, **kwargs)
+                                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/lxt230026/dsl-ada-675/env/lib/python3.12/site-packages/triton/runtime/jit.py", line 617, in run
+    kernel.run(grid_0, grid_1, grid_2, stream, kernel.function, kernel.packed_metadata, launch_metadata,
+    ^^^^^^^^^^
+  File "/home/lxt230026/dsl-ada-675/env/lib/python3.12/site-packages/triton/compiler/compiler.py", line 498, in __getattribute__
+    self._init_handles()
+  File "/home/lxt230026/dsl-ada-675/env/lib/python3.12/site-packages/triton/compiler/compiler.py", line 483, in _init_handles
+    raise OutOfResources(self.metadata.shared, max_shared, "shared memory")
+triton.runtime.errors.OutOfResources: out of resource: shared memory, Required: 131072, Hardware limit: 101376. Reducing block sizes or `num_stages` may help.

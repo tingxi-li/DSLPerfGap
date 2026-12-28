@@ -1,0 +1,13 @@
+{
+  "gpu": 0,
+  "uuid": "GPU-45af34ad-0c74-74d0-ef3a-652090d837ae",
+  "panel": "topk_switch/45312",
+  "stage": "0",
+  "monitor": "monitors/GPU-45af34ad-0c74-74d0-ef3a-652090d837ae/1798418142556774645-1133831.csv.gz",
+  "reason": "paddle_block_selection",
+  "status": 1,
+  "files": [
+    "source/experiments/merge/results/topk_switch/45312-0.jsonl.gz"
+  ],
+  "error": "AssertionError"
+}

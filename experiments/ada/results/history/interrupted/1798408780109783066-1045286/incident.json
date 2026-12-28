@@ -1,0 +1,13 @@
+{
+  "gpu": 1,
+  "uuid": "GPU-91b61ae6-d21e-485e-43b3-7505d62149b1",
+  "panel": "score_path/qwen",
+  "stage": "1",
+  "monitor": "monitors/GPU-91b61ae6-d21e-485e-43b3-7505d62149b1/1798408780109783066-1045286.csv.gz",
+  "reason": "monitor_interrupted",
+  "status": null,
+  "files": [
+    "source/experiments/merge/results/score_path/qwen-1.jsonl.gz"
+  ],
+  "error": "Launcher session terminated (143), incomplete monitor with no completion sidecar"
+}

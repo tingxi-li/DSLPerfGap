@@ -1,0 +1,13 @@
+{
+  "gpu": 0,
+  "uuid": "GPU-45af34ad-0c74-74d0-ef3a-652090d837ae",
+  "panel": "nms_cap/faster",
+  "stage": "1",
+  "monitor": "monitors/GPU-45af34ad-0c74-74d0-ef3a-652090d837ae/1798451258337269337-1536900.csv.gz",
+  "reason": "memory_clock",
+  "status": -15,
+  "files": [
+    "source/experiments/merge/results/nms_cap/faster-1.jsonl.gz"
+  ],
+  "error": "RuntimeError: Unexpected memory clock during work {'sm': 675, 'gr': 675, 'mem': 9500, 'watts': 158.58, 'temp': 70, 'other': 0, 'util': 98, 'flags': 0}"
+}

@@ -1,0 +1,3 @@
+snapshot,products,sections,matching_host,matching_device,changed_files
+before_replicas.csv,588,54810,588,588,ext/106/TORCH_EXTENSIONS_DIR/moe_wna16_gemm_ext/moe_wna16_gemm_ext.so
+first_pass.csv,582,20865,582,582,ext/106/TORCH_EXTENSIONS_DIR/moe_wna16_gemm_ext/moe_wna16_gemm_ext.so

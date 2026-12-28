@@ -1,0 +1,45 @@
+// Offline-input sensitivity only. Reuse cuRAND's four-value draws with
+// ATen's contiguous TensorIterator launch limits for 108 x 2048 threads.
+// This kernel is never in a timed interval or a benchmark graph.
+#include <cuda_runtime.h>
+#include <curand_kernel.h>
+
+template <int Kind>
+__global__ void fixture(float *out, unsigned long long count,
+                        unsigned long long seed, unsigned long long offset) {
+    const unsigned id = blockIdx.x * blockDim.x + threadIdx.x;
+    const unsigned span = blockDim.x * gridDim.x;
+    curandStatePhilox4_32_10_t gen;
+    curand_init(seed, id, offset, &gen);
+    for (unsigned long long base = id; base < count; base += 4 * span) {
+        float4 values;
+        if constexpr (Kind == 0) {
+            values = curand_uniform4(&gen);
+        } else if constexpr (Kind == 1) {
+            values = curand_normal4(&gen);
+        } else {
+            const uint4 r = curand4(&gen);
+            values = make_float4(r.x % Kind, r.y % Kind, r.z % Kind, r.w % Kind);
+        }
+        const float v[] = {values.x, values.y, values.z, values.w};
+        #pragma unroll
+        for (int j = 0; j < 4; ++j) {
+            const auto i = base + j * span;
+            if (i < count)
+                out[i] = v[j];
+        }
+    }
+}
+
+extern "C" int fill_aten_input(float *out, unsigned long long count,
+                               unsigned long long seed, unsigned long long offset,
+                               int blocks, int kind, cudaStream_t stream) {
+    switch (kind) {
+        case 0: fixture<0><<<blocks, 256, 0, stream>>>(out, count, seed, offset); break;
+        case 1: fixture<1><<<blocks, 256, 0, stream>>>(out, count, seed, offset); break;
+        case 16: fixture<16><<<blocks, 256, 0, stream>>>(out, count, seed, offset); break;
+        case 256: fixture<256><<<blocks, 256, 0, stream>>>(out, count, seed, offset); break;
+        default: return static_cast<int>(cudaErrorInvalidValue);
+    }
+    return static_cast<int>(cudaGetLastError());
+}

@@ -1,0 +1,17 @@
+GPU 3 GPU-eafdd6ce-8857-40fd-f494-47a7240bf6b5 monitor=monitors/GPU-eafdd6ce-8857-40fd-f494-47a7240bf6b5/1798421438071301124-1165082.csv.gz
+BEGIN 2 122 103314 uniform 2026-12-28T01:30:38+00:00
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "/home/lxt230026/dsl-ada-675/source/experiments/ada/guard.py", line 102, in <module>
+    main()
+  File "/home/lxt230026/dsl-ada-675/source/experiments/ada/guard.py", line 98, in main
+    sys.exit(run(opt.gpu, opt.command))
+             ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/lxt230026/dsl-ada-675/source/experiments/ada/guard.py", line 72, in run
+    sample(job.pid)
+  File "/home/lxt230026/dsl-ada-675/source/experiments/ada/guard.py", line 65, in sample
+    runtime.validate(snap, active=snap["util"] >= 95 and bool(pids))
+  File "/home/lxt230026/dsl-ada-675/source/experiments/ada/runtime.py", line 24, in validate
+    raise RuntimeError(f"Unsafe or contended GPU {sample}")
+RuntimeError: Unsafe or contended GPU {'sm': 675, 'gr': 675, 'mem': 9501, 'watts': 186.17, 'temp': 70, 'other': 1, 'util': 95, 'flags': 0}

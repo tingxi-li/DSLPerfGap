@@ -1,0 +1,9 @@
+study,pr,model,axis,first,last,predicted_fraction,below,above,criterion,a100_at_lower,a100_at_upper,a100_confirmed,a100_clean,rtx6000_ada_at_lower,rtx6000_ada_at_upper,rtx6000_ada_confirmed,rtx6000_ada_clean
+mix,1112,resnet,batch,1,16,0.8185054160868851,6,7,sign,lower,higher,1,9,lower,lower,0,9
+mix,1112,resnet,batch,1,16,0.8185054160868851,6,7,material,inside,inside,0,9,lower,lower,0,9
+mix,16828,tiny,chunk,2,1,0.22904143366042148,1,2,sign,lower,higher,1,9,lower,higher,1,9
+mix,16828,tiny,chunk,2,1,0.22904143366042148,1,2,material,lower,inside,0,9,lower,higher,1,9
+mix,2752,qwen,p,0.8,1.0,0.16387643589749076,1,2,sign,invalid,invalid,0,1,lower,lower,0,9
+mix,2752,qwen,p,0.8,1.0,0.16387643589749076,1,2,material,invalid,invalid,0,1,lower,lower,0,9
+mix_decode,3510,q3,length,4096,65,0.7979797820707561,6,7,sign,lower,higher,1,9,lower,higher,1,9
+mix_decode,3510,q3,length,4096,65,0.7979797820707561,6,7,material,unresolved,inside,0,9,lower,inside,0,9

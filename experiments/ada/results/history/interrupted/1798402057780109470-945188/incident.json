@@ -1,0 +1,13 @@
+{
+  "gpu": 0,
+  "uuid": "GPU-45af34ad-0c74-74d0-ef3a-652090d837ae",
+  "panel": "bnb_scope/1949-q3",
+  "stage": "1",
+  "monitor": "monitors/GPU-45af34ad-0c74-74d0-ef3a-652090d837ae/1798402057780109470-945188.csv.gz",
+  "reason": "requires_initial_setup",
+  "status": 1,
+  "files": [
+    "source/experiments/merge/results/bnb_scope/1949-q3-1.jsonl.gz"
+  ],
+  "error": "AssertionError: /home/lxt230026/dsl-ada-675/source/experiments/merge/results/bnb_scope/1949-q3-0.jsonl.gz"
+}

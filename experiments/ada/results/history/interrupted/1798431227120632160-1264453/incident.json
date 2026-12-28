@@ -1,0 +1,13 @@
+{
+  "gpu": 2,
+  "uuid": "GPU-3ed448f2-f23a-09fc-e18b-f580523c4a3f",
+  "panel": "vtrace/swins",
+  "stage": "0",
+  "monitor": "monitors/GPU-3ed448f2-f23a-09fc-e18b-f580523c4a3f/1798431227120632160-1264453.csv.gz",
+  "reason": "memory_clock",
+  "status": -15,
+  "files": [
+    "source/experiments/merge/results/vtrace/swins-0.jsonl.gz"
+  ],
+  "error": "RuntimeError: Unexpected memory clock during work {'sm': 675, 'gr': 675, 'mem': 9500, 'watts': 110.04, 'temp': 65, 'other': 0, 'util': 97, 'flags': 0}"
+}

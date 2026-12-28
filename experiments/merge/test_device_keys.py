@@ -54,6 +54,23 @@ class CrossBoardTest(unittest.TestCase):
             with self.assertRaises(ValueError):
                 template(self.write("test"),2)
 
+    def test_later_model_extra_is_a_signed_percentage(self):
+        for board,valid,extra in [("gh200",3,6),("rtx6000_ada",4,7)]:
+            self.keys[5:]=[f"{b}_extra_ratio" for b in ("a100","gh200","rtx6000_ada")]
+            original=template(self.write("baseline"),2)
+            self.lines[0][valid]="1"
+            for point in ("-0.01","0","0.02"):
+                self.lines[0][extra]=point
+                self.assertEqual(aligned(*original,self.write("device_later_models"),board)["valid"],1)
+            for point in ("nan","inf","-inf"):
+                self.lines[0][extra]=point
+                with self.assertRaises(ValueError):
+                    aligned(*original,self.write("device_later_models"),board)
+            self.lines[0][extra]="-1"
+            with self.assertRaises(ValueError):
+                aligned(*original,self.write("other"),board)
+            self.lines[0][valid]=self.lines[0][extra]=""
+
 
 if __name__=="__main__":
     unittest.main()

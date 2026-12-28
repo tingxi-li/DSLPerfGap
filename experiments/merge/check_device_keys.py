@@ -12,6 +12,7 @@ LEDGER={"kernels":1483,"models":281,"review":884,"later_models":314,"sequences":
         "framework":1800,"neighbors":4910,"light":1224,"greedy":210,
         "triplets":2835,"unit_dispatch":2112,"rms_model":304,
         "coat":10740,"unflagged":160,"light_clock":5076,"bags":968,"segments":1145}
+SNAPSHOT=("kernels","models","review","later_models","sequences","framework","neighbors","light","greedy")
 
 
 def expect(condition,message):
@@ -69,7 +70,9 @@ def aligned(header,data,path,board):
         for col in writable:
             v=row[col]
             if v and "ratio" in col:
-                expect(isfinite(float(v)) and float(v)>0,f"{path} {key} invalid ratio")
+                # later_transfer.summarize reports 100 * (new - first) / base here.
+                signed=path.name=="device_later_models.csv" and col==board+"_extra_ratio"
+                expect(isfinite(float(v)) and (signed or float(v)>0),f"{path} {key} invalid ratio")
         result["valid" if valid=="1" else "failed"]+=1
         if start["a100_valid"]==valid=="1":
             result["both_valid"]+=1
@@ -78,12 +81,13 @@ def aligned(header,data,path,board):
 
 def main():
     p=ArgumentParser(description=__doc__)
+    p.add_argument("--a100",action="store_true",help="Check the nine tables in the A100 closeout snapshot")
     p.add_argument("--board",choices=FUTURE)
     p.add_argument("--compare",type=Path,help="One copied device_*.csv with the original name")
     args=p.parse_args()
     if bool(args.board)!=bool(args.compare):
         p.error("Use --compare and --board together")
-    names={f"device_{k}.csv":v for k,v in LEDGER.items()}
+    names={f"device_{k}.csv":LEDGER[k] for k in (SNAPSHOT if args.a100 else LEDGER)}
     if args.compare:
         path=args.compare
         expect(path.name in names,"unknown file")
@@ -96,7 +100,7 @@ def main():
     for name,n in names.items():
         _,rows=template(TABLES/name,n)
         print(name,n,"A100 valid",sum(t["a100_valid"]=="1" for t in rows.values()))
-    print(len(names),"tables,",sum(LEDGER.values()),"keys, no measurements entered for GH200 or RTX 6000 Ada")
+    print(len(names),"tables,",sum(names.values()),"keys, no measurements entered for GH200 or RTX 6000 Ada")
 
 
 if __name__=="__main__":

@@ -1,0 +1,13 @@
+{
+  "gpu": 0,
+  "uuid": "GPU-45af34ad-0c74-74d0-ef3a-652090d837ae",
+  "panel": "spread/t5",
+  "stage": "1",
+  "monitor": "monitors/GPU-45af34ad-0c74-74d0-ef3a-652090d837ae/1798436530608708709-1329120.csv.gz",
+  "reason": "memory_clock",
+  "status": -15,
+  "files": [
+    "source/experiments/merge/results/spread/t5-1.jsonl.gz"
+  ],
+  "error": "RuntimeError: Unexpected memory clock during work {'sm': 675, 'gr': 675, 'mem': 9500, 'watts': 210.31, 'temp': 79, 'other': 0, 'util': 100, 'flags': 0}"
+}

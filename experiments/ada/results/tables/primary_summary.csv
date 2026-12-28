@@ -1,0 +1,9 @@
+population,prs,inputs,confirmed_prs,confirmed_inputs,plus2_prs,plus2_inputs,joint_prs,joint_inputs,joint2_prs,joint2_inputs,gain_inputs
+a100_own,125,1533,18,38,18,38,17,37,17,37,910
+ada_own,121,1461,14,32,14,32,14,29,14,29,911
+a100_common,162,2004,21,49,21,49,20,46,20,46,988
+ada_common,162,2004,18,52,18,52,18,47,18,47,1029
+a100_frozen,123,1507,17,34,17,34,16,33,16,33,899
+ada_frozen,123,1507,14,37,14,37,14,32,14,32,903
+a100_both_admitted,115,1379,15,27,15,27,14,26,14,26,852
+ada_both_admitted,115,1379,12,25,12,25,12,22,12,22,868

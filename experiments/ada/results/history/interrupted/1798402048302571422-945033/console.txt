@@ -1,0 +1,34 @@
+GPU 0 GPU-45af34ad-0c74-74d0-ef3a-652090d837ae monitor=monitors/GPU-45af34ad-0c74-74d0-ef3a-652090d837ae/1798402048302571422-945033.csv.gz
+BEGIN {'study': 'bnb_scope', 'name': '1949-q3', 'run': 0, 'smoke': False, 'start': '2026-12-27T20:07:28+00:00'}
+WARNING: BNB_CUDA_VERSION=128 environment variable detected; loading libbnbpair_e55b5c015dba_cuda128.so.
+This can be used to load a bnbpair_e55b5c015dba version built with a CUDA version that is different from the PyTorch CUDA version.
+If this was unintended clear the variable and retry: unset BNB_CUDA_VERSION
+
+WARNING: BNB_CUDA_VERSION=128 environment variable detected; loading libbnbpair_5453368bed15_cuda128.so.
+This can be used to load a bnbpair_5453368bed15 version built with a CUDA version that is different from the PyTorch CUDA version.
+If this was unintended clear the variable and retry: unset BNB_CUDA_VERSION
+
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "/home/lxt230026/dsl-ada-675/source/experiments/merge/bnb_scope.py", line 301, in <module>
+    main(p.parse_args())
+  File "/home/lxt230026/dsl-ada-675/env/lib/python3.12/site-packages/torch/utils/_contextlib.py", line 120, in decorate_context
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "/home/lxt230026/dsl-ada-675/source/experiments/merge/bnb_scope.py", line 276, in main
+    system=System(net,libs,args.pr)
+           ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/lxt230026/dsl-ada-675/source/experiments/merge/bnb_scope.py", line 55, in __init__
+    assert a.dtype==b.dtype and torch.equal(a,b), (key,a.shape,b.shape)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: ('model.layers.25.self_attn.o_proj', torch.Size([16]), torch.Size([16]))
+END {'study': 'bnb_scope', 'name': '1949-q3', 'run': 0, 'smoke': False, 'start': '2026-12-27T20:07:28+00:00', 'exit': 1, 'elapsed_s': 9.347, 'error': "RuntimeError('failed /home/lxt230026/dsl-ada-675/source/experiments/merge/results/bnb_scope/1949-q3-0.jsonl.gz')"}
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "/home/lxt230026/dsl-ada-675/source/experiments/merge/extras.py", line 76, in <module>
+    main(p.parse_args())
+  File "/home/lxt230026/dsl-ada-675/source/experiments/merge/extras.py", line 65, in main
+    raise RuntimeError(failures)
+RuntimeError: [('bnb_scope', '1949-q3', 0, "RuntimeError('failed /home/lxt230026/dsl-ada-675/source/experiments/merge/results/bnb_scope/1949-q3-0.jsonl.gz')")]

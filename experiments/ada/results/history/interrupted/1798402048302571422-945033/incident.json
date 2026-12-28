@@ -1,0 +1,13 @@
+{
+  "gpu": 0,
+  "uuid": "GPU-45af34ad-0c74-74d0-ef3a-652090d837ae",
+  "panel": "bnb_scope/1949-q3",
+  "stage": "0",
+  "monitor": "monitors/GPU-45af34ad-0c74-74d0-ef3a-652090d837ae/1798402048302571422-945033.csv.gz",
+  "reason": "nf4_input_setup",
+  "status": 1,
+  "files": [
+    "source/experiments/merge/results/bnb_scope/1949-q3-0.jsonl.gz"
+  ],
+  "error": "AssertionError: ('model.layers.25.self_attn.o_proj', torch.Size([16]), torch.Size([16]))"
+}

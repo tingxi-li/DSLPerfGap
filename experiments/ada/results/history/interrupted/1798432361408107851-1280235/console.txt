@@ -1,0 +1,28 @@
+GPU 2 GPU-3ed448f2-f23a-09fc-e18b-f580523c4a3f monitor=monitors/GPU-3ed448f2-f23a-09fc-e18b-f580523c4a3f/1798432361408107851-1280235.csv.gz
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "/home/lxt230026/dsl-ada-675/source/experiments/merge/bias_full.py", line 136, in <module>
+    main(a.model,a.run,a.smoke,a.out)
+  File "/home/lxt230026/dsl-ada-675/env/lib/python3.12/site-packages/torch/utils/_contextlib.py", line 120, in decorate_context
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "/home/lxt230026/dsl-ada-675/source/experiments/merge/bias_full.py", line 111, in main
+    link,chosen,local=plans(key)
+                      ^^^^^^^^^^
+  File "/home/lxt230026/dsl-ada-675/source/experiments/merge/bias_check.py", line 101, in plans
+    observation=get_local(key,0,root=root)
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/lxt230026/dsl-ada-675/source/experiments/merge/bias_check.py", line 63, in get_local
+    raw=data(path)
+        ^^^^^^^^^^
+  File "/home/lxt230026/dsl-ada-675/source/experiments/merge/stats.py", line 13, in data
+    with gzip.open(path, "rt") as f:
+         ^^^^^^^^^^^^^^^^^^^^^
+  File "/home/lxt230026/.local/share/uv/python/cpython-3.12.3-linux-x86_64-gnu/lib/python3.12/gzip.py", line 61, in open
+    binary_file = GzipFile(filename, gz_mode, compresslevel)
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/lxt230026/.local/share/uv/python/cpython-3.12.3-linux-x86_64-gnu/lib/python3.12/gzip.py", line 192, in __init__
+    fileobj = self.myfileobj = builtins.open(filename, mode or 'rb')
+                               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/home/lxt230026/dsl-ada-675/source/experiments/merge/results/bias_local/swins-0.jsonl.gz'

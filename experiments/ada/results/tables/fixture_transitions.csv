@@ -1,0 +1,15 @@
+frame,a100,native,fixed,count
+K,gain,gain,gain,49
+K,loss,loss,loss,5
+K,loss,other,other,2
+K,other,gain,gain,1
+K,other,gain,other,1
+K,other,loss,loss,3
+K,other,loss,other,2
+K,other,other,other,49
+M,gain,gain,gain,59
+M,gain,other,gain,1
+M,gain,other,other,1
+M,loss,loss,loss,1
+M,other,loss,loss,4
+M,other,other,other,30

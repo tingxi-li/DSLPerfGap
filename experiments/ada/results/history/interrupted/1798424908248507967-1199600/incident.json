@@ -1,0 +1,13 @@
+{
+  "gpu": 0,
+  "uuid": "GPU-45af34ad-0c74-74d0-ef3a-652090d837ae",
+  "panel": "warper/q25_3",
+  "stage": "1",
+  "monitor": "monitors/GPU-45af34ad-0c74-74d0-ef3a-652090d837ae/1798424908248507967-1199600.csv.gz",
+  "reason": "foreign_compute",
+  "status": -15,
+  "files": [
+    "source/experiments/merge/results/warper/q25_3-1.jsonl.gz"
+  ],
+  "error": "RuntimeError: Unsafe or contended GPU {'sm': 675, 'gr': 675, 'mem': 9501, 'watts': 230.13, 'temp': 74, 'other': 1, 'util': 100, 'flags': 0}"
+}

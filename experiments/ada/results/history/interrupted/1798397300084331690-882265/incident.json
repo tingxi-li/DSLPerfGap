@@ -1,0 +1,31 @@
+{
+  "gpu": 2,
+  "uuid": "GPU-3ed448f2-f23a-09fc-e18b-f580523c4a3f",
+  "panel": "kv_history/q3",
+  "stage": "0",
+  "monitor": "monitors/GPU-3ed448f2-f23a-09fc-e18b-f580523c4a3f/1798397300084331690-882265.csv.gz",
+  "status": 0,
+  "reason": "memory_clock_in_process",
+  "files": [
+    "source/experiments/merge/results/kv_history/q3-0.jsonl.gz"
+  ],
+  "readings": [
+    {
+      "path": "source/experiments/merge/results/kv_history/q3-0.jsonl.gz",
+      "line": 1443,
+      "field": "hw",
+      "kind": "time",
+      "seconds": 172.00466,
+      "hw": {
+        "sm": 675,
+        "gr": 675,
+        "mem": 9500,
+        "watts": 87.2,
+        "temp": 64,
+        "other": 0,
+        "util": 100,
+        "flags": 0
+      }
+    }
+  ]
+}

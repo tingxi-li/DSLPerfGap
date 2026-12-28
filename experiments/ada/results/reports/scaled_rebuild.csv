@@ -1,0 +1,5 @@
+id,path,binary_equal,host_equal,gpu,rebuilt,shared,same_names,ordered,bag,bytes,shared_bytes
+scaled,cccl/unit/million_old_8,0,0,168,168,168,1,1,1,2748416,2748416
+scaled,cccl/unit/million_old_16,0,0,156,156,156,1,1,1,2528768,2528768
+scaled,cccl/unit/million_new_8,0,0,162,162,162,1,1,1,2131584,2131584
+scaled,cccl/unit/million_new_16,0,0,152,152,152,1,1,1,2021888,2021888

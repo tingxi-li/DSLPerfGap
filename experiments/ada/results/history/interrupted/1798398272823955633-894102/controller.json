@@ -1,0 +1,20 @@
+{
+  "uuid": "GPU-eafdd6ce-8857-40fd-f494-47a7240bf6b5",
+  "index": 3,
+  "start": 1798398272829239813,
+  "end": 1798398518062297886,
+  "command": [
+    "/home/lxt230026/dsl-ada-675/env/bin/python",
+    "-u",
+    "-m",
+    "experiments.merge.execute",
+    "--study",
+    "awq",
+    "--only",
+    "awq40",
+    "--run",
+    "0"
+  ],
+  "status": -15,
+  "monitor": "monitors/GPU-eafdd6ce-8857-40fd-f494-47a7240bf6b5/1798398272823955633-894102.csv.gz"
+}
