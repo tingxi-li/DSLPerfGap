@@ -1,0 +1,13 @@
+{
+  "utc": "2026-12-29T18:48:03+00:00",
+  "job": "pilot-runtime-old0",
+  "phase": "error",
+  "log": "runtime-old0.1798568367516699749.log",
+  "seconds": 1716.47,
+  "reason": "Stopped stalled conv2d after JIT on H100, terminated pilot and queue for clean serial restart",
+  "seconds_since_last_record": 1522.78,
+  "loaded_so": "52b0730fbc3482b674f7294e3fe92c8312793be421d14ab0f54cbeced20dbcba",
+  "pid": 459541,
+  "attempt": "quarantine/pilot-runtime-old0-1798568367516699749",
+  "wait_status": 15
+}

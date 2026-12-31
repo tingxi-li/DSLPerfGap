@@ -1,0 +1,5 @@
+group,dtype,n,threads,a100_registers,a100_four_bytes,a100_three_bytes,h100_registers,h100_static_bytes,h100_max_dynamic_bytes,h100_active_at_zero,h100_active_at_max,decision,blocked_runs,sm_mhz,mem_mhz,other,attempt,log,partial
+p16n4096,16,4096,512,32,40832,40833,32,128,49024,4,4,incompatible,3,825,1593,0,residency_h100_1798532531514639911,preflight-residency-p16n4096.1798532531605077421.log,p16n4096-3.jsonl.gz
+p16n32768,16,32768,512,32,40832,40833,32,128,49024,4,4,incompatible,3,825,1593,0,residency_h100_1798532531514639911,preflight-residency-p16n32768.1798532533931262137.log,p16n32768-3.jsonl.gz
+p32n4096,32,4096,512,32,40832,40833,50,128,49024,2,2,incompatible,3,825,1593,0,residency_h100_1798532531514639911,preflight-residency-p32n4096.1798532537098544990.log,p32n4096-3.jsonl.gz
+p32n32768,32,32768,512,32,40832,40833,50,128,49024,2,2,incompatible,3,825,1593,0,residency_h100_1798532531514639911,preflight-residency-p32n32768.1798532540391144013.log,p32n32768-3.jsonl.gz

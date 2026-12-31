@@ -1,0 +1,1016 @@
+0148-ggml-ggml /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.ggml --pr 10441 --run 0
+0149-ggml-ggml /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.ggml --pr 15132 --run 0
+0150-ggml-ggml /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.ggml --pr 15715 --run 0
+0151-ggml-ggml /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.ggml --pr 18343 --run 0
+0152-ggml-ggml /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.ggml --pr 18362 --run 0
+0153-ggml-ggml /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.ggml --pr 25929 --run 0
+0154-ggml-ggml /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.ggml --pr 28713 --run 0
+0155-ggml-ggml /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.ggml --pr 33137 --run 0
+0156-ggml-ggml /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.ggml --pr 10441 --run 1
+0157-ggml-ggml /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.ggml --pr 15132 --run 1
+0158-ggml-ggml /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.ggml --pr 15715 --run 1
+0159-ggml-ggml /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.ggml --pr 18343 --run 1
+0160-ggml-ggml /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.ggml --pr 18362 --run 1
+0161-ggml-ggml /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.ggml --pr 25929 --run 1
+0162-ggml-ggml /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.ggml --pr 28713 --run 1
+0163-ggml-ggml /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.ggml --pr 33137 --run 1
+0164-ggml-ggml /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.ggml --pr 10441 --run 2
+0165-ggml-ggml /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.ggml --pr 15132 --run 2
+0166-ggml-ggml /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.ggml --pr 15715 --run 2
+0167-ggml-ggml /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.ggml --pr 18343 --run 2
+0168-ggml-ggml /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.ggml --pr 18362 --run 2
+0169-ggml-ggml /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.ggml --pr 25929 --run 2
+0170-ggml-ggml /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.ggml --pr 28713 --run 2
+0171-ggml-ggml /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.ggml --pr 33137 --run 2
+0172-ggml-ggml_scan /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.ggml_scan --run 0
+0173-ggml-ggml_scan /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.ggml_scan --run 1
+0174-ggml-ggml_scan /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.ggml_scan --run 2
+0191-ort-ort /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.ort --run 0
+0192-ort-ort /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.ort --run 1
+0193-ort-ort /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.ort --run 2
+0585-aten-aten /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.aten --pr 38557 --run 0
+0586-aten-aten /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.aten --pr 46170 --run 0
+0587-aten-aten /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.aten --pr 67977 --run 0
+0588-aten-aten /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.aten --pr 70271 --run 0
+0589-aten-aten /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.aten --pr 83971 --run 0
+0590-aten-aten /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.aten --pr 107287 --run 0
+0591-aten-aten /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.aten --pr 122970 --run 0
+0592-aten-aten /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.aten --pr 144679 --run 0
+0593-aten-aten /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.aten --pr 38557 --run 1
+0594-aten-aten /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.aten --pr 46170 --run 1
+0595-aten-aten /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.aten --pr 67977 --run 1
+0596-aten-aten /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.aten --pr 70271 --run 1
+0597-aten-aten /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.aten --pr 83971 --run 1
+0598-aten-aten /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.aten --pr 107287 --run 1
+0599-aten-aten /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.aten --pr 122970 --run 1
+0600-aten-aten /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.aten --pr 144679 --run 1
+0601-aten-aten /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.aten --pr 38557 --run 2
+0602-aten-aten /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.aten --pr 46170 --run 2
+0603-aten-aten /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.aten --pr 67977 --run 2
+0604-aten-aten /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.aten --pr 70271 --run 2
+0605-aten-aten /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.aten --pr 83971 --run 2
+0606-aten-aten /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.aten --pr 107287 --run 2
+0607-aten-aten /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.aten --pr 122970 --run 2
+0608-aten-aten /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.aten --pr 144679 --run 2
+0627-lanes-lanes /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.lanes --pr 43354 --run 0
+0628-lanes-lanes /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.lanes --pr 97090 --run 0
+0629-lanes-lanes /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.lanes --pr 103314 --run 0
+0630-lanes-lanes /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.lanes --pr 115013 --run 0
+0631-lanes-lanes /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.lanes --pr 125362 --run 0
+0632-lanes-lanes /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.lanes --pr 151917 --run 0
+0633-lanes-lanes /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.lanes --pr 152380 --run 0
+0634-lanes-lanes /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.lanes --pr 43354 --run 1
+0635-lanes-lanes /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.lanes --pr 97090 --run 1
+0636-lanes-lanes /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.lanes --pr 103314 --run 1
+0637-lanes-lanes /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.lanes --pr 115013 --run 1
+0638-lanes-lanes /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.lanes --pr 125362 --run 1
+0639-lanes-lanes /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.lanes --pr 151917 --run 1
+0640-lanes-lanes /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.lanes --pr 152380 --run 1
+0641-lanes-lanes /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.lanes --pr 43354 --run 2
+0642-lanes-lanes /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.lanes --pr 97090 --run 2
+0643-lanes-lanes /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.lanes --pr 103314 --run 2
+0644-lanes-lanes /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.lanes --pr 115013 --run 2
+0645-lanes-lanes /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.lanes --pr 125362 --run 2
+0646-lanes-lanes /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.lanes --pr 151917 --run 2
+0647-lanes-lanes /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.lanes --pr 152380 --run 2
+0657-lm-lm /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.lm --pr 3356 --run 0
+0658-lm-lm /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.lm --pr 3465 --run 0
+0659-lm-lm /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.lm --pr 3510 --run 0
+0660-lm-lm /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.lm --pr 3814 --run 0
+0661-lm-lm /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.lm --pr 4056 --run 0
+0662-lm-lm /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.lm --pr 4140 --run 0
+0663-lm-lm /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.lm --pr 4153 --run 0
+0664-lm-lm /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.lm --pr 4529 --run 0
+0665-lm-lm /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.lm --pr 3356 --run 1
+0666-lm-lm /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.lm --pr 3465 --run 1
+0667-lm-lm /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.lm --pr 3510 --run 1
+0668-lm-lm /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.lm --pr 3814 --run 1
+0669-lm-lm /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.lm --pr 4056 --run 1
+0670-lm-lm /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.lm --pr 4140 --run 1
+0671-lm-lm /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.lm --pr 4153 --run 1
+0672-lm-lm /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.lm --pr 4529 --run 1
+0673-lm-lm /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.lm --pr 3356 --run 2
+0674-lm-lm /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.lm --pr 3465 --run 2
+0675-lm-lm /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.lm --pr 3510 --run 2
+0676-lm-lm /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.lm --pr 3814 --run 2
+0677-lm-lm /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.lm --pr 4056 --run 2
+0678-lm-lm /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.lm --pr 4140 --run 2
+0679-lm-lm /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.lm --pr 4153 --run 2
+0680-lm-lm /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.lm --pr 4529 --run 2
+0130-warp-warp /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.warp --pr 11279 --run 0
+0131-warp-warp /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.warp --pr 11623 --run 0
+0132-warp-warp /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.warp --pr 11827 --run 0
+0133-warp-warp /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.warp --pr 11974 --run 0
+0134-warp-warp /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.warp --pr 12665 --run 0
+0135-warp-warp /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.warp --pr 13406 --run 0
+0136-warp-warp /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.warp --pr 11279 --run 1
+0137-warp-warp /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.warp --pr 11623 --run 1
+0138-warp-warp /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.warp --pr 11827 --run 1
+0139-warp-warp /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.warp --pr 11974 --run 1
+0140-warp-warp /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.warp --pr 12665 --run 1
+0141-warp-warp /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.warp --pr 13406 --run 1
+0142-warp-warp /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.warp --pr 11279 --run 2
+0143-warp-warp /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.warp --pr 11623 --run 2
+0144-warp-warp /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.warp --pr 11827 --run 2
+0145-warp-warp /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.warp --pr 11974 --run 2
+0146-warp-warp /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.warp --pr 12665 --run 2
+0147-warp-warp /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.warp --pr 13406 --run 2
+0194-framework-framework /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.framework --group flow --run 0
+0195-framework-framework /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.framework --group soft --run 0
+0196-framework-framework /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.framework --group norm --run 0
+0197-framework-framework /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.framework --group index --run 0
+0198-framework-framework /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.framework --group top --run 0
+0199-framework-framework /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.framework --group flow --run 1
+0200-framework-framework /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.framework --group soft --run 1
+0201-framework-framework /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.framework --group norm --run 1
+0202-framework-framework /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.framework --group index --run 1
+0203-framework-framework /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.framework --group top --run 1
+0204-framework-framework /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.framework --group flow --run 2
+0205-framework-framework /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.framework --group soft --run 2
+0206-framework-framework /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.framework --group norm --run 2
+0207-framework-framework /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.framework --group index --run 2
+0208-framework-framework /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.framework --group top --run 2
+0946-bags-bags_suite /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.bags_suite --smoke
+0947-bags-bags_suite /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.bags_suite
+0948-segments-segments_suite /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.segments_suite --smoke
+0949-segments-segments_suite /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.segments_suite
+1041-mapping-mapping_suite /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.mapping_suite --smoke
+1042-mapping-mapping_suite /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.mapping_suite
+0088-testgrid-air_tests /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.air_tests --run 0
+0089-testgrid-air_tests /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.air_tests --run 1
+0090-testgrid-air_tests /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.air_tests --run 2
+0091-testgrid-functional /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.functional --pr 952 --run 0
+0092-testgrid-functional /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.functional --pr 12858 --run 0
+0093-testgrid-functional /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.functional --pr 12859 --run 0
+0094-testgrid-functional /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.functional --pr 952 --run 1
+0095-testgrid-functional /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.functional --pr 12858 --run 1
+0096-testgrid-functional /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.functional --pr 12859 --run 1
+0097-testgrid-functional /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.functional --pr 952 --run 2
+0098-testgrid-functional /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.functional --pr 12858 --run 2
+0099-testgrid-functional /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.functional --pr 12859 --run 2
+0100-pivot-pivot /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.pivot --model grid --run 0
+0101-pivot-pivot /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.pivot --model tiny --run 0
+0102-pivot-pivot /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.pivot --model qwen --run 0
+0103-pivot-pivot /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.pivot --model grid --run 1
+0104-pivot-pivot /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.pivot --model tiny --run 1
+0105-pivot-pivot /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.pivot --model qwen --run 1
+0106-pivot-pivot /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.pivot --model grid --run 2
+0107-pivot-pivot /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.pivot --model tiny --run 2
+0108-pivot-pivot /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.pivot --model qwen --run 2
+0109-parallel-parallel /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.parallel --run 0
+0110-parallel-parallel /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.parallel --run 1
+0111-parallel-parallel /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.parallel --run 2
+0112-int4-int4 /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.int4 --run 0
+0113-int4-int4 /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.int4 --run 1
+0114-int4-int4 /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.int4 --run 2
+0115-radix-radix /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.radix --panel reported --run 0
+0116-radix-radix /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.radix --panel functional --run 0
+0117-radix-radix /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.radix --panel controlled --run 0
+0118-radix-radix /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.radix --panel reported --run 1
+0119-radix-radix /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.radix --panel functional --run 1
+0120-radix-radix /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.radix --panel controlled --run 1
+0121-radix-radix /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.radix --panel reported --run 2
+0122-radix-radix /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.radix --panel functional --run 2
+0123-radix-radix /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.radix --panel controlled --run 2
+0124-scaled-scaled /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.scaled --panel tests --run 0
+0125-scaled-scaled /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.scaled --panel bounded --run 0
+0126-scaled-scaled /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.scaled --panel tests --run 1
+0127-scaled-scaled /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.scaled --panel bounded --run 1
+0128-scaled-scaled /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.scaled --panel tests --run 2
+0129-scaled-scaled /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.scaled --panel bounded --run 2
+0175-topk-topk /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.topk --panel test --run 0
+0176-topk-topk /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.topk --panel launcher --run 0
+0177-topk-topk /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.topk --panel perf --run 0
+0178-topk-topk /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.topk --panel launcher --run 1
+0179-topk-topk /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.topk --panel perf --run 1
+0180-topk-topk /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.topk --panel launcher --run 2
+0181-topk-topk /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.topk --panel perf --run 2
+0182-suite-suite /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.suite --pr 33137 --run 0
+0183-suite-suite /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.suite --pr 28713 --run 0
+0184-suite-suite /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.suite --pr 33137 --run 1
+0185-suite-suite /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.suite --pr 28713 --run 1
+0186-suite-suite /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.suite --pr 33137 --run 2
+0187-suite-suite /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.suite --pr 28713 --run 2
+0188-submit-submit /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.submit --run 0
+0189-submit-submit /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.submit --run 1
+0190-submit-submit /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.submit --run 2
+0224-properties-properties /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.properties --group flow --run 0
+0225-properties-properties /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.properties --group soft --run 0
+0226-properties-properties /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.properties --group norm --run 0
+0227-properties-properties /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.properties --group index --run 0
+0228-properties-properties /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.properties --group top --run 0
+0229-properties-properties /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.properties --group flow --run 1
+0230-properties-properties /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.properties --group soft --run 1
+0231-properties-properties /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.properties --group norm --run 1
+0232-properties-properties /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.properties --group index --run 1
+0233-properties-properties /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.properties --group top --run 1
+0234-properties-properties /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.properties --group flow --run 2
+0235-properties-properties /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.properties --group soft --run 2
+0236-properties-properties /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.properties --group norm --run 2
+0237-properties-properties /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.properties --group index --run 2
+0238-properties-properties /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.properties --group top --run 2
+0239-geometry-geometry /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.geometry --pr 72225 --run 0
+0240-geometry-geometry /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.geometry --pr 72623 --run 0
+0241-geometry-geometry /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.geometry --pr 72225 --run 1
+0242-geometry-geometry /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.geometry --pr 72623 --run 1
+0243-geometry-geometry /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.geometry --pr 72225 --run 2
+0244-geometry-geometry /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.geometry --pr 72623 --run 2
+0245-fw_dispatch-fw_dispatch /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.fw_dispatch --pr 38602 --run 0
+0246-fw_dispatch-fw_dispatch /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.fw_dispatch --pr 78321 --run 0
+0247-fw_dispatch-fw_dispatch /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.fw_dispatch --pr 78409 --run 0
+0248-fw_dispatch-fw_dispatch /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.fw_dispatch --pr 38602 --run 1
+0249-fw_dispatch-fw_dispatch /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.fw_dispatch --pr 78321 --run 1
+0250-fw_dispatch-fw_dispatch /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.fw_dispatch --pr 78409 --run 1
+0251-fw_dispatch-fw_dispatch /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.fw_dispatch --pr 38602 --run 2
+0252-fw_dispatch-fw_dispatch /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.fw_dispatch --pr 78321 --run 2
+0253-fw_dispatch-fw_dispatch /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.fw_dispatch --pr 78409 --run 2
+0254-bounds-bounds /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.bounds --part reported --run 0
+0255-bounds-bounds /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.bounds --part rows --run 0
+0256-bounds-bounds /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.bounds --part length --run 0
+0257-bounds-bounds /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.bounds --part volume --run 0
+0258-bounds-bounds /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.bounds --part reported --run 1
+0259-bounds-bounds /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.bounds --part rows --run 1
+0260-bounds-bounds /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.bounds --part length --run 1
+0261-bounds-bounds /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.bounds --part volume --run 1
+0262-bounds-bounds /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.bounds --part reported --run 2
+0263-bounds-bounds /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.bounds --part rows --run 2
+0264-bounds-bounds /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.bounds --part length --run 2
+0265-bounds-bounds /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.bounds --part volume --run 2
+0266-residency-residency /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.residency --group p16n4096 --run 0
+0267-residency-residency /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.residency --group p16n32768 --run 0
+0268-residency-residency /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.residency --group p32n4096 --run 0
+0269-residency-residency /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.residency --group p32n32768 --run 0
+0270-residency-residency /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.residency --group p16n4096 --run 1
+0271-residency-residency /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.residency --group p16n32768 --run 1
+0272-residency-residency /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.residency --group p32n4096 --run 1
+0273-residency-residency /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.residency --group p32n32768 --run 1
+0274-residency-residency /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.residency --group p16n4096 --run 2
+0275-residency-residency /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.residency --group p16n32768 --run 2
+0276-residency-residency /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.residency --group p32n4096 --run 2
+0277-residency-residency /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.residency --group p32n32768 --run 2
+0314-topk_switch-topk_switch /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.topk_switch --run 0
+0315-topk_switch-topk_switch /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.topk_switch --run 1
+0316-topk_switch-topk_switch /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.topk_switch --run 2
+0317-pd_rank-pd_rank /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.pd_rank --run 0
+0318-pd_rank-pd_rank /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.pd_rank --run 1
+0319-pd_rank-pd_rank /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.pd_rank --run 2
+0621-soft-soft /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.soft --pr 122970 --run 0
+0622-soft-soft /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.soft --pr 144679 --run 0
+0623-soft-soft /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.soft --pr 122970 --run 1
+0624-soft-soft /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.soft --pr 144679 --run 1
+0625-soft-soft /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.soft --pr 122970 --run 2
+0626-soft-soft /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.soft --pr 144679 --run 2
+0563-rollback-rollback /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.rollback --run 0
+0564-rollback-rollback /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.rollback --run 1
+0565-rollback-rollback /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.rollback --run 2
+0028-iteration-iteration /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.iteration --model grid --run 0
+0029-iteration-iteration /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.iteration --model tiny --run 0
+0030-iteration-iteration /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.iteration --model qwen --run 0
+0031-iteration-iteration /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.iteration --model grid --run 1
+0032-iteration-iteration /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.iteration --model tiny --run 1
+0033-iteration-iteration /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.iteration --model qwen --run 1
+0034-iteration-iteration /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.iteration --model grid --run 2
+0035-iteration-iteration /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.iteration --model tiny --run 2
+0036-iteration-iteration /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.iteration --model qwen --run 2
+0037-dtype-cache_dtype /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.cache_dtype --run 0
+0038-dtype-cache_dtype /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.cache_dtype --run 1
+0039-dtype-cache_dtype /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.cache_dtype --run 2
+0040-transport-transport /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.transport --id 8 --run 0
+0041-transport-transport /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.transport --id 41 --run 0
+0042-transport-transport /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.transport --id 56 --run 0
+0043-transport-transport /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.transport --id 106 --run 0
+0044-transport-transport /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.transport --id 111 --run 0
+0045-transport-transport /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.transport --id 116 --run 0
+0046-transport-transport /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.transport --id 8 --run 1
+0047-transport-transport /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.transport --id 41 --run 1
+0048-transport-transport /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.transport --id 56 --run 1
+0049-transport-transport /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.transport --id 106 --run 1
+0050-transport-transport /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.transport --id 111 --run 1
+0051-transport-transport /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.transport --id 116 --run 1
+0052-transport-transport /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.transport --id 8 --run 2
+0053-transport-transport /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.transport --id 41 --run 2
+0054-transport-transport /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.transport --id 56 --run 2
+0055-transport-transport /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.transport --id 106 --run 2
+0056-transport-transport /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.transport --id 111 --run 2
+0057-transport-transport /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.transport --id 116 --run 2
+0609-joint-joint /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.joint --run 0
+0610-joint-joint /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.joint --run 1
+0611-joint-joint /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.joint --run 2
+0648-snap-snap /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.snap --run 0
+0649-snap-snap /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.snap --run 1
+0650-snap-snap /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.snap --run 2
+0651-packing-packing /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.packing --run 0
+0652-packing-packing /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.packing --run 1
+0653-packing-packing /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.packing --run 2
+0654-gat-gat /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.gat --run 0
+0655-gat-gat /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.gat --run 1
+0656-gat-gat /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.gat --run 2
+0681-flash_tiles-flash_tiles /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.flash_tiles --run 0
+0682-flash_tiles-flash_tiles /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.flash_tiles --run 1
+0683-flash_tiles-flash_tiles /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.flash_tiles --run 2
+0888-append-append /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.append --which 588 --run 0
+0889-append-append /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.append --which 3524 --run 0
+0890-append-append /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.append --which stack --run 0
+0891-append-append /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.append --which 588 --run 1
+0892-append-append /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.append --which 3524 --run 1
+0893-append-append /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.append --which stack --run 1
+0894-append-append /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.append --which 588 --run 2
+0895-append-append /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.append --which 3524 --run 2
+0896-append-append /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.append --which stack --run 2
+0897-routing-routing /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.routing --which 29354 --run 0
+0898-routing-routing /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.routing --which 39016 --run 0
+0899-routing-routing /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.routing --which dev --run 0
+0900-routing-routing /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.routing --which 29354 --run 1
+0901-routing-routing /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.routing --which 39016 --run 1
+0902-routing-routing /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.routing --which dev --run 1
+0903-routing-routing /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.routing --which 29354 --run 2
+0904-routing-routing /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.routing --which 39016 --run 2
+0905-routing-routing /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.routing --which dev --run 2
+0729-chain-chain /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.chain --source lm --run 0
+0730-chain-chain /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.chain --source aten --run 0
+0731-chain-chain /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.chain --source lanes --run 0
+0732-chain-chain /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.chain --source lm --run 1
+0733-chain-chain /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.chain --source aten --run 1
+0734-chain-chain /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.chain --source lanes --run 1
+0735-chain-chain /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.chain --source lm --run 2
+0736-chain-chain /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.chain --source aten --run 2
+0737-chain-chain /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.chain --source lanes --run 2
+0738-predecessor-predecessor /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.predecessor --source lm --run 0
+0739-predecessor-predecessor /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.predecessor --source aten --run 0
+0740-predecessor-predecessor /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.predecessor --source lanes --run 0
+0741-predecessor-predecessor /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.predecessor --source lm --run 1
+0742-predecessor-predecessor /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.predecessor --source aten --run 1
+0743-predecessor-predecessor /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.predecessor --source lanes --run 1
+0744-predecessor-predecessor /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.predecessor --source lm --run 2
+0745-predecessor-predecessor /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.predecessor --source aten --run 2
+0746-predecessor-predecessor /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.predecessor --source lanes --run 2
+0747-preceding_inputs-preceding_inputs /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.preceding_inputs --source ggml --run 0
+0748-preceding_inputs-preceding_inputs /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.preceding_inputs --source ort --run 0
+0749-preceding_inputs-preceding_inputs /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.preceding_inputs --source ggml --run 1
+0750-preceding_inputs-preceding_inputs /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.preceding_inputs --source ort --run 1
+0751-preceding_inputs-preceding_inputs /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.preceding_inputs --source ggml --run 2
+0752-preceding_inputs-preceding_inputs /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.preceding_inputs --source ort --run 2
+0753-dispatch_trace-dispatch_trace /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.dispatch_trace --model gptoss --run 0
+0754-dispatch_trace-dispatch_trace /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.dispatch_trace --model qwen3moe --run 0
+0755-dispatch_trace-dispatch_trace /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.dispatch_trace --model qwen36 --run 0
+0756-dispatch_trace-dispatch_trace /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.dispatch_trace --model dsv2lite --run 0
+0757-dispatch_trace-dispatch_trace /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.dispatch_trace --model gptoss --run 1
+0758-dispatch_trace-dispatch_trace /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.dispatch_trace --model qwen3moe --run 1
+0759-dispatch_trace-dispatch_trace /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.dispatch_trace --model qwen36 --run 1
+0760-dispatch_trace-dispatch_trace /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.dispatch_trace --model dsv2lite --run 1
+0761-dispatch_trace-dispatch_trace /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.dispatch_trace --model gptoss --run 2
+0762-dispatch_trace-dispatch_trace /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.dispatch_trace --model qwen3moe --run 2
+0763-dispatch_trace-dispatch_trace /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.dispatch_trace --model qwen36 --run 2
+0764-dispatch_trace-dispatch_trace /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.dispatch_trace --model dsv2lite --run 2
+0882-binding-binding /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.binding --run 0
+0883-binding-binding /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.binding --run 1
+0884-binding-binding /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.binding --run 2
+0879-tile-tile /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.tile --run 0
+0880-tile-tile /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.tile --run 1
+0881-tile-tile /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.tile --run 2
+0876-divisibility-divisibility /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.divisibility --run 0
+0877-divisibility-divisibility /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.divisibility --run 1
+0878-divisibility-divisibility /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.divisibility --run 2
+0885-wan-vmoba /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.vmoba --run 0
+0886-wan-vmoba /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.vmoba --run 1
+0887-wan-vmoba /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.vmoba --run 2
+0873-granule-granule /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.granule --run 0
+0874-granule-granule /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.granule --run 1
+0875-granule-granule /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.granule --run 2
+0720-review_fix-review_fix /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.review_fix --run 0
+0721-review_fix-review_fix /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.review_fix --run 1
+0722-review_fix-review_fix /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.review_fix --run 2
+0723-split_grid-split_grid /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.split_grid --run 0
+0724-split_grid-split_grid /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.split_grid --run 1
+0725-split_grid-split_grid /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.split_grid --run 2
+0726-decode_history-decode_history /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.decode_history --run 0
+0727-decode_history-decode_history /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.decode_history --run 1
+0728-decode_history-decode_history /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.decode_history --run 2
+0964-later_grid-later_grid /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.later_grid --pr 28713 --run 0
+0965-later_grid-later_grid /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.later_grid --pr 4012 --run 0
+0966-later_grid-later_grid /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.later_grid --pr 4989 --run 0
+0967-later_grid-later_grid /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.later_grid --pr 11053 --run 0
+0968-later_grid-later_grid /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.later_grid --pr 46170 --run 0
+0969-later_grid-later_grid /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.later_grid --pr 122970 --run 0
+0970-later_grid-later_grid /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.later_grid --pr 144679 --run 0
+0971-later_grid-later_grid /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.later_grid --pr 43354 --run 0
+0972-later_grid-later_grid /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.later_grid --pr 151917 --run 0
+0973-later_grid-later_grid /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.later_grid --pr 4529 --run 0
+0974-later_grid-later_grid /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.later_grid --pr 28713 --run 1
+0975-later_grid-later_grid /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.later_grid --pr 4012 --run 1
+0976-later_grid-later_grid /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.later_grid --pr 4989 --run 1
+0977-later_grid-later_grid /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.later_grid --pr 11053 --run 1
+0978-later_grid-later_grid /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.later_grid --pr 46170 --run 1
+0979-later_grid-later_grid /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.later_grid --pr 122970 --run 1
+0980-later_grid-later_grid /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.later_grid --pr 144679 --run 1
+0981-later_grid-later_grid /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.later_grid --pr 43354 --run 1
+0982-later_grid-later_grid /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.later_grid --pr 151917 --run 1
+0983-later_grid-later_grid /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.later_grid --pr 4529 --run 1
+0984-later_grid-later_grid /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.later_grid --pr 28713 --run 2
+0985-later_grid-later_grid /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.later_grid --pr 4012 --run 2
+0986-later_grid-later_grid /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.later_grid --pr 4989 --run 2
+0987-later_grid-later_grid /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.later_grid --pr 11053 --run 2
+0988-later_grid-later_grid /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.later_grid --pr 46170 --run 2
+0989-later_grid-later_grid /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.later_grid --pr 122970 --run 2
+0990-later_grid-later_grid /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.later_grid --pr 144679 --run 2
+0991-later_grid-later_grid /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.later_grid --pr 43354 --run 2
+0992-later_grid-later_grid /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.later_grid --pr 151917 --run 2
+0993-later_grid-later_grid /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.later_grid --pr 4529 --run 2
+0027-models-execute /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.execute
+0058-traffic-traffic /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.traffic --phase local --model q3 --run 0
+0059-traffic-traffic /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.traffic --phase local --model qwen --run 0
+0060-traffic-traffic /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.traffic --phase full --model q3 --run 0
+0061-traffic-traffic /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.traffic --phase full --model qwen --run 0
+0062-traffic-traffic /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.traffic --phase local --model q3 --run 1
+0063-traffic-traffic /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.traffic --phase local --model qwen --run 1
+0064-traffic-traffic /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.traffic --phase full --model q3 --run 1
+0065-traffic-traffic /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.traffic --phase full --model qwen --run 1
+0066-traffic-traffic /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.traffic --phase local --model q3 --run 2
+0067-traffic-traffic /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.traffic --phase local --model qwen --run 2
+0068-traffic-traffic /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.traffic --phase full --model q3 --run 2
+0069-traffic-traffic /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.traffic --phase full --model qwen --run 2
+0070-gn_prefix-gn_prefix /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.gn_prefix --model resnet --run 0
+0071-gn_prefix-gn_prefix /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.gn_prefix --model bit --run 0
+0072-gn_prefix-gn_prefix /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.gn_prefix --model unet --run 0
+0073-gn_prefix-gn_prefix /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.gn_prefix --model resnet --run 1
+0074-gn_prefix-gn_prefix /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.gn_prefix --model bit --run 1
+0075-gn_prefix-gn_prefix /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.gn_prefix --model unet --run 1
+0076-gn_prefix-gn_prefix /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.gn_prefix --model resnet --run 2
+0077-gn_prefix-gn_prefix /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.gn_prefix --model bit --run 2
+0078-gn_prefix-gn_prefix /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.gn_prefix --model unet --run 2
+0079-rollout-rollout /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.rollout --model resnet --run 0
+0080-rollout-rollout /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.rollout --model bit --run 0
+0081-rollout-rollout /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.rollout --model unet --run 0
+0082-rollout-rollout /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.rollout --model resnet --run 1
+0083-rollout-rollout /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.rollout --model bit --run 1
+0084-rollout-rollout /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.rollout --model unet --run 1
+0085-rollout-rollout /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.rollout --model resnet --run 2
+0086-rollout-rollout /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.rollout --model bit --run 2
+0087-rollout-rollout /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.rollout --model unet --run 2
+0209-burst-burst /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.burst --group flow --run 0
+0210-burst-burst /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.burst --group soft --run 0
+0211-burst-burst /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.burst --group norm --run 0
+0212-burst-burst /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.burst --group index --run 0
+0213-burst-burst /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.burst --group top --run 0
+0214-burst-burst /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.burst --group flow --run 1
+0215-burst-burst /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.burst --group soft --run 1
+0216-burst-burst /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.burst --group norm --run 1
+0217-burst-burst /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.burst --group index --run 1
+0218-burst-burst /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.burst --group top --run 1
+0219-burst-burst /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.burst --group flow --run 2
+0220-burst-burst /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.burst --group soft --run 2
+0221-burst-burst /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.burst --group norm --run 2
+0222-burst-burst /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.burst --group index --run 2
+0223-burst-burst /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.burst --group top --run 2
+0278-proposals-proposals /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.proposals --group faster-fp32 --run 0
+0279-proposals-proposals /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.proposals --group faster-amp --run 0
+0280-proposals-proposals /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.proposals --group mobile-fp32 --run 0
+0281-proposals-proposals /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.proposals --group mobile-amp --run 0
+0282-proposals-proposals /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.proposals --group mask-fp32 --run 0
+0283-proposals-proposals /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.proposals --group mask-amp --run 0
+0284-proposals-proposals /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.proposals --group faster-fp32 --run 1
+0285-proposals-proposals /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.proposals --group faster-amp --run 1
+0286-proposals-proposals /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.proposals --group mobile-fp32 --run 1
+0287-proposals-proposals /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.proposals --group mobile-amp --run 1
+0288-proposals-proposals /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.proposals --group mask-fp32 --run 1
+0289-proposals-proposals /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.proposals --group mask-amp --run 1
+0290-proposals-proposals /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.proposals --group faster-fp32 --run 2
+0291-proposals-proposals /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.proposals --group faster-amp --run 2
+0292-proposals-proposals /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.proposals --group mobile-fp32 --run 2
+0293-proposals-proposals /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.proposals --group mobile-amp --run 2
+0294-proposals-proposals /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.proposals --group mask-fp32 --run 2
+0295-proposals-proposals /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.proposals --group mask-amp --run 2
+0296-tail_order-tail_order /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.tail_order --pr 10009 --run 0
+0297-tail_order-tail_order /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.tail_order --pr 21087 --run 0
+0298-tail_order-tail_order /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.tail_order --pr 30403 --run 0
+0299-tail_order-tail_order /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.tail_order --pr 40941 --run 0
+0300-tail_order-tail_order /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.tail_order --pr 45312 --run 0
+0301-tail_order-tail_order /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.tail_order --pr 78409 --run 0
+0302-tail_order-tail_order /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.tail_order --pr 10009 --run 1
+0303-tail_order-tail_order /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.tail_order --pr 21087 --run 1
+0304-tail_order-tail_order /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.tail_order --pr 30403 --run 1
+0305-tail_order-tail_order /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.tail_order --pr 40941 --run 1
+0306-tail_order-tail_order /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.tail_order --pr 45312 --run 1
+0307-tail_order-tail_order /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.tail_order --pr 78409 --run 1
+0308-tail_order-tail_order /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.tail_order --pr 10009 --run 2
+0309-tail_order-tail_order /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.tail_order --pr 21087 --run 2
+0310-tail_order-tail_order /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.tail_order --pr 30403 --run 2
+0311-tail_order-tail_order /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.tail_order --pr 40941 --run 2
+0312-tail_order-tail_order /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.tail_order --pr 45312 --run 2
+0313-tail_order-tail_order /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.tail_order --pr 78409 --run 2
+0320-vtrace-vtrace /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.vtrace --model swint --run 0
+0321-vtrace-vtrace /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.vtrace --model swins --run 0
+0322-vtrace-vtrace /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.vtrace --model swin --run 0
+0323-vtrace-vtrace /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.vtrace --model swin2t --run 0
+0324-vtrace-vtrace /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.vtrace --model maxvit --run 0
+0325-vtrace-vtrace /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.vtrace --model g01p --run 0
+0326-vtrace-vtrace /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.vtrace --model g01n --run 0
+0327-vtrace-vtrace /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.vtrace --model g02p --run 0
+0328-vtrace-vtrace /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.vtrace --model g02n --run 0
+0329-vtrace-vtrace /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.vtrace --model g06p --run 0
+0330-vtrace-vtrace /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.vtrace --model g06n --run 0
+0331-vtrace-vtrace /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.vtrace --model g07p --run 0
+0332-vtrace-vtrace /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.vtrace --model g07n --run 0
+0333-vtrace-vtrace /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.vtrace --model g08p --run 0
+0334-vtrace-vtrace /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.vtrace --model g09p --run 0
+0335-vtrace-vtrace /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.vtrace --model g09n --run 0
+0336-vtrace-vtrace /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.vtrace --model g11p --run 0
+0337-vtrace-vtrace /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.vtrace --model g11n --run 0
+0338-vtrace-vtrace /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.vtrace --model swint --run 1
+0339-vtrace-vtrace /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.vtrace --model swins --run 1
+0340-vtrace-vtrace /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.vtrace --model swin --run 1
+0341-vtrace-vtrace /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.vtrace --model swin2t --run 1
+0342-vtrace-vtrace /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.vtrace --model maxvit --run 1
+0343-vtrace-vtrace /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.vtrace --model g01p --run 1
+0344-vtrace-vtrace /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.vtrace --model g01n --run 1
+0345-vtrace-vtrace /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.vtrace --model g02p --run 1
+0346-vtrace-vtrace /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.vtrace --model g02n --run 1
+0347-vtrace-vtrace /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.vtrace --model g06p --run 1
+0348-vtrace-vtrace /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.vtrace --model g06n --run 1
+0349-vtrace-vtrace /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.vtrace --model g07p --run 1
+0350-vtrace-vtrace /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.vtrace --model g07n --run 1
+0351-vtrace-vtrace /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.vtrace --model g08p --run 1
+0352-vtrace-vtrace /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.vtrace --model g09p --run 1
+0353-vtrace-vtrace /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.vtrace --model g09n --run 1
+0354-vtrace-vtrace /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.vtrace --model g11p --run 1
+0355-vtrace-vtrace /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.vtrace --model g11n --run 1
+0356-vtrace-vtrace /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.vtrace --model swint --run 2
+0357-vtrace-vtrace /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.vtrace --model swins --run 2
+0358-vtrace-vtrace /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.vtrace --model swin --run 2
+0359-vtrace-vtrace /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.vtrace --model swin2t --run 2
+0360-vtrace-vtrace /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.vtrace --model maxvit --run 2
+0361-vtrace-vtrace /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.vtrace --model g01p --run 2
+0362-vtrace-vtrace /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.vtrace --model g01n --run 2
+0363-vtrace-vtrace /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.vtrace --model g02p --run 2
+0364-vtrace-vtrace /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.vtrace --model g02n --run 2
+0365-vtrace-vtrace /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.vtrace --model g06p --run 2
+0366-vtrace-vtrace /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.vtrace --model g06n --run 2
+0367-vtrace-vtrace /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.vtrace --model g07p --run 2
+0368-vtrace-vtrace /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.vtrace --model g07n --run 2
+0369-vtrace-vtrace /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.vtrace --model g08p --run 2
+0370-vtrace-vtrace /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.vtrace --model g09p --run 2
+0371-vtrace-vtrace /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.vtrace --model g09n --run 2
+0372-vtrace-vtrace /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.vtrace --model g11p --run 2
+0373-vtrace-vtrace /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.vtrace --model g11n --run 2
+0374-shift-shift /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.shift --model swint --run 0
+0375-shift-shift /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.shift --model swins --run 0
+0376-shift-shift /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.shift --model swin --run 0
+0377-shift-shift /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.shift --model swin2t --run 0
+0378-shift-shift /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.shift --model g06p --run 0
+0379-shift-shift /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.shift --model g06n --run 0
+0380-shift-shift /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.shift --model g07p --run 0
+0381-shift-shift /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.shift --model g07n --run 0
+0382-shift-shift /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.shift --model swint --run 1
+0383-shift-shift /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.shift --model swins --run 1
+0384-shift-shift /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.shift --model swin --run 1
+0385-shift-shift /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.shift --model swin2t --run 1
+0386-shift-shift /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.shift --model g06p --run 1
+0387-shift-shift /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.shift --model g06n --run 1
+0388-shift-shift /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.shift --model g07p --run 1
+0389-shift-shift /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.shift --model g07n --run 1
+0390-shift-shift /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.shift --model swint --run 2
+0391-shift-shift /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.shift --model swins --run 2
+0392-shift-shift /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.shift --model swin --run 2
+0393-shift-shift /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.shift --model swin2t --run 2
+0394-shift-shift /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.shift --model g06p --run 2
+0395-shift-shift /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.shift --model g06n --run 2
+0396-shift-shift /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.shift --model g07p --run 2
+0397-shift-shift /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.shift --model g07n --run 2
+0398-shift_full-shift_full /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.shift_full --model swint --run 0
+0399-shift_full-shift_full /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.shift_full --model swins --run 0
+0400-shift_full-shift_full /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.shift_full --model swin --run 0
+0401-shift_full-shift_full /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.shift_full --model swin2t --run 0
+0402-shift_full-shift_full /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.shift_full --model g06p --run 0
+0403-shift_full-shift_full /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.shift_full --model g06n --run 0
+0404-shift_full-shift_full /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.shift_full --model g07p --run 0
+0405-shift_full-shift_full /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.shift_full --model g07n --run 0
+0406-shift_full-shift_full /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.shift_full --model swint --run 1
+0407-shift_full-shift_full /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.shift_full --model swins --run 1
+0408-shift_full-shift_full /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.shift_full --model swin --run 1
+0409-shift_full-shift_full /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.shift_full --model swin2t --run 1
+0410-shift_full-shift_full /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.shift_full --model g06p --run 1
+0411-shift_full-shift_full /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.shift_full --model g06n --run 1
+0412-shift_full-shift_full /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.shift_full --model g07p --run 1
+0413-shift_full-shift_full /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.shift_full --model g07n --run 1
+0414-shift_full-shift_full /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.shift_full --model swint --run 2
+0415-shift_full-shift_full /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.shift_full --model swins --run 2
+0416-shift_full-shift_full /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.shift_full --model swin --run 2
+0417-shift_full-shift_full /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.shift_full --model swin2t --run 2
+0418-shift_full-shift_full /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.shift_full --model g06p --run 2
+0419-shift_full-shift_full /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.shift_full --model g06n --run 2
+0420-shift_full-shift_full /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.shift_full --model g07p --run 2
+0421-shift_full-shift_full /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.shift_full --model g07n --run 2
+0422-soft_scope-soft_scope /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.soft_scope --model swint --run 0
+0423-soft_scope-soft_scope /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.soft_scope --model swins --run 0
+0424-soft_scope-soft_scope /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.soft_scope --model swin --run 0
+0425-soft_scope-soft_scope /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.soft_scope --model swin2t --run 0
+0426-soft_scope-soft_scope /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.soft_scope --model g06p --run 0
+0427-soft_scope-soft_scope /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.soft_scope --model g06n --run 0
+0428-soft_scope-soft_scope /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.soft_scope --model g07p --run 0
+0429-soft_scope-soft_scope /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.soft_scope --model g07n --run 0
+0430-soft_scope-soft_scope /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.soft_scope --model swint --run 1
+0431-soft_scope-soft_scope /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.soft_scope --model swins --run 1
+0432-soft_scope-soft_scope /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.soft_scope --model swin --run 1
+0433-soft_scope-soft_scope /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.soft_scope --model swin2t --run 1
+0434-soft_scope-soft_scope /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.soft_scope --model g06p --run 1
+0435-soft_scope-soft_scope /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.soft_scope --model g06n --run 1
+0436-soft_scope-soft_scope /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.soft_scope --model g07p --run 1
+0437-soft_scope-soft_scope /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.soft_scope --model g07n --run 1
+0438-soft_scope-soft_scope /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.soft_scope --model swint --run 2
+0439-soft_scope-soft_scope /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.soft_scope --model swins --run 2
+0440-soft_scope-soft_scope /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.soft_scope --model swin --run 2
+0441-soft_scope-soft_scope /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.soft_scope --model swin2t --run 2
+0442-soft_scope-soft_scope /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.soft_scope --model g06p --run 2
+0443-soft_scope-soft_scope /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.soft_scope --model g06n --run 2
+0444-soft_scope-soft_scope /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.soft_scope --model g07p --run 2
+0445-soft_scope-soft_scope /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.soft_scope --model g07n --run 2
+0446-soft_round-soft_round /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.soft_round --run 0
+0447-soft_round-soft_round /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.soft_round --run 1
+0448-soft_round-soft_round /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.soft_round --run 2
+0449-soft_pad-soft_pad /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.soft_pad --run 0
+0450-soft_pad-soft_pad /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.soft_pad --run 1
+0451-soft_pad-soft_pad /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.soft_pad --run 2
+0452-warper-warper /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.warper --model tiny --run 0
+0453-warper-warper /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.warper --model qwen --run 0
+0454-warper-warper /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.warper --model pythia --run 0
+0455-warper-warper /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.warper --model smol17 --run 0
+0456-warper-warper /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.warper --model q25_3 --run 0
+0457-warper-warper /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.warper --model tiny --run 1
+0458-warper-warper /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.warper --model qwen --run 1
+0459-warper-warper /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.warper --model pythia --run 1
+0460-warper-warper /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.warper --model smol17 --run 1
+0461-warper-warper /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.warper --model q25_3 --run 1
+0462-warper-warper /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.warper --model tiny --run 2
+0463-warper-warper /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.warper --model qwen --run 2
+0464-warper-warper /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.warper --model pythia --run 2
+0465-warper-warper /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.warper --model smol17 --run 2
+0466-warper-warper /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.warper --model q25_3 --run 2
+0467-bias_local-bias_local /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.bias_local --model swint --run 0
+0468-bias_local-bias_local /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.bias_local --model swins --run 0
+0469-bias_local-bias_local /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.bias_local --model swin --run 0
+0470-bias_local-bias_local /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.bias_local --model swin2t --run 0
+0471-bias_local-bias_local /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.bias_local --model g02p --run 0
+0472-bias_local-bias_local /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.bias_local --model g02n --run 0
+0473-bias_local-bias_local /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.bias_local --model g04p --run 0
+0474-bias_local-bias_local /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.bias_local --model g04n --run 0
+0475-bias_local-bias_local /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.bias_local --model g06p --run 0
+0476-bias_local-bias_local /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.bias_local --model g06n --run 0
+0477-bias_local-bias_local /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.bias_local --model g07p --run 0
+0478-bias_local-bias_local /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.bias_local --model g07n --run 0
+0479-bias_local-bias_local /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.bias_local --model g09p --run 0
+0480-bias_local-bias_local /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.bias_local --model g09n --run 0
+0481-bias_local-bias_local /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.bias_local --model g10p --run 0
+0482-bias_local-bias_local /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.bias_local --model g10n --run 0
+0483-bias_local-bias_local /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.bias_local --model swint --run 1
+0484-bias_local-bias_local /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.bias_local --model swins --run 1
+0485-bias_local-bias_local /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.bias_local --model swin --run 1
+0486-bias_local-bias_local /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.bias_local --model swin2t --run 1
+0487-bias_local-bias_local /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.bias_local --model g02p --run 1
+0488-bias_local-bias_local /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.bias_local --model g02n --run 1
+0489-bias_local-bias_local /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.bias_local --model g04p --run 1
+0490-bias_local-bias_local /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.bias_local --model g04n --run 1
+0491-bias_local-bias_local /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.bias_local --model g06p --run 1
+0492-bias_local-bias_local /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.bias_local --model g06n --run 1
+0493-bias_local-bias_local /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.bias_local --model g07p --run 1
+0494-bias_local-bias_local /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.bias_local --model g07n --run 1
+0495-bias_local-bias_local /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.bias_local --model g09p --run 1
+0496-bias_local-bias_local /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.bias_local --model g09n --run 1
+0497-bias_local-bias_local /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.bias_local --model g10p --run 1
+0498-bias_local-bias_local /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.bias_local --model g10n --run 1
+0499-bias_local-bias_local /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.bias_local --model swint --run 2
+0500-bias_local-bias_local /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.bias_local --model swins --run 2
+0501-bias_local-bias_local /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.bias_local --model swin --run 2
+0502-bias_local-bias_local /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.bias_local --model swin2t --run 2
+0503-bias_local-bias_local /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.bias_local --model g02p --run 2
+0504-bias_local-bias_local /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.bias_local --model g02n --run 2
+0505-bias_local-bias_local /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.bias_local --model g04p --run 2
+0506-bias_local-bias_local /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.bias_local --model g04n --run 2
+0507-bias_local-bias_local /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.bias_local --model g06p --run 2
+0508-bias_local-bias_local /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.bias_local --model g06n --run 2
+0509-bias_local-bias_local /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.bias_local --model g07p --run 2
+0510-bias_local-bias_local /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.bias_local --model g07n --run 2
+0511-bias_local-bias_local /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.bias_local --model g09p --run 2
+0512-bias_local-bias_local /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.bias_local --model g09n --run 2
+0513-bias_local-bias_local /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.bias_local --model g10p --run 2
+0514-bias_local-bias_local /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.bias_local --model g10n --run 2
+0515-bias_full-bias_full /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.bias_full --model swint --run 0
+0516-bias_full-bias_full /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.bias_full --model swins --run 0
+0517-bias_full-bias_full /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.bias_full --model swin --run 0
+0518-bias_full-bias_full /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.bias_full --model swin2t --run 0
+0519-bias_full-bias_full /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.bias_full --model g02p --run 0
+0520-bias_full-bias_full /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.bias_full --model g02n --run 0
+0521-bias_full-bias_full /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.bias_full --model g04p --run 0
+0522-bias_full-bias_full /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.bias_full --model g04n --run 0
+0523-bias_full-bias_full /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.bias_full --model g06p --run 0
+0524-bias_full-bias_full /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.bias_full --model g06n --run 0
+0525-bias_full-bias_full /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.bias_full --model g07p --run 0
+0526-bias_full-bias_full /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.bias_full --model g07n --run 0
+0527-bias_full-bias_full /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.bias_full --model g09p --run 0
+0528-bias_full-bias_full /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.bias_full --model g09n --run 0
+0529-bias_full-bias_full /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.bias_full --model g10p --run 0
+0530-bias_full-bias_full /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.bias_full --model g10n --run 0
+0531-bias_full-bias_full /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.bias_full --model swint --run 1
+0532-bias_full-bias_full /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.bias_full --model swins --run 1
+0533-bias_full-bias_full /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.bias_full --model swin --run 1
+0534-bias_full-bias_full /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.bias_full --model swin2t --run 1
+0535-bias_full-bias_full /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.bias_full --model g02p --run 1
+0536-bias_full-bias_full /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.bias_full --model g02n --run 1
+0537-bias_full-bias_full /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.bias_full --model g04p --run 1
+0538-bias_full-bias_full /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.bias_full --model g04n --run 1
+0539-bias_full-bias_full /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.bias_full --model g06p --run 1
+0540-bias_full-bias_full /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.bias_full --model g06n --run 1
+0541-bias_full-bias_full /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.bias_full --model g07p --run 1
+0542-bias_full-bias_full /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.bias_full --model g07n --run 1
+0543-bias_full-bias_full /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.bias_full --model g09p --run 1
+0544-bias_full-bias_full /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.bias_full --model g09n --run 1
+0545-bias_full-bias_full /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.bias_full --model g10p --run 1
+0546-bias_full-bias_full /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.bias_full --model g10n --run 1
+0547-bias_full-bias_full /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.bias_full --model swint --run 2
+0548-bias_full-bias_full /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.bias_full --model swins --run 2
+0549-bias_full-bias_full /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.bias_full --model swin --run 2
+0550-bias_full-bias_full /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.bias_full --model swin2t --run 2
+0551-bias_full-bias_full /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.bias_full --model g02p --run 2
+0552-bias_full-bias_full /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.bias_full --model g02n --run 2
+0553-bias_full-bias_full /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.bias_full --model g04p --run 2
+0554-bias_full-bias_full /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.bias_full --model g04n --run 2
+0555-bias_full-bias_full /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.bias_full --model g06p --run 2
+0556-bias_full-bias_full /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.bias_full --model g06n --run 2
+0557-bias_full-bias_full /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.bias_full --model g07p --run 2
+0558-bias_full-bias_full /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.bias_full --model g07n --run 2
+0559-bias_full-bias_full /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.bias_full --model g09p --run 2
+0560-bias_full-bias_full /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.bias_full --model g09n --run 2
+0561-bias_full-bias_full /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.bias_full --model g10p --run 2
+0562-bias_full-bias_full /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.bias_full --model g10n --run 2
+0566-zoo-zoo_profile /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.zoo_profile
+0567-zoo-zoo_replay /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.zoo_replay --entry 3 --run 0
+0568-zoo-zoo_replay /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.zoo_replay --entry 10 --run 0
+0569-zoo-zoo_replay /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.zoo_replay --entry 159 --run 0
+0570-zoo-zoo_replay /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.zoo_replay --entry 167 --run 0
+0571-zoo-zoo_replay /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.zoo_replay --entry 171 --run 0
+0572-zoo-zoo_replay /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.zoo_replay --entry 3 --run 1
+0573-zoo-zoo_replay /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.zoo_replay --entry 10 --run 1
+0574-zoo-zoo_replay /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.zoo_replay --entry 159 --run 1
+0575-zoo-zoo_replay /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.zoo_replay --entry 167 --run 1
+0576-zoo-zoo_replay /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.zoo_replay --entry 171 --run 1
+0577-zoo-zoo_replay /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.zoo_replay --entry 3 --run 2
+0578-zoo-zoo_replay /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.zoo_replay --entry 10 --run 2
+0579-zoo-zoo_replay /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.zoo_replay --entry 159 --run 2
+0580-zoo-zoo_replay /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.zoo_replay --entry 167 --run 2
+0581-zoo-zoo_replay /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.zoo_replay --entry 171 --run 2
+0582-spread-spread /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.spread --run 0
+0583-spread-spread /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.spread --run 1
+0584-spread-spread /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.spread --run 2
+0612-guard-guard /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.guard --model resnet --run 0
+0613-guard-guard /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.guard --model bit --run 0
+0614-guard-guard /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.guard --model unet --run 0
+0615-guard-guard /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.guard --model resnet --run 1
+0616-guard-guard /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.guard --model bit --run 1
+0617-guard-guard /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.guard --model unet --run 1
+0618-guard-guard /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.guard --model resnet --run 2
+0619-guard-guard /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.guard --model bit --run 2
+0620-guard-guard /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.guard --model unet --run 2
+0684-mix-mix_forward /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.mix_forward --model resnet --run 0
+0685-mix-mix_forward /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.mix_forward --model tiny --run 0
+0686-mix-mix_forward /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.mix_forward --model qwen --run 0
+0687-mix-mix_forward /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.mix_forward --model resnet --run 1
+0688-mix-mix_forward /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.mix_forward --model tiny --run 1
+0689-mix-mix_forward /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.mix_forward --model qwen --run 1
+0690-mix-mix_forward /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.mix_forward --model resnet --run 2
+0691-mix-mix_forward /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.mix_forward --model tiny --run 2
+0692-mix-mix_forward /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.mix_forward --model qwen --run 2
+0693-mix_support-mix_support /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.mix_support --run 0
+0694-mix_support-mix_support /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.mix_support --run 1
+0695-mix_support-mix_support /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.mix_support --run 2
+0696-mix_decode-mix_decode /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.mix_decode --run 0
+0697-mix_decode-mix_decode /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.mix_decode --run 1
+0698-mix_decode-mix_decode /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.mix_decode --run 2
+0699-backend-backend_fixed /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.backend_fixed --model q3 --run 0
+0700-backend-backend_fixed /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.backend_fixed --model qwen --run 0
+0701-backend-backend_fixed /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.backend_fixed --model q3 --run 1
+0702-backend-backend_fixed /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.backend_fixed --model qwen --run 1
+0703-backend-backend_fixed /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.backend_fixed --model q3 --run 2
+0704-backend-backend_fixed /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.backend_fixed --model qwen --run 2
+0705-tuning-tuning_control /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.tuning_control --model q3 --run 0
+0706-tuning-tuning_control /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.tuning_control --model qwen --run 0
+0707-tuning-tuning_control /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.tuning_control --model q3 --run 1
+0708-tuning-tuning_control /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.tuning_control --model qwen --run 1
+0709-tuning-tuning_control /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.tuning_control --model q3 --run 2
+0710-tuning-tuning_control /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.tuning_control --model qwen --run 2
+0711-decode_split-decode_split /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.decode_split --model qwen --run 0
+0712-decode_split-decode_split /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.decode_split --model q3 --run 0
+0713-decode_split-decode_split /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.decode_split --model qwen --run 1
+0714-decode_split-decode_split /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.decode_split --model q3 --run 1
+0715-decode_split-decode_split /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.decode_split --model qwen --run 2
+0716-decode_split-decode_split /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.decode_split --model q3 --run 2
+0717-decode_heads-decode_heads /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.decode_heads --run 0
+0718-decode_heads-decode_heads /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.decode_heads --run 1
+0719-decode_heads-decode_heads /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.decode_heads --run 2
+0765-score_path-score_path /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.score_path --model p70 --run 0
+0766-score_path-score_path /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.score_path --model pythia --run 0
+0767-score_path-score_path /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.score_path --model qwen --run 0
+0768-score_path-score_path /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.score_path --model q3 --run 0
+0769-score_path-score_path /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.score_path --model p70 --run 1
+0770-score_path-score_path /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.score_path --model pythia --run 1
+0771-score_path-score_path /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.score_path --model qwen --run 1
+0772-score_path-score_path /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.score_path --model q3 --run 1
+0773-score_path-score_path /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.score_path --model p70 --run 2
+0774-score_path-score_path /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.score_path --model pythia --run 2
+0775-score_path-score_path /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.score_path --model qwen --run 2
+0776-score_path-score_path /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.score_path --model q3 --run 2
+0777-score_fp-score_fp /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.score_fp --model p70 --run 0
+0778-score_fp-score_fp /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.score_fp --model pythia --run 0
+0779-score_fp-score_fp /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.score_fp --model qwen --run 0
+0780-score_fp-score_fp /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.score_fp --model q3 --run 0
+0781-score_fp-score_fp /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.score_fp --model p70 --run 1
+0782-score_fp-score_fp /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.score_fp --model pythia --run 1
+0783-score_fp-score_fp /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.score_fp --model qwen --run 1
+0784-score_fp-score_fp /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.score_fp --model q3 --run 1
+0785-score_fp-score_fp /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.score_fp --model p70 --run 2
+0786-score_fp-score_fp /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.score_fp --model pythia --run 2
+0787-score_fp-score_fp /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.score_fp --model qwen --run 2
+0788-score_fp-score_fp /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.score_fp --model q3 --run 2
+0789-flat-flat /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.flat --model swint --run 0
+0790-flat-flat /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.flat --model swins --run 0
+0791-flat-flat /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.flat --model swin --run 0
+0792-flat-flat /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.flat --model swin2t --run 0
+0793-flat-flat /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.flat --model maxvit --run 0
+0794-flat-flat /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.flat --model convnext --run 0
+0795-flat-flat /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.flat --model swint --run 1
+0796-flat-flat /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.flat --model swins --run 1
+0797-flat-flat /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.flat --model swin --run 1
+0798-flat-flat /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.flat --model swin2t --run 1
+0799-flat-flat /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.flat --model maxvit --run 1
+0800-flat-flat /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.flat --model convnext --run 1
+0801-flat-flat /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.flat --model swint --run 2
+0802-flat-flat /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.flat --model swins --run 2
+0803-flat-flat /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.flat --model swin --run 2
+0804-flat-flat /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.flat --model swin2t --run 2
+0805-flat-flat /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.flat --model maxvit --run 2
+0806-flat-flat /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.flat --model convnext --run 2
+0807-sdpa_internal-sdpa_internal /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.sdpa_internal --run 0
+0808-sdpa_internal-sdpa_internal /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.sdpa_internal --run 1
+0809-sdpa_internal-sdpa_internal /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.sdpa_internal --run 2
+0810-family-family /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.family --model g01p --run 0
+0811-family-family /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.family --model g01n --run 0
+0812-family-family /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.family --model g02p --run 0
+0813-family-family /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.family --model g02n --run 0
+0814-family-family /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.family --model g03p --run 0
+0815-family-family /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.family --model g03n --run 0
+0816-family-family /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.family --model g04p --run 0
+0817-family-family /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.family --model g04n --run 0
+0818-family-family /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.family --model g05p --run 0
+0819-family-family /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.family --model g05n --run 0
+0820-family-family /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.family --model g06p --run 0
+0821-family-family /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.family --model g06n --run 0
+0822-family-family /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.family --model g07p --run 0
+0823-family-family /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.family --model g07n --run 0
+0824-family-family /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.family --model g08p --run 0
+0825-family-family /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.family --model g09p --run 0
+0826-family-family /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.family --model g09n --run 0
+0827-family-family /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.family --model g10p --run 0
+0828-family-family /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.family --model g10n --run 0
+0829-family-family /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.family --model g11p --run 0
+0830-family-family /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.family --model g11n --run 0
+0831-family-family /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.family --model g01p --run 1
+0832-family-family /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.family --model g01n --run 1
+0833-family-family /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.family --model g02p --run 1
+0834-family-family /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.family --model g02n --run 1
+0835-family-family /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.family --model g03p --run 1
+0836-family-family /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.family --model g03n --run 1
+0837-family-family /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.family --model g04p --run 1
+0838-family-family /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.family --model g04n --run 1
+0839-family-family /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.family --model g05p --run 1
+0840-family-family /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.family --model g05n --run 1
+0841-family-family /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.family --model g06p --run 1
+0842-family-family /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.family --model g06n --run 1
+0843-family-family /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.family --model g07p --run 1
+0844-family-family /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.family --model g07n --run 1
+0845-family-family /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.family --model g08p --run 1
+0846-family-family /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.family --model g09p --run 1
+0847-family-family /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.family --model g09n --run 1
+0848-family-family /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.family --model g10p --run 1
+0849-family-family /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.family --model g10n --run 1
+0850-family-family /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.family --model g11p --run 1
+0851-family-family /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.family --model g11n --run 1
+0852-family-family /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.family --model g01p --run 2
+0853-family-family /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.family --model g01n --run 2
+0854-family-family /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.family --model g02p --run 2
+0855-family-family /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.family --model g02n --run 2
+0856-family-family /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.family --model g03p --run 2
+0857-family-family /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.family --model g03n --run 2
+0858-family-family /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.family --model g04p --run 2
+0859-family-family /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.family --model g04n --run 2
+0860-family-family /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.family --model g05p --run 2
+0861-family-family /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.family --model g05n --run 2
+0862-family-family /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.family --model g06p --run 2
+0863-family-family /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.family --model g06n --run 2
+0864-family-family /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.family --model g07p --run 2
+0865-family-family /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.family --model g07n --run 2
+0866-family-family /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.family --model g08p --run 2
+0867-family-family /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.family --model g09p --run 2
+0868-family-family /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.family --model g09n --run 2
+0869-family-family /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.family --model g10p --run 2
+0870-family-family /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.family --model g10n --run 2
+0871-family-family /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.family --model g11p --run 2
+0872-family-family /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.family --model g11n --run 2
+0906-prefill-prefill /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.prefill --model grid --run 0
+0907-prefill-prefill /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.prefill --model q25_3 --run 0
+0908-prefill-prefill /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.prefill --model tiny --run 0
+0909-prefill-prefill /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.prefill --model grid --run 1
+0910-prefill-prefill /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.prefill --model q25_3 --run 1
+0911-prefill-prefill /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.prefill --model tiny --run 1
+0912-prefill-prefill /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.prefill --model grid --run 2
+0913-prefill-prefill /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.prefill --model q25_3 --run 2
+0914-prefill-prefill /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.prefill --model tiny --run 2
+0915-checkpoint_forward-checkpoint_forward /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.checkpoint_forward --run 0
+0916-checkpoint_forward-checkpoint_forward /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.checkpoint_forward --run 1
+0917-checkpoint_forward-checkpoint_forward /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.checkpoint_forward --run 2
+0918-prompt_geometry-prompt_geometry /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.prompt_geometry --run 0
+0919-prompt_geometry-prompt_geometry /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.prompt_geometry --run 1
+0920-prompt_geometry-prompt_geometry /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.prompt_geometry --run 2
+0921-long-long_prompt /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.long_prompt --model grid --run 0
+0922-long-long_prompt /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.long_prompt --model q25_3 --run 0
+0923-long-long_prompt /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.long_prompt --model q3 --run 0
+0924-long-long_prompt /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.long_prompt --model smol17 --run 0
+0925-long-long_prompt /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.long_prompt --model grid --run 1
+0926-long-long_prompt /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.long_prompt --model q25_3 --run 1
+0927-long-long_prompt /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.long_prompt --model q3 --run 1
+0928-long-long_prompt /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.long_prompt --model smol17 --run 1
+0929-long-long_prompt /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.long_prompt --model grid --run 2
+0930-long-long_prompt /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.long_prompt --model q25_3 --run 2
+0931-long-long_prompt /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.long_prompt --model q3 --run 2
+0932-long-long_prompt /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.long_prompt --model smol17 --run 2
+0933-extras-extras /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.extras
+0934-neighbors-neighbors_suite /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.neighbors_suite --smoke
+0935-neighbors-neighbors_suite /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.neighbors_suite
+0936-author-author_orders /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.author_orders
+0937-coat-coat_suite /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.coat_suite --smoke
+0938-coat-coat_suite /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.coat_suite
+0939-forward_clock-clock_suite /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.clock_suite --smoke
+0940-forward_clock-clock_suite /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.clock_suite
+0941-mlp_queue-mlp_queue_suite /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.mlp_queue_suite --smoke
+0942-light-light_suite /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.light_suite --smoke
+0943-light-light_suite /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.light_suite
+0944-greedy-greedy_suite /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.greedy_suite --smoke
+0945-greedy-greedy_suite /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.greedy_suite
+0950-routed-routed_models /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.routed_models --pr 29354 --model olmoe --run 0
+0951-routed-routed_models /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.routed_models --pr 29354 --model qwenmoe --run 0
+0952-nms-nms_bench /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.nms_bench --panel public --run 0
+0953-nms-nms_bench /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.nms_bench --panel ordinary --run 0
+0954-nms-nms_bench /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.nms_bench --panel batched --run 0
+0955-nms-nms_bench /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.nms_bench --panel public --run 1
+0956-nms-nms_bench /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.nms_bench --panel ordinary --run 1
+0957-nms-nms_bench /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.nms_bench --panel batched --run 1
+0958-nms-nms_bench /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.nms_bench --panel public --run 2
+0959-nms-nms_bench /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.nms_bench --panel ordinary --run 2
+0960-nms-nms_bench /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.nms_bench --panel batched --run 2
+0961-nms_spread-nms_spread /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.nms_spread --run 0
+0962-nms_spread-nms_spread /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.nms_spread --run 1
+0963-nms_spread-nms_spread /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.nms_spread --run 2
+0994-nms_rank-nms_rank /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.nms_rank --run 0
+0995-nms_rank-nms_rank /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.nms_rank --run 1
+0996-nms_rank-nms_rank /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.nms_rank --run 2
+0997-nms_models-nms_models /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.nms_models --model faster --run 0
+0998-nms_models-nms_models /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.nms_models --model mobile --run 0
+0999-nms_models-nms_models /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.nms_models --model mask --run 0
+1000-nms_models-nms_models /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.nms_models --model retina --run 0
+1001-nms_models-nms_models /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.nms_models --model fcos --run 0
+1002-nms_models-nms_models /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.nms_models --model ssd --run 0
+1003-nms_models-nms_models /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.nms_models --model lite --run 0
+1004-nms_models-nms_models /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.nms_models --model faster --run 1
+1005-nms_models-nms_models /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.nms_models --model mobile --run 1
+1006-nms_models-nms_models /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.nms_models --model mask --run 1
+1007-nms_models-nms_models /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.nms_models --model retina --run 1
+1008-nms_models-nms_models /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.nms_models --model fcos --run 1
+1009-nms_models-nms_models /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.nms_models --model ssd --run 1
+1010-nms_models-nms_models /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.nms_models --model lite --run 1
+1011-nms_models-nms_models /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.nms_models --model faster --run 2
+1012-nms_models-nms_models /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.nms_models --model mobile --run 2
+1013-nms_models-nms_models /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.nms_models --model mask --run 2
+1014-nms_models-nms_models /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.nms_models --model retina --run 2
+1015-nms_models-nms_models /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.nms_models --model fcos --run 2
+1016-nms_models-nms_models /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.nms_models --model ssd --run 2
+1017-nms_models-nms_models /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.nms_models --model lite --run 2
+1018-nms_cap-nms_cap /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.nms_cap --run 0
+1019-nms_cap-nms_cap /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.nms_cap --run 1
+1020-nms_cap-nms_cap /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.nms_cap --run 2
+1021-nms_offset-nms_offset /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.nms_offset --study faster
+1022-nms_offset-nms_offset /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.nms_offset --study mobile
+1023-nms_offset-nms_offset /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.nms_offset --study mask
+1024-nms_offset-nms_offset /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.nms_offset --study retina
+1025-nms_offset-nms_offset /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.nms_offset --study fcos
+1026-nms_offset-nms_offset /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.nms_offset --study ssd
+1027-nms_offset-nms_offset /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.nms_offset --study lite
+1028-nms_offset-nms_offset /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.nms_offset --study cap
+1029-nms_heap-nms_heap /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.nms_heap --run 0 --mode early
+1030-nms_heap-nms_heap /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.nms_heap --run 0 --mode late
+1031-nms_heap-nms_heap /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.nms_heap --run 0 --mode middle
+1032-nms_heap-nms_heap /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.nms_heap --run 0 --mode native
+1033-nms_heap-nms_heap /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.nms_heap --run 1 --mode late
+1034-nms_heap-nms_heap /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.nms_heap --run 1 --mode native
+1035-nms_heap-nms_heap /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.nms_heap --run 1 --mode middle
+1036-nms_heap-nms_heap /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.nms_heap --run 1 --mode early
+1037-nms_heap-nms_heap /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.nms_heap --run 2 --mode early
+1038-nms_heap-nms_heap /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.nms_heap --run 2 --mode late
+1039-nms_heap-nms_heap /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.nms_heap --run 2 --mode middle
+1040-nms_heap-nms_heap /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.nms_heap --run 2 --mode native

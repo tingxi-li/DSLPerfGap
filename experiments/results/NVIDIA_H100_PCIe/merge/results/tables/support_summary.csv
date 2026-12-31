@@ -1,0 +1,8 @@
+step,p,rows,tied,equal,top,close,reference_xor_rows,reference_xor_total,old_xor_rows,old_xor_total,new_xor_rows,new_xor_total,oracle_old_rows,oracle_old_total,oracle_new_rows,oracle_new_total,old_new_rows,old_new_total,reference_order_rows,reference_order_total,old_order_rows,old_order_total,new_order_rows,new_order_total,reference_rev_xor_rows,reference_rev_xor_total,old_rev_xor_rows,old_rev_xor_total,new_rev_xor_rows,new_rev_xor_total,decimal_xor_rows,decimal_xor_total
+-4,0.7999997735023499,1536,226,1536,1536,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+-2,0.7999998927116394,1536,226,1536,1536,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+-1,0.7999999523162842,1536,226,1536,1536,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+0,0.800000011920929,1536,226,1536,1536,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+1,0.8000000715255737,1536,226,1536,1536,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+2,0.8000001311302185,1536,226,1536,1536,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+4,0.8000002503395081,1536,226,1536,1536,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0

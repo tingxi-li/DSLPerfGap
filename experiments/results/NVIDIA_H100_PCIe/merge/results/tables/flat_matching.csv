@@ -1,0 +1,7 @@
+model,arch,arrays_match,total_matches,sites,offsets_match,exposed
+swint,swin_tiny_patch4_window7_224,1,1,29,1,25
+swins,swin_small_patch4_window7_224,1,1,53,1,49
+swin,swin_base_patch4_window7_224,1,1,53,1,0
+swin2t,swinv2_tiny_window8_256,1,1,29,1,26
+maxvit,maxvit_tiny_tf_224,1,1,44,1,4
+convnext,convnext_base,1,1,36,1,0

@@ -1,0 +1,5 @@
+python -I -S experiments/merge/check_consumers.py --only shift_full
+ab1ad638441774fc44f9cdb0f0c5d9675dedbdf6c83c7fbc3ff7c87d15e2fcc8  experiments/merge/check_consumers.py
+shift_budget_examples 320 reproduced
+shift_budget_totals 40 reproduced
+shift_full_effects 144 reproduced

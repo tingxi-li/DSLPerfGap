@@ -1,0 +1,66 @@
+{
+  "experiments/pilot/budget_report.py": {
+    "original": "5d7bfe31e9e305d57a319a55e6770325f422f1f9e2a334523aa3bb77a9867f9b",
+    "h100": "4c1211a873093f5385aa67659bcd568430f61e5540bce55dc23907a79824e2a1"
+  },
+  "experiments/pilot/edge_lower.py": {
+    "original": "42e41789370712ad599c8519f0c819c7855485011bf4ef61fe72e43a92f4b46a",
+    "h100": "c4dcf80955dcd1f0b9f3ffb7e5ed7099e8773ee70eb57e1ee2702222ac0b068f"
+  },
+  "experiments/pilot/edges.py": {
+    "original": "9751a8e446803b72ca52010acd582b51ef0d6b7344d7a81e1c6869fca457bc00",
+    "h100": "46b6297130777d09f008be29197da2b681669b55675f04e27ae8d9437f1dde5b"
+  },
+  "experiments/pilot/extension_report.py": {
+    "original": "2688dcb2b5c180fc4c6ee90fcd94c52749e26407351d30b7629515721140b5a8",
+    "h100": "e934b0ae3de9c2484ace2d8cb4c2a8b31eedd5f097308c2d2245b6e7ff7d934e"
+  },
+  "experiments/pilot/figures.py": {
+    "original": "31aac05942f83837b569165963d8d54973aeec00248d91619c5d294176e402b0",
+    "h100": "ad804b32c7b998a4960ef5fffd1c34e0de0e4d356fcd9ffbb1a05140756c14a6"
+  },
+  "experiments/pilot/fixed_report.py": {
+    "original": "d7fa99e0055e53815a4277cdd3c77d2e02224516350ab98ad2b36eca6cc94b87",
+    "h100": "645a112737c9cdbf01a0221ef9631bf0c9501bc7b791684859fc14d68c2b2cbe"
+  },
+  "experiments/pilot/ln_probe.py": {
+    "original": "d58ad684832a20edac5218e90f8bf74dd0ec800859dc79ec9469110fcf7bc8bd",
+    "h100": "578a163410b90c32d99d951bb2839f578566af85c078c4fec6136278a48caba2"
+  },
+  "experiments/pilot/mechanisms.py": {
+    "original": "54170fe6a43c73d3621a82ba748a941704b0b88e67dff230aa171cc2b37c2754",
+    "h100": "b0ae8056a1ea15b43f8aba74e668b668cde06eb97a96902be33f1fb52e69e888"
+  },
+  "experiments/pilot/release_test.py": {
+    "original": "9c38d3b952740245fd9c0d50c71d6b4dabb5e92c47f2f0f8f48d6f80d0bfa74d",
+    "h100": "98a78ff4e0b10434600a88428c97dcdc69000b34e539593253615477e00ab5cf"
+  },
+  "experiments/pilot/releases.py": {
+    "original": "c271f7365fb4480198c4bdb4ae836665dea9345183c6b81f74d5ac26490107f8",
+    "h100": "da00247829184999f089e038d59228a70ca84824b0d1467d236666a410a59772"
+  },
+  "experiments/pilot/runtime.py": {
+    "original": "75d7f05565b73a9249ea0f73462250f4ef3baa0475c212d0e58eb2e46a900b7f",
+    "h100": "b33000e64dea62ed10725a471a5a70ce208936d141a25825de526fb54bf0be8a"
+  },
+  "experiments/pilot/score_lower.py": {
+    "original": "1a25fa348c8fd18640c2604b1688b9761b089118f5e75122394300c64ddd55ac",
+    "h100": "efe9c75d4cec55d2e8d10307677eeb3ed192888b6267834888ba1a778e207720"
+  },
+  "experiments/pilot/scoring.py": {
+    "original": "5ccd9ec74b1fb66482a08a5669b2763348ce387069e8a5b8edce440b9a3f2053",
+    "h100": "5573bf6f99d2efe2e39b365c1cb904b8eb20c89e339e71d1baeae9920e06ff89"
+  },
+  "experiments/pilot/store_probe.py": {
+    "original": "019b8ebb40d5d506ee121013ee6a1ebca1aae45eae8473765db7fabb6533cb21",
+    "h100": "6e4926849c287ad405a8bfce7d46182d7aa2bcfd2ab103cfcb858c36f955b80a"
+  },
+  "experiments/pilot/verify.py": {
+    "original": "124ed42dda48638996d477455794f18283b7fb06b0a6ffadbc1f4fee1805a0d8",
+    "h100": "65d335c33620f5ae93a5e9c52ebc81ecc204d9e59399f266712de9e97f23a773"
+  },
+  "experiments/pilot/version_test.py": {
+    "original": "6cf8b608463dbf80b865056999d0643b7b4e7982b9137ea9e4a7c16da872f402",
+    "h100": "bef17c864b3ba3e0664142dcc165f0e9f59f965ba61f81d847396569caa38030"
+  }
+}

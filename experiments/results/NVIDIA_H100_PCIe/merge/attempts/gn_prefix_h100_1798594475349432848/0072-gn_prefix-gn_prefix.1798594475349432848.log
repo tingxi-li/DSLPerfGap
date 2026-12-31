@@ -1,0 +1,104 @@
+Begin {'model': 'unet', 'pr': 1112, 'run': 0, 'size': 32, 'batch': 16}
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "/home/ubuntu/DSLPerfGap/work/h100-825/source/experiments/merge/gn_prefix.py", line 277, in <module>
+    main(cli.parse_args())
+  File "/home/ubuntu/DSLPerfGap/work/h100-825/env/lib/python3.12/site-packages/torch/utils/_contextlib.py", line 120, in decorate_context
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ubuntu/DSLPerfGap/work/h100-825/source/experiments/merge/gn_prefix.py", line 265, in main
+    measure(run, net, tuple(run.tags[k] for k in FIELDS), funcs, r, smoke)
+  File "/home/ubuntu/DSLPerfGap/work/h100-825/source/experiments/merge/gn_prefix.py", line 211, in measure
+    bench_panel(run, system, x, panels[i], eager if i==0 else {},
+  File "/home/ubuntu/DSLPerfGap/work/h100-825/source/experiments/merge/gn_prefix.py", line 221, in bench_panel
+    graphs = capture(run, system, x, plans)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ubuntu/DSLPerfGap/work/h100-825/source/experiments/merge/gn_prefix.py", line 134, in capture
+    y = fn()
+        ^^^^
+  File "/home/ubuntu/DSLPerfGap/work/h100-825/source/experiments/merge/sites.py", line 209, in forward
+    out = self.base(data)
+          ^^^^^^^^^^^^^^^
+  File "/home/ubuntu/DSLPerfGap/work/h100-825/source/experiments/merge/sites.py", line 159, in base
+    return self.net(data, self.step, return_dict=False)[0]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ubuntu/DSLPerfGap/work/h100-825/env/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1773, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ubuntu/DSLPerfGap/work/h100-825/env/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1784, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ubuntu/DSLPerfGap/work/h100-825/data/addons/diffusers/models/unets/unet_2d.py", line 310, in forward
+    sample = self.conv_in(sample)
+             ^^^^^^^^^^^^^^^^^^^^
+  File "/home/ubuntu/DSLPerfGap/work/h100-825/env/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1773, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ubuntu/DSLPerfGap/work/h100-825/env/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1784, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ubuntu/DSLPerfGap/work/h100-825/env/lib/python3.12/site-packages/torch/nn/modules/conv.py", line 548, in forward
+    return self._conv_forward(input, self.weight, self.bias)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ubuntu/DSLPerfGap/work/h100-825/env/lib/python3.12/site-packages/torch/nn/modules/conv.py", line 543, in _conv_forward
+    return F.conv2d(
+           ^^^^^^^^^
+torch.OutOfMemoryError: CUDA out of memory. Tried to allocate 20.00 MiB. GPU 0 has a total capacity of 79.18 GiB of which 16.31 MiB is free. Including non-PyTorch memory, this process has 79.15 GiB memory in use. Of the allocated memory 77.06 GiB is allocated by PyTorch, with 76.54 GiB allocated in private pools (e.g., CUDA Graphs), and 1.34 GiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://pytorch.org/docs/stable/notes/cuda.html#environment-variables)
+[W1230 01:34:58.122523294 CUDAGraph.cpp:286] Warning: CUDA warning: operation not permitted when stream is capturing (function reset)
+[W1230 01:34:58.122919549 CUDAGraph.cpp:286] Warning: CUDA warning: operation not permitted when stream is capturing (function reset)
+[W1230 01:34:58.123274371 CUDAGraph.cpp:286] Warning: CUDA warning: operation not permitted when stream is capturing (function reset)
+[W1230 01:34:58.123664827 CUDAGraph.cpp:286] Warning: CUDA warning: operation not permitted when stream is capturing (function reset)
+[W1230 01:34:58.124054858 CUDAGraph.cpp:286] Warning: CUDA warning: operation not permitted when stream is capturing (function reset)
+[W1230 01:34:58.124394123 CUDAGraph.cpp:286] Warning: CUDA warning: operation not permitted when stream is capturing (function reset)
+[W1230 01:34:58.124712174 CUDAGraph.cpp:286] Warning: CUDA warning: operation not permitted when stream is capturing (function reset)
+[W1230 01:34:58.125064187 CUDAGraph.cpp:286] Warning: CUDA warning: operation not permitted when stream is capturing (function reset)
+[W1230 01:34:58.125789600 CUDAGraph.cpp:286] Warning: CUDA warning: operation not permitted when stream is capturing (function reset)
+[W1230 01:34:58.126142927 CUDAGraph.cpp:286] Warning: CUDA warning: operation not permitted when stream is capturing (function reset)
+[W1230 01:34:58.126480137 CUDAGraph.cpp:286] Warning: CUDA warning: operation not permitted when stream is capturing (function reset)
+[W1230 01:34:58.126809136 CUDAGraph.cpp:286] Warning: CUDA warning: operation not permitted when stream is capturing (function reset)
+[W1230 01:34:58.127152513 CUDAGraph.cpp:286] Warning: CUDA warning: operation not permitted when stream is capturing (function reset)
+[W1230 01:34:58.127482217 CUDAGraph.cpp:286] Warning: CUDA warning: operation not permitted when stream is capturing (function reset)
+[W1230 01:34:58.127804959 CUDAGraph.cpp:286] Warning: CUDA warning: operation not permitted when stream is capturing (function reset)
+[W1230 01:34:58.128147840 CUDAGraph.cpp:286] Warning: CUDA warning: operation not permitted when stream is capturing (function reset)
+[W1230 01:34:58.128864092 CUDAGraph.cpp:286] Warning: CUDA warning: operation not permitted when stream is capturing (function reset)
+[W1230 01:34:58.129216852 CUDAGraph.cpp:286] Warning: CUDA warning: operation not permitted when stream is capturing (function reset)
+[W1230 01:34:58.129546302 CUDAGraph.cpp:286] Warning: CUDA warning: operation not permitted when stream is capturing (function reset)
+[W1230 01:34:58.129871948 CUDAGraph.cpp:286] Warning: CUDA warning: operation not permitted when stream is capturing (function reset)
+[W1230 01:34:58.130231956 CUDAGraph.cpp:286] Warning: CUDA warning: operation not permitted when stream is capturing (function reset)
+[W1230 01:34:58.130562633 CUDAGraph.cpp:286] Warning: CUDA warning: operation not permitted when stream is capturing (function reset)
+[W1230 01:34:58.130893408 CUDAGraph.cpp:286] Warning: CUDA warning: operation not permitted when stream is capturing (function reset)
+[W1230 01:34:58.131239658 CUDAGraph.cpp:286] Warning: CUDA warning: operation not permitted when stream is capturing (function reset)
+[W1230 01:34:58.131571978 CUDAGraph.cpp:286] Warning: CUDA warning: operation not permitted when stream is capturing (function reset)
+[W1230 01:34:58.131882908 CUDAGraph.cpp:286] Warning: CUDA warning: operation not permitted when stream is capturing (function reset)
+[W1230 01:34:58.132229722 CUDAGraph.cpp:286] Warning: CUDA warning: operation not permitted when stream is capturing (function reset)
+[W1230 01:34:58.132561333 CUDAGraph.cpp:286] Warning: CUDA warning: operation not permitted when stream is capturing (function reset)
+[W1230 01:34:58.132880242 CUDAGraph.cpp:286] Warning: CUDA warning: operation not permitted when stream is capturing (function reset)
+[W1230 01:34:58.133221122 CUDAGraph.cpp:286] Warning: CUDA warning: operation not permitted when stream is capturing (function reset)
+[W1230 01:34:58.133540874 CUDAGraph.cpp:286] Warning: CUDA warning: operation not permitted when stream is capturing (function reset)
+[W1230 01:34:58.133875940 CUDAGraph.cpp:286] Warning: CUDA warning: operation not permitted when stream is capturing (function reset)
+[W1230 01:34:58.135061075 CUDAGraph.cpp:286] Warning: CUDA warning: operation not permitted when stream is capturing (function reset)
+[W1230 01:34:58.135400946 CUDAGraph.cpp:286] Warning: CUDA warning: operation not permitted when stream is capturing (function reset)
+[W1230 01:34:58.135745160 CUDAGraph.cpp:286] Warning: CUDA warning: operation not permitted when stream is capturing (function reset)
+[W1230 01:34:58.136083902 CUDAGraph.cpp:286] Warning: CUDA warning: operation not permitted when stream is capturing (function reset)
+[W1230 01:34:58.136407666 CUDAGraph.cpp:286] Warning: CUDA warning: operation not permitted when stream is capturing (function reset)
+[W1230 01:34:58.136734941 CUDAGraph.cpp:286] Warning: CUDA warning: operation not permitted when stream is capturing (function reset)
+[W1230 01:34:58.137085889 CUDAGraph.cpp:286] Warning: CUDA warning: operation not permitted when stream is capturing (function reset)
+[W1230 01:34:58.137417155 CUDAGraph.cpp:286] Warning: CUDA warning: operation not permitted when stream is capturing (function reset)
+[W1230 01:34:58.137777337 CUDAGraph.cpp:286] Warning: CUDA warning: operation not permitted when stream is capturing (function reset)
+[W1230 01:34:58.138118625 CUDAGraph.cpp:286] Warning: CUDA warning: operation not permitted when stream is capturing (function reset)
+[W1230 01:34:58.138470096 CUDAGraph.cpp:286] Warning: CUDA warning: operation not permitted when stream is capturing (function reset)
+[W1230 01:34:58.138799274 CUDAGraph.cpp:286] Warning: CUDA warning: operation not permitted when stream is capturing (function reset)
+[W1230 01:34:58.139167602 CUDAGraph.cpp:286] Warning: CUDA warning: operation not permitted when stream is capturing (function reset)
+[W1230 01:34:58.139501811 CUDAGraph.cpp:286] Warning: CUDA warning: operation not permitted when stream is capturing (function reset)
+[W1230 01:34:58.139835858 CUDAGraph.cpp:286] Warning: CUDA warning: operation not permitted when stream is capturing (function reset)
+[W1230 01:34:58.140178922 CUDAGraph.cpp:286] Warning: CUDA warning: operation not permitted when stream is capturing (function reset)
+[W1230 01:34:58.140509767 CUDAGraph.cpp:286] Warning: CUDA warning: operation not permitted when stream is capturing (function reset)
+[W1230 01:34:58.140840300 CUDAGraph.cpp:286] Warning: CUDA warning: operation not permitted when stream is capturing (function reset)
+[W1230 01:34:58.141184326 CUDAGraph.cpp:286] Warning: CUDA warning: operation not permitted when stream is capturing (function reset)
+[W1230 01:34:58.141515119 CUDAGraph.cpp:286] Warning: CUDA warning: operation not permitted when stream is capturing (function reset)
+[W1230 01:34:58.141846804 CUDAGraph.cpp:286] Warning: CUDA warning: operation not permitted when stream is capturing (function reset)
+[W1230 01:34:58.142212076 CUDAGraph.cpp:286] Warning: CUDA warning: operation not permitted when stream is capturing (function reset)
+[W1230 01:34:58.142548374 CUDAGraph.cpp:286] Warning: CUDA warning: operation not permitted when stream is capturing (function reset)
+[W1230 01:34:58.142875462 CUDAGraph.cpp:286] Warning: CUDA warning: operation not permitted when stream is capturing (function reset)
+[W1230 01:34:58.143202631 CUDAGraph.cpp:286] Warning: CUDA warning: operation not permitted when stream is capturing (function reset)

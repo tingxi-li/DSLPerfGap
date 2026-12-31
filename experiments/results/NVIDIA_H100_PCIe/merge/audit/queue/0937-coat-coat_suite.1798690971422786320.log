@@ -1,0 +1,50 @@
+BEGIN lite_tiny 3 2026-12-31T04:22:51+00:00
+start lite_tiny 3 8 f16
+lite_tiny 3 8 f16 complete 10.0 peak MiB 904
+start lite_tiny 3 1 f16
+lite_tiny 3 1 f16 complete 4.0 peak MiB 711
+start lite_tiny 3 8 f32
+lite_tiny 3 8 f32 complete 5.9 peak MiB 1113
+start lite_tiny 3 1 f32
+lite_tiny 3 1 f32 complete 1.0 peak MiB 745
+END lite_tiny 3 2026-12-31T04:23:17+00:00 invalid 0
+BEGIN lite_mini 3 2026-12-31T04:23:17+00:00
+start lite_mini 3 1 f16
+lite_mini 3 1 f16 complete 4.4 peak MiB 722
+start lite_mini 3 1 f32
+lite_mini 3 1 f32 complete 1.1 peak MiB 770
+start lite_mini 3 8 f16
+lite_mini 3 8 f16 complete 10.0 peak MiB 923
+start lite_mini 3 8 f32
+lite_mini 3 8 f32 complete 5.2 peak MiB 1149
+END lite_mini 3 2026-12-31T04:23:43+00:00 invalid 0
+BEGIN lite_small 3 2026-12-31T04:23:43+00:00
+start lite_small 3 8 f32
+lite_small 3 8 f32 complete 6.7 peak MiB 1808
+start lite_small 3 1 f32
+lite_small 3 1 f32 complete 2.2 peak MiB 1215
+start lite_small 3 1 f16
+lite_small 3 1 f16 complete 5.0 peak MiB 1137
+start lite_small 3 8 f16
+lite_small 3 8 f16 complete 10.8 peak MiB 1447
+END lite_small 3 2026-12-31T04:24:14+00:00 invalid 0
+BEGIN lite_medium 3 2026-12-31T04:24:14+00:00
+start lite_medium 3 8 f16
+lite_medium 3 8 f16 complete 14.4 peak MiB 2375
+start lite_medium 3 1 f16
+lite_medium 3 1 f16 complete 7.2 peak MiB 1759
+start lite_medium 3 8 f32
+lite_medium 3 8 f32 complete 8.9 peak MiB 3061
+start lite_medium 3 1 f32
+lite_medium 3 1 f32 complete 3.8 peak MiB 1932
+END lite_medium 3 2026-12-31T04:24:58+00:00 invalid 0
+BEGIN lite_medium_384 3 2026-12-31T04:24:58+00:00
+start lite_medium_384 3 8 f16
+lite_medium_384 3 8 f16 complete 18.9 peak MiB 3719
+start lite_medium_384 3 1 f32
+lite_medium_384 3 1 f32 complete 7.1 peak MiB 2239
+start lite_medium_384 3 1 f16
+lite_medium_384 3 1 f16 complete 10.5 peak MiB 1940
+start lite_medium_384 3 8 f32
+lite_medium_384 3 8 f32 complete 17.4 peak MiB 5588
+END lite_medium_384 3 2026-12-31T04:26:02+00:00 invalid 0

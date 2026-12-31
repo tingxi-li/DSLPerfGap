@@ -1,0 +1,358 @@
+series,id,pr,url,eligible,truth,policy,scheduled,covered,order,hit,located,miss,false,unconfirmed,alarm,late,late_hit,over,over_s,seconds,cases,completed
+new,7,4955,https://github.com/NVIDIA/TensorRT-LLM/pull/4955,10,0,quick,2,0,1 5,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,2.7060819530006484,2.0,2.0
+new,7,4955,https://github.com/NVIDIA/TensorRT-LLM/pull/4955,10,0,minimum,2,0,0 1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.34578534699994634,2.0,2.0
+new,7,4955,https://github.com/NVIDIA/TensorRT-LLM/pull/4955,10,0,maximum,2,0,5 7,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,5.29575600499993,2.0,2.0
+new,7,4955,https://github.com/NVIDIA/TensorRT-LLM/pull/4955,10,0,extremes,2,0,0 5,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,2.6757055660000333,2.0,2.0
+new,7,4955,https://github.com/NVIDIA/TensorRT-LLM/pull/4955,10,0,boundary,2,0,10 3,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,2.6941218310003023,2.0,2.0
+new,7,4955,https://github.com/NVIDIA/TensorRT-LLM/pull/4955,10,0,path,2,0,10 0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.3725935109996499,2.0,2.0
+new,7,4955,https://github.com/NVIDIA/TensorRT-LLM/pull/4955,10,0,uniform,2,0.0,,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,3.5946390946002795,2.0,2.0
+new,8,6818,https://github.com/NVIDIA/TensorRT-LLM/pull/6818,11,0,quick,2,0,1 9,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.36770522500046354,2.0,2.0
+new,8,6818,https://github.com/NVIDIA/TensorRT-LLM/pull/6818,11,0,minimum,2,0,0 1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.373658035000517,2.0,2.0
+new,8,6818,https://github.com/NVIDIA/TensorRT-LLM/pull/6818,11,0,maximum,2,0,11 10,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.38202755600013916,2.0,2.0
+new,8,6818,https://github.com/NVIDIA/TensorRT-LLM/pull/6818,11,0,extremes,2,0,0 11,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.381125222999799,2.0,2.0
+new,8,6818,https://github.com/NVIDIA/TensorRT-LLM/pull/6818,11,0,boundary,2,0,0 1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.373658035000517,2.0,2.0
+new,8,6818,https://github.com/NVIDIA/TensorRT-LLM/pull/6818,11,0,path,2,0,0 11,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.381125222999799,2.0,2.0
+new,8,6818,https://github.com/NVIDIA/TensorRT-LLM/pull/6818,11,0,uniform,2,0.0,,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.3942936572728451,2.0,2.0
+new,9,7068,https://github.com/NVIDIA/TensorRT-LLM/pull/7068,17,0,quick,3,0,11 5 14,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.7322203570001875,3.0,3.0
+new,9,7068,https://github.com/NVIDIA/TensorRT-LLM/pull/7068,17,0,minimum,3,0,0 1 6,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.8191846569998233,3.0,3.0
+new,9,7068,https://github.com/NVIDIA/TensorRT-LLM/pull/7068,17,0,maximum,3,0,5 10 11,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.7255854289996932,3.0,3.0
+new,9,7068,https://github.com/NVIDIA/TensorRT-LLM/pull/7068,17,0,extremes,3,0,0 5 1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.8200646839995898,3.0,3.0
+new,9,7068,https://github.com/NVIDIA/TensorRT-LLM/pull/7068,17,0,boundary,3,0,2 3 8,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.7505666379993272,3.0,3.0
+new,9,7068,https://github.com/NVIDIA/TensorRT-LLM/pull/7068,17,0,path,3,0,2 0 5,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.8250766809997003,3.0,3.0
+new,9,7068,https://github.com/NVIDIA/TensorRT-LLM/pull/7068,17,0,uniform,3,0.0,,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.7653987730589186,3.0,3.0
+new,10,7126,https://github.com/NVIDIA/TensorRT-LLM/pull/7126,13,0,quick,4,0,0 1 5 9,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.6476119880003353,4.0,4.0
+new,10,7126,https://github.com/NVIDIA/TensorRT-LLM/pull/7126,13,0,minimum,4,0,3 0 1 2,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.5872773439996308,4.0,4.0
+new,10,7126,https://github.com/NVIDIA/TensorRT-LLM/pull/7126,13,0,maximum,4,0,7 6 9 10,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0527539589998014,4.0,4.0
+new,10,7126,https://github.com/NVIDIA/TensorRT-LLM/pull/7126,13,0,extremes,4,0,3 7 0 6,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.8603335039997546,4.0,4.0
+new,10,7126,https://github.com/NVIDIA/TensorRT-LLM/pull/7126,13,0,boundary,4,0,3 7 0 6,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.8603335039997546,4.0,4.0
+new,10,7126,https://github.com/NVIDIA/TensorRT-LLM/pull/7126,13,0,path,4,0,3 7 0 6,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.8603335039997546,4.0,4.0
+new,10,7126,https://github.com/NVIDIA/TensorRT-LLM/pull/7126,13,0,uniform,4,0.0,,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.7834726126153467,4.0,4.0
+new,17,166,https://github.com/NVIDIA/TransformerEngine/pull/166,1,0,quick,1,0,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.33280810299947916,1.0,1.0
+new,17,166,https://github.com/NVIDIA/TransformerEngine/pull/166,1,0,minimum,1,0,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.33280810299947916,1.0,1.0
+new,17,166,https://github.com/NVIDIA/TransformerEngine/pull/166,1,0,maximum,1,0,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.33280810299947916,1.0,1.0
+new,17,166,https://github.com/NVIDIA/TransformerEngine/pull/166,1,0,extremes,1,0,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.33280810299947916,1.0,1.0
+new,17,166,https://github.com/NVIDIA/TransformerEngine/pull/166,1,0,boundary,1,0,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.33280810299947916,1.0,1.0
+new,17,166,https://github.com/NVIDIA/TransformerEngine/pull/166,1,0,path,1,0,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.33280810299947916,1.0,1.0
+new,17,166,https://github.com/NVIDIA/TransformerEngine/pull/166,1,0,uniform,1,0.0,,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.33280810299947916,1.0,1.0
+new,18,2019,https://github.com/NVIDIA/TransformerEngine/pull/2019,5,0,quick,2,0,2 3,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.392950182000277,2.0,2.0
+new,18,2019,https://github.com/NVIDIA/TransformerEngine/pull/2019,5,0,minimum,2,0,2 3,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.392950182000277,2.0,2.0
+new,18,2019,https://github.com/NVIDIA/TransformerEngine/pull/2019,5,0,maximum,2,0,4 5,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.3925871620003818,2.0,2.0
+new,18,2019,https://github.com/NVIDIA/TransformerEngine/pull/2019,5,0,extremes,2,0,2 4,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.3844138620006561,2.0,2.0
+new,18,2019,https://github.com/NVIDIA/TransformerEngine/pull/2019,5,0,boundary,2,0,2 4,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.3844138620006561,2.0,2.0
+new,18,2019,https://github.com/NVIDIA/TransformerEngine/pull/2019,5,0,path,2,0,3 2,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.392950182000277,2.0,2.0
+new,18,2019,https://github.com/NVIDIA/TransformerEngine/pull/2019,5,0,uniform,2,0.0,,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.39173062960035165,2.0,2.0
+new,33,1843,https://github.com/flashinfer-ai/flashinfer/pull/1843,8,0,quick,3,0,1 3 7,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.4683202390006045,3.0,3.0
+new,33,1843,https://github.com/flashinfer-ai/flashinfer/pull/1843,8,0,minimum,3,0,0 1 2,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.45325623100052326,3.0,3.0
+new,33,1843,https://github.com/flashinfer-ai/flashinfer/pull/1843,8,0,maximum,3,0,8 3 7,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.47827086100005545,3.0,3.0
+new,33,1843,https://github.com/flashinfer-ai/flashinfer/pull/1843,8,0,extremes,3,0,0 8 1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.4664243500010343,3.0,3.0
+new,33,1843,https://github.com/flashinfer-ai/flashinfer/pull/1843,8,0,boundary,3,0,0 8 1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.4664243500010343,3.0,3.0
+new,33,1843,https://github.com/flashinfer-ai/flashinfer/pull/1843,8,0,path,3,0,8 0 1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.4664243500010343,3.0,3.0
+new,33,1843,https://github.com/flashinfer-ai/flashinfer/pull/1843,8,0,uniform,3,0.0,,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.4631947387500759,3.0,3.0
+new,36,2119,https://github.com/flashinfer-ai/flashinfer/pull/2119,11,0,quick,3,0,0 2 11,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.5892358760002026,3.0,3.0
+new,36,2119,https://github.com/flashinfer-ai/flashinfer/pull/2119,11,0,minimum,3,0,0 1 10,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.6224870659998487,3.0,3.0
+new,36,2119,https://github.com/flashinfer-ai/flashinfer/pull/2119,11,0,maximum,3,0,8 7 6,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.9401149989998885,3.0,3.0
+new,36,2119,https://github.com/flashinfer-ai/flashinfer/pull/2119,11,0,extremes,3,0,0 8 1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.7813994410007581,3.0,3.0
+new,36,2119,https://github.com/flashinfer-ai/flashinfer/pull/2119,11,0,boundary,3,0,0 8 1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.7813994410007581,3.0,3.0
+new,36,2119,https://github.com/flashinfer-ai/flashinfer/pull/2119,11,0,path,3,0,3 4 0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.6929000280006221,3.0,3.0
+new,36,2119,https://github.com/flashinfer-ai/flashinfer/pull/2119,11,0,uniform,3,0.0,,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.7289572180909751,3.0,3.0
+new,48,588,https://github.com/flashinfer-ai/flashinfer/pull/588,16,0,quick,3,0,8 10 16,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.9158060300005673,3.0,3.0
+new,48,588,https://github.com/flashinfer-ai/flashinfer/pull/588,16,0,minimum,3,0,12 0 4,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.6991361039999902,3.0,3.0
+new,48,588,https://github.com/flashinfer-ai/flashinfer/pull/588,16,0,maximum,3,0,6 7 9,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.1370640749992162,3.0,3.0
+new,48,588,https://github.com/flashinfer-ai/flashinfer/pull/588,16,0,extremes,3,0,12 6 0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.8706688639995264,3.0,3.0
+new,48,588,https://github.com/flashinfer-ai/flashinfer/pull/588,16,0,boundary,3,0,12 6 0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.8706688639995264,3.0,3.0
+new,48,588,https://github.com/flashinfer-ai/flashinfer/pull/588,16,0,path,3,0,12 6 7,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.9444945730001564,3.0,3.0
+new,48,588,https://github.com/flashinfer-ai/flashinfer/pull/588,16,0,uniform,3,0.0,,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0079234720622594,3.0,3.0
+new,49,592,https://github.com/flashinfer-ai/flashinfer/pull/592,15,0,quick,2,0,4 14,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.41135860699978366,2.0,2.0
+new,49,592,https://github.com/flashinfer-ai/flashinfer/pull/592,15,0,minimum,2,0,0 1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.4097619919994031,2.0,2.0
+new,49,592,https://github.com/flashinfer-ai/flashinfer/pull/592,15,0,maximum,2,0,14 13,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.41339028699985647,2.0,2.0
+new,49,592,https://github.com/flashinfer-ai/flashinfer/pull/592,15,0,extremes,2,0,0 14,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.4070820869992531,2.0,2.0
+new,49,592,https://github.com/flashinfer-ai/flashinfer/pull/592,15,0,boundary,2,0,0 14,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.4070820869992531,2.0,2.0
+new,49,592,https://github.com/flashinfer-ai/flashinfer/pull/592,15,0,path,2,0,0 14,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.4070820869992531,2.0,2.0
+new,49,592,https://github.com/flashinfer-ai/flashinfer/pull/592,15,0,uniform,2,0.0,,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.4217224241332588,2.0,2.0
+new,50,609,https://github.com/flashinfer-ai/flashinfer/pull/609,10,0,quick,3,0,1 6 8,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.5741077000011501,3.0,3.0
+new,50,609,https://github.com/flashinfer-ai/flashinfer/pull/609,10,0,minimum,3,0,0 1 4,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.6133096690000457,3.0,3.0
+new,50,609,https://github.com/flashinfer-ai/flashinfer/pull/609,10,0,maximum,3,0,8 9 5,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.5722870830004467,3.0,3.0
+new,50,609,https://github.com/flashinfer-ai/flashinfer/pull/609,10,0,extremes,3,0,0 8 1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.584625543000584,3.0,3.0
+new,50,609,https://github.com/flashinfer-ai/flashinfer/pull/609,10,0,boundary,3,0,0 8 1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.584625543000584,3.0,3.0
+new,50,609,https://github.com/flashinfer-ai/flashinfer/pull/609,10,0,path,3,0,0 6 8,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.6274073710010271,3.0,3.0
+new,50,609,https://github.com/flashinfer-ai/flashinfer/pull/609,10,0,uniform,3,0.0,,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.5956877565005017,3.0,3.0
+new,53,844,https://github.com/flashinfer-ai/flashinfer/pull/844,2,0,quick,2,0,0 1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.076859838000928,2.0,2.0
+new,53,844,https://github.com/flashinfer-ai/flashinfer/pull/844,2,0,minimum,2,0,0 1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.076859838000928,2.0,2.0
+new,53,844,https://github.com/flashinfer-ai/flashinfer/pull/844,2,0,maximum,2,0,1 0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.076859838000928,2.0,2.0
+new,53,844,https://github.com/flashinfer-ai/flashinfer/pull/844,2,0,extremes,2,0,0 1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.076859838000928,2.0,2.0
+new,53,844,https://github.com/flashinfer-ai/flashinfer/pull/844,2,0,boundary,2,0,1 0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.076859838000928,2.0,2.0
+new,53,844,https://github.com/flashinfer-ai/flashinfer/pull/844,2,0,path,2,0,0 1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.076859838000928,2.0,2.0
+new,53,844,https://github.com/flashinfer-ai/flashinfer/pull/844,2,0,uniform,2,0.0,,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.076859838000928,2.0,2.0
+pilot,56,1112,https://github.com/linkedin/Liger-Kernel/pull/1112,8,1,quick,3,0,0 5 7,0.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,3.6755851560001247,3.0,3.0
+pilot,56,1112,https://github.com/linkedin/Liger-Kernel/pull/1112,8,1,minimum,3,0,4 5 7,0.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,3.778941558999577,3.0,3.0
+pilot,56,1112,https://github.com/linkedin/Liger-Kernel/pull/1112,8,1,maximum,3,1,2 1 8,1.0,1.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,0.0,5.643511713999942,3.0,3.0
+pilot,56,1112,https://github.com/linkedin/Liger-Kernel/pull/1112,8,1,extremes,3,0,4 2 5,0.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,2.469195889999355,3.0,3.0
+pilot,56,1112,https://github.com/linkedin/Liger-Kernel/pull/1112,8,1,boundary,3,0,4 5 7,0.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,3.778941558999577,3.0,3.0
+pilot,56,1112,https://github.com/linkedin/Liger-Kernel/pull/1112,8,1,path,3,0,4 2 5,0.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,2.469195889999355,3.0,3.0
+pilot,56,1112,https://github.com/linkedin/Liger-Kernel/pull/1112,8,1,uniform,3,0.375,,0.375,0.375,0.625,0.0,0.0,0.375,0.0,0.0,0.0,0.0,7.67568358349979,2.625,2.625
+pilot,65,673,https://github.com/linkedin/Liger-Kernel/pull/673,39,0,quick,4,0,0 23 32 38,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.4691558060003445,4.0,4.0
+pilot,65,673,https://github.com/linkedin/Liger-Kernel/pull/673,39,0,minimum,4,0,34 38 35 39,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.6222339039986764,4.0,4.0
+pilot,65,673,https://github.com/linkedin/Liger-Kernel/pull/673,39,0,maximum,4,0,15 14 30 13,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,2.178832503999729,4.0,4.0
+pilot,65,673,https://github.com/linkedin/Liger-Kernel/pull/673,39,0,extremes,4,0,34 15 38 14,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.968604970999877,4.0,4.0
+pilot,65,673,https://github.com/linkedin/Liger-Kernel/pull/673,39,0,boundary,4,0,34 38 15 35,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,2.022556725999493,4.0,4.0
+pilot,65,673,https://github.com/linkedin/Liger-Kernel/pull/673,39,0,path,4,0,34 15 38 14,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.968604970999877,4.0,4.0
+pilot,65,673,https://github.com/linkedin/Liger-Kernel/pull/673,39,0,uniform,4,0.0,,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.7972222064614845,4.0,4.0
+pilot,67,731,https://github.com/linkedin/Liger-Kernel/pull/731,6,0,quick,1,0,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.7290868159998354,1.0,1.0
+pilot,67,731,https://github.com/linkedin/Liger-Kernel/pull/731,6,0,minimum,1,0,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.7290868159998354,1.0,1.0
+pilot,67,731,https://github.com/linkedin/Liger-Kernel/pull/731,6,0,maximum,1,0,4,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.21187283100061904,1.0,1.0
+pilot,67,731,https://github.com/linkedin/Liger-Kernel/pull/731,6,0,extremes,1,0,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.7290868159998354,1.0,1.0
+pilot,67,731,https://github.com/linkedin/Liger-Kernel/pull/731,6,0,boundary,1,0,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.7290868159998354,1.0,1.0
+pilot,67,731,https://github.com/linkedin/Liger-Kernel/pull/731,6,0,path,1,0,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.7290868159998354,1.0,1.0
+pilot,67,731,https://github.com/linkedin/Liger-Kernel/pull/731,6,0,uniform,1,0.0,,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.3903032411665966,1.0,1.0
+new,78,5187,https://github.com/rapidsai/cuml/pull/5187,2,0,quick,1,0,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.19028181999965454,1.0,1.0
+new,78,5187,https://github.com/rapidsai/cuml/pull/5187,2,0,minimum,1,0,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.19028181999965454,1.0,1.0
+new,78,5187,https://github.com/rapidsai/cuml/pull/5187,2,0,maximum,1,0,2,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.2243952149992765,1.0,1.0
+new,78,5187,https://github.com/rapidsai/cuml/pull/5187,2,0,extremes,1,0,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.19028181999965454,1.0,1.0
+new,78,5187,https://github.com/rapidsai/cuml/pull/5187,2,0,boundary,1,0,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.19028181999965454,1.0,1.0
+new,78,5187,https://github.com/rapidsai/cuml/pull/5187,2,0,path,1,0,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.19028181999965454,1.0,1.0
+new,78,5187,https://github.com/rapidsai/cuml/pull/5187,2,0,uniform,1,0.0,,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.20733851749946552,1.0,1.0
+new,79,16273,https://github.com/sgl-project/sglang/pull/16273,21,0,quick,3,0,15 2 20,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.5859668450002573,3.0,3.0
+new,79,16273,https://github.com/sgl-project/sglang/pull/16273,21,0,minimum,3,0,0 7 1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.810635151000497,3.0,3.0
+new,79,16273,https://github.com/sgl-project/sglang/pull/16273,21,0,maximum,3,0,10 13 17,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.6720813470001303,3.0,3.0
+new,79,16273,https://github.com/sgl-project/sglang/pull/16273,21,0,extremes,3,0,0 10 7,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.9318279030003396,3.0,3.0
+new,79,16273,https://github.com/sgl-project/sglang/pull/16273,21,0,boundary,3,0,20 21 0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.3581003350009269,3.0,3.0
+new,79,16273,https://github.com/sgl-project/sglang/pull/16273,21,0,path,3,0,0 13 10,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0763616490003187,3.0,3.0
+new,79,16273,https://github.com/sgl-project/sglang/pull/16273,21,0,uniform,3,0.0,,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.3827956142856368,3.0,3.0
+pilot,80,16397,https://github.com/sgl-project/sglang/pull/16397,14,0,quick,2,0,4 10,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.9544287300004726,2.0,2.0
+pilot,80,16397,https://github.com/sgl-project/sglang/pull/16397,14,0,minimum,2,0,0 8,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,2.00184608499967,2.0,2.0
+pilot,80,16397,https://github.com/sgl-project/sglang/pull/16397,14,0,maximum,2,0,7 5,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.3999536180008363,2.0,2.0
+pilot,80,16397,https://github.com/sgl-project/sglang/pull/16397,14,0,extremes,2,0,0 7,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.7423542530004852,2.0,2.0
+pilot,80,16397,https://github.com/sgl-project/sglang/pull/16397,14,0,boundary,2,0,0 7,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.7423542530004852,2.0,2.0
+pilot,80,16397,https://github.com/sgl-project/sglang/pull/16397,14,0,path,2,0,8 9,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,2.7099840159999076,2.0,2.0
+pilot,80,16397,https://github.com/sgl-project/sglang/pull/16397,14,0,uniform,2,0.0,,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.24188610985714,2.0,2.0
+new,82,17305,https://github.com/sgl-project/sglang/pull/17305,8,0,quick,2,0,3 7,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.9700715700000728,2.0,2.0
+new,82,17305,https://github.com/sgl-project/sglang/pull/17305,8,0,minimum,2,0,0 3,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.9903430499998649,2.0,2.0
+new,82,17305,https://github.com/sgl-project/sglang/pull/17305,8,0,maximum,2,0,5 2,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,3.932027232001019,2.0,2.0
+new,82,17305,https://github.com/sgl-project/sglang/pull/17305,8,0,extremes,2,0,0 5,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,2.7441209200005687,2.0,2.0
+new,82,17305,https://github.com/sgl-project/sglang/pull/17305,8,0,boundary,2,0,0 5,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,2.7441209200005687,2.0,2.0
+new,82,17305,https://github.com/sgl-project/sglang/pull/17305,8,0,path,2,0,0 5,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,2.7441209200005687,2.0,2.0
+new,82,17305,https://github.com/sgl-project/sglang/pull/17305,8,0,uniform,2,0.0,,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.8101835897502951,2.0,2.0
+short,86,21387,https://github.com/sgl-project/sglang/pull/21387,4,0,quick,2,0,2 4,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.39169035500071914,2.0,2.0
+short,86,21387,https://github.com/sgl-project/sglang/pull/21387,4,0,minimum,2,0,3 4,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,4.036666406000222,2.0,2.0
+short,86,21387,https://github.com/sgl-project/sglang/pull/21387,4,0,maximum,2,0,1 2,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,2.86019360300088,2.0,2.0
+short,86,21387,https://github.com/sgl-project/sglang/pull/21387,4,0,extremes,2,0,3 1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,6.505169654000383,2.0,2.0
+short,86,21387,https://github.com/sgl-project/sglang/pull/21387,4,0,boundary,2,0,3 1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,6.505169654000383,2.0,2.0
+short,86,21387,https://github.com/sgl-project/sglang/pull/21387,4,0,path,2,0,3 1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,6.505169654000383,2.0,2.0
+short,86,21387,https://github.com/sgl-project/sglang/pull/21387,4,0,uniform,2,0.0,,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,3.448430004500551,2.0,2.0
+short,88,23938,https://github.com/sgl-project/sglang/pull/23938,1,0,quick,0,0,,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+short,88,23938,https://github.com/sgl-project/sglang/pull/23938,1,0,minimum,0,0,,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+short,88,23938,https://github.com/sgl-project/sglang/pull/23938,1,0,maximum,0,0,,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+short,88,23938,https://github.com/sgl-project/sglang/pull/23938,1,0,extremes,0,0,,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+short,88,23938,https://github.com/sgl-project/sglang/pull/23938,1,0,boundary,0,0,,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+short,88,23938,https://github.com/sgl-project/sglang/pull/23938,1,0,path,0,0,,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+short,88,23938,https://github.com/sgl-project/sglang/pull/23938,1,0,uniform,0,0.0,,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0,0
+short,89,24728,https://github.com/sgl-project/sglang/pull/24728,4,0,quick,1,0,2,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.157366452000133,1.0,1.0
+short,89,24728,https://github.com/sgl-project/sglang/pull/24728,4,0,minimum,1,0,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.17409441000017978,1.0,1.0
+short,89,24728,https://github.com/sgl-project/sglang/pull/24728,4,0,maximum,1,0,3,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.15374346899989177,1.0,1.0
+short,89,24728,https://github.com/sgl-project/sglang/pull/24728,4,0,extremes,1,0,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.17409441000017978,1.0,1.0
+short,89,24728,https://github.com/sgl-project/sglang/pull/24728,4,0,boundary,1,0,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.17409441000017978,1.0,1.0
+short,89,24728,https://github.com/sgl-project/sglang/pull/24728,4,0,path,1,0,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.17409441000017978,1.0,1.0
+short,89,24728,https://github.com/sgl-project/sglang/pull/24728,4,0,uniform,1,0.0,,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.16042727374997412,1.0,1.0
+short,90,24732,https://github.com/sgl-project/sglang/pull/24732,1,0,quick,1,0,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.7927684919995954,1.0,1.0
+short,90,24732,https://github.com/sgl-project/sglang/pull/24732,1,0,minimum,1,0,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.7927684919995954,1.0,1.0
+short,90,24732,https://github.com/sgl-project/sglang/pull/24732,1,0,maximum,1,0,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.7927684919995954,1.0,1.0
+short,90,24732,https://github.com/sgl-project/sglang/pull/24732,1,0,extremes,1,0,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.7927684919995954,1.0,1.0
+short,90,24732,https://github.com/sgl-project/sglang/pull/24732,1,0,boundary,1,0,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.7927684919995954,1.0,1.0
+short,90,24732,https://github.com/sgl-project/sglang/pull/24732,1,0,path,1,0,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.7927684919995954,1.0,1.0
+short,90,24732,https://github.com/sgl-project/sglang/pull/24732,1,0,uniform,1,0.0,,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.7927684919995954,1.0,1.0
+new,91,24756,https://github.com/sgl-project/sglang/pull/24756,8,0,quick,2,0,3 6,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.37131609599964577,2.0,2.0
+new,91,24756,https://github.com/sgl-project/sglang/pull/24756,8,0,minimum,2,0,0 1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.3792770140007633,2.0,2.0
+new,91,24756,https://github.com/sgl-project/sglang/pull/24756,8,0,maximum,2,0,7 6,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.37757973299903824,2.0,2.0
+new,91,24756,https://github.com/sgl-project/sglang/pull/24756,8,0,extremes,2,0,0 7,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.38054966399977275,2.0,2.0
+new,91,24756,https://github.com/sgl-project/sglang/pull/24756,8,0,boundary,2,0,0 1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.3792770140007633,2.0,2.0
+new,91,24756,https://github.com/sgl-project/sglang/pull/24756,8,0,path,2,0,0 7,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.38054966399977275,2.0,2.0
+new,91,24756,https://github.com/sgl-project/sglang/pull/24756,8,0,uniform,2,0.0,,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.39574502224968455,2.0,2.0
+short,96,26733,https://github.com/sgl-project/sglang/pull/26733,2,0,quick,1,0,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.9580047119998198,1.0,1.0
+short,96,26733,https://github.com/sgl-project/sglang/pull/26733,2,0,minimum,1,0,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.9580047119998198,1.0,1.0
+short,96,26733,https://github.com/sgl-project/sglang/pull/26733,2,0,maximum,1,0,2,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.5727379970003312,1.0,1.0
+short,96,26733,https://github.com/sgl-project/sglang/pull/26733,2,0,extremes,1,0,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.9580047119998198,1.0,1.0
+short,96,26733,https://github.com/sgl-project/sglang/pull/26733,2,0,boundary,1,0,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.9580047119998198,1.0,1.0
+short,96,26733,https://github.com/sgl-project/sglang/pull/26733,2,0,path,1,0,2,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.5727379970003312,1.0,1.0
+short,96,26733,https://github.com/sgl-project/sglang/pull/26733,2,0,uniform,1,0.0,,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.7653713545000755,1.0,1.0
+new,98,29281,https://github.com/sgl-project/sglang/pull/29281,7,0,quick,2,0,0 5,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.5281706919995486,2.0,2.0
+new,98,29281,https://github.com/sgl-project/sglang/pull/29281,7,0,minimum,2,0,0 1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.6940421609988334,2.0,2.0
+new,98,29281,https://github.com/sgl-project/sglang/pull/29281,7,0,maximum,2,0,6 5,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.3583772820002196,2.0,2.0
+new,98,29281,https://github.com/sgl-project/sglang/pull/29281,7,0,extremes,2,0,0 6,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.6290480499992555,2.0,2.0
+new,98,29281,https://github.com/sgl-project/sglang/pull/29281,7,0,boundary,2,0,0 1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.6940421609988334,2.0,2.0
+new,98,29281,https://github.com/sgl-project/sglang/pull/29281,7,0,path,2,0,0 6,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.6290480499992555,2.0,2.0
+new,98,29281,https://github.com/sgl-project/sglang/pull/29281,7,0,uniform,2,0.0,,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.4754789771426917,2.0,2.0
+new,100,4639,https://github.com/sgl-project/sglang/pull/4639,11,0,quick,3,0,0 5 9,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.5236165810010789,3.0,3.0
+new,100,4639,https://github.com/sgl-project/sglang/pull/4639,11,0,minimum,3,0,0 3 1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.5098118899995825,3.0,3.0
+new,100,4639,https://github.com/sgl-project/sglang/pull/4639,11,0,maximum,3,0,10 9 8,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.5584758730010435,3.0,3.0
+new,100,4639,https://github.com/sgl-project/sglang/pull/4639,11,0,extremes,3,0,0 10 3,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.5423765640007332,3.0,3.0
+new,100,4639,https://github.com/sgl-project/sglang/pull/4639,11,0,boundary,3,0,0 10 3,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.5423765640007332,3.0,3.0
+new,100,4639,https://github.com/sgl-project/sglang/pull/4639,11,0,path,3,0,0 10 3,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.5423765640007332,3.0,3.0
+new,100,4639,https://github.com/sgl-project/sglang/pull/4639,11,0,uniform,3,0.0,,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.5460667941824795,3.0,3.0
+new,102,6699,https://github.com/sgl-project/sglang/pull/6699,26,0,quick,2,0,0 12,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.35573954899973614,2.0,2.0
+new,102,6699,https://github.com/sgl-project/sglang/pull/6699,26,0,minimum,2,0,0 1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.3409941609997986,2.0,2.0
+new,102,6699,https://github.com/sgl-project/sglang/pull/6699,26,0,maximum,2,0,17 25,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.708724944000096,2.0,2.0
+new,102,6699,https://github.com/sgl-project/sglang/pull/6699,26,0,extremes,2,0,0 17,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.515936419999889,2.0,2.0
+new,102,6699,https://github.com/sgl-project/sglang/pull/6699,26,0,boundary,2,0,0 17,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.515936419999889,2.0,2.0
+new,102,6699,https://github.com/sgl-project/sglang/pull/6699,26,0,path,2,0,0 17,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.515936419999889,2.0,2.0
+new,102,6699,https://github.com/sgl-project/sglang/pull/6699,26,0,uniform,2,0.0,,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.4543974214614606,2.0,2.0
+new,105,12185,https://github.com/vllm-project/vllm/pull/12185,6,0,quick,2,0,2 6,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,25.672879051000564,2.0,2.0
+new,105,12185,https://github.com/vllm-project/vllm/pull/12185,6,0,minimum,2,0,0 1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,10.731627989000117,2.0,2.0
+new,105,12185,https://github.com/vllm-project/vllm/pull/12185,6,0,maximum,2,0,6 4,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,31.4997645250005,2.0,2.0
+new,105,12185,https://github.com/vllm-project/vllm/pull/12185,6,0,extremes,2,0,0 6,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,23.729046951000782,2.0,2.0
+new,105,12185,https://github.com/vllm-project/vllm/pull/12185,6,0,boundary,2,0,0 6,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,23.729046951000782,2.0,2.0
+new,105,12185,https://github.com/vllm-project/vllm/pull/12185,6,0,path,2,0,6 1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,28.48899946200072,2.0,2.0
+new,105,12185,https://github.com/vllm-project/vllm/pull/12185,6,0,uniform,2,0.0,,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,17.063346621000164,2.0,2.0
+new,106,13321,https://github.com/vllm-project/vllm/pull/13321,10,1,quick,3,1,0 2 3,1.0,1.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,0.0,1.4266749039998103,1.0,1.0
+new,106,13321,https://github.com/vllm-project/vllm/pull/13321,10,1,minimum,3,1,0 2 1,1.0,1.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,0.0,1.4266749039998103,1.0,1.0
+new,106,13321,https://github.com/vllm-project/vllm/pull/13321,10,1,maximum,3,0,8 4 3,0.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,5.177045432999876,3.0,3.0
+new,106,13321,https://github.com/vllm-project/vllm/pull/13321,10,1,extremes,3,1,0 8 2,1.0,1.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,0.0,1.4266749039998103,1.0,1.0
+new,106,13321,https://github.com/vllm-project/vllm/pull/13321,10,1,boundary,3,1,0 8 2,1.0,1.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,0.0,1.4266749039998103,1.0,1.0
+new,106,13321,https://github.com/vllm-project/vllm/pull/13321,10,1,path,3,0,2 4 1,0.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,3.877555489999395,3.0,3.0
+new,106,13321,https://github.com/vllm-project/vllm/pull/13321,10,1,uniform,3,0.30000000000000004,,0.30000000000000004,0.30000000000000004,0.7,0.0,0.0,0.30000000000000004,0.0,0.0,0.0,0.0,4.568742066666529,2.7,2.7
+pilot,107,14431,https://github.com/vllm-project/vllm/pull/14431,11,0,quick,3,0,0 6 9,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,5.088663402001657,3.0,3.0
+pilot,107,14431,https://github.com/vllm-project/vllm/pull/14431,11,0,minimum,3,0,5 0 8,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,3.981706586000655,3.0,3.0
+pilot,107,14431,https://github.com/vllm-project/vllm/pull/14431,11,0,maximum,3,0,1 3 6,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,4.516321615001289,3.0,3.0
+pilot,107,14431,https://github.com/vllm-project/vllm/pull/14431,11,0,extremes,3,0,5 1 0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,4.014335046001179,3.0,3.0
+pilot,107,14431,https://github.com/vllm-project/vllm/pull/14431,11,0,boundary,3,0,1 0 3,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,4.414467024001169,3.0,3.0
+pilot,107,14431,https://github.com/vllm-project/vllm/pull/14431,11,0,path,3,0,8 6 11,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,4.440409843000452,3.0,3.0
+pilot,107,14431,https://github.com/vllm-project/vllm/pull/14431,11,0,uniform,3,0.0,,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,4.578228045000205,3.0,3.0
+new,108,14568,https://github.com/vllm-project/vllm/pull/14568,6,0,quick,2,0,1 6,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.36886263900032645,2.0,2.0
+new,108,14568,https://github.com/vllm-project/vllm/pull/14568,6,0,minimum,2,0,0 6,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.38838915700034704,2.0,2.0
+new,108,14568,https://github.com/vllm-project/vllm/pull/14568,6,0,maximum,2,0,5 3,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.5202654020004047,2.0,2.0
+new,108,14568,https://github.com/vllm-project/vllm/pull/14568,6,0,extremes,2,0,0 5,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.49638880000020436,2.0,2.0
+new,108,14568,https://github.com/vllm-project/vllm/pull/14568,6,0,boundary,2,0,0 5,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.49638880000020436,2.0,2.0
+new,108,14568,https://github.com/vllm-project/vllm/pull/14568,6,0,path,2,0,0 5,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.49638880000020436,2.0,2.0
+new,108,14568,https://github.com/vllm-project/vllm/pull/14568,6,0,uniform,2,0.0,,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.4308309430001221,2.0,2.0
+pilot,109,14930,https://github.com/vllm-project/vllm/pull/14930,13,0,quick,3,0,0 12 10,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.545868194999457,3.0,3.0
+pilot,109,14930,https://github.com/vllm-project/vllm/pull/14930,13,0,minimum,3,0,9 8 0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.4979796099987652,3.0,3.0
+pilot,109,14930,https://github.com/vllm-project/vllm/pull/14930,13,0,maximum,3,0,1 2 4,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0675542720009616,3.0,3.0
+pilot,109,14930,https://github.com/vllm-project/vllm/pull/14930,13,0,extremes,3,0,9 1 8,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.6807423999998719,3.0,3.0
+pilot,109,14930,https://github.com/vllm-project/vllm/pull/14930,13,0,boundary,3,0,9 1 8,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.6807423999998719,3.0,3.0
+pilot,109,14930,https://github.com/vllm-project/vllm/pull/14930,13,0,path,3,0,9 1 8,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.6807423999998719,3.0,3.0
+pilot,109,14930,https://github.com/vllm-project/vllm/pull/14930,13,0,uniform,3,0.0,,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.6419117118458906,3.0,3.0
+pilot,115,20308,https://github.com/vllm-project/vllm/pull/20308,9,0,quick,2,0,2 6,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.9068153270009134,2.0,2.0
+pilot,115,20308,https://github.com/vllm-project/vllm/pull/20308,9,0,minimum,2,0,6 8,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,3.225413331000709,2.0,2.0
+pilot,115,20308,https://github.com/vllm-project/vllm/pull/20308,9,0,maximum,2,0,4 3,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,3.093942173999494,2.0,2.0
+pilot,115,20308,https://github.com/vllm-project/vllm/pull/20308,9,0,extremes,2,0,6 4,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,3.9270709080001325,2.0,2.0
+pilot,115,20308,https://github.com/vllm-project/vllm/pull/20308,9,0,boundary,2,0,6 4,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,3.9270709080001325,2.0,2.0
+pilot,115,20308,https://github.com/vllm-project/vllm/pull/20308,9,0,path,2,0,6 8,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,3.225413331000709,2.0,2.0
+pilot,115,20308,https://github.com/vllm-project/vllm/pull/20308,9,0,uniform,2,0.0,,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,2.5968232935560485,2.0,2.0
+new,116,20331,https://github.com/vllm-project/vllm/pull/20331,15,1,quick,3,0,3 9 12,0.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.5453524390004532,3.0,3.0
+new,116,20331,https://github.com/vllm-project/vllm/pull/20331,15,1,minimum,3,0,13 11 12,0.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.5315284620010061,3.0,3.0
+new,116,20331,https://github.com/vllm-project/vllm/pull/20331,15,1,maximum,3,0,4 5 6,0.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.6082550950004588,3.0,3.0
+new,116,20331,https://github.com/vllm-project/vllm/pull/20331,15,1,extremes,3,0,13 4 11,0.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.5662873120018048,3.0,3.0
+new,116,20331,https://github.com/vllm-project/vllm/pull/20331,15,1,boundary,3,0,4 5 15,0.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.7101882229999319,3.0,3.0
+new,116,20331,https://github.com/vllm-project/vllm/pull/20331,15,1,path,3,0,4 5 2,0.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.6015605610000421,3.0,3.0
+new,116,20331,https://github.com/vllm-project/vllm/pull/20331,15,1,uniform,3,0.19999999999999996,,0.19999999999999996,0.19999999999999996,0.8,0.0,0.0,0.19999999999999996,0.0,0.0,0.0,0.0,0.5407035274000918,2.8,2.8
+new,117,20839,https://github.com/vllm-project/vllm/pull/20839,3,0,quick,2,0,0 3,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.1241088109991324,2.0,2.0
+new,117,20839,https://github.com/vllm-project/vllm/pull/20839,3,0,minimum,2,0,2 3,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.1448358329998882,2.0,2.0
+new,117,20839,https://github.com/vllm-project/vllm/pull/20839,3,0,maximum,2,0,0 3,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.1241088109991324,2.0,2.0
+new,117,20839,https://github.com/vllm-project/vllm/pull/20839,3,0,extremes,2,0,2 0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0028099159999329,2.0,2.0
+new,117,20839,https://github.com/vllm-project/vllm/pull/20839,3,0,boundary,2,0,2 0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0028099159999329,2.0,2.0
+new,117,20839,https://github.com/vllm-project/vllm/pull/20839,3,0,path,2,0,2 0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0028099159999329,2.0,2.0
+new,117,20839,https://github.com/vllm-project/vllm/pull/20839,3,0,uniform,2,0.0,,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0905848533329845,2.0,2.0
+pilot,121,22375,https://github.com/vllm-project/vllm/pull/22375,6,0,quick,2,0,0 2,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.8614758109997638,2.0,2.0
+pilot,121,22375,https://github.com/vllm-project/vllm/pull/22375,6,0,minimum,2,0,0 1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.809251206999761,2.0,2.0
+pilot,121,22375,https://github.com/vllm-project/vllm/pull/22375,6,0,maximum,2,0,2 4,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.8658994100005657,2.0,2.0
+pilot,121,22375,https://github.com/vllm-project/vllm/pull/22375,6,0,extremes,2,0,0 2,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.8614758109997638,2.0,2.0
+pilot,121,22375,https://github.com/vllm-project/vllm/pull/22375,6,0,boundary,2,0,0 2,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.8614758109997638,2.0,2.0
+pilot,121,22375,https://github.com/vllm-project/vllm/pull/22375,6,0,path,2,0,0 2,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.8614758109997638,2.0,2.0
+pilot,121,22375,https://github.com/vllm-project/vllm/pull/22375,6,0,uniform,2,0.0,,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.9680488070001351,2.0,2.0
+new,126,2566,https://github.com/vllm-project/vllm/pull/2566,6,0,quick,2,0,0 4,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.6131784040007915,2.0,2.0
+new,126,2566,https://github.com/vllm-project/vllm/pull/2566,6,0,minimum,2,0,0 2,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.45185743699948944,2.0,2.0
+new,126,2566,https://github.com/vllm-project/vllm/pull/2566,6,0,maximum,2,0,3 5,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.1119437009992907,2.0,2.0
+new,126,2566,https://github.com/vllm-project/vllm/pull/2566,6,0,extremes,2,0,0 3,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.8862206919993696,2.0,2.0
+new,126,2566,https://github.com/vllm-project/vllm/pull/2566,6,0,boundary,2,0,2 1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.5117887309997968,2.0,2.0
+new,126,2566,https://github.com/vllm-project/vllm/pull/2566,6,0,path,2,0,0 3,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.8862206919993696,2.0,2.0
+new,126,2566,https://github.com/vllm-project/vllm/pull/2566,6,0,uniform,2,0.0,,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.745636945333293,2.0,2.0
+pilot,128,26207,https://github.com/vllm-project/vllm/pull/26207,13,0,quick,1,0,3,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.1722927280006843,1.0,1.0
+pilot,128,26207,https://github.com/vllm-project/vllm/pull/26207,13,0,minimum,1,0,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.5205273439996745,1.0,1.0
+pilot,128,26207,https://github.com/vllm-project/vllm/pull/26207,13,0,maximum,1,0,7,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.22829819099933957,1.0,1.0
+pilot,128,26207,https://github.com/vllm-project/vllm/pull/26207,13,0,extremes,1,0,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.5205273439996745,1.0,1.0
+pilot,128,26207,https://github.com/vllm-project/vllm/pull/26207,13,0,boundary,1,0,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.5205273439996745,1.0,1.0
+pilot,128,26207,https://github.com/vllm-project/vllm/pull/26207,13,0,path,1,0,13,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.6995949539996218,1.0,1.0
+pilot,128,26207,https://github.com/vllm-project/vllm/pull/26207,13,0,uniform,1,0.0,,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.5127866483845327,1.0,1.0
+new,129,26234,https://github.com/vllm-project/vllm/pull/26234,11,0,quick,3,0,2 9 10,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.5169311379986539,3.0,3.0
+new,129,26234,https://github.com/vllm-project/vllm/pull/26234,11,0,minimum,3,0,11 0 10,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.48423877999994147,3.0,3.0
+new,129,26234,https://github.com/vllm-project/vllm/pull/26234,11,0,maximum,3,0,5 4 9,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.7372918699993534,3.0,3.0
+new,129,26234,https://github.com/vllm-project/vllm/pull/26234,11,0,extremes,3,0,11 5 0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.5869778930009488,3.0,3.0
+new,129,26234,https://github.com/vllm-project/vllm/pull/26234,11,0,boundary,3,0,10 9 11,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.5122404009998718,3.0,3.0
+new,129,26234,https://github.com/vllm-project/vllm/pull/26234,11,0,path,3,0,10 11 5,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.5865014460005114,3.0,3.0
+new,129,26234,https://github.com/vllm-project/vllm/pull/26234,11,0,uniform,3,0.0,,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.577561422544849,3.0,3.0
+new,131,27931,https://github.com/vllm-project/vllm/pull/27931,10,0,quick,3,0,1 8 7,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.579169727999215,3.0,3.0
+new,131,27931,https://github.com/vllm-project/vllm/pull/27931,10,0,minimum,3,0,10 0 8,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.5508625209995444,3.0,3.0
+new,131,27931,https://github.com/vllm-project/vllm/pull/27931,10,0,maximum,3,0,3 2 6,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.1221433890004846,3.0,3.0
+new,131,27931,https://github.com/vllm-project/vllm/pull/27931,10,0,extremes,3,0,10 3 0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.9413405979994423,3.0,3.0
+new,131,27931,https://github.com/vllm-project/vllm/pull/27931,10,0,boundary,3,0,8 9 3,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.9481827829995382,3.0,3.0
+new,131,27931,https://github.com/vllm-project/vllm/pull/27931,10,0,path,3,0,10 8 9,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.5549246109994783,3.0,3.0
+new,131,27931,https://github.com/vllm-project/vllm/pull/27931,10,0,uniform,3,0.0,,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.7404211952996775,3.0,3.0
+pilot,133,29210,https://github.com/vllm-project/vllm/pull/29210,6,0,quick,2,0,0 1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.382594581000376,2.0,2.0
+pilot,133,29210,https://github.com/vllm-project/vllm/pull/29210,6,0,minimum,2,0,5 0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.3743316780000896,2.0,2.0
+pilot,133,29210,https://github.com/vllm-project/vllm/pull/29210,6,0,maximum,2,0,1 2,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.35013866500048607,2.0,2.0
+pilot,133,29210,https://github.com/vllm-project/vllm/pull/29210,6,0,extremes,2,0,5 1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.38541025099948456,2.0,2.0
+pilot,133,29210,https://github.com/vllm-project/vllm/pull/29210,6,0,boundary,2,0,5 1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.38541025099948456,2.0,2.0
+pilot,133,29210,https://github.com/vllm-project/vllm/pull/29210,6,0,path,2,0,5 1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.38541025099948456,2.0,2.0
+pilot,133,29210,https://github.com/vllm-project/vllm/pull/29210,6,0,uniform,2,0.0,,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.7243718833336364,2.0,2.0
+pilot,134,29345,https://github.com/vllm-project/vllm/pull/29345,7,0,quick,2,0,3 7,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,2.3987853290000203,2.0,2.0
+pilot,134,29345,https://github.com/vllm-project/vllm/pull/29345,7,0,minimum,2,0,0 1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,4.641094986999633,2.0,2.0
+pilot,134,29345,https://github.com/vllm-project/vllm/pull/29345,7,0,maximum,2,0,7 4,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.7210668119996626,2.0,2.0
+pilot,134,29345,https://github.com/vllm-project/vllm/pull/29345,7,0,extremes,2,0,0 7,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,2.478690328999619,2.0,2.0
+pilot,134,29345,https://github.com/vllm-project/vllm/pull/29345,7,0,boundary,2,0,0 7,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,2.478690328999619,2.0,2.0
+pilot,134,29345,https://github.com/vllm-project/vllm/pull/29345,7,0,path,2,0,7 0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,2.478690328999619,2.0,2.0
+pilot,134,29345,https://github.com/vllm-project/vllm/pull/29345,7,0,uniform,2,0.0,,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,2.9797923654283034,2.0,2.0
+new,138,29703,https://github.com/vllm-project/vllm/pull/29703,7,0,quick,2,0,0 3,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.43539952899936907,2.0,2.0
+new,138,29703,https://github.com/vllm-project/vllm/pull/29703,7,0,minimum,2,0,0 2,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.5034015169994746,2.0,2.0
+new,138,29703,https://github.com/vllm-project/vllm/pull/29703,7,0,maximum,2,0,6 5,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.8917529589998594,2.0,2.0
+new,138,29703,https://github.com/vllm-project/vllm/pull/29703,7,0,extremes,2,0,0 6,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.6952186279995658,2.0,2.0
+new,138,29703,https://github.com/vllm-project/vllm/pull/29703,7,0,boundary,2,0,1 0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.1980905909995272,2.0,2.0
+new,138,29703,https://github.com/vllm-project/vllm/pull/29703,7,0,path,2,0,4 0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.5139256759994169,2.0,2.0
+new,138,29703,https://github.com/vllm-project/vllm/pull/29703,7,0,uniform,2,0.0,,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.8305466171425776,2.0,2.0
+new,139,3,https://github.com/vllm-project/vllm/pull/3,6,0,quick,2,0,0 3,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,168.10537409599965,2.0,2.0
+new,139,3,https://github.com/vllm-project/vllm/pull/3,6,0,minimum,2,0,0 6,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,166.81793048100099,2.0,2.0
+new,139,3,https://github.com/vllm-project/vllm/pull/3,6,0,maximum,2,0,3 5,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,171.11800087999927,2.0,2.0
+new,139,3,https://github.com/vllm-project/vllm/pull/3,6,0,extremes,2,0,0 3,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,168.10537409599965,2.0,2.0
+new,139,3,https://github.com/vllm-project/vllm/pull/3,6,0,boundary,2,0,0 3,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,168.10537409599965,2.0,2.0
+new,139,3,https://github.com/vllm-project/vllm/pull/3,6,0,path,2,0,6 0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,166.81793048100099,2.0,2.0
+new,139,3,https://github.com/vllm-project/vllm/pull/3,6,0,uniform,2,0.0,,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,169.07150139733344,2.0,2.0
+short,142,36596,https://github.com/vllm-project/vllm/pull/36596,4,0,quick,1,0,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.20257915799993498,1.0,1.0
+short,142,36596,https://github.com/vllm-project/vllm/pull/36596,4,0,minimum,1,0,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.20257915799993498,1.0,1.0
+short,142,36596,https://github.com/vllm-project/vllm/pull/36596,4,0,maximum,1,0,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.20257915799993498,1.0,1.0
+short,142,36596,https://github.com/vllm-project/vllm/pull/36596,4,0,extremes,1,0,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.20257915799993498,1.0,1.0
+short,142,36596,https://github.com/vllm-project/vllm/pull/36596,4,0,boundary,1,0,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.20257915799993498,1.0,1.0
+short,142,36596,https://github.com/vllm-project/vllm/pull/36596,4,0,path,1,0,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.20257915799993498,1.0,1.0
+short,142,36596,https://github.com/vllm-project/vllm/pull/36596,4,0,uniform,1,0.0,,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.1290690187499877,1.0,1.0
+short,143,39458,https://github.com/vllm-project/vllm/pull/39458,3,0,quick,2,0,0 1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.46998228899883543,2.0,2.0
+short,143,39458,https://github.com/vllm-project/vllm/pull/39458,3,0,minimum,2,0,0 1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.46998228899883543,2.0,2.0
+short,143,39458,https://github.com/vllm-project/vllm/pull/39458,3,0,maximum,2,0,2 1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.35631748199921276,2.0,2.0
+short,143,39458,https://github.com/vllm-project/vllm/pull/39458,3,0,extremes,2,0,0 2,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.4727295749989935,2.0,2.0
+short,143,39458,https://github.com/vllm-project/vllm/pull/39458,3,0,boundary,2,0,0 2,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.4727295749989935,2.0,2.0
+short,143,39458,https://github.com/vllm-project/vllm/pull/39458,3,0,path,2,0,0 2,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.4727295749989935,2.0,2.0
+short,143,39458,https://github.com/vllm-project/vllm/pull/39458,3,0,uniform,2,0.0,,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.4330097819990139,2.0,2.0
+pilot,146,42290,https://github.com/vllm-project/vllm/pull/42290,10,0,quick,2,0,6 1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.636435456000072,2.0,2.0
+pilot,146,42290,https://github.com/vllm-project/vllm/pull/42290,10,0,minimum,2,0,0 5,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,3.9475086309994367,2.0,2.0
+pilot,146,42290,https://github.com/vllm-project/vllm/pull/42290,10,0,maximum,2,0,4 10,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,4.2619567100000495,2.0,2.0
+pilot,146,42290,https://github.com/vllm-project/vllm/pull/42290,10,0,extremes,2,0,0 4,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,4.0663197039993975,2.0,2.0
+pilot,146,42290,https://github.com/vllm-project/vllm/pull/42290,10,0,boundary,2,0,0 4,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,4.0663197039993975,2.0,2.0
+pilot,146,42290,https://github.com/vllm-project/vllm/pull/42290,10,0,path,2,0,0 4,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,4.0663197039993975,2.0,2.0
+pilot,146,42290,https://github.com/vllm-project/vllm/pull/42290,10,0,uniform,2,0.0,,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,3.261697901599837,2.0,2.0
+new,151,44173,https://github.com/vllm-project/vllm/pull/44173,11,0,quick,2,0,0 4,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.34168668699931004,2.0,2.0
+new,151,44173,https://github.com/vllm-project/vllm/pull/44173,11,0,minimum,2,0,6 7,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.332880101000228,2.0,2.0
+new,151,44173,https://github.com/vllm-project/vllm/pull/44173,11,0,maximum,2,0,2 5,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.46134346000053483,2.0,2.0
+new,151,44173,https://github.com/vllm-project/vllm/pull/44173,11,0,extremes,2,0,6 2,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.4049224480004341,2.0,2.0
+new,151,44173,https://github.com/vllm-project/vllm/pull/44173,11,0,boundary,2,0,6 2,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.4049224480004341,2.0,2.0
+new,151,44173,https://github.com/vllm-project/vllm/pull/44173,11,0,path,2,0,5 8,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.3985992030002308,2.0,2.0
+new,151,44173,https://github.com/vllm-project/vllm/pull/44173,11,0,uniform,2,0.0,,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.3781421565454366,2.0,2.0
+new,153,46643,https://github.com/vllm-project/vllm/pull/46643,9,0,quick,3,0,0 3 7,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.7289950679996764,3.0,3.0
+new,153,46643,https://github.com/vllm-project/vllm/pull/46643,9,0,minimum,3,0,6 3 7,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.6007100419992639,3.0,3.0
+new,153,46643,https://github.com/vllm-project/vllm/pull/46643,9,0,maximum,3,0,0 2 4,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.7254293550004149,3.0,3.0
+new,153,46643,https://github.com/vllm-project/vllm/pull/46643,9,0,extremes,3,0,6 0 3,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.7938963470005547,3.0,3.0
+new,153,46643,https://github.com/vllm-project/vllm/pull/46643,9,0,boundary,3,0,3 6 2,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.5976994459997513,3.0,3.0
+new,153,46643,https://github.com/vllm-project/vllm/pull/46643,9,0,path,3,0,6 3 7,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.6007100419992639,3.0,3.0
+new,153,46643,https://github.com/vllm-project/vllm/pull/46643,9,0,uniform,3,0.0,,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.6225659793335581,3.0,3.0
+pilot,158,8248,https://github.com/vllm-project/vllm/pull/8248,6,0,quick,2,0,6 0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.34558722299971123,2.0,2.0
+pilot,158,8248,https://github.com/vllm-project/vllm/pull/8248,6,0,minimum,2,0,6 5,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.3283497569991596,2.0,2.0
+pilot,158,8248,https://github.com/vllm-project/vllm/pull/8248,6,0,maximum,2,0,4 3,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.6175778730003003,2.0,2.0
+pilot,158,8248,https://github.com/vllm-project/vllm/pull/8248,6,0,extremes,2,0,6 4,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.5219468390005204,2.0,2.0
+pilot,158,8248,https://github.com/vllm-project/vllm/pull/8248,6,0,boundary,2,0,6 5,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.3283497569991596,2.0,2.0
+pilot,158,8248,https://github.com/vllm-project/vllm/pull/8248,6,0,path,2,0,6 5,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.3283497569991596,2.0,2.0
+pilot,158,8248,https://github.com/vllm-project/vllm/pull/8248,6,0,uniform,2,0.0,,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.4370264279996263,2.0,2.0

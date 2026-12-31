@@ -1,0 +1,2 @@
+study,id,project,pr,n_gate,n_other,any_other,url,in_gate,held_pos,gain0,worst0,gate0,gain1,worst1,gate1,gain2,worst2,gate2,stable
+replication,1746,bitsandbytes,1746,5,8,1,https://github.com/bitsandbytes-foundation/bitsandbytes/pull/1746,0,0,1.96538203581649,0.6551059730250482,1,1.9621211830032423,0.6587155585598877,1,1.9571991333250456,0.6623134328358208,1,1

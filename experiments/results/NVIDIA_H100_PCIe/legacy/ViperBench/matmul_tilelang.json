@@ -1,0 +1,36 @@
+{
+  "kernel": "matmul_tilelang",
+  "overall": "PASS",
+  "test_cases": [
+    {
+      "name": "64x64x64",
+      "status": "PASS",
+      "max_err": 0.0,
+      "time_ms": 16285.52821500125
+    },
+    {
+      "name": "256x256x256",
+      "status": "PASS",
+      "max_err": 0.0,
+      "time_ms": 16115.272017999814
+    },
+    {
+      "name": "1024x1024x1024",
+      "status": "PASS",
+      "max_err": 0.0,
+      "time_ms": 15897.023564997653
+    },
+    {
+      "name": "128x256x512",
+      "status": "PASS",
+      "max_err": 0.0,
+      "time_ms": 14080.081535001227
+    },
+    {
+      "name": "4096x4096x4096",
+      "status": "PASS",
+      "max_err": 0.0,
+      "time_ms": 17642.579367002327
+    }
+  ]
+}

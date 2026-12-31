@@ -1,0 +1,3373 @@
+diff --git a/experiments/merge/FLASH_TILES.md b/experiments/merge/FLASH_TILES.md
+index 06a7d748..5e787e42 100644
+--- a/experiments/merge/FLASH_TILES.md
++++ b/experiments/merge/FLASH_TILES.md
+@@ -1,4 +1,4 @@
+-# M2a · LMDeploy prefill on SM80
++# M2a · LMDeploy prefill on SM90
+ 
+ Targeted follow-up on [#3465](https://github.com/InternLM/lmdeploy/pull/3465).
+ The title targets long context. The original study used an explicit
+@@ -11,20 +11,25 @@ Keep M's [primary screen](LM_EXEC.md) unchanged.
+ Use M's parent and landed modules with the unmodified Triton device
+ program. The [historical code](https://github.com/InternLM/lmdeploy/blob/dccac60f1ec40c0a9cb2003962fd65abff3fc2b3/lmdeploy/pytorch/kernels/cuda/flashattention.py)
+ sets M=128 after capping at both endpoints for these head dimensions.
+-Intervene only at the Python SM8x configuration call. Use the true
++Intervene only at the Python SM9x configuration call. Use the true
+ endpoints for old, duplicate old and new. Independently verify actual
+-launch keywords, A100 grid and threads, stages, compiled binary digests and
++launch keywords, H100 grid and threads, stages, compiled binary digests and
+ resource metadata. No occupancy or hardware counter inferences.
+ 
+ | ID | key/value tile N | warps | stages |
+ | --- | ---: | ---: | ---: |
+-| old / aa | 64 | 4 | 4 |
++| old / aa | 64 | 8 | 4 |
+ | pipe | 64 | 4 | 3 |
+-| warp | 64 | 8 | 4 |
++| warp | 64 | 4 | 4 |
+ | narrow | 64 | 8 | 3 |
+ | wide | 128 | 4 | 3 |
+ | new | 128 | 8 | 3 |
+ 
++On SM90 the unmodified parent uses eight warps. The four-warp control
++takes the warp slot, preserving both factorials and the seven-arm order.
++For cross-device comparisons match the launch parameters shown above.
++The old versus new endpoint always uses the device's actual dispatcher.
++
+ Two overlapping factorials. Compare stages and warps at N=64. Compare
+ tile width and warps at three stages. Within each combination record
+ paired microsecond differences by block. Do not assume additivity or
+diff --git a/experiments/merge/add_one.py b/experiments/merge/add_one.py
+index 92e3a440..1d4f0610 100644
+--- a/experiments/merge/add_one.py
++++ b/experiments/merge/add_one.py
+@@ -203,16 +203,17 @@ def main(root=RESULTS,dest=ROOT):
+         assert all(t[k]==other[k] for k in t.keys()&other.keys())
+         rows.append({k:(float(v) if k.startswith(("p0_","p1_","p2_")) or k=="first" else
+                         v if k in ("sample","frame") else int(v)) for k,v in (t|other).items()})
+-    assert len(rows)==443 and not t_values
++    panels=read(dest/"augment_panels.csv")
++    assert panels and len(rows)==sum(int(t["panel"])+16 for t in panels) and not t_values
+     groups=by(rows,("sample","pr"))
+     census={int(t["pr"]):t for t in read(dest/"augment_sum_panels.csv")}
+     results=[[],[],[]]
+-    for panel in read(dest/"augment_panels.csv"):
++    for panel in panels:
+         p=int(panel["pr"])
+         stats=audit(panel,groups.pop((panel["sample"],p)),census.pop(p))
+         for target,data in zip(results,stats,strict=True):
+             target.extend(data)
+-    assert not groups and not census and len(results[0])==102 and len(results[1])==1632
++    assert not groups and not census and len(results[0])==6*len(panels) and len(results[1])==16*len(results[0])
+     for kind,table in zip(("panels","steps","examples"),results,strict=True):
+         write_csv(dest/f"add_one_{kind}.csv",table)
+     print("recomputed",len(results[0]),"panel decisions,",len(results[2]),"examples")
+diff --git a/experiments/merge/augment.py b/experiments/merge/augment.py
+index 603f39f2..d6afa0d3 100644
+--- a/experiments/merge/augment.py
++++ b/experiments/merge/augment.py
+@@ -30,18 +30,23 @@ def score(ratios):
+     return 1/geometric_mean(ratios),int(11**len(a)*prod(a)<=10**len(b)*prod(b))
+ 
+ 
+-def split(dest):
++def split(dest,frozen=None):
++    """Local admissions for augmentation, original IDs for fixed downstream grids."""
++    def selected(t,local):
++        return local if frozen is None else int(t["pr"]) in frozen
+     earlier=read(dest/"review_panels.csv")
+     paired=read(dest/"review_matched.csv")
+     assert len(earlier)==16 and len({(q["pr"],q["index"]) for q in paired})==137
+     source={f:load(dest,f)[1] for f in FILES}
+     for t in earlier:
+-        if t["both"]!="1":
++        local=t["both"]=="1"
++        assert local==(t["reported_pass"]==t["admitted"]=="1")
++        if not selected(t,local):
+             continue
+         f=t["frame"]
+         p=int(t["pr"])
+         matches=[q for q in paired if q["pr"]==t["pr"]]
+-        assert t["reported_pass"]==t["admitted"]=="1"
++        assert t["reported_pass"]=="1" and (local or frozen is not None)
+         public={int(q["index"]) for q in matches}
+         assert len(public)==int(t["inputs"])
+         all_reported=all(float(q["published"])>=1.10 for q in matches)
+@@ -52,13 +57,15 @@ def split(dest):
+     inputs=read(dest/"framework_inputs.csv")
+     assert len(panels)==11 and len({(q["pr"],q["index"]) for q in shown})==90
+     for t in panels:
+-        if t["paired"]!="1":
++        local=t["paired"]=="1"
++        assert local==(t["shown_pass"]==t["guarded"]=="1")
++        if not selected(t,local):
+             continue
+         matches=[q for q in shown if q["pr"]==t["pr"]]
+         public={int(q["index"]) for q in matches}
+         assert len(public)==int(t["examples"])
+         all_reported=all(float(q["public_speed"])>=1.10 for q in matches)
+-        assert all_reported==int(t["shown_every"]) and t["shown_pass"]==t["guarded"]=="1"
++        assert all_reported==int(t["shown_every"]) and t["shown_pass"]=="1" and (local or frozen is not None)
+         menu=[v for v in inputs if t["pr"]==v["pr"] and v["phase"]=="graph"]
+         yield dict(sample="framework",frame="FW",pr=int(t["pr"]),url=t["url"],phase="graph",alt=0,
+                    speed0=float(t["speed0"]),losses=int(t["hits"])),menu,public,all_reported
+@@ -88,9 +95,15 @@ def ranks(t,base):
+     return dict(med=sr[15],lo=sr[10],hi=sr[-11],lower=sr[RANK-1],upper=sr[-RANK])
+ 
+ 
+-def arms(root,dest):
+-    menus=list(split(dest))
+-    assert Counter(b["sample"] for b,*_ in menus)=={"later":9,"framework":8}
++def arms(root,dest,frozen=None):
++    menus=list(split(dest,frozen))
++    selected={int(t["pr"]) for name,flag in (("review_panels","both"),("fw_published_panels","paired"))
++              for t in read(dest/(name+".csv")) if t[flag]=="1"}
++    expected=selected if frozen is None else set(frozen)
++    assert expected and len(menus)==len(expected) and {b["pr"] for b,*_ in menus}==expected
++    if frozen is not None:
++        assert Counter(b["sample"] for b,*_ in menus)=={"later":9,"framework":8}
++        assert all(frozen[b["pr"]]==b["frame"] for b,*_ in menus)
+     assert len({b["url"] for b,*_ in menus})==len(menus)
+     jobs=[]
+     keys=set()
+@@ -122,7 +135,13 @@ def arms(root,dest):
+         base=[t for t in records if t["public"]]
+         held=[t for t in records if not t["public"]]
+         speed,admit=score([t["first"] for t in base])
+-        assert isclose(speed,b["speed0"]) and admit and not any(t["alarm"] for t in base)
++        assert isclose(speed,b["speed0"])
++        paired=int(admit and not any(t["alarm"] for t in base))
++        assert paired==int(b["pr"] in selected)
++        if frozen is not None:
++            b.update(local_paired=paired)
++        else:
++            assert paired
+         assert b["losses"]==sum(t["loss"] for t in held)
+         b.update(every=int(reported and all(score([t["first"]])[1] for t in base)),panel=len(base),
+                  harm=int(bool(b["losses"])),strict=int(any(t["strict"] for t in held)),
+@@ -272,7 +291,17 @@ def main(root=RESULTS,dest=ROOT):
+         prs.append(record)
+         tests.extend(trial)
+         curves.extend(lines)
+-    assert len(checks)==171+17*16 and len(tests)==272 and len(curves)==17*17*9
++    n=len(prs)
++    assert len(checks)==sum(v["panel"] for v in prs)+n*16 and len(tests)==n*16 and len(curves)==n*17*9
++    # Keep A100's 17 public panels for the frozen 2,455-input neighbor study.
++    # Store only measurements and admissions observed on this device.
++    from .neighbors_design import FRAME
++    if set(FRAME)!={v["pr"] for v in prs}:
++        fixed=list(arms(root,dest,frozen=FRAME))
++        rows=[t for _,base,held in fixed for t in base+held]
++        assert len(rows)==171+17*16 and sum(t["public"] for t in rows)==171
++        write_csv(dest/"augment_fixed_inputs.csv",rows)
++        write_csv(dest/"augment_fixed_panels.csv",[v for v,_,_ in fixed])
+     summary=list(summarize(prs,tests))
+     for name,t in (("inputs",checks),("panels",prs),("tests",tests),("curves",curves),("summary",summary)):
+         write_csv(dest/f"augment_{name}.csv",t)
+diff --git a/experiments/merge/augment_sum.py b/experiments/merge/augment_sum.py
+index 9945e8eb..3d605173 100644
+--- a/experiments/merge/augment_sum.py
++++ b/experiments/merge/augment_sum.py
+@@ -191,7 +191,7 @@ def main(root=RESULTS,dest=ROOT):
+         panels.append(panel)
+         trials.extend(work)
+         bounds.extend(witness)
+-    assert not cases and not geo and len(panels)==17 and len(trials)==17**2
++    assert not cases and not geo and len(panels)==len(prs)>0 and len(trials)==len(prs)*17
+     for name,values in dict(inputs=records,curves=bounds,tests=trials,panels=panels,summary=list(summary(panels,trials))).items():
+         write_csv(dest/f"augment_sum_{name}.csv",values)
+     print("total-time sensitivity",len(panels),len(bounds))
+diff --git a/experiments/merge/backend_call.py b/experiments/merge/backend_call.py
+index 7d409089..80349b02 100644
+--- a/experiments/merge/backend_call.py
++++ b/experiments/merge/backend_call.py
+@@ -34,8 +34,8 @@ def intervene(backend,p):
+     op=getattr(backend,attr)
+     env=op.__globals__.copy()
+     if p==3465:
+-        assert env["_kernel_meta_sm8x"](128,False)==(128,128,8,3)
+-        env["_kernel_meta_sm8x"]=lambda d,shared:(128,64,8,3)
++        assert env["_kernel_meta_sm9x"](128,False)==(128,128,8,3)
++        env["_kernel_meta_sm9x"]=lambda d,shared:(128,64,8,3)
+     else:
+         assert "_get_split_k" in env
+         env["_get_split_k"]=lambda device,heads,batch:4
+diff --git a/experiments/merge/backend_check.py b/experiments/merge/backend_check.py
+index 7641159d..2d1ea9e6 100644
+--- a/experiments/merge/backend_check.py
++++ b/experiments/merge/backend_check.py
+@@ -37,7 +37,7 @@ def expect(q,ph,arm):
+     for label in assignment(arm,amount):
+         out["write",q["kv"],1 if not prefill else cdiv(q["q"],PAGE)+1,1,0]+=1
+         if prefill:
+-            w=128 if q["pr"]==3465 and label=="old" else 256
++            w=256  # SM90, both #3465 endpoints at D=64 and 128
+             out["flash",cdiv(q["q"],128),q["heads"],1,w]+=1
+             out["flat",q["pages"],1,q["kv"],0]+=1
+         else:
+@@ -53,7 +53,7 @@ def decode(plan):
+     for text,amount in plan["launch"].items():
+         name,*fields=text.split("/")
+         x,y,z,threads,mem=map(int,fields)
+-        assert min(x,y,z,amount)>0 and threads%32==0 and 32<=threads<=1024 and 0<=mem<=166912
++        assert min(x,y,z,amount)>0 and threads%32==0 and 32<=threads<=1024 and 0<=mem<=227*1024
+         hits[name]+=amount
+         raw[name,x,y,z,threads if name=="flash" else 0]+=amount
+     assert plan["calls"]==dict(hits)
+@@ -69,6 +69,18 @@ def verify_plans(q,t):
+         group=t["plans"][ph]
+         assert set(group)==set(arms)
+         assert group["old"]["launch"]==group["aa"]["launch"]
++        if q["pr"]==3465 and q["active"]:
++            # SM90 uses 256 threads on both sides. The recorded shared
++            # memory distinguishes the narrow parent and the wide PR kernel.
++            def flash(arm):
++                return Counter({k:v for k,v in group[arm]["launch"].items() if k.startswith("flash/")})
++            old,=flash("old")
++            new,=flash("new")
++            assert old!=new
++            signatures={"old":old,"new":new}
++            for name in set(arms)-{"restore","stock"}:
++                layers=q["layers"] if ph=="full" else 1
++                assert flash(name)==Counter(signatures[a] for a in assignment(name,layers))
+         for arm in arms:
+             plan=group[arm]
+             trial=decode(plan)
+diff --git a/experiments/merge/bags_build.py b/experiments/merge/bags_build.py
+index c22a50e0..a695af4b 100644
+--- a/experiments/merge/bags_build.py
++++ b/experiments/merge/bags_build.py
+@@ -126,7 +126,7 @@ def check(root=RESULTS,installed=False):
+         part=[x for x in sections if int(x["pr"])==p]
+         assert len(part)==int(group["new"]["sections"])==int(group["off"]["sections"])==int(group["thread"]["sections"])
+         assert len({(x["cubin"],x["index"]) for x in part})==len(part)
+-        assert all(x["new"]==x["off"]==x["thread"] and x["arch"]=="80" and int(x["size"])>0 for x in part)
++        assert all(x["new"]==x["off"]==x["thread"] and x["arch"]=="90" and int(x["size"])>0 for x in part)
+     return rows,sections
+ 
+ 
+diff --git a/experiments/merge/bags_design.py b/experiments/merge/bags_design.py
+index 5e4608c4..80e605ef 100644
+--- a/experiments/merge/bags_design.py
++++ b/experiments/merge/bags_design.py
+@@ -41,7 +41,7 @@ def branch(t,a):
+     return t["new"] if a=="new" else "thread" if a=="thread" else "warp"
+ 
+ 
+-def geometry(t,a,sm=108):
++def geometry(t,a,sm=114):
+     n=t["bags"]
+     single=branch(t,a)=="thread"
+     block=[1024,1,1] if single else [32,8,1]
+diff --git a/experiments/merge/balanced.py b/experiments/merge/balanced.py
+index b32107de..9cd6b4cd 100644
+--- a/experiments/merge/balanced.py
++++ b/experiments/merge/balanced.py
+@@ -21,7 +21,8 @@ assert lower_rank(31,(2455+272)*2**5)==3
+ 
+ def old_rows(root,dest):
+     """Recompute both control bounds for every prior holdout under the new protocol."""
+-    old=[t for t in read(dest/"augment_inputs.csv") if t["public"]=="0"]
++    fixed=dest/"augment_fixed_inputs.csv"
++    old=[t for t in read(fixed if fixed.is_file() else dest/"augment_inputs.csv") if t["public"]=="0"]
+     keys={(t["frame"],t["pr"],int(t["index"])) for t in old}
+     assert len(keys)==len(old)==272
+     runs=list(observed(root,keys))
+diff --git a/experiments/merge/bnb_build.py b/experiments/merge/bnb_build.py
+index 1d77b4a5..323d5314 100644
+--- a/experiments/merge/bnb_build.py
++++ b/experiments/merge/bnb_build.py
+@@ -60,7 +60,7 @@ REVISIONS = {
+ if __name__ == "__main__":
+     p=argparse.ArgumentParser()
+     p.add_argument("--dest",type=Path,default=RESULTS/"bnb_builds.csv")
+-    p.add_argument("--arch",default="80")
++    p.add_argument("--arch",default="90")
+     p.add_argument("--parallel",type=int,default=2)
+     p.add_argument("--jobs",type=int,default=2)
+     a=p.parse_args()
+diff --git a/experiments/merge/bnb_report.py b/experiments/merge/bnb_report.py
+index 6ded9d03..f24da996 100644
+--- a/experiments/merge/bnb_report.py
++++ b/experiments/merge/bnb_report.py
+@@ -1,9 +1,11 @@
+ """Model outcomes, partial switching and actual eager timings in NF4 deployments."""
+ import argparse
+ from pathlib import Path
++from hashlib import sha256
++from unittest.mock import patch
+ 
+ from .build import RESULTS
+-from .graph_report import STUDIES, ROOT, by, confirm, graph_study, process, request_effect
++from .graph_report import GRAPH_COUNTS, STUDIES, ROOT, by, confirm, graph_study, process, request_effect
+ from .site_report import SETTING, report
+ from .stats import data, write_csv
+ 
+@@ -59,15 +61,36 @@ def summary(traces, full):
+         yield out
+ 
+ 
++def matched_models():
++    # Keep the full cohort unless both failed local setup attempts are archived.
++    names = {"1746-tiny", "1746-qwen", "1949-tiny", "1949-qwen", "1949-q3", "1949-smol17"}
++    logged = {p.name for p in (RESULTS / "bnb_scope").glob("*.jsonl.gz")}
++    def expected():
++        return {f"{name}-{r}.jsonl.gz" for name in names for r in range(3)}
++    if logged != expected():
++        evidence = RESULTS.parent / "attempts/bnb_packing"
++        for i, digest in enumerate(("5df3e4426959218993b42bdc6a965be367d5c979bd825c8a8f00e098695588e6",
++                                    "4176ffae62cab382d920b0a13fbd744f2d79db82308e70dbea152e4f2c02e829"), 1):
++            path = evidence / f"attempt-{i}" / "1949-smol17-0.jsonl.gz"
++            assert sha256(path.read_bytes()).hexdigest() == digest
++        names.remove("1949-smol17")
++        assert logged == expected(), logged ^ expected()
++        print("Excluded #1949 SmolLM2 because packing failed before timing")
++    return names
++
++
+ def main(dest):
+     STUDIES["bnb_scope"]=SETTING
+-    graphs=graph_study("bnb_scope",dest=dest)
++    names = matched_models()
++    with patch.dict(GRAPH_COUNTS, bnb_scope=9*len(names)):
++        graphs=graph_study("bnb_scope",dest=dest)
+     report(graphs,dest)
+     full=[x for x in graphs["summary"] if x["phase"]=="full"]
+     results=list(summary(graphs["traces"],full))
+-    assert len(results)==54
++    assert len(results)==9*len(names)
++    assert {f"{t['pr']}-{t['model']}" for t in results}==names
+     times,run_times,eager=wall(sorted((RESULTS/"bnb_scope").glob("*.jsonl.gz")),full)
+-    assert len(eager)==24
++    assert len(eager)==4*len(names)
+     for name,table in (("path",results),("eager_raw",times),("eager_runs",run_times),("eager",eager)):
+         write_csv(dest/f"nf4_{name}.csv",table)
+ 
+diff --git a/experiments/merge/bnb_scope.py b/experiments/merge/bnb_scope.py
+index f91e1e85..b9baa3e2 100644
+--- a/experiments/merge/bnb_scope.py
++++ b/experiments/merge/bnb_scope.py
+@@ -273,7 +273,18 @@ def main(args):
+         run.tags=dict(pr=args.pr,op="nf4",model=args.model,run=args.run)
+         run.write("configuration",libraries=meta,metadata=model_info(args.model),smoke=args.smoke,
+                   corpus=CORPUS,archive=HASHES["data.zip"],prefill=labels)
+-        system=System(net,libs,args.pr)
++        # On this H100 both historical 64-value NF4 packers submit CUDA
++        # work on the default stream. The session uses a separate stream.
++        # SmolLM2 failed exact codebook equality twice before any timing.
++        # Order the two weight preparations on one stream, outside capture.
++        if args.pr == 1949 and args.model == "smol17":
++            torch.cuda.synchronize()
++            with torch.cuda.stream(torch.cuda.default_stream()):
++                system = System(net, libs, args.pr)
++            torch.cuda.synchronize()
++            run.write("packing_stream", stream="default", timed=False)
++        else:
++            system=System(net,libs,args.pr)
+         run.write("packed",n=len(system.modules),equal=True)
+         for m in run.order(PROBE if args.smoke else CASES):
+             print("begin",name,m,flush=True)
+diff --git a/experiments/merge/check_augment.py b/experiments/merge/check_augment.py
+index 9aae62f2..88c3444e 100644
+--- a/experiments/merge/check_augment.py
++++ b/experiments/merge/check_augment.py
+@@ -53,11 +53,11 @@ def sources():
+     numbers=defaultdict(lambda:defaultdict(lambda:defaultdict(list)))
+     held=defaultdict(set)
+     logfiles={}
+-    roster=set()
+-    for r in read("review_panels"):
+-        if r["both"]=="1":
+-            roster.add(int(r["pr"]))
+-    assert len(roster)==9
++    panels=read("review_panels")
++    assert len(panels)==16 and sum(int(t["inputs"]) for t in panels)==137
++    direct={int(t["pr"]) for t in panels if t["frame"]=="I"}
++    roster={int(t["pr"]) for t in panels if t["both"]=="1"}
++    assert roster=={int(t["pr"]) for t in panels if t["admitted"]==t["reported_pass"]=="1"}
+     for r in read("review_pairs",HERE):
+         p,i=key(r)
+         if p in roster:
+@@ -70,8 +70,11 @@ def sources():
+         assert logfiles.setdefault(p,filenames)==filenames
+         if t["dev"]=="0":
+             held[p].add(i)
+-    fw={int(t["pr"]) for t in read("fw_published_panels") if t["paired"]=="1"}
+-    assert len(fw)==8 and not fw&roster
++    panels=read("fw_published_panels")
++    assert len(panels)==11 and sum(int(t["examples"]) for t in panels)==90
++    fw={int(t["pr"]) for t in panels if t["paired"]=="1"}
++    assert fw=={int(t["pr"]) for t in panels if t["shown_pass"]==t["guarded"]=="1"}
++    assert fw and roster and not fw&roster
+     ratios={(int(t["pr"]),int(t["public"])):float(Fraction(t["old"])/Fraction(t["new"]))
+             for t in read("fw_public_numbers",HERE)}
+     for t in read("framework_grid",HERE):
+@@ -96,7 +99,7 @@ def sources():
+             speeds=[gm(seq) for seq in v.values()]
+             assert gm(speeds)>=1.10 and min(speeds)>=1/1.20
+         ids=sorted(base)+sorted(held[p])
+-        phase="direct" if p==10441 else "graph"
++        phase="direct" if p in direct else "graph"
+         logs=[]
+         for r,name in enumerate(logfiles[p]):
+             table=times(name,phase)
+@@ -323,7 +326,9 @@ def verify():
+     curves={(int(t["pr"]),int(t["k"])):t for t in read("augment_sum_tests")}
+     count=0
+     ledgers=[records(tag) for tag in ("panels","steps","examples")]
+-    assert len(ledgers[0])==102 and len(ledgers[1])==1632
++    panel_count=len(summaries)
++    expected=sum(int(q["panel"])+16 for q in summaries.values())
++    assert panel_count>0 and len(ledgers[0])==6*panel_count and len(ledgers[1])==96*panel_count
+     for p,n,ids,logs in sources():
+         q=summaries.pop(p)
+         s=totals.pop(p)
+@@ -353,9 +358,9 @@ def verify():
+         review=first(p,n,logs[0],loss,q,s,curves)
+         additions(p,n,ids,logs,review,strict,ledgers)
+         count+=len(ids)
+-    assert not summaries and not totals and count==443 and not any(ledgers)
+-    print('Adjacent extensions and first-transition counts verified for 17 panels and 2 scores')
+-    print("17 original panels and 17 x 65,535 nonempty augmentations reproduced from",count,"local inputs")
++    assert not summaries and not totals and count==expected and not any(ledgers)
++    print(f'Adjacent extensions and first-transition counts verified for {panel_count} panels and 2 scores')
++    print(f"{panel_count} original panels and {panel_count} x 65,535 nonempty augmentations reproduced from",count,"local inputs")
+ 
+ 
+ if __name__=="__main__":
+diff --git a/experiments/merge/check_balanced.py b/experiments/merge/check_balanced.py
+index 18141f8b..2e32f0ca 100644
+--- a/experiments/merge/check_balanced.py
++++ b/experiments/merge/check_balanced.py
+@@ -33,7 +33,8 @@ def near(x,y):
+ 
+ def original():
+     supplied={(q["pr"],q["index"]):q for q in read("balanced_held")}
+-    history={(q["pr"],q["index"]):q for q in read("augment_inputs") if q["public"]=="0"}
++    source="augment_fixed_inputs" if (RAW/"tables/augment_fixed_inputs.csv").is_file() else "augment_inputs"
++    history={(q["pr"],q["index"]):q for q in read(source) if q["public"]=="0"}
+     assert len(supplied)==272 and set(supplied)==set(history)
+     logs=defaultdict(dict)
+     frame={"ggml":"I","ort":"J","aten":"K","lanes":"L","framework":"FW"}
+@@ -120,7 +121,9 @@ def main():
+     candidates=fresh()
+     assert set(held)==set(candidates)
+     records=read("balanced_changes")
+-    samples={r["pr"]:r["sample"] for r in read("augment_panels")}
++    roster="augment_fixed_panels" if (RAW/"tables/augment_fixed_panels.csv").is_file() else "augment_panels"
++    samples={r["pr"]:r["sample"] for r in read(roster)}
++    assert set(samples)==set(held)
+     assert Counter(samples.values())==PANELS
+     results=defaultdict(dict)
+     for r in records:
+diff --git a/experiments/merge/check_clock.py b/experiments/merge/check_clock.py
+index c65e1ccf..792bdd72 100644
+--- a/experiments/merge/check_clock.py
++++ b/experiments/merge/check_clock.py
+@@ -146,7 +146,7 @@ def run():
+             initial=load(DATA/"bnb_scope"/f"{p}-{m}-0.jsonl.gz")
+             logs=[load(DATA/"forward_clock"/f"{p}-{m}-{r}.jsonl.gz") for r in range(3)]
+             for r,l in enumerate(logs):
+-                assert l[1]["cycles"]==66825000 and not l[1]["smoke"]
++                assert l[1]["cycles"]==45375000 and not l[1]["smoke"]
+                 assert l[1]["pr"]==p and l[1]["model"]==m and l[1]["run"]==r
+                 assert l[1]["libraries"]==initial[1]["libraries"]
+                 assert l[1]["weights"]==initial[1]["metadata"]
+diff --git a/experiments/merge/check_core.py b/experiments/merge/check_core.py
+index abde450d..ff3da444 100644
+--- a/experiments/merge/check_core.py
++++ b/experiments/merge/check_core.py
+@@ -24,7 +24,7 @@ def logs(prefix,pr):
+     for i in range(3):
+         with gzip.open(ROOT/(prefix+f"-{i}.jsonl.gz"),"rt") as f:
+             d=list(map(json.loads,f))
+-        assert d[0]["kind"]=="env" and "A100" in d[0]["gpu"] and d[-1]["kind"]=="done"
++        assert d[0]["kind"]=="env" and d[0]["gpu"]=="NVIDIA H100 PCIe" and d[-1]["kind"]=="done"
+         assert not any(t.get("smoke") for t in d)
+         for v in d:
+             if v["kind"] in ("time","check","trace"):
+@@ -141,9 +141,19 @@ def mixed():
+             z[i]=seq(x,31)
+     assert len(times)==96 and len(checks)==960 and len(vals)==96
+     assert max(vals.values())<=.005
+-    assert sum(v>.002 for v in vals.values())==86
++    # Validate all 96 observed L2 values instead of assuming the SM80 exceedance count.
++    reported={}
++    for t in rows("kv_mixed_checks"):
++        if t["phase"]!="combined" or t["arm"] not in ("old","new"):
++            continue
++        k=tuple(t[a] for a in ("cache","query","heads","phase"))
++        key=k,int(t["run"]),t["arm"]
++        assert key not in reported and t["valid"]=="1" and t["same"]=="True"
++        reported[key]=float(t["error"])
++    assert reported==vals
+     omitted={k for (k,i,a),v in vals.items() if v>.002}
+     assert len(omitted)==16
++    print("Combined BF16 checks above .002:",sum(v>.002 for v in vals.values()))
+     seen=set()
+     for t in rows("kv_mixed_summary"):
+         k=tuple(t[a] for a in ("cache","query","heads","phase"))
+diff --git a/experiments/merge/check_framework.py b/experiments/merge/check_framework.py
+index 143b53f7..55d10b0a 100644
+--- a/experiments/merge/check_framework.py
++++ b/experiments/merge/check_framework.py
+@@ -123,7 +123,7 @@ def logs(name):
+     for path in paths:
+         with gzip.open(path,"rt",encoding="utf-8") as f:
+             h,run,*stream,complete,done = [json.loads(line) for line in f]
+-        assert h["kind"]=="env" and h["gpu"]=="NVIDIA A100-SXM4-40GB"
++        assert h["kind"]=="env" and h["gpu"]=="NVIDIA H100 PCIe"
+         ENVIRONMENTS.add((h["gpu"],h["driver"],h["nvcc"],h["cuda"],h["python"]))
+         assert complete["kind"]=="complete" and done["kind"]=="done"
+         r = run["run"]
+@@ -131,7 +131,7 @@ def logs(name):
+         for t in [h,*stream,done]:
+             if "hw" in t:
+                 v=t["hw"]
+-                assert (v["other"],v["sm"],v["mem"])==(0,1215,1215), (path,v)
++                assert (v["other"],v["sm"],v["mem"])==(0,825,1593), (path,v)
+         for pos,(ident,records) in enumerate(groupby(stream,key)):
+             bag=list(records)
+             q=bag[0]["params"]
+@@ -221,6 +221,7 @@ def index_trials(name, cases, phase):
+                 w=cases[i][r].samples[phase]
+                 value=sorted(round(1e6*b)/round(1e6*d) for b,d in zip(w["new"],w["old"]))[15]
+                 assert value==10/11
++                a.ratio=tuple(value if i==r else v for i,v in enumerate(a.ratio))
+             assert float(q["ratio"+str(r)])==value
+         assert a.lower==float(q["lower"])
+         assert tuple(int(q[t]) for t in ("alarm","harmed","gain","robust"))==(a.alarm,a.harm,a.gain,a.robust)
+@@ -234,7 +235,7 @@ def admitted(x):
+     return x<=10/11
+ 
+ 
+-def author_panel(cases, measurements):
++def author_panel(cases, measurements, name, phase):
+     digits=table("fw_public_numbers", HERE)
+     values={(int(q["pr"]),int(q["public"])):Fraction(q["old"])/Fraction(q["new"]) for q in digits}
+     assert len(values)==len(digits)==90
+@@ -252,9 +253,14 @@ def author_panel(cases, measurements):
+         if all(i in cases for i in ids):
+             good[p]=all(speed>=Fraction(11,10) and admitted(measurements[ident].ratio[0])
+                         for ident,speed in tests)
+-    assert len(good)==10
++    report={int(t["pr"]):t for t in table(name+"_public") if t["phase"]==phase and t["kind"]=="pair"}
++    excluded={43226,46535,65711} if name=="burst" else set()
++    assert matched.keys()-excluded==report.keys()
++    assert good.keys()=={p for p,v in report.items() if int(v["complete"])}
+     passed={p for p,ok in good.items() if ok}
+-    assert sum(len(matched[p]) for p in passed)==47
++    assert passed=={p for p,v in report.items() if int(v["every"])
++                    and all(speed>=Fraction(11,10) for _,speed in matched[p])}
++    assert all(len(matched[p])==int(v["examples"]) for p,v in report.items())
+     return passed
+ 
+ 
+@@ -267,21 +273,30 @@ def all_gates(name, cases, phase, locked=None, original=None):
+     eligible={p for p,_ in cases if all((p,j) in cases for j in range(17))}
+     passed={p for p in eligible if admitted(scores[p,0].ratio[0])}
+     assert len(eligible)==37
+-    public=author_panel(cases,scores)
+-    assert public=={32396,38602,40941,51131,77098,78409}
+-    assert {p for p,j in losses(public,scores)}=={38602,40941,78409}
++    public=author_panel(cases,scores,name,phase)
++    public_harm={p for p,j in losses(public,scores)}
++    panel={int(x["pr"]):x for x in table(name+"_changes") if x["phase"]==phase}
++    assert eligible=={p for p,v in panel.items() if int(v["complete"])}
++    assert passed=={p for p,v in panel.items() if int(v["primary"])}
++    assert all(len(losses({p},scores))==int(panel[p]["harmful_inputs"]) for p in eligible)
++    assert public_harm=={p for p in public if int(panel[p]["harm"])}
+     if locked is None:
+         locked=passed
+     all_losses=losses(locked,scores)
+     harmed={p for p,j in all_losses}
+     if original is None:
+         original=all_losses
+-    assert len(locked)==22
+-    if name=="framework":
+-        assert len(harmed)==8 and len(all_losses)==24
+-        assert harmed=={6869,31821,38602,40941,72225,72623,78321,78409}
+-    print(f"{phase:7s} accepted {len(passed)}/37, fixed 22 with losses {len(harmed)}, "
+-          f"held losses {len(all_losses)}/352, at the same input {len(original & all_losses)}/24, public 3/6")
++    assert locked<=eligible
++    assert harmed=={p for p in locked if int(panel[p]["harm"])}
++    if name=="burst":
++        transport={int(t["pr"]):t for t in table("burst_transport") if t["phase"]==phase}
++        assert locked=={p for p,t in transport.items() if int(t["primary"])}
++        for p in locked:
++            for caseset,field in ((original,"original"),(all_losses,"labelled"),(original & all_losses,"matched")):
++                assert sum(i==p for i,j in caseset)==int(transport[p][field])
++    print(f"{phase:7s} accepted {len(passed)}/{len(eligible)}, fixed {len(locked)} with losses {len(harmed)}, "
++          f"held losses {len(all_losses)}/{16*len(locked)}, at the same input {len(original & all_losses)}/{len(original)}, "
++          f"public {len(public_harm)}/{len(public)}")
+     return passed,all_losses,scores
+ 
+ 
+@@ -359,10 +374,18 @@ def budget(cases,scores,locked):
+                 assert isclose(value,recorded,abs_tol=1e-11),(p,policy,cap,value,recorded)
+                 if cap==.1:
+                     summary[policy,"time"]+=value
++    n=len({p for p,i in losses(locked,scores)})
++    two={t["policy"]:t for t in table("framework_policies")
++         if t["subset"]=="all" and t["phase"]=="graph" and int(t["budget"])==2}
++    cap={t["policy"]:t for t in table("fw_budget_limits") if t["panel"]=="locked" and float(t["limit"])==.1}
++    assert set(two)==set(cap)=={k for k,c in summary}
++    for policy in two:
++        for tag,rec in (("two",two[policy]),("time",cap[policy])):
++            assert int(rec["n"])==len(locked) and int(rec["harm"])==n
++            assert isclose(summary[policy,tag],float(rec["located"]),abs_tol=1.e-11)
+     for policy in ("observed","extremes","uniform"):
+-        print(f"First confirmed alarm {policy:8s}, two tests {summary[policy,'two']:.4f}/8, "
+-              f"100 ms {summary[policy,'time']:.4f}/8")
+-    assert tuple(summary[k,c] for k in ("observed","extremes") for c in ("two","time"))==(6,2,5,5)
++        print(f"First confirmed alarm {policy:8s}, two tests {summary[policy,'two']:.4f}/{n}, "
++              f"100 ms {summary[policy,'time']:.4f}/{n}")
+ 
+ 
+ def lookup(scores):
+@@ -384,9 +407,12 @@ def lookup(scores):
+             if change and group=="more":
+                 assert not scores[i].harm
+             counts[group,kind]+=change
+-    assert [counts["more",k] for k in ("resolved","strict_resolved","total")]==[63,39,113]
+-    assert counts["none","total"]==584 and not counts["none","resolved"]
+-    print("Query replacement resolved 63/113 increased-query inputs, 39 under simultaneous bounds, 0/584 no-query controls")
++    assert counts["more","total"]==113 and counts["none","total"]==584
++    for group in ("more","none"):
++        for field in ("resolved","strict_resolved"):
++            assert counts[group,field]==sum(int(t[field]) for t in derived.values() if t["change"]==group)
++    print(f"Query replacement resolved {counts['more','resolved']}/113 increased-query inputs, "
++          f"{counts['more','strict_resolved']} under simultaneous bounds, {counts['none','resolved']}/584 no-query controls")
+ 
+ 
+ def treatment(runs, phase, arm, rank):
+@@ -432,11 +458,15 @@ def indexing():
+         assert len(group)==3
+         for r in range(3):
+             assert group[0][r].trace==group[1][r].trace==group[2][r].trace
+-    for panel,expected in (("earlier",(12,12)),("common",(435,436))):
+-        assert tuple(tallies["cold",panel,"grid",f] for f in ("rescue","at_risk"))==expected
+-        assert not tallies["cold",panel,"scalar","rescue"]
+-    assert tuple(tallies["cold","common","grid",f] for f in ("strict_rescue","strict_at_risk"))==(341,352)
+-    print("Grid-only rescues 12/12 earlier and 435/436 new, simultaneous 341/352. Identical value/index/output digests on 226 triples")
++    summary=[x for x in table("geometry_summary") if x["subset"]=="all"]
++    for k,v in tallies.items():
++        phase,panel,arm,field=k
++        rows=[x for x in summary if (x["phase"],x["panel"],x["policy"])==(phase,panel,arm)]
++        assert rows and v==sum(int(x[field]) for x in rows),k
++    for panel in ("earlier","common"):
++        r,n,s,m=(tallies["cold",panel,"grid",field] for field in ("rescue","at_risk","strict_rescue","strict_at_risk"))
++        print(f"Grid-only rescues {r}/{n} {panel}, simultaneous {s}/{m}")
++    print("Identical value/index/output digests on 226 triples")
+ 
+ 
+ def branches():
+@@ -461,10 +491,12 @@ def branches():
+             for k,v in effects.pop((key(x),x["phase"],x["policy"])).items():
+                 assert v==int(x[k])
+     assert not effects
+-    for pr,arm,expected in ((38602,"x4",(0,16)),(38602,"x4wide",(16,16)),
+-                            (78321,"bypass",(90,90)),(78409,"opposite",(4,83))):
++    totals={(int(x["pr"]),x["phase"],x["policy"]):x for x in table("fw_dispatch_totals") if x["subset"]=="all"}
++    for (pr,phase,arm,field),v in tallies.items():
++        policy=arm if arm=="x4wide" else "focal"
++        assert int(totals[pr,phase,policy][field])==v,(pr,phase,policy,field)
++    for pr,arm in ((38602,"x4"),(38602,"x4wide"),(78321,"bypass"),(78409,"opposite")):
+         a,b=[tallies[pr,"cold",arm,k] for k in ("rescue","at_risk")]
+-        assert (a,b)==expected
+         print(f"#{pr} {arm}, rescues {a}/{b}, additional regressions {tallies[pr,'cold',arm,'new_losses']}")
+     grouped=defaultdict(list)
+     for (pr,_),runs in raw.items():
+@@ -473,7 +505,10 @@ def branches():
+     assert len(grouped)==61
+     for g in grouped.values():
+         assert all(len({runs[r].trace for runs in g})==1 for r in range(3))
+-    for phase,total in (("cold",34),("repeat",41)):
++    for phase in RELEASE["fw_dispatch"][2]:
++        report=[x for x in table("fw_dispatch_k") if x["phase"]==phase]
++        assert len(report)==len(grouped)
++        total=sum(int(t["new_both"]) for t in report)
+         mixed=0
+         for g in grouped.values():
+             flags=[status(runs,phase) for runs in g]
+@@ -500,13 +535,15 @@ def main():
+     raw=logs("framework")
+     assert len(raw)==895 and {int(t["pr"]) for t in attempted}=={p for p,i in raw}
+     locked,orig,scores=all_gates("framework",raw,"graph")
+-    direct=index_trials("framework",raw,"direct")
++    _,_,direct=all_gates("framework",raw,"direct")
+     direct_edge,=[q for q in table("framework_changes")
+                   if q["phase"]=="direct" and q["pr"]=="29404"]
+-    assert direct_edge["primary"]==direct_edge["repeated"]=="1" and direct_edge["harm"]=="0"
+-    assert all(float(direct_edge["worst"+str(r)])==10/11 and direct_edge["passed"+str(r)]=="1"
+-               for r in range(3))
+-    assert not losses({29404},direct)
++    # Recheck the exact threshold case from the original study on this board.
++    edge=direct[29404,0].ratio
++    assert all(float(direct_edge["worst"+str(r)])==v and int(direct_edge["passed"+str(r)])==admitted(v)
++               for r,v in enumerate(edge))
++    assert int(direct_edge["repeated"])==all(map(admitted,edge))
++    assert int(direct_edge["harm"])==bool(losses({29404},direct))
+     budget(raw,scores,locked)
+     extra=logs("burst")
+     for tag in RELEASE["burst"][2]:
+diff --git a/experiments/merge/check_grid.py b/experiments/merge/check_grid.py
+index f08f61ce..b666aa79 100644
+--- a/experiments/merge/check_grid.py
++++ b/experiments/merge/check_grid.py
+@@ -19,7 +19,9 @@ FAST=1/1.10
+ 
+ 
+ def table(name):
+-    with (ROOT/"tables"/(name+".csv")).open(encoding="utf8") as f:
++    # Select the original intervention endpoints before reading any H100 timings.
++    base=ROOT.parent/"reference/a100_grid" if name=="workload_index" else ROOT/"tables"
++    with (base/(name+".csv")).open(encoding="utf8") as f:
+         return list(csv.DictReader(f))
+ 
+ 
+diff --git a/experiments/merge/check_limits.py b/experiments/merge/check_limits.py
+index fe73ec69..565a1891 100644
+--- a/experiments/merge/check_limits.py
++++ b/experiments/merge/check_limits.py
+@@ -178,7 +178,7 @@ def reservations():
+         g=h["group"]
+         r=h["run"]
+         dev=h["device"]
+-        assert dev["sm"]==108 and dev["registers"]==65536 and dev["max_threads"]==2048
++        assert dev["sm"]==114 and dev["registers"]==65536 and dev["max_threads"]==2048
+         d=h["cutoff"]
+         assert h["meta"]["active"]==4 and h["meta"]["dynamic"]==d>1
+         space={"minus":d-1,"four":d,"twin":d,"three":d+1,"pair":d+1,"low":d,"high":d+1,"replica":d}
+@@ -190,7 +190,7 @@ def reservations():
+             assert all((t["index"],t["group"],t["run"],t["pos"])==(idx,g,r,p) for t in (a,b,c,u,v,w,x,y))
+             assert a["kind"]=="case" and {k:str(z) for k,z in q.items()}==grid[idx]
+             m=q["m"]
+-            assert q["extra"]==int((m+323)//324>(m+431)//432)
++            assert q["extra"]==int((m+341)//342>(m+455)//456)
+             assert b["kind"]=="setup" and y["kind"]=="finish" and a["flat"]==y["flat"]
+             assert set(b["description"])==names==set(b["nodes"])
+             for arm,z in b["description"].items():
+diff --git a/experiments/merge/check_mapping.py b/experiments/merge/check_mapping.py
+index 6357c6ed..e6f4ce08 100644
+--- a/experiments/merge/check_mapping.py
++++ b/experiments/merge/check_mapping.py
+@@ -1,4 +1,4 @@
+-"""Independent stdlib check of the A100 mapping traces, effects and primary decisions.
++"""Independent stdlib check of the H100 PCIe mapping traces, effects and primary decisions.
+ 
+ Run with python3 -I -S experiments/merge/check_mapping.py from any directory.
+ No local imports, NumPy or CUDA. All ratios use the log precision exactly.
+@@ -63,7 +63,7 @@ def check_trace(t, q, cell, p, item):
+         if b < active:
+             useful.add(smid)
+     assert check.hexdigest() == t["trace_sha"]
+-    assert t["useful_sms"] == len(useful) == int(item["useful_sms"]) <= 108
++    assert t["useful_sms"] == len(useful) == int(item["useful_sms"]) <= 114
+     assert active == t["useful_blocks"] == int(item["useful_blocks"])
+     assert active * sum(v > 0 for v in assigned) == t["participants"] == int(item["threads"])
+     assert t["participants"] / (256 * block_count) == float(item["fraction"])
+@@ -79,14 +79,14 @@ def load_run(p, r, grid, exe, times, measured, sm):
+     sub = "attempts/mapping_preflight" if r == "3" else "results/mapping"
+     with gzip.open(ROOT / sub / f"{p}-{r}.jsonl.gz", "rt") as f:
+         data = [json.loads(t, parse_float=F) for t in f]
+-    assert data[0]["gpu"] == "NVIDIA A100-SXM4-40GB" and data[1]["sm_count"] == 108
++    assert data[0]["gpu"] == "NVIDIA H100 PCIe" and data[1]["sm_count"] == 114
+     assert data[-1]["kind"] == "done" and data[-2]["count"] == len(grid)
+     assert all(v.get("valid", True) for v in data)
+     checks, seen, traces, init, log_order = set(), set(), set(), {}, set()
+     for v in data:
+         if "hw" in v:
+             hw = v["hw"]
+-            assert hw["sm"] == hw["mem"] == 1215 and not hw["other"]
++            assert hw["sm"] == 825 and hw["mem"] == 1593 and not hw["other"]
+         kind = v["kind"]
+         if kind == "setup":
+             c = v["case"]
+@@ -229,7 +229,7 @@ def adjudicate(row, store, sm):
+         start, end = "wide", "intermediate"
+     else:
+         ok = all(sm[p, r, b, "y32"] >= 2 * sm[p, r, b, "y2"] and
+-                 min(sm[p, r, a, "y32"], sm[p, r, a, "y2"]) >= 98 for r in ("1", "2"))
++                 min(sm[p, r, a, "y32"], sm[p, r, a, "y2"]) >= 103 for r in ("1", "2"))
+         control = "split"
+         tests = [compare("split_B", "split", b), compare("extra_B", "extra", b),
+                  compare("Q", "split", "P")]
+diff --git a/experiments/merge/check_published.py b/experiments/merge/check_published.py
+index 1e03fc6d..a538352e 100644
+--- a/experiments/merge/check_published.py
++++ b/experiments/merge/check_published.py
+@@ -182,7 +182,8 @@ def check_coat():
+ 
+ 
+ def chain():
+-    frame={int(q["pr"]):q for q in rows("augment_panels")}
++    table="augment_fixed_panels" if (T/"augment_fixed_panels.csv").is_file() else "augment_panels"
++    frame={int(q["pr"]):q for q in rows(table)}
+     assert len(frame)==17 and {p for p,v in frame.items() if int(v["harm"])}==PANEL
+     panel={int(q["pr"]):q for q in rows("published_models")}
+     assert set(panel)==set(frame)
+@@ -191,6 +192,7 @@ def chain():
+         assert u["url"]==t["url"] and u["sample"]==t["sample"]
+         assert u["public"]==t["panel"] and u["loss_inputs"]==t["losses"]
+         assert int(u["selected"])==(p in PANEL)
++        assert u.get("local_paired","1")==t.get("local_paired","1")
+         close(u["speed"],t["speed0"])
+     links={}
+     def record(p,m,k,v):
+diff --git a/experiments/merge/check_published_points.py b/experiments/merge/check_published_points.py
+index 57a5ca17..a52b5686 100644
+--- a/experiments/merge/check_published_points.py
++++ b/experiments/merge/check_published_points.py
+@@ -16,16 +16,50 @@ def read(name,folder=TABLE):
+         return list(csv.DictReader(f))
+ 
+ 
++def screening():
++    """Reconstruct the pre-correction display from this board's own screening records."""
++    def entry(pr,table,t,key,status,value):
++        status={"slower":"loss","faster":"gain","inside":"bounded"}.get(status,status)
++        assert status in ("loss","gain","unresolved","bounded","invalid","unstable")
++        use=status not in ("invalid","unstable")
++        ratio=float(value) if use else None
++        return dict(pr=pr,table=table,model=t["model"],setting=key,status=status,eligible=str(int(use)),
++                    ratio=str(ratio) if use else "",pct=str(100*(ratio-1)) if use else "")
++
++    for t in read("deployment_warning_settings"):
++        if t["pr"] in P and t["rule"]=="primary":
++            assert t["model_source"]=="git" and t["source_changed"]=="0"
++            yield entry(t["pr"],"deployment_warning_settings",t,t["key"],t["label"],t["full"])
++    for t in read("warper_effects"):
++        if t["arm"]=="new" and t["base"]=="old":
++            key="{context} batch={batch} prefix={prefix} k={k}".format_map(t)
++            yield entry(t["pr"],"warper_effects",t,key,t["margin1"],1+float(t["model_pct"])/100)
++    for t in read("bias_full_summary"):
++        if t["arm"]=="new" and t["base"]=="old" and t["cache"]=="0":
++            key="{dtype} batch={batch}".format_map(t)
++            yield entry("72225","bias_full_summary",t,key,t["label1"],1+float(t["pct"])/100)
++    for t in read("coat_models"):
++        if t["layout"]=="together" and t["contrast"]=="new":
++            key="{dtype} batch={batch} together".format_map(t)
++            yield entry("38602","coat_models",t,key,t["label"],t["ratio"])
++
++
+ def main():
+-    h=sha256((PRIOR/"published_deployments.csv").read_bytes()).hexdigest()
+-    assert h=="de0020130ab9307a9343bb0fab5cbc5a6cec938922c46bccf4a22aaef0eb9993"
+-    assert read("published_models")==read("published_models",PRIOR)
++    # Only A100 has a prior published display. On H100 verify the same
++    # calculation against local records, without imposing the old labels.
++    local=(TABLE/"augment_fixed_panels.csv").is_file()
++    original=list(screening())
++    if not local:
++        h=sha256((PRIOR/"published_deployments.csv").read_bytes()).hexdigest()
++        assert h=="de0020130ab9307a9343bb0fab5cbc5a6cec938922c46bccf4a22aaef0eb9993"
++        assert read("published_models")==read("published_models",PRIOR)
++        assert original==read("published_deployments",PRIOR)
+     a={v["setting"]:v for v in read("published_estimates")}
+     visits={(v["case"],v["run"]):v for v in read("later_transfer_runs") if
+             v["pr"] in P and v["base"]=="old" and v["effect"]=="full"}
+     assert len(a)==128 and len(visits)==384
+-    original=read("published_deployments",PRIOR)
+-    assert len(original)==552
++    assert len(original)==len({(t["pr"],t["model"],t["setting"]) for t in original})==552
++    assert sum(t["pr"] in P for t in original)==128
+     differences=[]
+     for v,u in zip(original,read("published_deployments"),strict=True):
+         assert set(v)==set(u) and all(v[k]==u[k] for k in u if k not in ("ratio","pct"))
+@@ -42,10 +76,16 @@ def main():
+         assert r[0]==float(v["ratio"]) and mean(r[1:])==float(u["ratio"])==float(t["confirmed"])
+         assert isclose(float(u["pct"]),100*(mean(r[1:])-1),abs_tol=1e-12)
+         d=float(u["pct"])-float(v["pct"])
+-        assert isclose(d,float(t["change_pp"]),abs_tol=1e-12) and d!=0
++        assert isclose(d,float(t["change_pp"]),abs_tol=1e-12) and (local or d!=0)
+         differences.append(abs(d))
+-    assert not a and not visits and len(differences)==105
+-    print("Checked 552 assignments, 105 displayed estimates revised, maximum difference",max(differences),"pp")
++    assert not a and not visits
++    if local:
++        assert len(differences)==sum(t["pr"] in P and t["eligible"]=="1" for t in original)
++        print("Checked 552 local assignments, 128 three-run estimates,",len(differences),
++              "eligible, max absolute screening-to-confirmation shift",max(differences,default=None),"pp")
++    else:
++        assert len(differences)==105
++        print("Checked 552 assignments, 105 displayed estimates revised, maximum difference",max(differences),"pp")
+ 
+ 
+ if __name__=="__main__":
+diff --git a/experiments/merge/check_retention.py b/experiments/merge/check_retention.py
+index 1cffcf5b..0347818d 100644
+--- a/experiments/merge/check_retention.py
++++ b/experiments/merge/check_retention.py
+@@ -40,7 +40,9 @@ def verify():
+     for t in cases:
+         if t["in_denominator"]=="1":
+             eligible[t["url"]].append(t)
+-    assert len(eligible)==125 and sum(map(len,eligible.values()))==1533
++    expected={t["url"]:int(t["held"]) for t in reader["load"]("change") if t["admitted"]=="1"}
++    assert len(reader["load"]("change"))==174
++    assert {url:len(rows) for url,rows in eligible.items()}==expected
+     path=reader["ROOT"]/"tables"/"retention_changes.csv"
+     with path.open() as f:
+         records=list(csv.DictReader(f))
+diff --git a/experiments/merge/check_rq.py b/experiments/merge/check_rq.py
+index 6ea703b7..2a761670 100644
+--- a/experiments/merge/check_rq.py
++++ b/experiments/merge/check_rq.py
+@@ -42,7 +42,8 @@ def change(x, y):
+ def panels():
+     source = {v["url"]: v for v in load("change_index")}
+     assert len(source) == 174
+-    assert sum(int(v["eligible"]) for v in source.values()) == 164
++    counts = {x["subset"]:x for x in load("frontier_counts")}
++    assert sum(int(v["eligible"]) for v in source.values()) == int(counts["inventory"]["eligible"])
+     selected = {k for k, v in source.items() if v["admitted"] == "1"}
+     base = {u: {} for u in selected}
+     for x in load("workload_index"):
+@@ -52,7 +53,8 @@ def panels():
+     points = {(x["url"], x["index"]): x for x in load("rq1_points")}
+     profiles = {x["url"]: x for x in load("rq1_profiles")}
+     inventory = {x["url"]: x for x in load("rq2_inventory")}
+-    assert set(base) == set(profiles) == set(inventory) == selected and len(base) == 125
++    assert set(base) == set(profiles) == set(inventory) == selected
++    assert len(base) == int(counts["inventory"]["admitted"])
+     orders, slow, axis, other = {}, {}, {}, {}
+     hist, labels = Counter(), Counter()
+     for u, batch in base.items():
+@@ -75,8 +77,9 @@ def panels():
+         other[u] = "unresolved" in tag.values()
+         assert len(slow[u]) == int(p["losses"]) == int(c["losses"])
+         assert int(p["gains"]) == list(tag.values()).count("gain")
+-        assert not slow[u] or "gain" in tag.values()
++        assert bool(slow[u]) == bool(int(c["confirmed"]))
+         assert max(ratio.values()) == float(p["confirmation_worst"])
++        assert isclose(float(p["span"]), max(ratio.values()) / min(ratio.values()))
+         assert min(ratio.values()) == float(p["confirmation_best"])
+         assert ratio[p["worst_id"]] == max(ratio.values())
+         assert delta[p["worst_id"]] == float(p["worst_delta_us"])
+@@ -94,14 +97,31 @@ def panels():
+             diff = change(json.loads(batch[i]["parameters"]), json.loads(batch[j]["parameters"]))
+             if diff and len(diff) == 1:
+                 axes += 1
+-                reversals += {tag[i], tag[j]} == {"loss", "gain"}
++                def gain(k):
++                    top = max(float(batch[k]["hi"+r]) for r in "12")
++                    return top < 1 / 1.1 if late else top <= 1 / 1.1
++                reversals += (tag[i] == "loss" and gain(j)) or (tag[j] == "loss" and gain(i))
+         assert axes == int(inventory[u]["single"])
+         assert reversals == int(inventory[u]["reversal"])
+         axis[u] = axes
+-    assert not points and labels == dict(loss=38, gain=910, not_loss=570, unresolved=15)
+-    assert sum(axis.values()) == 2143 and sum(bool(k) for k in axis.values()) == 116
+-    for flag, expected in [(False, (86, 909, 8, 16)), (True, (39, 624, 10, 22))]:
++    assert not points and sum(labels.values()) == int(counts["inventory"]["queries"])
++    assert labels["loss"] == int(counts["inventory"]["inputs"])
++    main, = [r for r in load("rq1_ranks") if r["lower_rank"] == "11"]
++    assert int(main["gains"]) == labels["gain"] and int(main["regressions"]) == labels["loss"]
++    full, = [r for r in load("rq1_robustness") if r["omit"] == "none"]
++    assert int(full["prs_with_loss"]) == sum(bool(v) for v in slow.values())
++    both = sum(bool(slow[u]) and int(t["gains"]) > 0 for u,t in profiles.items())
++    assert int(full.get("prs_with_both",full["prs_with_loss"])) == int(main["prs_with_both"]) == both
++    dim, = [r for r in load("rq2_dimensions") if r["scope"] == "all" and r["dimension"] == "any"]
++    assert sum(axis.values()) == int(dim["pairs"]) and sum(bool(k) for k in axis.values()) == int(dim["matched"])
++    for flag, sample in [(False, "early"), (True, "review")]:
++        expected = tuple(int(counts[sample][k]) for k in ("admitted", "queries", "harm", "inputs"))
+         assert tuple(hist[flag, k] for k in ("admitted", "n", "prs", "harm")) == expected
++    if not (BASE / "augment_fixed_panels.csv").exists():
++        assert len(base) == 125 and int(counts["inventory"]["eligible"]) == 164
++        assert labels == dict(loss=38, gain=910, not_loss=570, unresolved=15)
++        assert sum(axis.values()) == 2143 and sum(bool(k) for k in axis.values()) == 116
++        assert median(float(q["span"]) for u, q in profiles.items() if slow[u]) > 4.31
+     for g in load("rq1_guards"):
+         misses = others = unresolved = 0
+         for u, (gm, mx) in orders.items():
+@@ -116,7 +136,8 @@ def panels():
+         assert [misses, others, unresolved] == [int(g[k]) for k in ("missed", "blocked_other", "blocked_unresolved")]
+     # Exhaust the 65,536 subsets for each distinct number of positive positions.
+     dist = Counter(len(slow[u]) for u in base if source[u]["frame"] in "IJKLM")
+-    assert dist == {0: 29, 1: 3, 2: 3, 3: 3, 4: 1}
++    assert sum(dist.values()) == hist[True,"admitted"] and sum(dist.values())-dist[0] == hist[True,"prs"]
++    assert all(len(base[u]) == 16 for u in base if source[u]["frame"] in "IJKLM")
+     count, hits = Counter(), Counter()
+     for choice in range(1 << 16):
+         k = choice.bit_count()
+@@ -127,7 +148,9 @@ def panels():
+     assert len(keys) == 17
+     for k, t in enumerate(keys):
+         assert int(t["k"]) == k and Fraction(t["expected_exact"]) == Fraction(hits[k], count[k])
+-    assert median(float(q["span"]) for u, q in profiles.items() if slow[u]) > 4.31
++        assert int(t["prs"]) == hist[True,"admitted"] and int(t["known"]) == hist[True,"prs"]
++        assert float(t["known_fraction"]) == hits[k] / (count[k] * hist[True,"prs"])
++        assert float(t["all_fraction"]) == hits[k] / (count[k] * hist[True,"admitted"])
+     return sum(hist[f, "n"] for f in [False, True])
+ 
+ 
+@@ -175,8 +198,36 @@ def later():
+             assert int(x["one_gain"]) == valid
+             if valid:
+                 joined.append(p)
+-        assert (*[statuses[k] for k in ("flip", "excluded", "open")], len(with_control), len(joined),
+-                sum(k not in ("46170", "122970", "144679") for k in joined)) == exp
++        counts = {q["sample"]:q for q in keep("rq2_counts")}
++        observed = (*[statuses[k] for k in ("flip", "excluded", "open")], len(with_control), len(joined),
++                    sum(k not in ("46170", "122970", "144679") for k in joined))
++        assert observed == (*[int(counts["all"][k]) for k in ("flips", "excluded", "open",
++                           "flip_with_control", "to_gain")], int(counts["without_softmax_groupnorm"]["to_gain"]))
++        if not (BASE / "augment_fixed_panels.csv").exists():
++            assert observed == exp
++        if method == "ordinary":
++            check_origins(keep("later_grid_replication"))
++
++
++def check_origins(grid):
++    ledger = {v["url"]:v for v in load("intervention_ledger")}
++    changes = {r["url"]:r for r in load("change_index") if r["confirmed"] == "1"}
++    assert changes.keys() == ledger.keys()
++    current = {(r["frame"],r["pr"],r["index"]):r for r in load("workload_index")
++               if r["frame"] in "IJKLM" and r["in_denominator"] == r["confirmed"] == "1"}
++    original = {(q["frame"],q["pr"],q["loss"]):q for q in grid}
++    assert len(original) == len(grid) == 22
++    for url, row in ledger.items():
++        assert row["losses"] == changes[url]["losses"]
++        if row["frame"] not in "IJKLM":
++            continue
++        keys = {k for k, v in current.items() if v["url"] == url}
++        assert int(row["losses"]) == len(keys)
++        tested = [original[k] for k in keys if k in original]
++        assert int(row.get("grid_origins",row["losses"])) == len(tested)
++        assert int(row.get("grid_pairs",row["losses"])) == sum(
++            t["left"] == "loss" and t["right"] == "gain" for t in tested)
++        assert row["one_change"] == (str(sum(int(t["one_gain"]) for t in tested)) if tested else "")
+ 
+ 
+ if __name__ == "__main__":
+diff --git a/experiments/merge/check_tile.py b/experiments/merge/check_tile.py
+index 691b8860..cf9df0ed 100644
+--- a/experiments/merge/check_tile.py
++++ b/experiments/merge/check_tile.py
+@@ -89,10 +89,11 @@ def public():
+     dev=[t for t in data.values() if t["public"]]
+     held=[t for t in data.values() if not t["public"]]
+     assert sorted(t["public"] for t in dev)==list(range(1,19)) and len(held)==16
+-    assert all(t["upper"]<1 for t in dev) and sum(t["harmed"] for t in held)==4
++    faster=sum(t["upper"]<1 for t in dev)
++    harmed=sum(t["harmed"] for t in held)
+     speed=[1/geometric_mean(t["ratio"+str(r)] for t in dev) for r in RUNS]
+-    print("A. All 18 public inputs faster. Geomean speedups",*(round(x,4) for x in speed))
+-    print("   4/16 held regressions, indices",sorted(j for j,t in data.items() if t["harmed"]))
++    print(f"A. {faster}/18 public inputs faster. Geomean speedups",*(round(x,4) for x in speed))
++    print(f"   {harmed}/16 held regressions, indices",sorted(j for j,t in data.items() if t["harmed"]))
+     return data
+ 
+ 
+@@ -170,26 +171,30 @@ def deployment():
+     data={}
+     for i,b,n in sorted({key[:3] for key in requests}):
+         points=defaultdict(list)
++        stable=True
+         for r in RUNS:
+             t=requests[i,b,n,r]
+             assert set(t)==set(range(7))
+             if r:
+-                assert abs(median(v["aa"] for v in t.values())-1)<.01
++                stable &= abs(median(v["aa"] for v in t.values())-1)<.01
+                 for arm in ARMS:
+                     points[arm].append(interval7(v[arm] for v in t.values()))
+         for arm,bands in points.items():
+             lo=min(t[1] for t in bands)
+             hi=max(t[2] for t in bands)
+             ratio=median(t[0] for t in bands)
+-            assert lo>1.01 or .99<=lo<=hi<=1.01
+-            data[i,b,n,arm]=dict(ratio=ratio,lower=lo,upper=hi)
++            direction=("unstable" if not stable else "slower" if lo>1.01 else "faster" if hi<.99
++                       else "inside" if .99<=lo<=hi<=1.01 else "unresolved")
++            data[i,b,n,arm]=dict(ratio=ratio,lower=lo,upper=hi,stable=int(stable),direction=direction)
+         if i==10 and b==4 and n in WIDTHS:
+             print("C.",n,"T5 decoder, new/fix vs old (%)",
+                   *(round((data[i,b,n,k]["ratio"]-1)*100,4) for k in ARMS))
+     assert grids==Counter((r,n) for r in RUNS for n in WIDTHS)
+     assert len(requests)==3*32 and len(data)==2*32
+-    assert Counter(a for (*_,a),t in data.items() if t["lower"]>1.01)==Counter(new=4)
+-    print("   32 model settings, 4 slower before repair, all 32 within 1% after repair")
++    for arm in ARMS:
++        counts=Counter(t["direction"] for (*_,a),t in data.items() if a==arm)
++        assert sum(counts.values())==32
++        print("   32 model settings",arm,dict(counts))
+     return data
+ 
+ 
+@@ -197,7 +202,10 @@ def compare(measured,published):
+     assert measured.keys()<=published.keys()
+     for key,v in measured.items():
+         for col,a in v.items():
+-            assert isclose(a,float(published[key][col]),abs_tol=1e-12,rel_tol=1e-12),(key,col)
++            if col=="direction":
++                assert a==published[key][col],(key,col)
++            else:
++                assert isclose(a,float(published[key][col]),abs_tol=1e-12,rel_tol=1e-12),(key,col)
+ 
+ 
+ def main():
+diff --git a/experiments/merge/check_width.py b/experiments/merge/check_width.py
+index 99e64706..5be7a35b 100644
+--- a/experiments/merge/check_width.py
++++ b/experiments/merge/check_width.py
+@@ -70,7 +70,8 @@ def verify():
+     for t in load("workload_index"):
+         if t["in_denominator"]=="1" and t["frame"] in "IJKLM":
+             by_url[t["url"]].append((float(t["ratio0"]),t["confirmed"]=="1"))
+-    assert len(by_url)==39 and all(len(v)==16 for v in by_url.values())
++    expected={t["url"] for t in load("change_index") if t["frame"] in "IJKLM" and t["admitted"]=="1"}
++    assert set(by_url)==expected and by_url and all(len(v)==16 for v in by_url.values())
+     # A common binary scale makes scoring and ordering exact for these numbers.
+     scale=2**80
+     for cases in by_url.values():
+@@ -101,7 +102,7 @@ def verify():
+                         v[int(harm)]+=1
+                     elif harm:
+                         v[part]+=1
+-        assert len(scores)==39*mass
++        assert len(scores)==len(by_url)*mass
+         curve=list(steps(scores))
+         for rule,observed in stats.items():
+             row=info[k,rule]
+@@ -111,7 +112,7 @@ def verify():
+         if k in (2,8,16):
+             print("k", k, "mean misses", sum(stats["mean"][2:])/mass, "visible", stats["mean"][-1]/mass,
+                   "guarded misses", sum(stats["mean_guard"][2:])/mass)
+-    print("Verified 39 × 65,535 nonempty subsets and all 48 ordinary threshold bounds.")
++    print(f"Verified {len(by_url)} × 65,535 nonempty subsets and all 48 ordinary threshold bounds.")
+ 
+ 
+ if __name__=="__main__":
+diff --git a/experiments/merge/clean_code.py b/experiments/merge/clean_code.py
+index f89356d4..4cf6ac41 100644
+--- a/experiments/merge/clean_code.py
++++ b/experiments/merge/clean_code.py
+@@ -1,4 +1,4 @@
+-"""Check reproducibility of the host and SM80 text in the A build, without CUDA execution."""
++"""Check reproducibility of the host and SM90 text in the A build, without CUDA execution."""
+ from argparse import ArgumentParser
+ from collections import Counter
+ from hashlib import sha256
+@@ -63,7 +63,7 @@ def package(base,relative,empty_link_images=None):
+                 assert not list(sections(blob)), (so,arch)
+                 empty_link_images.append(i)
+                 continue
+-            assert arch==80,(so,arch)
++            assert arch==90,(so,arch)
+             for j,(name,code) in enumerate(sections(blob)):
+                 assert name.startswith(b".text") and len(code)%16==0
+                 outputs.append(dict(cubin=i,index=j,arch=arch,symbol=sha(name),text=sha(code),size=len(code)))
+@@ -110,7 +110,7 @@ def summarize(libs,parts,expected):
+         for r in (a,b):
+             seq=cells.pop((*key,r["arm"]),[])
+             assert len(seq)==int(r["sections"])
+-            assert all(c["arch"]=="80" and int(c["size"])%16==0 for c in seq)
++            assert all(c["arch"]=="90" and int(c["size"])%16==0 for c in seq)
+             assert len({(q["cubin"],q["index"]) for q in seq})==len(seq)
+             results.append(seq)
+         left,right=results
+diff --git a/experiments/merge/clock_design.py b/experiments/merge/clock_design.py
+index c4f891ff..5ea618a3 100644
+--- a/experiments/merge/clock_design.py
++++ b/experiments/merge/clock_design.py
+@@ -15,7 +15,7 @@ TRIALS=tuple(product(DELAYS,CALLS,ARMS))
+ ROUNDS=(0,1,2)
+ N=12
+ BLOCKS=5
+-CYCLES=66825000
++CYCLES=45375000
+ TASK="2wikimqa"
+ PRE=HERE/"attempts/clock_preflight"
+ FOLDER=RESULTS/"forward_clock"
+diff --git a/experiments/merge/cub_build.py b/experiments/merge/cub_build.py
+index fde1542b..0df84894 100644
+--- a/experiments/merge/cub_build.py
++++ b/experiments/merge/cub_build.py
+@@ -13,7 +13,7 @@ REPO = Path(os.environ.get("MERGE_DATA",CACHE.parent))/"cccl-research"
+ TIP = "88352debe9e15ef71628bf2006661a01b882f61f"
+ TOP = CACHE/"cccl"
+ FLAGS = ("-std=c++17", "-O3", "-DNDEBUG", "--expt-relaxed-constexpr", "--extended-lambda",
+-         "-gencode=arch=compute_80,code=sm_80", "-Xcompiler=-fPIC,-fvisibility=hidden",
++         "-gencode=arch=compute_90,code=sm_90", "-Xcompiler=-fPIC,-fvisibility=hidden",
+          "--cudart=shared", "--shared", "-Xlinker=-Bsymbolic")
+ PUBLIC = ("cub/cub","thrust/thrust","libcudacxx/include")
+ 
+diff --git a/experiments/merge/decode_history_check.py b/experiments/merge/decode_history_check.py
+index 88260933..4b410a8a 100644
+--- a/experiments/merge/decode_history_check.py
++++ b/experiments/merge/decode_history_check.py
+@@ -35,14 +35,19 @@ def arrays(t,c,sm,d2):
+     return q,refs
+ 
+ 
+-def launches(u,c,sm,a):
++def launches(u,c,sm,a,sm90):
+     cfg=geometry(c,sm,a)
+     layers=describe(c,sm)["layers"]
+     first,second=u["first"],u["second"]
+     assert first["grid"]==[c.batch,c.tiles,cfg["width"]]
+     assert first["stride"]==cfg["stride"] and not first["dynamic"]
+-    # Orientation use would require a different compilation target from the A100.
+-    assert not first["orientation"] and not second["orientation"]
++    # 5e64d2e1 and its fix use _v_tokens_last in stage 1 of grouped decode.
++    # The only cache dtypes in this design are bf16 (2 bytes) and fp8 (1).
++    cache=getattr(c,"cache","bf16")
++    assert cache in ("bf16","fp8")
++    orient=(sm90 and side(a) in ("orientation","fix") and not c.mla and c.batch==1
++            and (cache=="bf16" or c.dimensions[-1]>=256))
++    assert first["orientation"] is orient and second["orientation"] is False
+     assert second["grid"]==[c.batch,c.dimensions[0]]
+     assert second["stride"]==0 and int(second["dynamic"])==cfg["early"]
+     expected=dict(first=("_fwd_grouped_kernel_stage1",first),second=("_fwd_kernel_stage2",second))
+@@ -64,7 +69,7 @@ def launches(u,c,sm,a):
+     return cfg
+ 
+ 
+-def capture(z,c,sm,r,rng,d2,refs):
++def capture(z,c,sm,r,rng,d2,refs,sm90):
+     seq=list(ARMS)
+     rng.shuffle(seq)
+     assert z["order"]==seq
+@@ -74,7 +79,7 @@ def capture(z,c,sm,r,rng,d2,refs):
+     result=[]
+     for a in ARMS:
+         u=records[a]
+-        fields=launches(u,c,sm,a)
++        fields=launches(u,c,sm,a,sm90)
+         assert len(u["layers"])==len(refs)
+         if a!=side(a):
+             assert u["first"]==records[side(a)]["first"] and u["second"]==records[side(a)]["second"]
+@@ -154,6 +159,8 @@ def parse(folder,r,d2,preflight=False):
+     raw=data(folder/f"history-{r}.jsonl.gz")
+     env,config=raw[:2]
+     sm=config["sm"]
++    assert (env["gpu"],sm) in (("NVIDIA A100-SXM4-40GB",108),("NVIDIA H100 PCIe",114))
++    sm90=env["gpu"]=="NVIDIA H100 PCIe"
+     assert env["seed"]==seed(r) and config["kind"]=="configuration" and sm>0
+     assert (config["run"],config["smoke"])==(r,preflight)
+     assert not config["allow_tf32"] and tuple(config["arms"])==ARMS
+@@ -179,7 +186,7 @@ def parse(folder,r,d2,preflight=False):
+             key=c.batch,c.cache
+             value={k:v for k,v in note.items() if k!="splits"},refs
+             assert repeated.setdefault(key,value)==value
+-        record,ok=capture(z,c,sm,r,rng,d2[1],refs)
++        record,ok=capture(z,c,sm,r,rng,d2[1],refs,sm90)
+         ok=verify(pre,c,rng,"before") and ok
+         x=None
+         if ok and not preflight:
+diff --git a/experiments/merge/device_model.py b/experiments/merge/device_model.py
+index b3bbddc3..d568567f 100644
+--- a/experiments/merge/device_model.py
++++ b/experiments/merge/device_model.py
+@@ -1,4 +1,4 @@
+-"""Fill the later model and eight-call templates for A100 only."""
++"""Fill the later model and eight-call templates for the measured GPU."""
+ from dataclasses import asdict
+ from hashlib import sha256
+ 
+@@ -8,7 +8,7 @@ from .design import read
+ from .devices import fingerprint,extend,validate
+ from .graph_report import ROOT
+ from .later_contexts import menu
+-from .stats import write_csv
++from .devices import device_csv
+ 
+ PLANS={
+     "zoo_replay":("zoo_requests.csv","zoo_index.csv"),
+@@ -79,9 +79,9 @@ def main(folder=ROOT):
+     b=list(sequences(folder))
+     validate(a,314)
+     validate(b,324)
+-    write_csv(folder/"device_later_models.csv",a)
+-    write_csv(folder/"device_sequences.csv",b)
+-    print("A100",len(a),"additional models",len(b),"sequences")
++    board=device_csv(folder/"device_later_models.csv",a)
++    device_csv(folder/"device_sequences.csv",b)
++    print(board,len(a),"additional models",len(b),"sequences")
+ 
+ 
+ if __name__=="__main__":
+diff --git a/experiments/merge/device_panels.py b/experiments/merge/device_panels.py
+index fb35838c..d93534a0 100644
+--- a/experiments/merge/device_panels.py
++++ b/experiments/merge/device_panels.py
+@@ -1,11 +1,11 @@
+-"""Immutable workload keys for the additional A100 panels with unmeasured device fields."""
++"""Immutable workload keys for the additional panels with unmeasured device fields."""
+ from collections import Counter
+ 
+ from .devices import fingerprint,extend,validate
+ from .build import HERE
+ from .design import read
+ from .graph_report import ROOT
+-from .stats import write_csv
++from .devices import device_csv
+ from .greedy_plan import KEYS,PR,documents,PHASES
+ 
+ COUNT={"framework":1800,"neighbors":4910,"light":1224,"greedy":210}
+@@ -99,7 +99,7 @@ def main(folder=ROOT):
+         grid=list(func(folder,base))
+         validate(grid,COUNT[name])
+         assert sum(q["primary"] for q in grid)==dict(framework=900,neighbors=2455,light=408,greedy=30)[name]
+-        write_csv(folder/("device_"+name+".csv"),grid)
++        device_csv(folder/("device_"+name+".csv"),grid)
+         print(name,len(grid),Counter(t["phase"] for t in grid))
+ 
+ 
+diff --git a/experiments/merge/device_review.py b/experiments/merge/device_review.py
+index 817e2efd..62905e12 100644
+--- a/experiments/merge/device_review.py
++++ b/experiments/merge/device_review.py
+@@ -1,8 +1,8 @@
+ """Cross-device keys for the full second sampling frame, including non-admissions."""
+ from collections import defaultdict
+ 
+-from .devices import extend,fingerprint,validate
+-from .frontier import HERE,PRIMARY,ROOT,TARGETS,read,write_csv
++from .devices import extend,fingerprint,validate,device_csv
++from .frontier import HERE,PRIMARY,ROOT,TARGETS,read
+ from .landing import selected
+ 
+ 
+@@ -49,8 +49,8 @@ def main(folder=ROOT):
+     items=list(grid(folder,read(folder/"frontier_inventory.csv")))
+     validate(items,884)
+     assert len({r["url"] for r in items})==52
+-    write_csv(folder/"device_review.csv",items)
+-    print("A100",len(items),"later anchor and query rows",sum(int(t["a100_valid"]) for t in items),"valid")
++    board=device_csv(folder/"device_review.csv",items)
++    print(board,len(items),"later anchor and query rows",sum(int(t["a100_valid"]) for t in items),"valid")
+ 
+ 
+ if __name__=="__main__":
+diff --git a/experiments/merge/devices.py b/experiments/merge/devices.py
+index 34bc7214..9018c31b 100644
+--- a/experiments/merge/devices.py
++++ b/experiments/merge/devices.py
+@@ -1,4 +1,5 @@
+-"""Populate the common A100 device templates, leaving future measurements empty."""
++"""Use the original in-memory template and label exports with the measured GPU."""
++import gzip
+ from hashlib import sha256
+ import json
+ from .build import HERE
+@@ -70,15 +71,32 @@ def validate(rows,n):
+     assert all(v=="" for row in rows for k,v in row.items() if any(k.startswith(tag+"_") for tag in FUTURE))
+ 
+ 
++def device_csv(path,rows):
++    # The pairing code needs extend()'s original A100 schema internally.
++    # A standalone CSV must identify the actual source, even before the join.
++    parent=path.parent.parent
++    source=next(p for arm in ("cohort","ggml","framework","mix")
++                for p in sorted((parent/arm).glob("*.jsonl.gz")))
++    with gzip.open(source,"rt") as stream:
++        record=json.loads(next(stream))
++    assert record["kind"]=="env" and record["gpu"] in ("NVIDIA A100-SXM4-40GB","NVIDIA H100 PCIe")
++    if record["gpu"]=="NVIDIA H100 PCIe":
++        labels={k:"h100_pcie_"+k[5:] for k in rows[0] if k.startswith("a100_")}
++        assert "a100_valid" in labels and not set(labels.values())&rows[0].keys()
++        rows=[{labels.get(k,k):v for k,v in row.items()} for row in rows]
++    write_csv(path,rows)
++    return record["gpu"]
++
++
+ def main(folder=ROOT):
+     kernels=[*grid(folder),*grid(folder,True)]
+     workloads=list(models(folder))
+     validate(kernels,1483)
+     validate(workloads,281)
+     assert len({r["url"] for r in kernels})==122
+-    write_csv(folder/"device_kernels.csv",kernels)
+-    write_csv(folder/"device_models.csv",workloads)
+-    print("A100",len(kernels),"planned input rows",len(workloads),"primary model settings")
++    board=device_csv(folder/"device_kernels.csv",kernels)
++    device_csv(folder/"device_models.csv",workloads)
++    print(board,len(kernels),"planned input rows",len(workloads),"primary model settings")
+ 
+ 
+ if __name__=="__main__":
+diff --git a/experiments/merge/env.sh b/experiments/merge/env.sh
+index 0c30da00..26e980c4 100644
+--- a/experiments/merge/env.sh
++++ b/experiments/merge/env.sh
+@@ -10,7 +10,8 @@ export PYTHONPATH="$PWD:$MERGE_DATA/ffi:$MERGE_DATA/addons:$PILOT_DATA/vision/de
+ export OMP_NUM_THREADS=2 OPENBLAS_NUM_THREADS=1 NUMEXPR_NUM_THREADS=1
+ export TORCHINDUCTOR_COMPILE_THREADS=4 MAX_JOBS=4
+ export TRITON_CACHE_DIR="$MERGE_CACHE/triton" TORCHINDUCTOR_CACHE_DIR="$MERGE_CACHE/inductor"
+-export TORCH_CUDA_ARCH_LIST=8.0
++export TORCH_CUDA_ARCH_LIST=9.0
++export ORT_ARCH=90 ATEN_ARCH=90 GGML_ARCH=90 FRAMEWORK_ARCH=90
+ export GEMS_VENDOR=nvidia HF_HUB_OFFLINE=1 TOKENIZERS_PARALLELISM=false
+ export CPATH="$(python -c 'import sysconfig; print(sysconfig.get_path("purelib"))')/tilelang/3rdparty/cutlass/include"
+ unset CUDA_LAUNCH_BLOCKING
+diff --git a/experiments/merge/flash_tiles.py b/experiments/merge/flash_tiles.py
+index d48d1efb..1ef54fb2 100644
+--- a/experiments/merge/flash_tiles.py
++++ b/experiments/merge/flash_tiles.py
+@@ -1,4 +1,4 @@
+-"""M2a. Same-shape launch intervention for the SM80 prefill optimization."""
++"""M2a. Same-shape launch intervention for the SM90 prefill optimization."""
+ from argparse import ArgumentParser
+ from functools import partial
+ from hashlib import sha256
+@@ -28,11 +28,11 @@ def get_functions():
+     for key,(bn,w,s) in ARM.items():
+         if key not in funcs:
+             env=n.__globals__.copy()
+-            env["_kernel_meta_sm8x"]=lambda d,shared,b=bn,v=w,t=s:(128,b,v,t)
++            env["_kernel_meta_sm9x"]=lambda d,shared,b=bn,v=w,t=s:(128,b,v,t)
+             funcs[key]=FunctionType(n.__code__,env,n.__name__,n.__defaults__,n.__closure__)
+     for key,f in funcs.items():
+         for d in (64,128):
+-            original=f.__globals__["_kernel_meta_sm8x"]
++            original=f.__globals__["_kernel_meta_sm9x"]
+             m,b,w,s=original(d) if f is o else original(d,False)
+             assert (min(m,128),b,w,s)==(128,*ARM[key])
+     return {k:z[0] for k,z in loaded.items()},funcs
+diff --git a/experiments/merge/flash_tiles_design.py b/experiments/merge/flash_tiles_design.py
+index efb3c2e6..e9836037 100644
+--- a/experiments/merge/flash_tiles_design.py
++++ b/experiments/merge/flash_tiles_design.py
+@@ -14,12 +14,13 @@ FOCUS=(1,2,31,32,33,62,63,64,65,66,96,126,127,128,129,130,191,192,193,255,256,25
+ EDGE=(1,63,64,65,127,128,129,192,193,256,512,4096)
+ STEPS=((63,64),(64,65),(65,66),(127,128),(128,129),(129,130),
+        (191,192),(192,193),(255,256),(256,257))
+-ARM={"old":(64,4,4),"aa":(64,4,4),"pipe":(64,4,3),"warp":(64,8,4),
++# SM90 uses 8 warps in the actual parent. Keep all six unique configurations.
++ARM={"old":(64,8,4),"aa":(64,8,4),"pipe":(64,4,3),"warp":(64,4,4),
+      "narrow":(64,8,3),"wide":(128,4,3),"new":(128,8,3)}
+ # Letters in a contrast always refer to the endpoints, numerator last.
+-COMPARE=(("old","aa"),("old","new"),("old","pipe"),("old","warp"),
+-         ("pipe","narrow"),("warp","narrow"),("pipe","wide"),
+-         ("wide","new"),("narrow","new"),("old","narrow"))
++COMPARE=(("old","aa"),("old","new"),("warp","pipe"),("warp","old"),
++         ("pipe","narrow"),("old","narrow"),("pipe","wide"),
++         ("wide","new"),("narrow","new"),("warp","narrow"))
+ BLOCKS=31
+ PHASES={"single":1,"series":8}
+ PAD=64
+diff --git a/experiments/merge/fw_budgets.py b/experiments/merge/fw_budgets.py
+index 904bb72c..37c7efff 100644
+--- a/experiments/merge/fw_budgets.py
++++ b/experiments/merge/fw_budgets.py
+@@ -159,7 +159,9 @@ def details(folder):
+     baselines={(int(x["pr"]),x["policy"],int(x["budget"])):x for x in read(folder/"framework_strategy.csv")
+                if x["phase"]=="graph"}
+     locked={k[0] for k in baselines}
+-    assert len(locked)==22
++    population=read(folder/"framework_changes.csv")
++    assert locked=={int(x["pr"]) for x in population if x["phase"]=="graph" and int(x["primary"])}
++    assert set(baselines)=={(p,policy,k) for p in locked for policy in ORDERS for k in BUDGETS}
+     for name,phases in (("framework",("graph",)),("burst",("cold","repeat","eight"))):
+         pool=read(folder/f"{name}_inputs.csv")
+         frame=read(folder/f"{name}_changes.csv")
+@@ -167,7 +169,17 @@ def details(folder):
+         for phase in phases:
+             fresh={int(x["pr"]) for x in frame if x["phase"]==phase and int(x["primary"])}
+             every={int(x["pr"]) for x in public if x["phase"]==phase and x["kind"]=="pair" and int(x["every"])}
+-            assert len(every)==6
++            # Reconstruct the public all-examples gate on this board and phase.
++            screened=set()
++            for x in public:
++                if x["phase"]!=phase or x["kind"]!="pair":
++                    continue
++                pr=int(x["pr"])
++                examples=[q for q in pool if q["phase"]==phase and int(q["pr"])==pr and int(q["public"])]
++                assert len(examples)==int(x["examples"])>0
++                if int(x["complete"]) and all(float(q["ratio0"])<=1/1.10 for q in examples):
++                    screened.add(pr)
++            assert every==screened
+             groups=by([x for x in pool if x["phase"]==phase and int(x["core"])],("pr",))
+             for p in sorted(locked|fresh|every):
+                 seq=groups[str(p),]
+diff --git a/experiments/merge/fw_lineage.py b/experiments/merge/fw_lineage.py
+index f6256c5f..859d15f1 100644
+--- a/experiments/merge/fw_lineage.py
++++ b/experiments/merge/fw_lineage.py
+@@ -165,7 +165,7 @@ def verify_objects(tag,table,parts,base,candidate):
+         assert len(a)==int(x["sections"])
+         assert len({(s["cubin"],s["index"]) for s in a})==len(a)
+         for s in a:
+-            assert s["arch"]==base["arch"]=="80" and int(s["size"])>0 and int(s["size"])%16==0
++            assert s["arch"]==base["arch"]=="90" and int(s["size"])>0 and int(s["size"])%16==0
+             valid_hex(s["symbol"],64)
+             valid_hex(s["text"],64)
+         h[arm]=(x["host_size"],x["host"])
+@@ -184,7 +184,7 @@ def verify_objects(tag,table,parts,base,candidate):
+     return dict(pr=tag[0],side=tag[1],**out)
+ 
+ 
+-def compare(root=HERE):
++def compare(root=RESULTS):
+     raw=read(root/INPUT)
+     objs=read(root/ELF)
+     table={(int(x["pr"]),x["side"],x["arm"]):x for x in objs}
+diff --git a/experiments/merge/host_build.py b/experiments/merge/host_build.py
+index 666ed968..b5bf76c6 100644
+--- a/experiments/merge/host_build.py
++++ b/experiments/merge/host_build.py
+@@ -55,7 +55,7 @@ def check_default(content):
+     root = TEMP/"minimal"
+     root.mkdir(exist_ok=True, parents=True)
+     (root/"CMakeLists.txt").write_text('cmake_minimum_required(VERSION 3.25)\nproject(check LANGUAGES CUDA)\n')
+-    out("cmake", "-S", root, "-B", root/"test", "-DCMAKE_CUDA_ARCHITECTURES=80",
++    out("cmake", "-S", root, "-B", root/"test", "-DCMAKE_CUDA_ARCHITECTURES=90",
+         "-DCMAKE_BUILD_TYPE="+default, "-DCMAKE_CUDA_COMPILER="+str(Path(os.environ["CUDA_HOME"])/"bin/nvcc"))
+     flags, = [x.partition("=")[2].strip() for x in (root/"test/CMakeCache.txt").read_text().splitlines()
+               if x.startswith("CMAKE_CUDA_FLAGS_RELEASE:STRING=")]
+@@ -79,7 +79,7 @@ def bits():
+     for label, name in BINS.items():
+         root = CACHE/"ext/8/TORCH_EXTENSIONS_DIR"/name
+         flags, = [ln for ln in (root/"build.ninja").read_text().splitlines() if ln.startswith("cuda_cflags = ")]
+-        assert "-O3" in flags.split() and "compute_80,code=sm_80" in flags
++        assert "-O3" in flags.split() and "compute_90,code=sm_90" in flags
+         so = root/(name+".so")
+         cu = root/"cuda.cu"
+         assert functions(cu.read_text()) == task
+diff --git a/experiments/merge/interventions.py b/experiments/merge/interventions.py
+index 7cdbdfab..b66087ae 100644
+--- a/experiments/merge/interventions.py
++++ b/experiments/merge/interventions.py
+@@ -5,7 +5,7 @@ import json
+ from math import isclose, isfinite
+ from statistics import median
+ 
+-from .build import RESULTS
++from .build import HERE, RESULTS
+ from .stats import data, interval, lower_rank, write_csv
+ 
+ # raw subfolder, process name, timed mode, interventions on the new side
+@@ -240,7 +240,8 @@ def estimates(data):
+ 
+ def held():
+     changes = {q["url"]:q for q in read("change_index") if q["confirmed"] == "1"}
+-    assert len(changes) == 18 and len({t["pr"] for t in changes.values()}) == 18
++    assert len(changes) == len({t["pr"] for t in changes.values()})
++    assert all(t["admitted"] == "1" and int(t["losses"]) > 0 for t in changes.values())
+     for t in read("workload_index"):
+         if t["in_denominator"] == "1" and t["url"] in changes:
+             assert t["frame"] == changes[t["url"]]["frame"]
+@@ -290,8 +291,10 @@ def coverage(entries):
+         if t["panel"] == "held" and t["unique"]:
+             by_case[t["method"], t["pr"], int(t["original"])].append(t)
+     records = [t for t in held() if t["frame"] in LATER]
+-    assert len(records) == 160 and len({t["url"] for t in records}) == 10
+-    assert sum(t["confirmed"] == "1" for t in records) == 22
++    changes = {t["url"]: t for t in read("change_index") if t["frame"] in LATER and t["confirmed"] == "1"}
++    assert Counter(t["url"] for t in records) == Counter({u:16 for u in changes})
++    assert Counter(t["url"] for t in records if t["confirmed"] == "1") == Counter(
++        {u:int(t["losses"]) for u, t in changes.items()})
+     for method in ("ordinary", "joint"):
+         for t in records:
+             pr, i, original = int(t["pr"]), int(t["index"]), origin(t)
+@@ -310,23 +313,46 @@ def coverage(entries):
+     assert not by_case
+ 
+ 
++def grid_matches(status):
++    """The frozen I–M grid tests A100 loss positions. Match only identical held inputs."""
++    with (HERE / "later_grid_inputs.csv").open(encoding="utf-8") as f:
++        original = {(t["frame"], int(t["pr"]), int(t["index"])):t for t in csv.DictReader(f) if t["loss"]=="1"}
++    newgrid = [q for q in read("later_grid_replication") if q["method"]=="ordinary" and q["primary"]=="1"]
++    frozen = {(q["frame"], int(q["pr"]), int(q["loss"])):q for q in newgrid}
++    assert len(newgrid) == len(frozen) == 22 and original.keys() == frozen.keys()
++    assert all(int(q["pair"]) == (q["left"]=="loss" and q["right"]=="gain") for q in newgrid)
++    current = {(t["frame"], int(t["pr"]), int(t["index"])):t for t in held()
++               if t["frame"] in LATER and t["confirmed"]=="1"}
++    assert {(q["url"],q["original"]) for q in status if q["method"]=="ordinary" and q["source"]=="loss"} == {
++        (q["url"],int(q["index"])) for q in current.values()}
++    overlap = {}
++    for k, t in current.items():
++        if k in frozen:
++            ref = original[k]
++            assert t["url"] == ref["url"] and t["phase"] == ref["phase"]
++            assert encode(json.loads(t["parameters"])) == encode(json.loads(ref["parameters"]))
++            overlap[k] = frozen[k]
++    return overlap, current.keys() != frozen.keys() or any(t["pair"]!="1" for t in newgrid)
++
++
+ def crosswalk(status, summary):
+     all_models = list(read("model_settings"))
+-    newgrid = [q for q in read("later_grid_replication") if q["method"]=="ordinary" and q["primary"]=="1"]
+-    assert len(newgrid) == 22
++    matched, shifted = grid_matches(status)
+     for t in read("change_index"):
+         if t["confirmed"] != "1":
+             continue
+         pr = int(t["pr"])
+         models = [q for q in all_models if q["url"] == t["url"]]
+         usable = [q for q in models if q["status"]=="eligible"]
+-        grid = [q for q in newgrid if int(q["pr"]) == pr]
++        grid = [q for (frame, p, _), q in matched.items() if frame == t["frame"] and p == pr]
+         fields = {k:t[k] for k in ("frame","pr","url","repository","op","source_level","review_basis",
+                                      "speed0","held","losses","joint","git_restored","public_admitted")}
+         rows = [r for r in status if r["pr"] == pr and r["source"] == "loss"]
+         if t["frame"] in LATER:
+-            assert len(grid) == int(t["losses"]) and all(q["pair"]=="1" for q in grid)
+-            fields.update(one_change=sum(int(q["one_gain"]) for q in grid),
++            assert len(grid) <= int(t["losses"]) == sum(q["method"]=="ordinary" for q in rows)
++            if shifted:
++                fields.update(grid_origins=len(grid), grid_pairs=sum(int(q["pair"]) for q in grid))
++            fields.update(one_change=sum(int(q["one_gain"]) for q in grid) if grid else "",
+                           matched=sum(bool(q["arms"]) for q in rows if q["method"]=="ordinary"))
+             if pr in TRIALS:
+                 for method in ("ordinary", "joint"):
+@@ -354,7 +380,7 @@ def main():
+     summary = list(inventory(effects))
+     status = list(coverage(effects))
+     ledger = list(crosswalk(status, summary))
+-    assert len(ledger) == 18 and len(summary) == 80
++    assert len(ledger) == sum(t["confirmed"]=="1" for t in read("change_index")) and len(summary) == 80
+     for name, items in (("catalog",catalog_rows), ("effects",effects), ("summary",summary),
+                         ("coverage",status), ("ledger",ledger)):
+         write_csv(RESULTS / "tables" / f"intervention_{name}.csv", items)
+diff --git a/experiments/merge/kv_git.py b/experiments/merge/kv_git.py
+index 6b84deac..eb90d334 100644
+--- a/experiments/merge/kv_git.py
++++ b/experiments/merge/kv_git.py
+@@ -43,7 +43,7 @@ class Git:
+             m = namespace(name, DIR/"pinned")
+             vars(m).update(items)
+         if cpu:
+-            cap, sms = (8, 0), 108
++            cap, sms = (9, 0), 114
+         else:
+             cap = torch.cuda.get_device_capability()
+             sms = torch.cuda.get_device_properties(0).multi_processor_count
+diff --git a/experiments/merge/later_grid_plan.py b/experiments/merge/later_grid_plan.py
+index e71ee596..fd7716c0 100644
+--- a/experiments/merge/later_grid_plan.py
++++ b/experiments/merge/later_grid_plan.py
+@@ -197,7 +197,7 @@ if __name__=="__main__":
+     parser=ArgumentParser()
+     parser.add_argument("--freeze",action="store_true")
+     cli=parser.parse_args()
+-    rows=extract(RESULTS/"tables")
++    rows=extract(HERE/"reference/a100_grid")
+     if cli.freeze:
+         assert not INPUT.exists()
+         write_csv(INPUT,rows)
+diff --git a/experiments/merge/later_grid_report.py b/experiments/merge/later_grid_report.py
+index 0a374c75..4fdd88c4 100644
+--- a/experiments/merge/later_grid_report.py
++++ b/experiments/merge/later_grid_report.py
+@@ -234,7 +234,7 @@ def table(results):
+ 
+ def main(root=RESULTS):
+     dest=root/"tables"
+-    assert extract(dest)==read(INPUT)
++    assert extract(INPUT.parent/"reference/a100_grid")==read(INPUT)
+     original=prior()
+     assert len(original)==22 and len({p for (p,i),g in original.items() if g})==5
+     design,membership,cells=plans()
+diff --git a/experiments/merge/later_lineage_ggml.py b/experiments/merge/later_lineage_ggml.py
+index d50e72e2..af5479ec 100644
+--- a/experiments/merge/later_lineage_ggml.py
++++ b/experiments/merge/later_lineage_ggml.py
+@@ -40,10 +40,10 @@ def text(path):
+                        check=True,cwd=tmp,stdout=subprocess.PIPE,stderr=subprocess.STDOUT)
+         for i,lib in enumerate(sorted(Path(tmp).glob("*.cubin"))):
+             blob=lib.read_bytes()
+-            assert int.from_bytes(blob[18:20],"little")==190 and blob[48]==80
++            assert int.from_bytes(blob[18:20],"little")==190 and blob[48]==90
+             for j,(name,code) in enumerate(sections(blob)):
+                 assert name.startswith(b".text") and len(code)%16==0
+-                outputs.append(dict(cubin=i,index=j,arch=80,symbol=sha256(name).hexdigest(),
++                outputs.append(dict(cubin=i,index=j,arch=90,symbol=sha256(name).hexdigest(),
+                                     text=sha256(code).hexdigest(),size=len(code)))
+     assert outputs
+     return dict(host=sha(compact(h)),binary=sha256(raw).hexdigest(),size=len(raw),sections=len(outputs)),outputs
+@@ -52,7 +52,7 @@ def text(path):
+ def commands(root,ref):
+     from .ggml_build import INCLUDE,CCCL
+     pr=int(ref["pr"])
+-    assert ref["cccl"]==CCCL and ref["arch"]=="80"
++    assert ref["cccl"]==CCCL and ref["arch"]=="90"
+     assert git(INCLUDE,"rev-parse","HEAD").decode().strip()==CCCL
+     assert not git(INCLUDE,"status","--porcelain")
+     names=["ggml-cuda",*units(ref["operation"])]
+@@ -127,7 +127,7 @@ def collect(target):
+         print(name.name,len(values))
+ 
+ 
+-def verify_text(root=HERE):
++def verify_text(root=RESULTS):
+     refs={(t["pr"],t["side"]):t for t in read(RESULTS/"ggml_build.csv")}
+     observed=read(root/RECORD.name)
+     index={(x["pr"],x["side"],x["unit"],x["arm"]):x for x in observed}
+@@ -135,7 +135,7 @@ def verify_text(root=HERE):
+     parts={}
+     for s in read(root/CHUNKS.name):
+         k=(s["pr"],s["side"],s["unit"],s["arm"])
+-        assert s["op"]==index[k]["op"] and s["arch"]=="80"
++        assert s["op"]==index[k]["op"] and s["arch"]=="90"
+         assert all(len(s[f])==64 for f in ("symbol","text")) and int(s["size"])>0 and int(s["size"])%16==0
+         parts.setdefault(k,[]).append(s)
+     out=[]
+diff --git a/experiments/merge/later_lineage_text.py b/experiments/merge/later_lineage_text.py
+index e76ed1dc..f736e455 100644
+--- a/experiments/merge/later_lineage_text.py
++++ b/experiments/merge/later_lineage_text.py
+@@ -5,7 +5,7 @@ import json
+ from pathlib import Path
+ import subprocess
+ from tempfile import TemporaryDirectory
+-from .build import HERE
++from .build import HERE,RESULTS
+ from .clean_code import package
+ from .design import read
+ from .graph_report import ROOT
+@@ -21,7 +21,7 @@ MIRROR={"old":"ancestor","new":"head"}
+ def rebuild(clones,t,r,ref,dest,add_padding=False):
+     from . import ort_build,lanes_build,lanes_extract
+     mod=ort_build if r["frame"]=="J" else lanes_build
+-    assert mod.TARGET==ref["arch"]=="80" and sha("\n".join(mod.FLAGS))==ref["command"]
++    assert mod.TARGET==ref["arch"]=="90" and sha("\n".join(mod.FLAGS))==ref["command"]
+     repo={"J":"onnxruntime","L":"pytorch"}[r["frame"]]
+     raw={k:git(clones/repo,"cat-file","blob",h) for k,h in json.loads(r["files"]).items()}
+     p=int(t["pr"])
+@@ -121,11 +121,11 @@ def padded(clones,folder):
+     print(len(output),"padded sections")
+ 
+ 
+-def verify_objects(root=HERE):
++def verify_objects(root=RESULTS):
+     from .fw_lineage import verify_objects as verify_code
+     archived=manifests()
+-    sources={(t["pr"],t["role"]):t for t in read(root/BINDINGS.name)}
+-    assert {t["pr"] for t in compare(root/PIN.name,root/BINDINGS.name)
++    sources={(t["pr"],t["role"]):t for t in read(BINDINGS)}
++    assert {t["pr"] for t in compare(PIN,BINDINGS)
+             if t["frame"] in "JKL" and not t["generated"]}==TARGETS
+     objs=read(root/OBJECTS.name)
+     tables={(int(q["pr"]),q["side"],q["arm"]):q for q in objs}
+@@ -151,8 +151,8 @@ def verify_objects(root=HERE):
+     return out
+ 
+ 
+-def verify_pad(root=HERE):
+-    bindings={(t["pr"],t["role"]):t for t in read(root/BINDINGS.name)}
++def verify_pad(root=RESULTS):
++    bindings={(t["pr"],t["role"]):t for t in read(BINDINGS)}
+     objs=read(root/OBJECTS.name)
+     sections=read(root/SECTIONS.name)
+     padding=read(root/"later_lineage_padding.csv")
+diff --git a/experiments/merge/light_clock_design.py b/experiments/merge/light_clock_design.py
+index ddf201d5..5aa4702c 100644
+--- a/experiments/merge/light_clock_design.py
++++ b/experiments/merge/light_clock_design.py
+@@ -11,7 +11,7 @@ CONDITIONS=("wall","write","event","lead")
+ READOUTS=("wall","return","write","write_return","event","lead")
+ TESTS=dict(new=("new",("old","aa")),pool=("pool",("old","aa")),bound=("bound",("old","aa")),
+            graph=("g_new",("g_old","g_aa")),buffers=("pool",("new",)),prepare=("bound",("pool",)))
+-CYCLES=3645000
++CYCLES=2475000
+ BLOCKS=31
+ RANK=lower_rank(BLOCKS,141*6*6*2*2*2*2)
+ assert RANK==3
+diff --git a/experiments/merge/lm.py b/experiments/merge/lm.py
+index e90418cb..a41c8101 100644
+--- a/experiments/merge/lm.py
++++ b/experiments/merge/lm.py
+@@ -92,7 +92,7 @@ def main(args):
+     with session(args.out/f"{p}-{r}.jsonl.gz",seed(p,r),[HERE/f for f in FILES]) as run:
+         cases=sequence(p,r)
+         device=torch.cuda.get_device_properties(0)
+-        assert device.multi_processor_count==SM
++        assert device.multi_processor_count==114 and device.major==9 and device.minor==0
+         run.write("configuration",pr=p,run=r,smoke=args.smoke,tip=TIP,builds=ledger,tol=TOL,
+                   sm=device.multi_processor_count,arch=[device.major,device.minor])
+         failed=[]
+diff --git a/experiments/merge/lm_check.py b/experiments/merge/lm_check.py
+index 475611ac..1b067589 100644
+--- a/experiments/merge/lm_check.py
++++ b/experiments/merge/lm_check.py
+@@ -9,7 +9,7 @@ from .build import HERE
+ from .design import read
+ from .ggml_report import elapsed
+ from .graph_report import by
+-from .lm_design import ARMS,PHASES,SM,cdiv,draw,grid,parts,power,restore,rms_plan,seed,sequence,verify
++from .lm_design import ARMS,PHASES,cdiv,draw,grid,parts,power,restore,rms_plan,seed,sequence,verify
+ from .lm_extract import LEDGER,ENDPOINTS
+ from .lm_frame import OPS,SIDES,TIP,digest,revisions
+ from .stats import bound,data,pair
+@@ -51,7 +51,7 @@ def identify(q,side,cmds):
+     extra={}
+     if op=="rms":
+         z=pick("rms_norm_kernel")
+-        blocks,warps,stages=rms_plan(p,x,new)
++        blocks,warps,stages=rms_plan(p,x,new,sm=114)
+         extra.update(stages=stages)
+         assert z["grid"]==[blocks,1,1] and z["block"]==[warps*32,1,1]
+         assert ("add_" in z["kernel"])==(bool(x.residual) or (new and p==4153))
+@@ -70,18 +70,24 @@ def identify(q,side,cmds):
+     elif op=="decode":
+         z=pick("_fwd_grouped_split_kernel")
+         xt=pick("_reduce_split_kernel")
+-        blocks,k=parts(x)
++        blocks,k=parts(x,sm=114)
+         assert z["grid"]==[blocks,k if new else 4,b]
+         assert xt["grid"]==[b,x.h,1]
+         extra.update(split=z["grid"][1])
+     elif op=="prefill":
+         z=pick("_flash_prefill_fwd_kernel")
+         dk=1<<(x.dim.bit_length()-1)
+-        bm=min(128,max(16,16384//dk))
++        # LMDeploy #3465, _kernel_meta_sm9x on both pinned revisions.
++        assert dk in (32,64,128,256)  # shared_kv only changes BM for dk >= 512
++        if new:
++            bm,bn,warps,stages=128,128 if dk<=128 else 64,8,3 if dk<=128 else 2
++        else:
++            stages=min(4,max(2,768//dk))
++            bm=min(128,max(16,16384//dk))
++            bn,warps=128 if stages==2 else 64,4 if stages==3 else 8
+         assert z["grid"]==[cdiv(max(x.q),bm),x.h,b]
+-        assert z["block"]==[256 if new else 128,1,1]
+-        extra.update(bm=bm,bn=bm if new else 32 if dk==256 else 64,
+-                     stages=(3 if dk<=128 else 2) if new else min(4,max(2,768//dk)))
++        assert z["block"]==[warps*32,1,1]
++        extra.update(bm=bm,bn=bn,stages=stages)
+     elif op=="fill":
+         z=pick("_fill_kv_cache_quant_kernel")
+         pages=1 if max(x.q)==1 else cdiv(max(x.q),x.page)+1
+@@ -170,7 +176,7 @@ def parse(file,p,r,builds,records,nodes,checks,smoke=False):
+     info=raw[1]
+     assert info["kind"]=="configuration" and (info["pr"],info["run"],info["smoke"])==(p,r,smoke)
+     assert info["builds"]==builds[p] and info["tip"]==TIP
+-    assert info["tol"]==LIMITS and (info["sm"],info["arch"])==(SM,[8,0])
++    assert info["tol"]==LIMITS and (info["sm"],info["arch"])==(114,[9,0])
+     assert raw[-2]["kind"]=="complete" and raw[-2]["n"]==len(grid(p))
+     groups=by(raw[2:-2],("position",))
+     assert list(groups)==[(i,) for i in range(len(grid(p)))]
+diff --git a/experiments/merge/lm_design.py b/experiments/merge/lm_design.py
+index 1ddc97e2..90622fda 100644
+--- a/experiments/merge/lm_design.py
++++ b/experiments/merge/lm_design.py
+@@ -185,20 +185,20 @@ def power(n):
+     return 1<<(n-1).bit_length()
+ 
+ 
+-def parts(x):
++def parts(x,sm=SM):
+     groups=x.h//x.kv
+     blocks=cdiv(x.h,min(max(16,min(x.page,power(groups))),groups))
+-    work=cdiv(SM*8//blocks,power(len(x.q)))
++    work=cdiv(sm*8//blocks,power(len(x.q)))
+     return blocks,max(4,min(64,1<<(work.bit_length()-1)))
+ 
+ 
+-def rms_plan(p,x,after):
++def rms_plan(p,x,after,sm=SM):
+     n=sum(x.q)*x.h
+     if p==3814 and not after:
+         return n,4,2
+     latest=p==4153 and after
+     warps=min(cdiv(power(x.dim),2048 if latest else 128),4)
+-    limit=SM*min(32,64//warps)
++    limit=sm*min(32,64//warps)
+     stages=1 if latest else min(5,cdiv(n,limit))
+     return min(n,limit),warps,stages
+ 
+diff --git a/experiments/merge/locked.sh b/experiments/merge/locked.sh
+index 51e7ac19..afa96fe3 100644
+--- a/experiments/merge/locked.sh
++++ b/experiments/merge/locked.sh
+@@ -1,24 +1,20 @@
+ #!/usr/bin/env bash
+-# Usage: bash experiments/merge/locked.sh command [args ...]
+-# One visible device, index 0. Supply SM_MHZ & MEM_MHZ on a new board.
+-set -eu
++# H100 PCIe replication. Require the previously applied core lock. Only read clocks.
++set -euo pipefail
++test "${CUDA_VISIBLE_DEVICES:?}" = 0
++test "${TORCH_CUDA_ARCH_LIST:?}" = 9.0
++test "${SM_MHZ:?}" = 825
++test "${MEM_MHZ:?}" = 1593
+ exec 9>"${MERGE_CACHE:?}/gpu0.lock"
+ flock -n 9 || { echo 'Benchmark in progress' >&2; exit 1; }
+-info() { nvidia-smi -i 0 --query-gpu=name,clocks.gr,clocks.mem,clocks_event_reasons.active,power.draw,temperature.gpu --format=csv,noheader,nounits; }
+-test -z "$(nvidia-smi -i 0 --query-compute-apps=pid --format=csv,noheader)"
+-info
+-if [[ $(nvidia-smi -i 0 --query-gpu=name --format=csv,noheader) = NVIDIA\ A100-SXM4-40GB ]]; then
+-    : "${SM_MHZ:=1215}" "${MEM_MHZ:=1215}"
+-fi
+-: "${SM_MHZ:?}" "${MEM_MHZ:?}"
+-release_gpu_clocks() {
+-    sudo -n nvidia-smi -i 0 -rgc
+-    sudo -n nvidia-smi -i 0 -rmc
+-    info
++verify_h100() {
++  local seen clients
++  seen=$(nvidia-smi -i 0 --query-gpu=name,uuid,clocks.sm,clocks.gr,clocks.mem,power.limit --format=csv,noheader,nounits)
++  clients=$(nvidia-smi -i 0 --query-compute-apps=pid --format=csv,noheader)
++  echo "$(date --utc --iso-8601=seconds) $seen processes=[$clients]"
++  test "$seen" = 'NVIDIA H100 PCIe, GPU-75b115fe-6b88-87ea-95ac-e576283d07b6, 825, 825, 1593, 350.00'
++  test -z "$clients"
+ }
+-trap release_gpu_clocks EXIT
+-sudo -n nvidia-smi -i 0 -lgc "$SM_MHZ"
+-sudo -n nvidia-smi -i 0 -lmc "$MEM_MHZ"
+-export SM_MHZ MEM_MHZ
+-info
++verify_h100
+ "$@"
++verify_h100
+diff --git a/experiments/merge/mapping.py b/experiments/merge/mapping.py
+index b686aa39..43795a8d 100644
+--- a/experiments/merge/mapping.py
++++ b/experiments/merge/mapping.py
+@@ -264,7 +264,7 @@ def collect(pr, r, out):
+     dest = out / f"{pr}-{r}.jsonl.gz"
+     with session(dest, seed(pr, r), ["../merge/" + x for x in FILES]) as run, ExitStack() as stack:
+         ops, diag = load(pr, run)
+-        assert torch.cuda.get_device_capability() == (8, 0)
++        assert torch.cuda.get_device_capability() == (9, 0)
+         items = {}
+         for t in run.order(design(pr)):
+             item = Workload(t, stack, r)
+diff --git a/experiments/merge/mapping_rebuild.py b/experiments/merge/mapping_rebuild.py
+index 92473408..d5b1bf18 100644
+--- a/experiments/merge/mapping_rebuild.py
++++ b/experiments/merge/mapping_rebuild.py
+@@ -58,7 +58,7 @@ def check(root=RESULTS, dest=None):
+     for x in read(dest / CODE):
+         k = x["path"], x["phase"]
+         assert all(rows[k][f] == x[f] for f in ("pr", "group", "variant"))
+-        assert x["arch"] == "80" and int(x["size"]) % 16 == 0
++        assert x["arch"] == "90" and int(x["size"]) % 16 == 0
+         data[k].append(tuple(x[f] for f in ("cubin", "index", "symbol", "text", "size")))
+     results = []
+     for keys, manifest in sources(root):
+@@ -79,7 +79,7 @@ def check(root=RESULTS, dest=None):
+                             same_code=int([t[3:] for t in code] == [t[3:] for t in copy]),
+                             device_bytes=sum(int(z[4]) for z in code)))
+     assert not rows and not data and len(results) == 25
+-    print(len(results), "products", sum(z["sections"] for z in results), "SM80 text sections")
++    print(len(results), "products", sum(z["sections"] for z in results), "SM90 text sections")
+     print({k:sum(v[k] for v in results) for k in ("source", "binary", "host", "same_names", "same_code")})
+     return results
+ 
+diff --git a/experiments/merge/mapping_report.py b/experiments/merge/mapping_report.py
+index 480f4240..54a1c82b 100644
+--- a/experiments/merge/mapping_report.py
++++ b/experiments/merge/mapping_report.py
+@@ -131,7 +131,7 @@ def turns(e, stats, probe, method, scope):
+                  "Q": (changes["split"], "below", GAIN)}
+         effect = "split"
+         met = all(probe[r][b, "y32"]["useful_sms"] >= 2 * probe[r][b, "y2"]["useful_sms"] and
+-                  all(probe[r][a, k]["useful_sms"] >= 0.9 * 108 for k in ("y2", "y32"))
++                  all(probe[r][a, k]["useful_sms"] >= 0.9 * 114 for k in ("y2", "y32"))
+                   for r in (1, 2))
+         row["idle_alone"] = right["sham"]["label"]
+     for k, (v, direction, bound) in tests.items():
+diff --git a/experiments/merge/mapping_suite.py b/experiments/merge/mapping_suite.py
+index 95aa330b..3a568827 100644
+--- a/experiments/merge/mapping_suite.py
++++ b/experiments/merge/mapping_suite.py
+@@ -72,7 +72,7 @@ def trace(t, v):
+     assert np.array_equal(obs[:, 1:], expected)
+     assert v["valid"] and v["participants"] == cfg["participants"]
+     assert v["useful_blocks"] == cfg["active"] and v["elements"] == cfg["elements"]
+-    assert len(set(v["ids"][:cfg["active"]])) == v["useful_sms"] <= 108
++    assert len(set(v["ids"][:cfg["active"]])) == v["useful_sms"] <= 114
+ 
+ 
+ def checked(pr, r, root=RESULTS):
+@@ -81,8 +81,8 @@ def checked(pr, r, root=RESULTS):
+     log = data(folder / f"{pr}-{r}.jsonl.gz")
+     assert log[0]["seed"] == seed(pr, r) and log[-1]["allocated"] > 0
+     assert all(source(k, h) for k, h in log[0]["digest"].items())
+-    assert log[0]["gpu"] == "NVIDIA A100-SXM4-40GB" and log[1]["sm_count"] == 108
+-    assert all(x["other"] == 0 and x["sm"] == x["mem"] == 1215 for x in flatten_hw(log))
++    assert log[0]["gpu"] == "NVIDIA H100 PCIe" and log[1]["sm_count"] == 114
++    assert all(x["other"] == 0 and x["sm"] == 825 and x["mem"] == 1593 for x in flatten_hw(log))
+     for tag, name in [("history", HISTORY[pr]), ("controls", "mapping_builds")]:
+         assert log[1][tag] == [x for x in read(root / (name + ".csv")) if int(x["pr"]) == pr]
+     n, names = len(design(pr)), arms(pr)
+diff --git a/experiments/merge/measure.py b/experiments/merge/measure.py
+index 763bc012..8c6dd0d3 100644
+--- a/experiments/merge/measure.py
++++ b/experiments/merge/measure.py
+@@ -1,4 +1,4 @@
+-"""Run the A100 protocol in a new measurement copy. Default mode prints commands.
++"""Run the H100 protocol in a new measurement copy. Default mode prints commands.
+ 
+ The original study grew in stages. This is a dependency order for new
+ replications. It preserves measurement schedules within each experiment.
+@@ -230,11 +230,11 @@ def main():
+         if (RESULTS/"clock_check.txt").exists() or (RESULTS/"initial_native").exists():
+             raise FileExistsError("Archived results present. Use prepare copy first.")
+         check()
+-        if os.environ.get("SM_MHZ") != "1215" or os.environ.get("MEM_MHZ") != "1215":
+-            raise RuntimeError("Run inside locked.sh on the A100 with the recorded clock target")
++        if os.environ.get("SM_MHZ") != "825" or os.environ.get("MEM_MHZ") != "1593":
++            raise RuntimeError("Run inside locked.sh on the H100 with the recorded clock target")
+         name = subprocess.check_output(["nvidia-smi", "-i", "0", "--query-gpu=name",
+                                         "--format=csv,noheader"], text=True).strip()
+-        if name != "NVIDIA A100-SXM4-40GB":
++        if name != "NVIDIA H100 PCIe":
+             raise RuntimeError(f"{name} needs a separate port and protocol")
+     for job in tasks:
+         if opts.group and job.group not in opts.group:
+diff --git a/experiments/merge/mix_decode_report.py b/experiments/merge/mix_decode_report.py
+index 53667727..44c634be 100644
+--- a/experiments/merge/mix_decode_report.py
++++ b/experiments/merge/mix_decode_report.py
+@@ -8,8 +8,8 @@ from .backend_source import records
+ from .build import RESULTS
+ from .design import read
+ from .graph_report import ROOT
+-from .mix_report import analyze,preflight
+-from .stats import data
++from .mix_report import analyze,device_endpoints,preflight,replica
++from .stats import data,write_csv
+ 
+ 
+ def check(m,x):
+@@ -32,7 +32,10 @@ def inspect(folder,r):
+ def main(root=RESULTS,dest=ROOT):
+     for r in range(3):
+         inspect(root/"mix_decode",r)
+-    assert read(design.PRED)==[{k:str(v) for k,v in row.items()} for row in design.prior(root)]
++    if replica(root,"mix_decode",design):
++        write_csv(dest/"mix_decode_local_endpoints.csv",list(device_endpoints(dest,"mix_decode",design)))
++    else:
++        assert read(design.PRED)==[{k:str(v) for k,v in row.items()} for row in design.prior(root)]
+     analyze(root,dest,"mix_decode",design,check)
+ 
+ 
+diff --git a/experiments/merge/mix_report.py b/experiments/merge/mix_report.py
+index 8d6e6b4c..c28bbd1c 100644
+--- a/experiments/merge/mix_report.py
++++ b/experiments/merge/mix_report.py
+@@ -1,5 +1,8 @@
+ """Compare frozen full-model predictions to direct eight-call programs."""
+ from argparse import ArgumentParser
++import gzip
++from hashlib import sha256
++import json
+ from math import ceil,floor
+ from pathlib import Path
+ from statistics import mean,median
+@@ -203,8 +206,55 @@ def analyze(root,dest,folder,design=plans,validator=validity):
+         print(q["model"],q["criterion"],round(q["p"],3),q["at_lower"],q["at_upper"],q["confirmed"])
+ 
+ 
++def replica(root, folder, design):
++    """Verify the fixed forecast in the protocol and in every process, including repeats."""
++    path = design.PRED
++    expected = sha256(path.read_bytes()).hexdigest()
++    protocol = path.with_name(folder + "_timing_protocol.sha256").read_text().splitlines()
++    assert expected + "  " + path.name in protocol
++    devices = set()
++    for model in design.MODELS:
++        for run in range(3):
++            with gzip.open(root / folder / f"{model}-{run}.jsonl.gz","rt") as stream:
++                env = json.loads(stream.readline())
++            assert env["kind"] == "env" and env["digest"][path.name] == expected
++            devices.add(env["gpu"])
++    assert len(devices) == 1
++    return devices == {"NVIDIA H100 PCIe"}
++
++
++def device_endpoints(dest, folder, design):
++    """Compare with the local measurements, never refit the forecast or change the selected calls."""
++    decode = folder == "mix_decode"
++    observed = read(dest / ("backend_runs.csv" if decode else "model_baselines.csv"))
++    old = read(design.PRED)
++    assert len(old) == 2 * len(design.MODELS)
++    for model in design.MODELS:
++        for endpoint, value in enumerate(design.VALUES[model]):
++            key = dict(model=model, pr=str(design.PR[model]))
++            ref, = [v for v in old if v["model"] == model and v["endpoint"] == str(endpoint)]
++            assert ref["pr"] == key["pr"] and ref["axis"] == design.AXIS[model] and ref["value"] == str(value)
++            if decode:
++                assert ref["study"] == "backend" and ref["run"] == "0"
++                key.update(index=str(design.GRID[endpoint]["index"]), n=str(value), q="1", run="0",
++                           phase="full", base="old", arm="new")
++                fields = ("old_us", "delta", "ratio", "ratio_lo", "ratio_hi", "aa")
++            else:
++                key.update(design.TAGS[model], primary="1", **{ref["axis"]:str(value)})
++                assert key["study"] == ref["study"]
++                fields = ("old_us", "delta", "ratio", "lower", "upper", "both_material")
++            local, = [v for v in observed if all(v[k] == a for k,a in key.items())]
++            yield dict(**{k:ref[k] for k in ("model","pr","study","axis","endpoint","value")},
++                       run=ref.get("run",""), valid=local["valid" if decode else "valid_all"],
++                       stable=local["stable" if decode else "stable_aa"],
++                       **{"a100_"+k:ref[k] for k in fields}, **{"h100_pcie_"+k:local[k] for k in fields})
++
++
+ def main(root=RESULTS,dest=ROOT):
+-    assert read(plans.PRED)==[{k:str(v) for k,v in t.items()} for t in anchors(dest)]
++    if replica(root,"mix",plans):
++        write_csv(dest/"mix_local_endpoints.csv",list(device_endpoints(dest,"mix",plans)))
++    else:
++        assert read(plans.PRED)==[{k:str(v) for k,v in t.items()} for t in anchors(dest)]
+     analyze(root,dest,"mix")
+ 
+ 
+diff --git a/experiments/merge/mlp_queue_design.py b/experiments/merge/mlp_queue_design.py
+index 4d15aa56..7712a4a2 100644
+--- a/experiments/merge/mlp_queue_design.py
++++ b/experiments/merge/mlp_queue_design.py
+@@ -4,7 +4,7 @@ from random import Random
+ from .build import HERE,RESULTS
+ from .clock_design import N,BLOCKS,TRIALS,seed as full_seed
+ 
+-DELAY=9720000
++DELAY=6600000
+ PRE=HERE/"attempts/mlp_preflight"
+ FOLDER=RESULTS/"mlp_queue"
+ 
+diff --git a/experiments/merge/neighbors_design.py b/experiments/merge/neighbors_design.py
+index 99a4f7dc..da0ff28a 100644
+--- a/experiments/merge/neighbors_design.py
++++ b/experiments/merge/neighbors_design.py
+@@ -39,7 +39,7 @@ def sources():
+     """Use the old screen only to identify the fixed paired panels."""
+     from .augment import split, ROOT
+     out=[]
+-    for meta,_,public,_ in split(ROOT):
++    for meta,_,public,_ in split(ROOT,frozen=FRAME):
+         p=meta["pr"]
+         assert FRAME[p]==meta["frame"]
+         assert meta["phase"]==("direct" if FRAME[p]=="I" else "graph")
+diff --git a/experiments/merge/nms_validate.py b/experiments/merge/nms_validate.py
+index 11819752..50dcb169 100644
+--- a/experiments/merge/nms_validate.py
++++ b/experiments/merge/nms_validate.py
+@@ -18,12 +18,12 @@ def source(file, settings, seed, bench=False):
+     assert lib["kind"] == "libs" and lib["torchvision"].split("+")[0] == "0.23.0"
+     assert lib["builds"] == read(RESULTS/"nms_builds.csv")
+     assert set(q["arm"] for q in lib["builds"]) == set(v for t in KERNEL.values() for v in t) | {"skip","multiply"}
+-    assert all(q["sm"] == "8.0" and q["flags"] == "-O3 -std=c++17" for q in lib["builds"])
++    assert all(q["sm"] == "9.0" and q["flags"] == "-O3 -std=c++17" for q in lib["builds"])
+     if bench:
+         assert [lib["fragments"]] == read(RESULTS/"nms_parts.csv")
+     for key, value in settings.items():
+         assert all(r[key] == value for r in rows[1:-1])
+-    assert all(h["other"] == 0 and h["sm"] == h["mem"] == 1215 for h in flatten_hw(rows))
++    assert all(h["other"] == 0 and h["sm"] == 825 and h["mem"] == 1593 for h in flatten_hw(rows))
+     parts = []
+     for t in rows[2:-1]:
+         if t["kind"] == "input":
+diff --git a/experiments/merge/pilot_overlap.py b/experiments/merge/pilot_overlap.py
+index 865f299d..64425347 100644
+--- a/experiments/merge/pilot_overlap.py
++++ b/experiments/merge/pilot_overlap.py
+@@ -64,13 +64,18 @@ def answer(inputs,subset,drop,group):
+ 
+ 
+ def main(dest=ROOT):
+-    rows=list(annotate(read(dest/"change_index.csv"),read(dest/"original_prs.csv")))
++    index=read(dest/"change_index.csv")
++    rows=list(annotate(index,read(dest/"original_prs.csv")))
+     assert len(rows)==174 and sum(t["pilot"] for t in rows)==17
+     assert sum(t["example"] for t in rows)==2
+     assert all(t["example"]<=t["pilot"]<=t["pilot_repo"]<=t["pilot_owner"] for t in rows)
+     assert all(t["joint2"]<=t["joint"]<=t["confirmed"]<=t["admitted"]<=t["eligible"] for t in rows)
+     held=[t for t in read(dest/"workload_index.csv") if t["in_denominator"]=="1"]
+-    assert len(held)==1533
++    # The original 174 changes are fixed. Each device's screens determine its held set.
++    from collections import Counter
++    assert Counter(t["url"] for t in held)==Counter(
++        {t["url"]:int(t["held"]) for t in index if t["admitted"]=="1"})
++    assert len({(t["url"],t["index"]) for t in held})==len(held)
+     summary=[answer(held,*part) for part in subsets(rows)]
+     assert len(summary)==len({(v["subset"],v["dropped"]) for v in summary})
+     for key,values in (("pilot_overlap",rows),("pilot_exclusions",summary)):
+diff --git a/experiments/merge/prepare.py b/experiments/merge/prepare.py
+index ace39118..4dc2a5e8 100644
+--- a/experiments/merge/prepare.py
++++ b/experiments/merge/prepare.py
+@@ -58,6 +58,9 @@ BUILDS = ("build", "fi_build", "air_build", "pivot_build", "control_build", "hos
+ 
+ def sources():
+     for p in sorted(HERE.rglob("*")):
++        if p.is_file() and p.relative_to(HERE).parts[:3] == ("provenance", "pre_h100", "results"):
++            yield p  # Frozen A100 build digests referenced by the original protocols.
++            continue
+         if not p.is_file() or {"results", "attempts", "__pycache__"} & set(p.relative_to(HERE).parts):
+             continue
+         if p.is_symlink():
+@@ -105,7 +108,7 @@ def check():
+               "TRITON_CACHE_DIR", "TORCHINDUCTOR_CACHE_DIR", "CPATH", "GEMS_VENDOR"):
+         if not os.getenv(k):
+             raise RuntimeError("Source experiments/merge/env.sh first")
+-    assert os.environ["TORCH_CUDA_ARCH_LIST"] == "8.0"
++    assert os.environ["TORCH_CUDA_ARCH_LIST"] == "9.0"
+     assert Path(os.environ["CPATH"], "cutlass", "cutlass.h").is_file()
+     for k in ("nvcc", "cuobjdump", "ninja", "cmake", "c++", "git", "curl", "flock", "nvidia-smi"):
+         assert shutil.which(k), k
+diff --git a/experiments/merge/published_models.py b/experiments/merge/published_models.py
+index c1061247..0716293f 100644
+--- a/experiments/merge/published_models.py
++++ b/experiments/merge/published_models.py
+@@ -78,7 +78,8 @@ def summarize(group):
+ 
+ 
+ def study(dest,deployments):
+-    previous=read(dest/"augment_panels.csv")
++    fixed=dest/"augment_fixed_panels.csv"
++    previous=read(fixed if fixed.is_file() else dest/"augment_panels.csv")
+     bypr=by(deployments,["pr"])
+     assert len(previous)==17 and len({t["url"] for t in previous})==17
+     slow={int(t["pr"]) for t in previous if t["harm"]=="1"}
+@@ -88,10 +89,13 @@ def study(dest,deployments):
+         primary=t["sample"]=="later"
+         source="review_panels" if primary else "fw_published_panels"
+         r,=[q for q in read(dest/(source+".csv")) if q["pr"]==t["pr"]]
+-        assert t["url"]==r["url"] and r["both" if primary else "paired"]=="1"
++        local=r["both" if primary else "paired"]
++        assert t["url"]==r["url"] and local==t.get("local_paired","1")
+         screen=dict(sample=t["sample"],pr=p,url=t["url"],phase=t["phase"],public=int(t["panel"]),
+                     reported=float(r["reported_min" if primary else "shown_speed"]),speed=float(t["speed0"]),
+                     extra=16,loss_inputs=int(t["losses"]),loss_pr=int(t["harm"]),selected=int(p in slow))
++        if fixed.is_file():
++            screen["local_paired"]=int(local)
+         if p in slow:
+             assert (p in FIRST)==primary
+             cohort=bypr[p,]
+diff --git a/experiments/merge/radix.cu b/experiments/merge/radix.cu
+index 1aaa4883..b6e5bac6 100644
+--- a/experiments/merge/radix.cu
++++ b/experiments/merge/radix.cu
+@@ -15,7 +15,7 @@ template<class Value>
+ int policy(int* out) {
+     using Offset = cub::detail::choose_offset_t<Index>;
+     constexpr auto p = cub::detail::radix_sort::policy_selector_from_types<Key,Value,Offset>{}(
+-        cuda::compute_capability{8,0});
++        cuda::compute_capability{9,0});
+     out[0] = p.algorithm == cub::RadixSortAlgorithm::onesweep;
+     out[1] = p.single_tile.threads_per_block;
+     out[2] = p.single_tile.items_per_thread;
+diff --git a/experiments/merge/radix_build.py b/experiments/merge/radix_build.py
+index 48f72964..43c4f657 100644
+--- a/experiments/merge/radix_build.py
++++ b/experiments/merge/radix_build.py
+@@ -59,7 +59,8 @@ def details(record):
+     for v in VALUES if int(k)<32 else (0,32):
+         assert lib.get_policy(v,fields)==0
+         row = dict(arm=arm,k=int(k),o=int(o),v=v,**dict(zip(NAMES,fields)))
+-        assert row["onesweep"]==int(int(k)>=32 or arm in ("new","merge"))
++        # Both pinned SM90 dispatchers enter the unchanged onesweep branch before SM80.
++        assert row["onesweep"]==1, row
+         assert row["offset_bytes"]*8==int(o)
+         yield dict(**row,tile=row["threads"]*row["items"],**record)
+ 
+diff --git a/experiments/merge/radix_ci_build.py b/experiments/merge/radix_ci_build.py
+index 64bcd7fc..ca918ab5 100644
+--- a/experiments/merge/radix_ci_build.py
++++ b/experiments/merge/radix_ci_build.py
+@@ -99,7 +99,7 @@ def tests():
+               tree/"c2h/include",LIB/"src",ROOT/"catch/generated-includes"]
+         options = ["nvcc","-std=c++17","-O3","-DNDEBUG","-DCATCH_CONFIG_PREFIX_ALL",
+                    "-DC2H_HAS_CURAND=1","--extended-lambda","--expt-relaxed-constexpr",
+-                   "-gencode=arch=compute_80,code=sm_80","-Xcompiler=-fPIC",
++                   "-gencode=arch=compute_90,code=sm_90","-Xcompiler=-fPIC",
+                    *[a for d in dirs for a in ("-I",str(d))]]
+         if arm=="old":
+             for c in helpers:
+diff --git a/experiments/merge/release_record.py b/experiments/merge/release_record.py
+index bf07c5c9..354265a5 100644
+--- a/experiments/merge/release_record.py
++++ b/experiments/merge/release_record.py
+@@ -41,7 +41,10 @@ MAIN={
+     "19152":"vllm/attention/ops/triton_unified_attention.py",
+     "20308":"vllm/attention/ops/triton_unified_attention.py",
+ }
+-PRIMARY=set("6818 2752 1112 13321 16828 20331 952 12859".split())
++def confirmed_ab():
++    """Use the same selection rule, independently checked against this board's PR table."""
++    return {p["url"] for p in read(RESULTS/"tables/prs.csv")
++            if p["study"] in ("cohort","history") and p["primary"]==p["harm"]=="1"}
+ ZERO="0"*40
+ 
+ 
+@@ -271,11 +274,13 @@ def summarize(items,records,attempts,files):
+ 
+ 
+ def counts(rows):
++    primary=confirmed_ab()
+     for rule in PATTERNS:
+         source=[r for r in rows if r["rule"]==rule]
+         for k in ("A","B","C","D","E","F","G","H","followup","long","reference","A_B_confirmed"):
+             if k=="A_B_confirmed":
+-                group=[r for r in source if r["pr"] in PRIMARY]
++                group=[r for r in source if r["url"] in primary]
++                assert {r["url"] for r in group}==primary and len(group)==len(primary)
+             else:
+                 group=[r for r in source if k in r["arm"].split("+")]
+             hits=[r for r in group if r["status"]=="ancestor"]
+@@ -309,7 +314,7 @@ def confirm_heuristics(table):
+ 
+ def exposure(rows):
+     ev=[r for r in read(RESULTS/"tables/evidence.csv") if r["arm"] in ("A","B")]
+-    assert {r["pr"] for r in ev if int(r["confirmed"])}==PRIMARY
++    assert {r["url"] for r in ev if int(r["confirmed"])}==confirmed_ab()
+     for rule in PATTERNS:
+         tags={r["url"]:r for r in rows if r["rule"]==rule}
+         for arm,series in [("A","all"),("A","new"),("B","all")]:
+diff --git a/experiments/merge/residency_design.py b/experiments/merge/residency_design.py
+index 300b7005..2479be3f 100644
+--- a/experiments/merge/residency_design.py
++++ b/experiments/merge/residency_design.py
+@@ -7,8 +7,8 @@ from .design import read
+ from .stats import write_csv
+ 
+ GRID=HERE/"residency_grid.csv"
+-SM=108
+-ROWS=sorted([SM*j+d for j in range(1,9) for d in (-1,0,1,54)]+[5,60,1024,1080])
++SM=114
++ROWS=sorted([108*j+d for j in range(1,9) for d in (-1,0,1,54)]+[5,60,1024,1080])
+ GROUPS={f"p{dt}n{n}":(dt,n) for dt,n in product((16,32),(4096,32768))}
+ ARMS={"old":("old",None),"aa":("old",None),"cap":("cap",None),"copy":("cap",None),
+       "new":("new",None),"minus":("cap",-1),"four":("cap",0),"twin":("cap",0),
+diff --git a/experiments/merge/residency_grid.csv b/experiments/merge/residency_grid.csv
+index 9b2c6d55..79c4df47 100644
+--- a/experiments/merge/residency_grid.csv
++++ b/experiments/merge/residency_grid.csv
+@@ -23,16 +23,16 @@ index,group,dtype,m,n,shape,k,ordered,waves3,waves4,extra,primary
+ 21,p16n4096,16,323,4096,323x4096,32,0,1,1,0,0
+ 22,p16n4096,16,324,4096,324x4096,32,1,1,1,0,0
+ 23,p16n4096,16,324,4096,324x4096,32,0,1,1,0,0
+-24,p16n4096,16,325,4096,325x4096,32,1,2,1,1,0
+-25,p16n4096,16,325,4096,325x4096,32,0,2,1,1,0
++24,p16n4096,16,325,4096,325x4096,32,1,1,1,0,0
++25,p16n4096,16,325,4096,325x4096,32,0,1,1,0,0
+ 26,p16n4096,16,378,4096,378x4096,32,1,2,1,1,0
+ 27,p16n4096,16,378,4096,378x4096,32,0,2,1,1,0
+ 28,p16n4096,16,431,4096,431x4096,32,1,2,1,1,0
+ 29,p16n4096,16,431,4096,431x4096,32,0,2,1,1,0
+ 30,p16n4096,16,432,4096,432x4096,32,1,2,1,1,0
+ 31,p16n4096,16,432,4096,432x4096,32,0,2,1,1,0
+-32,p16n4096,16,433,4096,433x4096,32,1,2,2,0,0
+-33,p16n4096,16,433,4096,433x4096,32,0,2,2,0,0
++32,p16n4096,16,433,4096,433x4096,32,1,2,1,1,0
++33,p16n4096,16,433,4096,433x4096,32,0,2,1,1,0
+ 34,p16n4096,16,486,4096,486x4096,32,1,2,2,0,0
+ 35,p16n4096,16,486,4096,486x4096,32,0,2,2,0,0
+ 36,p16n4096,16,539,4096,539x4096,32,1,2,2,0,0
+@@ -47,8 +47,8 @@ index,group,dtype,m,n,shape,k,ordered,waves3,waves4,extra,primary
+ 45,p16n4096,16,647,4096,647x4096,32,0,2,2,0,0
+ 46,p16n4096,16,648,4096,648x4096,32,1,2,2,0,0
+ 47,p16n4096,16,648,4096,648x4096,32,0,2,2,0,0
+-48,p16n4096,16,649,4096,649x4096,32,1,3,2,1,0
+-49,p16n4096,16,649,4096,649x4096,32,0,3,2,1,0
++48,p16n4096,16,649,4096,649x4096,32,1,2,2,0,0
++49,p16n4096,16,649,4096,649x4096,32,0,2,2,0,0
+ 50,p16n4096,16,702,4096,702x4096,32,1,3,2,1,0
+ 51,p16n4096,16,702,4096,702x4096,32,0,3,2,1,0
+ 52,p16n4096,16,755,4096,755x4096,32,1,3,2,1,0
+@@ -63,12 +63,12 @@ index,group,dtype,m,n,shape,k,ordered,waves3,waves4,extra,primary
+ 61,p16n4096,16,863,4096,863x4096,32,0,3,2,1,0
+ 62,p16n4096,16,864,4096,864x4096,32,1,3,2,1,0
+ 63,p16n4096,16,864,4096,864x4096,32,0,3,2,1,0
+-64,p16n4096,16,865,4096,865x4096,32,1,3,3,0,0
+-65,p16n4096,16,865,4096,865x4096,32,0,3,3,0,0
++64,p16n4096,16,865,4096,865x4096,32,1,3,2,1,0
++65,p16n4096,16,865,4096,865x4096,32,0,3,2,1,0
+ 66,p16n4096,16,918,4096,918x4096,32,1,3,3,0,0
+ 67,p16n4096,16,918,4096,918x4096,32,0,3,3,0,0
+-68,p16n4096,16,1024,4096,1024x4096,32,1,4,3,1,0
+-69,p16n4096,16,1024,4096,1024x4096,32,0,4,3,1,0
++68,p16n4096,16,1024,4096,1024x4096,32,1,3,3,0,0
++69,p16n4096,16,1024,4096,1024x4096,32,0,3,3,0,0
+ 70,p16n4096,16,1080,4096,1080x4096,32,1,4,3,1,0
+ 71,p16n4096,16,1080,4096,1080x4096,32,0,4,3,1,0
+ 72,p16n32768,16,5,32768,5x32768,32,1,1,1,0,0
+@@ -95,16 +95,16 @@ index,group,dtype,m,n,shape,k,ordered,waves3,waves4,extra,primary
+ 93,p16n32768,16,323,32768,323x32768,32,0,1,1,0,0
+ 94,p16n32768,16,324,32768,324x32768,32,1,1,1,0,0
+ 95,p16n32768,16,324,32768,324x32768,32,0,1,1,0,0
+-96,p16n32768,16,325,32768,325x32768,32,1,2,1,1,0
+-97,p16n32768,16,325,32768,325x32768,32,0,2,1,1,0
++96,p16n32768,16,325,32768,325x32768,32,1,1,1,0,0
++97,p16n32768,16,325,32768,325x32768,32,0,1,1,0,0
+ 98,p16n32768,16,378,32768,378x32768,32,1,2,1,1,0
+ 99,p16n32768,16,378,32768,378x32768,32,0,2,1,1,0
+ 100,p16n32768,16,431,32768,431x32768,32,1,2,1,1,0
+ 101,p16n32768,16,431,32768,431x32768,32,0,2,1,1,0
+ 102,p16n32768,16,432,32768,432x32768,32,1,2,1,1,0
+ 103,p16n32768,16,432,32768,432x32768,32,0,2,1,1,0
+-104,p16n32768,16,433,32768,433x32768,32,1,2,2,0,0
+-105,p16n32768,16,433,32768,433x32768,32,0,2,2,0,0
++104,p16n32768,16,433,32768,433x32768,32,1,2,1,1,0
++105,p16n32768,16,433,32768,433x32768,32,0,2,1,1,0
+ 106,p16n32768,16,486,32768,486x32768,32,1,2,2,0,0
+ 107,p16n32768,16,486,32768,486x32768,32,0,2,2,0,0
+ 108,p16n32768,16,539,32768,539x32768,32,1,2,2,0,0
+@@ -119,8 +119,8 @@ index,group,dtype,m,n,shape,k,ordered,waves3,waves4,extra,primary
+ 117,p16n32768,16,647,32768,647x32768,32,0,2,2,0,0
+ 118,p16n32768,16,648,32768,648x32768,32,1,2,2,0,0
+ 119,p16n32768,16,648,32768,648x32768,32,0,2,2,0,0
+-120,p16n32768,16,649,32768,649x32768,32,1,3,2,1,0
+-121,p16n32768,16,649,32768,649x32768,32,0,3,2,1,0
++120,p16n32768,16,649,32768,649x32768,32,1,2,2,0,0
++121,p16n32768,16,649,32768,649x32768,32,0,2,2,0,0
+ 122,p16n32768,16,702,32768,702x32768,32,1,3,2,1,0
+ 123,p16n32768,16,702,32768,702x32768,32,0,3,2,1,0
+ 124,p16n32768,16,755,32768,755x32768,32,1,3,2,1,0
+@@ -135,12 +135,12 @@ index,group,dtype,m,n,shape,k,ordered,waves3,waves4,extra,primary
+ 133,p16n32768,16,863,32768,863x32768,32,0,3,2,1,0
+ 134,p16n32768,16,864,32768,864x32768,32,1,3,2,1,0
+ 135,p16n32768,16,864,32768,864x32768,32,0,3,2,1,0
+-136,p16n32768,16,865,32768,865x32768,32,1,3,3,0,0
+-137,p16n32768,16,865,32768,865x32768,32,0,3,3,0,0
++136,p16n32768,16,865,32768,865x32768,32,1,3,2,1,0
++137,p16n32768,16,865,32768,865x32768,32,0,3,2,1,0
+ 138,p16n32768,16,918,32768,918x32768,32,1,3,3,0,0
+ 139,p16n32768,16,918,32768,918x32768,32,0,3,3,0,0
+-140,p16n32768,16,1024,32768,1024x32768,32,1,4,3,1,0
+-141,p16n32768,16,1024,32768,1024x32768,32,0,4,3,1,0
++140,p16n32768,16,1024,32768,1024x32768,32,1,3,3,0,0
++141,p16n32768,16,1024,32768,1024x32768,32,0,3,3,0,0
+ 142,p16n32768,16,1080,32768,1080x32768,32,1,4,3,1,0
+ 143,p16n32768,16,1080,32768,1080x32768,32,0,4,3,1,0
+ 144,p32n4096,32,5,4096,5x4096,32,1,1,1,0,0
+@@ -167,16 +167,16 @@ index,group,dtype,m,n,shape,k,ordered,waves3,waves4,extra,primary
+ 165,p32n4096,32,323,4096,323x4096,32,0,1,1,0,0
+ 166,p32n4096,32,324,4096,324x4096,32,1,1,1,0,0
+ 167,p32n4096,32,324,4096,324x4096,32,0,1,1,0,0
+-168,p32n4096,32,325,4096,325x4096,32,1,2,1,1,0
+-169,p32n4096,32,325,4096,325x4096,32,0,2,1,1,0
++168,p32n4096,32,325,4096,325x4096,32,1,1,1,0,0
++169,p32n4096,32,325,4096,325x4096,32,0,1,1,0,0
+ 170,p32n4096,32,378,4096,378x4096,32,1,2,1,1,0
+ 171,p32n4096,32,378,4096,378x4096,32,0,2,1,1,0
+ 172,p32n4096,32,431,4096,431x4096,32,1,2,1,1,0
+ 173,p32n4096,32,431,4096,431x4096,32,0,2,1,1,0
+ 174,p32n4096,32,432,4096,432x4096,32,1,2,1,1,0
+ 175,p32n4096,32,432,4096,432x4096,32,0,2,1,1,0
+-176,p32n4096,32,433,4096,433x4096,32,1,2,2,0,0
+-177,p32n4096,32,433,4096,433x4096,32,0,2,2,0,0
++176,p32n4096,32,433,4096,433x4096,32,1,2,1,1,0
++177,p32n4096,32,433,4096,433x4096,32,0,2,1,1,0
+ 178,p32n4096,32,486,4096,486x4096,32,1,2,2,0,0
+ 179,p32n4096,32,486,4096,486x4096,32,0,2,2,0,0
+ 180,p32n4096,32,539,4096,539x4096,32,1,2,2,0,0
+@@ -191,8 +191,8 @@ index,group,dtype,m,n,shape,k,ordered,waves3,waves4,extra,primary
+ 189,p32n4096,32,647,4096,647x4096,32,0,2,2,0,0
+ 190,p32n4096,32,648,4096,648x4096,32,1,2,2,0,0
+ 191,p32n4096,32,648,4096,648x4096,32,0,2,2,0,0
+-192,p32n4096,32,649,4096,649x4096,32,1,3,2,1,0
+-193,p32n4096,32,649,4096,649x4096,32,0,3,2,1,0
++192,p32n4096,32,649,4096,649x4096,32,1,2,2,0,0
++193,p32n4096,32,649,4096,649x4096,32,0,2,2,0,0
+ 194,p32n4096,32,702,4096,702x4096,32,1,3,2,1,0
+ 195,p32n4096,32,702,4096,702x4096,32,0,3,2,1,0
+ 196,p32n4096,32,755,4096,755x4096,32,1,3,2,1,0
+@@ -207,12 +207,12 @@ index,group,dtype,m,n,shape,k,ordered,waves3,waves4,extra,primary
+ 205,p32n4096,32,863,4096,863x4096,32,0,3,2,1,0
+ 206,p32n4096,32,864,4096,864x4096,32,1,3,2,1,0
+ 207,p32n4096,32,864,4096,864x4096,32,0,3,2,1,0
+-208,p32n4096,32,865,4096,865x4096,32,1,3,3,0,0
+-209,p32n4096,32,865,4096,865x4096,32,0,3,3,0,0
++208,p32n4096,32,865,4096,865x4096,32,1,3,2,1,0
++209,p32n4096,32,865,4096,865x4096,32,0,3,2,1,0
+ 210,p32n4096,32,918,4096,918x4096,32,1,3,3,0,0
+ 211,p32n4096,32,918,4096,918x4096,32,0,3,3,0,0
+-212,p32n4096,32,1024,4096,1024x4096,32,1,4,3,1,0
+-213,p32n4096,32,1024,4096,1024x4096,32,0,4,3,1,0
++212,p32n4096,32,1024,4096,1024x4096,32,1,3,3,0,0
++213,p32n4096,32,1024,4096,1024x4096,32,0,3,3,0,0
+ 214,p32n4096,32,1080,4096,1080x4096,32,1,4,3,1,0
+ 215,p32n4096,32,1080,4096,1080x4096,32,0,4,3,1,0
+ 216,p32n32768,32,5,32768,5x32768,32,1,1,1,0,0
+@@ -239,16 +239,16 @@ index,group,dtype,m,n,shape,k,ordered,waves3,waves4,extra,primary
+ 237,p32n32768,32,323,32768,323x32768,32,0,1,1,0,0
+ 238,p32n32768,32,324,32768,324x32768,32,1,1,1,0,0
+ 239,p32n32768,32,324,32768,324x32768,32,0,1,1,0,0
+-240,p32n32768,32,325,32768,325x32768,32,1,2,1,1,0
+-241,p32n32768,32,325,32768,325x32768,32,0,2,1,1,0
++240,p32n32768,32,325,32768,325x32768,32,1,1,1,0,0
++241,p32n32768,32,325,32768,325x32768,32,0,1,1,0,0
+ 242,p32n32768,32,378,32768,378x32768,32,1,2,1,1,0
+ 243,p32n32768,32,378,32768,378x32768,32,0,2,1,1,0
+ 244,p32n32768,32,431,32768,431x32768,32,1,2,1,1,0
+ 245,p32n32768,32,431,32768,431x32768,32,0,2,1,1,0
+ 246,p32n32768,32,432,32768,432x32768,32,1,2,1,1,1
+ 247,p32n32768,32,432,32768,432x32768,32,0,2,1,1,0
+-248,p32n32768,32,433,32768,433x32768,32,1,2,2,0,0
+-249,p32n32768,32,433,32768,433x32768,32,0,2,2,0,0
++248,p32n32768,32,433,32768,433x32768,32,1,2,1,1,0
++249,p32n32768,32,433,32768,433x32768,32,0,2,1,1,0
+ 250,p32n32768,32,486,32768,486x32768,32,1,2,2,0,0
+ 251,p32n32768,32,486,32768,486x32768,32,0,2,2,0,0
+ 252,p32n32768,32,539,32768,539x32768,32,1,2,2,0,0
+@@ -263,8 +263,8 @@ index,group,dtype,m,n,shape,k,ordered,waves3,waves4,extra,primary
+ 261,p32n32768,32,647,32768,647x32768,32,0,2,2,0,0
+ 262,p32n32768,32,648,32768,648x32768,32,1,2,2,0,0
+ 263,p32n32768,32,648,32768,648x32768,32,0,2,2,0,0
+-264,p32n32768,32,649,32768,649x32768,32,1,3,2,1,0
+-265,p32n32768,32,649,32768,649x32768,32,0,3,2,1,0
++264,p32n32768,32,649,32768,649x32768,32,1,2,2,0,0
++265,p32n32768,32,649,32768,649x32768,32,0,2,2,0,0
+ 266,p32n32768,32,702,32768,702x32768,32,1,3,2,1,0
+ 267,p32n32768,32,702,32768,702x32768,32,0,3,2,1,0
+ 268,p32n32768,32,755,32768,755x32768,32,1,3,2,1,0
+@@ -279,11 +279,11 @@ index,group,dtype,m,n,shape,k,ordered,waves3,waves4,extra,primary
+ 277,p32n32768,32,863,32768,863x32768,32,0,3,2,1,0
+ 278,p32n32768,32,864,32768,864x32768,32,1,3,2,1,0
+ 279,p32n32768,32,864,32768,864x32768,32,0,3,2,1,0
+-280,p32n32768,32,865,32768,865x32768,32,1,3,3,0,0
+-281,p32n32768,32,865,32768,865x32768,32,0,3,3,0,0
++280,p32n32768,32,865,32768,865x32768,32,1,3,2,1,0
++281,p32n32768,32,865,32768,865x32768,32,0,3,2,1,0
+ 282,p32n32768,32,918,32768,918x32768,32,1,3,3,0,0
+ 283,p32n32768,32,918,32768,918x32768,32,0,3,3,0,0
+-284,p32n32768,32,1024,32768,1024x32768,32,1,4,3,1,0
+-285,p32n32768,32,1024,32768,1024x32768,32,0,4,3,1,0
++284,p32n32768,32,1024,32768,1024x32768,32,1,3,3,0,0
++285,p32n32768,32,1024,32768,1024x32768,32,0,3,3,0,0
+ 286,p32n32768,32,1080,32768,1080x32768,32,1,4,3,1,0
+ 287,p32n32768,32,1080,32768,1080x32768,32,0,4,3,1,0
+diff --git a/experiments/merge/result_index.py b/experiments/merge/result_index.py
+index e2b7bfec..f6c3017f 100644
+--- a/experiments/merge/result_index.py
++++ b/experiments/merge/result_index.py
+@@ -7,6 +7,7 @@ from .charge_report import fresh
+ from .design import read
+ from .frontier import LEGACY, PRIMARY, ROOT, TARGETS
+ from .graph_report import by
++from .transport_design import TASK as TRANSPORT_GRIDS
+ from .ledger import CODE
+ from .match import PLANS, encoded
+ from .simultaneous import EARLY
+@@ -131,6 +132,7 @@ def changes(items, dest):
+     panels = one_to_one(read(dest/"review_panels.csv"), ("url",))
+     sources = one_to_one(read(dest/"transport_prs.csv"), ("id",))
+     assert len(groups) == len(evidence) == 174 and len(panels) == 16 and len(sources) == 6
++    assert {int(k):int(t["pr"]) for (k,),t in sources.items()} == TRANSPORT_GRIDS
+     for card in read(dest/"confirmation_cards.csv"):
+         key = (card["url"],)
+         values = groups.pop(key)
+@@ -170,11 +172,15 @@ def changes(items, dest):
+             panel = panels.pop(key)
+             labels.update({"public_"+k:panel[k] for k in ("inputs", "reported_pass", "admitted",
+                                                         "alternatives", "confirmed")})
+-        if labels["frame"] == "A" and card["harm"] == "1":
++        if labels["frame"] == "A" and (card["identifier"],) in sources:
++            # Transport covers the six original grids, not a new panel selected on this device.
+             check = sources.pop((card["identifier"],))
+-            assert check["pr"] == labels["pr"] and check["signals"] == card["losses"]
+-            labels.update(git_old=check["old"], git_new=check["new"], git_passed=check["git_admit"],
+-                          git_restored=check["selected_git_loss"], git_joint=check["joint_path"])
++            assert check["pr"] == labels["pr"]
++            if test:
++                assert check["signals"] == card["losses"]
++            if card["harm"] == "1":
++                labels.update(git_old=check["old"], git_new=check["new"], git_passed=check["git_admit"],
++                              git_restored=check["selected_git_loss"], git_joint=check["joint_path"])
+         yield labels
+     assert not groups and not evidence and not sources and not panels
+ 
+@@ -193,8 +199,16 @@ def verify(prs, cells, dest):
+         assert {q["url"] for q in hits} == {p["url"] for p in prs if int(p.get(label) or 0)}
+         assert len({q["url"] for q in hits}) == int(check["harm"])
+     assert sum(t["dev"] == "0" for t in cells) == 2170
+-    assert Counter(p["state"] for p in prs) == dict(confirmed=18, no_confirmation=107,
+-                                                  below_gate=39, ineligible=10)
++    # Replication: reconcile the four states with this device's gate decisions.
++    panel, = [t for t in read(dest/"frontier_counts.csv") if t["subset"] == "inventory"]
++    total, valid, admit, harm = (int(panel[k]) for k in ("attempted", "eligible", "admitted", "harm"))
++    assert total == len(prs) and 0 <= harm <= admit <= valid <= total
++    assert Counter(p["state"] for p in prs) == Counter(confirmed=harm, no_confirmation=admit-harm,
++                                                       below_gate=valid-admit, ineligible=total-valid)
++    for p in prs:
++        state = ("ineligible" if not int(p["eligible"]) else "below_gate" if not int(p["admitted"])
++                 else "confirmed" if int(p["confirmed"]) else "no_confirmation")
++        assert state == p["state"]
+ 
+ 
+ def main(root=RESULTS, dest=ROOT):
+diff --git a/experiments/merge/retention.py b/experiments/merge/retention.py
+index 9c45c03e..0bfbddcb 100644
+--- a/experiments/merge/retention.py
++++ b/experiments/merge/retention.py
+@@ -213,7 +213,12 @@ def main(root=RESULTS,dest=None):
+     assert (len(plan),FAMILY,RANK)==(PLANNED,12008,4)
+     cards=[t for t in read(dest/"change_index.csv") if t["admitted"]=="1"]
+     inputs=[t for t in read(dest/"workload_index.csv") if t["in_denominator"]=="1"]
+-    assert len(cards)==125 and len(inputs)==1533 and {row_key(t) for t in inputs}<=plan
++    counts={t["subset"]:t for t in read(dest/"frontier_counts.csv")}
++    later=int(counts["review"]["admitted"])
++    assert sum(t["frame"] in LATE for t in cards)==later
++    assert len(cards)==int(counts["inventory"]["admitted"])
++    assert len(inputs)==int(counts["inventory"]["queries"])==sum(int(t["held"]) for t in cards)
++    assert len(inputs)==len({row_key(t) for t in inputs}) and {row_key(t) for t in inputs}<=plan
+     entries=list(base(inputs,root))
+     prs=[]
+     grid=[]
+@@ -229,7 +234,7 @@ def main(root=RESULTS,dest=None):
+             prs.append(v)
+     summary=list(reports(prs))
+     decisions=list(gates(prs))
+-    assert len(prs)==125*2+39 and len(grid)==1533*2+39*16
++    assert len(prs)==len(cards)*2+later and len(grid)==len(inputs)*2+later*16
+     for k,out in (("cells",grid),("changes",prs),("summary",summary),("gates",decisions)):
+         write_csv(dest/f"retention_{k}.csv",out)
+         print(k,len(out))
+diff --git a/experiments/merge/rq_evidence.py b/experiments/merge/rq_evidence.py
+index 1748eb2c..6cf62f46 100644
+--- a/experiments/merge/rq_evidence.py
++++ b/experiments/merge/rq_evidence.py
+@@ -31,7 +31,7 @@ def summaries():
+     changes = rows("change_index")
+     held = group([x for x in rows("workload_index") if x["in_denominator"] == "1"], "url")
+     assert len(changes) == len({v["url"] for v in changes}) == 174
+-    assert len(held) == 125
++    assert set(held) == {c["url"] for c in changes if c["admitted"] == "1"}
+     out, points = [], []
+     for c in changes:
+         url = c["url"]
+@@ -88,15 +88,15 @@ def probabilities(n, losses, k):
+ 
+ def coverage(profiles):
+     later = [t for t in profiles if t["frame"] in LATER]
+-    assert len(later) == 39 and all(t["held"] == 16 for t in later)
+-    assert Counter(t["losses"] for t in later) == {0: 29, 1: 3, 2: 3, 3: 3, 4: 1}
++    known = sum(t["losses"] > 0 for t in later)
++    assert 0 < known <= len(later) and all(t["held"] == 16 for t in later)
+     for k in range(17):
+         p = [probabilities(16, t["losses"], k) for t in later]
+         expected = sum(p)
+         # A hypothetical draw of menus, conditional on the observed labels.
+-        yield dict(k=k, prs=len(later), known=sum(x["losses"] > 0 for x in later),
++        yield dict(k=k, prs=len(later), known=known,
+                    expected_exact=str(expected), expected=float(expected),
+-                   known_fraction=float(expected / 10), all_fraction=float(expected / 39),
++                   known_fraction=float(expected / known), all_fraction=float(expected / len(later)),
+                    certain=sum(x == 1 for x in p), possible=sum(x > 0 for x in p))
+ 
+ 
+@@ -118,9 +118,13 @@ def alarms(profiles):
+ 
+ 
+ def menu_transfer():
+-    earlier = group(rows("augment_inputs"), "pr")
++    # Neighbor perturbations are frozen to 17 PRs, independent of local admission.
++    stem = "augment_fixed_" if (RESULTS / "tables/augment_fixed_panels.csv").exists() else "augment_"
++    earlier = group(rows(stem + "inputs"), "pr")
+     probes = group([v for v in rows("neighbors_inputs") if v["primary"] == "1"], "pr")
+-    for c in rows("augment_panels"):
++    panels = rows(stem + "panels")
++    assert len(panels) == 17 and {t["pr"] for t in panels} == set(earlier) == set(probes)
++    for c in panels:
+         p = c["pr"]
+         orig = [x for x in earlier[p] if x["public"] == "1"]
+         held = [x for x in earlier[p] if x["public"] == "0"]
+@@ -139,7 +143,8 @@ def menu_transfer():
+                    loss=sum(int(x["loss"]) for x in extra),
+                    strict2=sum(int(x["joint_plus2"]) for x in extra),
+                    indices=" ".join(x["index"] for x in extra if x["loss"] == "1"),
+-                   all_perturbations=len(probes[p]) - len(orig))
++                   all_perturbations=len(probes[p]) - len(orig),
++                   **{k:c[k] for k in ("local_paired",) if k in c})
+ 
+ 
+ def rule(a_lo, a_hi, b_lo, b_hi):
+@@ -255,7 +260,7 @@ def diagnoses():
+     return res
+ 
+ 
+-def held_diagnostics(profiles, points):
++def matched_pairs(points):
+     """No extra grid cells here. See MATCH.md and review_coordinates.py."""
+     panels = group(points, "url")
+     pairs = {q: [] for q in panels}
+@@ -273,24 +278,34 @@ def held_diagnostics(profiles, points):
+             seen.add(key)
+             (field, x, y, compound), = list(diff(json.loads(a["parameters"]), json.loads(b["parameters"])))
+             assert not compound and field.lstrip(".") == t["coordinate"]
+-            assert ({a["label"], b["label"]} == {"gain", "loss"}) == (t["reversal"] == "1")
++            # MATCH includes equality at the gain boundary. The I–M coordinate study is strict.
++            def gain(v):
++                return v["hi"] < 1 / 1.10 if v["frame"] in LATER else v["label"] == "gain"
++            reversal = (a["label"] == "loss" and gain(b)) or (b["label"] == "loss" and gain(a))
++            assert reversal == (t["reversal"] == "1")
+             pairs[u].append(t)
+-    # Cross-check all 10,187 within-PR pairs, even when one source table omits a multi-argument pair.
++    # Cross-check all within-PR pairs even when a source omits a multi-argument pair.
+     for u, panel in panels.items():
+         for a, b in combinations(panel, 2):
+             changes = list(diff(json.loads(a["parameters"]), json.loads(b["parameters"])))
+             key = (u, frozenset((a["index"], b["index"])))
+             assert (key in seen) == (len(changes) == 1 and not changes[0][-1])
++    return pairs
++
++
++def held_diagnostics(profiles, points):
++    pairs = matched_pairs(points)
+     out, strata = [], []
+     index = {t["url"]: t for t in rows("change_index")}
+     meta = {(t["frame"], t["pr"]): t for t in read(HERE / "rq_cases.csv")}
+     recorded = {t["url"]: t for t in rows("intervention_ledger")}
+-    assert len(meta) == len(recorded) == 18
++    assert len(meta) == 18
++    assert set(recorded) == {q["url"] for q in profiles if q["losses"]}
+     fields = ("sensitive", "both_gain", "both_stable_gain", "reversal", "stable_reversal")
+     for q in profiles:
+         url, pr, frame = q["url"], q["pr"], q["frame"]
+-        doc = meta.get((frame, pr))
+-        assert bool(doc) == (url in recorded) == bool(q["losses"])
++        # The original 18 case descriptions are static links, never assign one to a new PR.
++        doc = meta.get((frame, pr)) if url in recorded else None
+         match = recorded.get(url, {})
+         label = ("repeat_development" if frame == "L" and pr == "43354" else
+                  "tile_development" if frame == "J" and pr == "11053" else
+@@ -335,14 +350,19 @@ def tiles(points):
+ 
+ def witness_stability(profiles, points):
+     """Leave a repository out. Do not impute labels or use this to model selection."""
++    separate_gains = any(t["losses"] and not t["gains"] for t in profiles)
+     for repo in ("none", *sorted({x["repository"] for x in profiles})):
+         cases = [x for x in profiles if x["repository"] != repo]
+         held = [q for q in points if q["repository"] != repo]
+         losses = [q for q in held if q["label"] == "loss"]
+         slow = {t["url"] for t in losses}
+-        assert slow == {x["url"] for x in cases if x["losses"] > 0 and x["gains"] > 0}
++        assert slow == {x["url"] for x in cases if x["losses"] > 0}
++        both = slow & {q["url"] for q in held if q["label"] == "gain"}
++        assert both == {x["url"] for x in cases if x["losses"] > 0 and x["gains"] > 0}
+         row = dict(omit=repo, admitted=len(cases), prs_with_loss=len(slow), effect_fraction=len(slow) / len(cases),
+                    held=len(held), losses=len(losses), repositories=len({q["repository"] for q in losses}))
++        if separate_gains:
++            row["prs_with_both"] = len(both)
+         for key, hits in (("joint", [v for v in losses if v["joint"]]),
+                           ("plus2", [v for v in losses if v["delta_lower_us"] > 2]),
+                           ("plus10", [v for v in losses if v["delta_lower_us"] > 10])):
+@@ -356,7 +376,7 @@ def rank_check():
+     cells = [v for v in rows("workload_index") if v["in_denominator"] == "1"]
+     keys = {row_key(v) for v in cells}
+     series = [raw(RESULTS, keys, r) for r in (1, 2)]
+-    assert len(keys) == len(cells) == 1533
++    assert len(keys) == len(cells) == sum(int(v["held"]) for v in rows("change_index") if v["admitted"] == "1")
+     per_cell, totals = [], []
+     for v in cells:
+         paired = []
+diff --git a/experiments/merge/scaled_build.py b/experiments/merge/scaled_build.py
+index 3961c44d..e0524f9d 100644
+--- a/experiments/merge/scaled_build.py
++++ b/experiments/merge/scaled_build.py
+@@ -50,7 +50,7 @@ def build(cache,generation):
+         assert all(d.is_dir() for d in dirs)
+         options=["nvcc","-std=c++17","-O3","-DNDEBUG","-DCATCH_CONFIG_PREFIX_ALL",
+                  "-DC2H_HAS_CURAND=1","--extended-lambda","--expt-relaxed-constexpr",
+-                 "-gencode=arch=compute_80,code=sm_80","-Xcompiler=-fPIC",
++                 "-gencode=arch=compute_90,code=sm_90","-Xcompiler=-fPIC",
+                  *[a for d in dirs for a in ("-I",str(d))],"-DTEST_LAUNCH=0","-DTEST_KEY_BITS="+k]
+         out=exe(arm,k,cache)
+         print(generation,out,flush=True)
+diff --git a/experiments/merge/segments_build.py b/experiments/merge/segments_build.py
+index bcb984b2..5b1cf5be 100644
+--- a/experiments/merge/segments_build.py
++++ b/experiments/merge/segments_build.py
+@@ -102,7 +102,7 @@ def check(root=RESULTS,installed=False):
+     assert [v["arm"] for v in rows]==list(ARMS)
+     for k in ("compiler","headers","common"):
+         assert len({v[k] for v in rows})==1
+-    assert all(k["new"]==k["one"]==k["two"] and k["arch"]=="80" and int(k["size"])>0 for k in keys)
++    assert all(k["new"]==k["one"]==k["two"] and k["arch"]=="90" and int(k["size"])>0 for k in keys)
+     assert len(keys)==len({(k["cubin"],k["index"]) for k in keys})>0
+     for t in rows:
+         a=t["arm"]
+diff --git a/experiments/merge/split_report.py b/experiments/merge/split_report.py
+index 93826600..05325936 100644
+--- a/experiments/merge/split_report.py
++++ b/experiments/merge/split_report.py
+@@ -45,7 +45,7 @@ def inventory(root,dest):
+         for r in rows:
+             parts=groups[arm,"measured"]
+             item,=[x for x in parts if x["symbol"]==r["symbol"]]
+-            assert item["arch"]=="80" and (r["text"],r["size"])==(item["text"],item["size"])
++            assert item["arch"]=="90" and (r["text"],r["size"])==(item["text"],item["size"])
+             assert all(int(r[k])>0 for k in ("first_bar","ldg_before","ldg_other"))
+             mapping[arm,r["dtype"],r["symmetric"]]=r
+     assert len(mapping)==len(raw)
+diff --git a/experiments/merge/submit_report.py b/experiments/merge/submit_report.py
+index ccdb1847..c9b1e897 100644
+--- a/experiments/merge/submit_report.py
++++ b/experiments/merge/submit_report.py
+@@ -3,7 +3,7 @@ from hashlib import sha256
+ import math
+ from statistics import median
+ 
+-from .build import RESULTS
++from .build import HERE,RESULTS
+ from .design import read
+ from .graph_report import ROOT,by
+ from .stats import data,write_csv
+@@ -81,9 +81,28 @@ def effect(x,y):
+ 
+ def report(root=RESULTS,dest=ROOT):
+     manifest={r["side"]:r for r in read(root/MANIFEST)}
+-    selected=[(int(x["n"]),int(x["m"]),int(x["k"])) for x in read(dest/"topk_native.csv")
+-              if x["mode"]=="stock" and float(x["ratio0"])>1.2]
++    # Keep the eight original shapes. The five alarms were chosen on the A100.
++    def stock(path):
++        entries=[t for t in read(path) if t["mode"]=="stock"]
++        out={tuple(int(t[k]) for k in ("n","m","k")):t for t in entries}
++        assert len(entries)==len(out)==42
++        return out
++    a=stock(HERE/"reference/a100_grid/topk_native.csv")
++    h=stock(dest/"topk_native.csv")
++    assert h.keys()==a.keys() and set(CASES)<=h.keys()
++    selected=[q for q,t in a.items() if t["valid"]=="1" and float(t["ratio0"])>1.2]
+     assert sorted(selected)==sorted(HITS)
++    selection=[]
++    for q in sorted(a):
++        assert all(h[q][c]==a[q][c] for c in ("index","n","m","k","duplicates"))
++        t={c:a[q][c] for c in ("index","n","m","k","duplicates")}
++        t.update(chosen=int(q in HITS),measured=int(q in CASES))
++        for board,x in (("a100",a[q]),("h100",h[q])):
++            assert x["valid"] in ("0","1")
++            ratio=x["ratio0"] if x["valid"]=="1" else ""
++            t[board+"_ratio0"]=ratio
++            t[board+"_alert"]=int(float(ratio)>1.2) if ratio else ""
++        selection.append(t)
+     calls=[]
+     submits=[]
+     for r in range(3):
+@@ -119,7 +138,7 @@ def report(root=RESULTS,dest=ROOT):
+                 entry[field+str(r["run"])]=r[field]
+         summary.append(entry)
+     assert len(summary)==len(CASES)*len(CAPS)
+-    for name,items in (("calls",calls),("events",submits),("pairs",paired),("cases",summary)):
++    for name,items in (("calls",calls),("events",submits),("pairs",paired),("cases",summary),("selection",selection)):
+         write_csv(dest/f"submit_{name}.csv",items)
+     return summary
+ 
+diff --git a/experiments/merge/test_backend.py b/experiments/merge/test_backend.py
+index 51913b00..50acfdf8 100644
+--- a/experiments/merge/test_backend.py
++++ b/experiments/merge/test_backend.py
+@@ -16,7 +16,13 @@ def trace(q,ph,a):
+     launches={}
+     slots={}
+     for (k,x,y,z,b),n in expect(q,ph,a).items():
+-        launches[f"{k}/{x}/{y}/{z}/{b or 128}/0"]=n
++        if k=="flash" and q["pr"]==3465 and q["active"]:
++            for side in assignment(a,q["layers"] if ph=="full" else 1):
++                size={"old":81920,"new":114688,"restore":65536}[side]
++                key=f"{k}/{x}/{y}/{z}/{b}/{size}"
++                launches[key]=launches.get(key,0)+1
++        else:
++            launches[f"{k}/{x}/{y}/{z}/{b or 128}/0"]=n
+         slots[k]=slots.get(k,0)+n
+     return dict(launch=launches,calls=slots,nodes=sum(slots.values())+2,other="d"*64)
+ 
+@@ -34,7 +40,7 @@ class BackendTests(unittest.TestCase):
+             self.assertEqual(len(list(verify_plans(t,receipt))),11)
+             for ph in LABELS:
+                 old,new=[expect(t,ph,a) for a in ("old","new")]
+-                self.assertEqual(old!=new,bool(t["active"]))
++                self.assertEqual(old!=new,bool(t["active"] and t["pr"]==3510))
+                 self.assertEqual(sum(old.values()),3*(1 if ph=="local" else t["layers"]))
+                 if t["active"]:
+                     y=deepcopy(receipt)
+@@ -42,7 +48,7 @@ class BackendTests(unittest.TestCase):
+                     with self.assertRaises(AssertionError):
+                         list(verify_plans(t,y))
+         q=grid("q3")[0]
+-        self.assertEqual(expect(q,"full","first")["flash",1,16,1,128],27)
++        self.assertEqual(expect(q,"full","first")["flash",1,16,1,256],28)
+         d=next(t for t in grid("qwen") if t["pr"]==3510 and t["active"])
+         self.assertEqual(expect(d,"full","half")["paged",2,64,1,0],12)
+         self.assertEqual(decode(trace(d,"local","restore")),expect(d,"local","old"))
+diff --git a/experiments/merge/test_clock_report.py b/experiments/merge/test_clock_report.py
+index b2c85bf9..7ffdeacc 100644
+--- a/experiments/merge/test_clock_report.py
++++ b/experiments/merge/test_clock_report.py
+@@ -55,7 +55,7 @@ class Design(TestCase):
+         self.assertEqual(len({x["doc"] for x in rows}),37)
+         self.assertEqual(len({x["sha256"] for x in rows}),37)
+         self.assertGreaterEqual(min(int(x[m]) for x in rows for _,m in SETTINGS),17*129)
+-        self.assertEqual(CYCLES,1215*1000*55)
++        self.assertEqual(CYCLES,825*1000*55)
+ 
+     def test_grid(self):
+         for p,m in SETTINGS:
+diff --git a/experiments/merge/test_fw_lineage.py b/experiments/merge/test_fw_lineage.py
+index b5dc26ff..8d8e24f7 100644
+--- a/experiments/merge/test_fw_lineage.py
++++ b/experiments/merge/test_fw_lineage.py
+@@ -2,7 +2,7 @@
+ from tempfile import TemporaryDirectory
+ from unittest import TestCase
+ 
+-from .fw_lineage import (INPUT,ELF,PARTS,HERE,Path,read,write_csv,compare,gitsha)
++from .fw_lineage import (INPUT,ELF,PARTS,RESULTS,Path,read,write_csv,compare,gitsha)
+ 
+ 
+ class TestLineage(TestCase):
+@@ -20,7 +20,7 @@ class TestLineage(TestCase):
+     def tamper(self,filename,field,value):
+         with TemporaryDirectory() as folder:
+             for name in (INPUT,ELF,PARTS):
+-                rows=read(HERE/name)
++                rows=read(RESULTS/name)
+                 if name==filename:
+                     self.assertNotEqual(rows[0][field],value)
+                     rows[0][field]=value
+diff --git a/experiments/merge/test_light_clock.py b/experiments/merge/test_light_clock.py
+index 72dea6e2..016f0f5f 100644
+--- a/experiments/merge/test_light_clock.py
++++ b/experiments/merge/test_light_clock.py
+@@ -13,7 +13,7 @@ def sample(p=1675,r=0,i=7):
+     data={}
+     for k in READOUTS:
+         data[k]={a:[x-(5 if "return" in k else 0) for _ in range(31)] for a,x in values.items()}
+-    return dict(kind="time",samples=data,pending={a:[True]*31 for a in ARMS},blocks=31,cycles=3645000,
++    return dict(kind="time",samples=data,pending={a:[True]*31 for a in ARMS},blocks=31,cycles=825*1000*3,
+                 order=[[list(v) for v in group] for group in order(p,r,i)],wall_s=1.)
+ 
+ 
+diff --git a/experiments/merge/test_mlp_queue.py b/experiments/merge/test_mlp_queue.py
+index 610a434b..753fbbb3 100644
+--- a/experiments/merge/test_mlp_queue.py
++++ b/experiments/merge/test_mlp_queue.py
+@@ -10,7 +10,7 @@ from .test_clock_report import check,make
+ class Module(TestCase):
+     def test_activation(self):
+         self.assertEqual(names(14),["model.layers.14.mlp."+s+"_proj" for s in ("gate","up","down")])
+-        self.assertEqual(DELAY,1215*1000*8)
++        self.assertEqual(DELAY,825*1000*8)
+         for h in SHAPES:
+             self.assertNotEqual(plan(1949,"qwen",1,h),schedule(1949,"qwen",1,h))
+ 
+diff --git a/experiments/merge/test_residency.py b/experiments/merge/test_residency.py
+index 61c90b54..0cfb717b 100644
+--- a/experiments/merge/test_residency.py
++++ b/experiments/merge/test_residency.py
+@@ -1,4 +1,5 @@
+ from itertools import product
++from math import ceil
+ from unittest import TestCase
+ 
+ from .residency_design import ARMS,CONTRAST,GROUPS,check,schedule
+@@ -9,10 +10,14 @@ class ResidencyTests(TestCase):
+     def test_placements(self):
+         grid=check()
+         self.assertEqual(len(grid),288)
+-        self.assertEqual(sum(c["extra"] for c in grid),112)
++        # Check each frozen input independently against the 114-SM wave boundaries.
++        for c in grid:
++            a,b = ceil(c["m"]/342),ceil(c["m"]/456)
++            self.assertEqual((c["waves3"],c["waves4"],c["extra"]),(a,b,int(a>b)))
++        self.assertEqual(sum(c["extra"] for c in grid),104)
+         self.assertEqual(RANK,3)
+         self.assertEqual({v["m"]:v["extra"] for v in grid if 323<=v["m"]<=433},
+-                         {323:0,324:0,325:1,378:1,431:1,432:1,433:0})
++                         {323:0,324:0,325:0,378:1,431:1,432:1,433:1})
+         self.assertTrue(all(len(schedule(g,r))==72 for g,r in product(GROUPS,range(4))))
+         for a,k,d in CONTRAST.values():
+             self.assertNotEqual(a,k)
+diff --git a/experiments/merge/transport.py b/experiments/merge/transport.py
+index d5b2ccff..4ba61482 100644
+--- a/experiments/merge/transport.py
++++ b/experiments/merge/transport.py
+@@ -75,7 +75,7 @@ def pair(i,task,cpu=False):
+     if i==106:
+         from .int4_pair import Int4
+         from .int4_build import SHA,identity
+-        api=Int4("old","NVIDIA A100-SXM4-40GB" if cpu else None)
++        api=Int4("old","NVIDIA H100 PCIe" if cpu else None)
+         prior=rebind(task["old"],fused_moe_kernel_gptq_awq=api.ns["fused_moe_kernel_gptq_awq"])
+         merged=rebind(task["new"],_get_module=lambda:api.ops)
+         return prior,merged,SHA["old"],SHA["new"],identity()
+@@ -175,7 +175,7 @@ def run(args):
+     with session(path,seed(i,r),cohort.links(FILES)) as log, torch.cuda.stream(
+             torch.cuda.default_stream()),tvm_ffi.use_torch_stream():
+         log.tags=dict(id=i,pr=TASK[i],run=r)
+-        assert torch.cuda.get_device_capability()==(8,0)
++        assert torch.cuda.get_device_capability()==(9,0)
+         log.write("task",rev=REV,harness=WORKER_REV,smoke=args.smoke,
+                   upstream={p.name:digest(p) for p in folder.glob("*.py")},
+                   schedule=[int(x["index"]) for x in selected])
+diff --git a/experiments/merge/transport_build.py b/experiments/merge/transport_build.py
+index f5144bca..f5460734 100644
+--- a/experiments/merge/transport_build.py
++++ b/experiments/merge/transport_build.py
+@@ -1,4 +1,4 @@
+-"""Compile the Git #6818 Torch binding and its CUDA translation unit on SM80.
++"""Compile the Git #6818 Torch binding and its CUDA translation unit on SM90.
+ 
+ Keep the source paths, operator registration, guard, launcher and math. Supply
+ the small header dependencies needed here in place of the TRT-LLM package.
+@@ -86,7 +86,7 @@ def contents():
+ 
+ def compile_at(directory):
+     from torch.utils.cpp_extension import load
+-    assert os.environ["TORCH_CUDA_ARCH_LIST"]=="8.0"
++    assert os.environ["TORCH_CUDA_ARCH_LIST"]=="9.0"
+     directory.mkdir(parents=True,exist_ok=True)
+     parts,_=contents()
+     for path,text in parts.items():
+@@ -119,7 +119,7 @@ def build():
+             for k,r in ((1,a),(0,b))]
+     write_csv(RESULTS/"transport_sections.csv",sections)
+     write_csv(RESULTS/"transport_binary.csv",binary)
+-    print("Repeated SM80 sections",len(m))
++    print("Repeated SM90 sections",len(m))
+ 
+ 
+ if __name__=="__main__":
+diff --git a/experiments/merge/transport_report.py b/experiments/merge/transport_report.py
+index 78cfde43..6514b7d2 100644
+--- a/experiments/merge/transport_report.py
++++ b/experiments/merge/transport_report.py
+@@ -21,7 +21,7 @@ def auxiliary_build(root=RESULTS):
+     assert len(sections)==2*int(a["sections"])>0
+     def seq(d):
+         return [(int(r["size"]),r["text"]) for r in sections if r["original"]==d]
+-    assert all(int(x["arch"])==80 for x in sections)
++    assert all(int(x["arch"])==90 for x in sections)
+     assert seq("1")==seq("0")
+     return dict(binary=a["binary"],before=a["old"],after=a["new"],sections=int(a["sections"]),
+                 same_binary=int(a["binary"]==b["binary"]),same_host=int(a["host"]==b["host"]),
+@@ -127,7 +127,8 @@ def summarize(original,trials):
+ def decision(cases):
+     dev,=[x for x in cases if x["dev"]]
+     selected=[x for x in cases if x["signal"]]
+-    assert selected
++    # The six original grids are fixed. A device can have no held loss in a grid.
++    assert all(not t["dev"] for t in selected)
+     regular=[x for x in cases if x["valid"]]
+     out={k:dev[k] for k in ("id","pr","old","new")}
+     out.update(n=len(cases),valid=len(regular),stable=sum(x["stable"] for x in regular),
+@@ -162,7 +163,10 @@ def analyze(root=RESULTS,dest=ROOT):
+     original=[x for x in read(dest/"pairs.csv") if x["study"]=="cohort" and int(x["id"]) in TASK]
+     assert len(original)==sum(GRIDS.values())==len(by)==71
+     summary=[summarize(row,by[int(row["id"]),int(row["index"])]) for row in original]
+-    assert sum(x["signal"] for x in summary)==11
++    # Verify the local signals against both held lower endpoints, independent of the screen.
++    signals={(int(t["id"]),int(t["index"])) for t in original
++             if int(t["valid"]) and not int(t["dev"]) and min(float(t["lo1"]),float(t["lo2"]))>1.20}
++    assert signals=={(t["id"],t["index"]) for t in summary if t["signal"]}
+     prs=[decision([x for x in summary if x["id"]==i]) for i in TASK]
+     write_csv(dest/"transport_build.csv",[aux])
+     write_csv(dest/"transport_runs.csv",trials)
+diff --git a/experiments/merge/verify.py b/experiments/merge/verify.py
+index f267d2be..2e3b2a96 100644
+--- a/experiments/merge/verify.py
++++ b/experiments/merge/verify.py
+@@ -100,7 +100,7 @@ STAGES = {
+     "catalog": ["flat_catalog_report"],
+     "flat": ["flat_report"],
+     "family": ["family_report"],
+-    "address_transfer": ["address_transfer"],
++    "address_transfer": ["address_transfer --new-recording"],
+     "checkpoint": ["checkpoint_report"],
+     "checkpoint_forward": ["checkpoint_forward_report"],
+     "portability": ["budget_portability"],
+@@ -210,7 +210,7 @@ STAGES = {
+     "nms_heap": ["nms_heap_report"],
+     "nms_offset": ["nms_offset_report"],
+     "rq_evidence": ["rq_evidence"],
+-    "integrity": ["audit --sm 1215 --mem 1215"],
++    "integrity": ["audit --sm 825 --mem 1593"],
+ }
+ PARENTS = {
+     "bridge": ["core"],
+@@ -326,7 +326,7 @@ def populate(root, dest):
+     output = dest/RESULTS.relative_to(ROOT)
+     # Never use archival failures from the host checkout for a new replica.
+     for name in ("backend","tuning","mix","mix_decode","clock_preflight",
+-                 "neighbors_preflight","coat_preflight","mlp_preflight","light_preflight","greedy_preflight",
++                 "neighbors_preflight","coat_preflight","bnb_packing","mlp_preflight","light_preflight","greedy_preflight",
+                  "unit_dispatch_preflight","rms_model_preflight","triplets_preflight","unflagged_preflight",
+                  "light_clock_preflight","bags_preflight","segments_preflight","mapping_preflight"):
+         archived=root.parent/"attempts"/name
+diff --git a/experiments/merge/width.py b/experiments/merge/width.py
+index 6dc04c03..c1db9d5b 100644
+--- a/experiments/merge/width.py
++++ b/experiments/merge/width.py
+@@ -186,12 +186,12 @@ def points(ordered, bit):
+         yield x,y
+ 
+ 
+-def oracle(sets, summary):
++def oracle(sets, summary, n_prs):
+     for k in range(1,N+1):
+         ordered = sets.pop(k)
+         ordered.sort(key=itemgetter(0), reverse=True)
+         d = comb(N,k)
+-        assert len(ordered)==39*d
++        assert len(ordered)==n_prs*d
+         for j,method in enumerate(METHODS):
+             cuts = [r for r in summary if r["scope"]=="later" and r["method"]==method and r["k"]==k]
+             assert len(cuts)==len(CHECKS)
+@@ -217,7 +217,9 @@ def main():
+     for r in read(root/"retention_cells.csv"):
+         if r["url"] in menus:
+             grid[r["url"]][r["method"]].append(r)
+-    assert set(grid)==set(menus) and len(grid)==39
++    reference={r["url"] for r in read(root/"change_index.csv")
++               if r["frame"] in "IJKLM" and r["admitted"]=="1"}
++    assert set(grid)==set(menus)==reference and grid
+     assert all(len(table[m])==N for table in grid.values() for m in METHODS)
+     unit = max(float(t["ratio0"]).as_integer_ratio()[1]
+                for table in grid.values() for t in table["ordinary"])
+@@ -235,8 +237,8 @@ def main():
+         for i in range(1,len(scores)):
+             sets[i.bit_count()].append((scores[i], tag))
+     summary = list(collect(rows))
+-    bound = list(oracle(sets,summary))
+-    assert len(rows)==39*3*3*N and len(bound)==3*3*N
++    bound = list(oracle(sets,summary,len(grid)))
++    assert len(rows)==len(grid)*3*3*N and len(bound)==3*3*N
+     for g in read(root/"retention_gates.csv"):
+         if g["rule"] not in CHECKS or g["scope"] not in ("later","public",*"IJKLM"):
+             continue
+diff --git a/experiments/transfer/binaries.py b/experiments/transfer/binaries.py
+index ce31142d..856e4a4c 100644
+--- a/experiments/transfer/binaries.py
++++ b/experiments/transfer/binaries.py
+@@ -16,7 +16,7 @@ def sections(lib):
+     assert buf[:6]==b"\x7fELF\x02\x01"
+     machine=struct.unpack_from("<H",buf,18)[0]
+     if lib.suffix==".cubin":
+-        assert machine==190 and (struct.unpack_from("<I",buf,48)[0]&255)==80
++        assert machine==190 and (struct.unpack_from("<I",buf,48)[0]&255)==90
+     else:
+         assert machine==62
+     base=struct.unpack_from("<Q",buf,40)[0]
+diff --git a/experiments/transfer/build.py b/experiments/transfer/build.py
+index 34858bdc..c814acc2 100644
+--- a/experiments/transfer/build.py
++++ b/experiments/transfer/build.py
+@@ -16,7 +16,7 @@ def root(k):
+ 
+ def compiler(k, trace):
+     flags = ["nvcc", "-std=c++17", "-O3", "-DNDEBUG", "-shared", "--cudart=shared",
+-             "-arch=sm_80", "-Xcompiler=-fPIC", "-Xlinker=--version-script=exports.map",
++             "-arch=sm_90", "-Xcompiler=-fPIC", "-Xlinker=--version-script=exports.map",
+              "--ptxas-options=-v", "-DTRACE=" + str(int(trace))]
+     if k=="ort":
+         flags.append("--expt-relaxed-constexpr")
+diff --git a/experiments/transfer/diagnostics.py b/experiments/transfer/diagnostics.py
+index 430ff40c..1c061587 100644
+--- a/experiments/transfer/diagnostics.py
++++ b/experiments/transfer/diagnostics.py
+@@ -182,7 +182,7 @@ def placement():
+                 hist=Counter(map(int,ids[steps>0]))
+                 assert len(hist)==v["sms"] and sum(hist.values())==v["blocks"]
+                 per_sm=Counter(hist.values())
+-                per_sm[0]=108-len(hist)
++                per_sm[0]=114-len(hist)
+                 yield dict(**spec(k)[v["index"]],process=r,arm=v["arm"],launched=len(ids),
+                            useful=v["blocks"],sms=len(hist),max_per_sm=max(hist.values()),
+                            counts_to_sm_frequency=" ".join(f"{n}={c}" for n,c in sorted(per_sm.items())))
+diff --git a/experiments/transfer/effects.py b/experiments/transfer/effects.py
+index dfbb9304..bcc084f2 100644
+--- a/experiments/transfer/effects.py
++++ b/experiments/transfer/effects.py
+@@ -183,7 +183,7 @@ class Panel:
+                 if not (y0["blocks"]==sham["blocks"]==require and y1["blocks"]==128 and
+                         y1["sms"]>=2*max(sham["sms"],y0["sms"])):
+                     return False
+-                if min(self.marks[k,r,a,u]["sms"] for u in [low,high])<108*.90:
++                if min(self.marks[k,r,a,u]["sms"] for u in [low,high])<114*.90:
+                     return False
+         return True
+ 
+diff --git a/experiments/transfer/layout.py b/experiments/transfer/layout.py
+index 4db96479..f82e5366 100644
+--- a/experiments/transfer/layout.py
++++ b/experiments/transfer/layout.py
+@@ -43,15 +43,15 @@ def expected(t, arm):
+             w=s=1
+         elif code==1:
+             if k=="flash":
+-                w=s=1 if m>=216 else min(steps,max(216//m,min((steps+1)//2,432//m)))
++                w=s=1 if m>=228 else min(steps,max(228//m,min((steps+1)//2,456//m)))
+             elif k=="sgl":
+                 w=s=steps if m<=256 else 1
+             elif k=="ort":
+-                target=max(32,min(n//16,64),min(108*2048//m,n//4))
++                target=max(32,min(n//16,64),min(114*2048//m,n//4))
+                 by=min(8,max(1,target//32))
+                 w=s=min(256,max(1,target//(by*32)))
+             elif k=="tona":
+-                s=w=1 if m>=216 else (2 if m>=108 else 4)
++                s=w=1 if m>=228 else (2 if m>=114 else 4)
+             elif k=="foundry":
+                 w=s=8
+         if k=="sgl":
+@@ -155,7 +155,7 @@ def inspect(t,a,vec):
+     positive=(actual>0).any(1)
+     assert np.array_equal(actual,exp), (t,a,np.unique(actual),np.unique(exp))
+     assert np.array_equal(positive,ids>0) and ids.min()>=0, (t,a,np.unique(ids))
+-    assert np.unique(ids[positive]).size<=108
++    assert np.unique(ids[positive]).size<=114
+     return dict(data_sha=sha(memoryview(vec).cast("B")), blocks=int(positive.sum()),
+                 sms=len(np.unique(ids[positive])),total=int(actual.sum()),
+                 hits=int(np.count_nonzero(actual)),possible=actual.size)
+diff --git a/experiments/transfer/paths.py b/experiments/transfer/paths.py
+index 43097429..2c5b7891 100644
+--- a/experiments/transfer/paths.py
++++ b/experiments/transfer/paths.py
+@@ -40,7 +40,7 @@ def build(base):
+                 old,new,always,w32 = [graph[k,idx,process,arm] for arm in ("old","new","always","w32")]
+                 assert "landing" in always["entry"] and "adapted" in w32["entry"]
+                 assert always["timer_text"]!=w32["timer_text"]
+-                assert always["sms"]==old["sms"]=="108"
++                assert always["sms"]==old["sms"]=="114"
+                 assert int(old["possible"])==int(old["hits"])==131072
+                 assert int(always["possible"])==32*131072
+                 assert int(always["hits"])==(32 if side=="a" else 1)*131072
+diff --git a/experiments/transfer/records.py b/experiments/transfer/records.py
+index 3f722009..ed2162e1 100644
+--- a/experiments/transfer/records.py
++++ b/experiments/transfer/records.py
+@@ -10,7 +10,7 @@ from .build import verify_plan
+ from .design import (BLOCKS, BY_CASE, CASES, HERE, RESULTS, ROUNDS, SCOPES, SMOKE, arms, order,
+                      read, seed, sha, spec)
+ 
+-OLD = HERE.parent/"merge"/"results"/"tables"
++OLD = HERE/"reference"  # frozen PR membership for overlap labels only
+ TABLES = RESULTS/"tables"
+ 
+ 
+@@ -48,7 +48,7 @@ def validate_record(k,r,base):
+     assert [v["kind"] for v in [env,setup,done]]==["env","setup","done"]
+     assert env["seed"]==seed(k,r) and setup["case"]==k and setup["round"]==r
+     assert setup["preflight"]==(None if r==SMOKE else sha(raw(k,SMOKE,base)))
+-    assert env["gpu"]=="NVIDIA A100-SXM4-40GB" and setup["sm_count"]==108
++    assert env["gpu"]=="NVIDIA H100 PCIe" and setup["sm_count"]==114
+     assert all(z["hw"]["other"]==0 for z in (env,done))
+     assert all(x["s"]<=y["s"] for x,y in zip(value,value[1:]))
+     for name,h in env["digest"].items():
+@@ -111,7 +111,7 @@ def validate_record(k,r,base):
+             assert all(len(row)==len(names) and set(row)==names for row in x["order"])
+             assert all(len(v)==BLOCKS and all(isfinite(y) and y>0 for y in v) for v in x["samples"].values())
+             for s in (x["hw_begin"],x["hw"]):
+-                assert (s["sm"],s["mem"],s["other"])==(1215,1215,0)
++                assert (s["sm"],s["mem"],s["other"])==(825,1593,0)
+             timings[phase]=x
+     assert set(timings)==(set() if r==SMOKE else set(SCOPES))
+     assert all(probes.values()) and all(tests.values())
+diff --git a/experiments/transfer/run.sh b/experiments/transfer/run.sh
+index b87849ee..eb80d644 100644
+--- a/experiments/transfer/run.sh
++++ b/experiments/transfer/run.sh
+@@ -1,8 +1,8 @@
+ #!/usr/bin/env bash
+ # Run under bash experiments/merge/locked.sh from the repository root.
+ set -eu
+-test "$SM_MHZ" = 1215
+-test "$MEM_MHZ" = 1215
++test "$SM_MHZ" = 825
++test "$MEM_MHZ" = 1593
+ phase=${1:?choose smoke or time}
+ shift
+ if [ "$#" -eq 0 ]; then
+diff --git a/experiments/transfer/split.py b/experiments/transfer/split.py
+index f3295c4e..7cbdecd0 100644
+--- a/experiments/transfer/split.py
++++ b/experiments/transfer/split.py
+@@ -27,7 +27,7 @@ using namespace flashinfer;
+     return join(enter(one), enter(one)+"\n"+enter(multi), ctrl, """
+     using T=__nv_bfloat16;
+     T *x=(T*)v[0], *y=(T*)v[1];
+-    const unsigned num_sms=108, num_tokens=m, num_vecs=n/8, block_size=256;
++    const unsigned num_sms=114, num_tokens=m, num_vecs=n/8, block_size=256;
+ """ + policy + """
+     if(arm==0) parent::act_and_mul_kernel<T,silu,8><<<m,256,0,stream>>>(y,x,n);
+     else if(arm==1){
+@@ -79,7 +79,7 @@ def tona():
+     a.dt_bias=(float*)v[4]; a.a_log=(float*)v[5]; a.state=(float*)v[6];
+     a.k_heads=m; a.v_heads=m; a.head_dim=128; a.nb=1; a.eps=1e-6f;
+     int split=1;
+-    while(split<4 && m*split<216) split*=2;
++    while(split<4 && m*split<228) split*=2;
+     if(arm==0) parent::k_deltanet_128<1,true><<<m,256,0,stream>>>(a);
+     else if(arm==1) {
+         if(split==1) landing::k_deltanet_128<1,true><<<m,256,0,stream>>>(a);
+@@ -103,7 +103,7 @@ def ort():
+     header = """
+ #define WARP_SHFL_DOWN(v,offset) __shfl_down_sync(0xffffffffu, (v), (offset))
+ constexpr int GPU_WARP_SIZE=32, GPU_WARP_SIZE_HOST=32;
+-constexpr int get_device_thread_capacity(){ return 108*2048; }
++constexpr int get_device_thread_capacity(){ return 114*2048; }
+ """ + util + host + "\n"
+     ctrl = edit(kernel, ("num_blocks_in_grid_row = gridDim.x;", "num_blocks_in_grid_row = active;"),
+                 ("int* const block_done_counts_buffer) {",
+diff --git a/experiments/transfer/suite.py b/experiments/transfer/suite.py
+index 5411bfca..871e5ade 100644
+--- a/experiments/transfer/suite.py
++++ b/experiments/transfer/suite.py
+@@ -1,4 +1,4 @@
+-"""Randomized paired A100 replay. The smoke process runs no timed comparisons."""
++"""Randomized paired H100 replay. The smoke process runs no timed comparisons."""
+ from argparse import ArgumentParser
+ import ctypes as C
+ import gzip
+@@ -143,7 +143,7 @@ def timed(run,k,r,scope,rows):
+     run.write("time",phase=scope,order=sequence,samples=samples,wall_s=wall,hw_begin=hw_begin,hw=hw_end)
+     assert pos==count and all(min(v)>0 and len(v)==BLOCKS for v in samples.values())
+     for snapshot in hw_begin,hw_end:
+-        assert (snapshot["sm"],snapshot["mem"],snapshot["other"])==(1215,1215,0), snapshot
++        assert (snapshot["sm"],snapshot["mem"],snapshot["other"])==(825,1593,0), snapshot
+ 
+ 
+ def collect(k,r,out):
+@@ -160,8 +160,8 @@ def collect(k,r,out):
+     print(k,r, "preflight" if r==SMOKE else "timed",flush=True)
+     with session(dest,seed(k,r),code) as run:
+         device=torch.cuda.get_device_properties(0)
+-        assert device.name=="NVIDIA A100-SXM4-40GB" and device.multi_processor_count==108
+-        assert torch.cuda.get_device_capability()==(8,0)
++        assert device.name=="NVIDIA H100 PCIe" and device.multi_processor_count==114
++        assert torch.cuda.get_device_capability()==(9,0)
+         run.write("setup",case=k,round=r,build=info,sm_count=device.multi_processor_count,
+                   preflight=None if r==SMOKE else sha(preflight))
+         timer=load(k,False)
+diff --git a/experiments/transfer/tile.py b/experiments/transfer/tile.py
+index 8c6c47e6..d310c42f 100644
+--- a/experiments/transfer/tile.py
++++ b/experiments/transfer/tile.py
+@@ -1,6 +1,6 @@
+ """Lower unchanged historical SGLang kernel functions on the common upstream pin.
+ 
+-PDL is unavailable on SM80. All historical shapes use h_blk=1024. For
++Keep PDL disabled in both arms as in the original measurement. All historical shapes use h_blk=1024. For
+ the diagnostic only, make the split a runtime scalar with an idle guard.
+ """
+ from importlib import util
+@@ -61,7 +61,7 @@ def lower(side, n, splits):
+          {"sizes":torch.empty((1,),dtype=torch.int32,device="meta")})
+     tir=mod.get_tir(*args,4,n,**kw)
+     with tvm.transform.PassContext(opt_level=3,config=mod.pass_configs):
+-        target=tvm.target.Target({"kind":"cuda","arch":"sm_80"})
++        target=tvm.target.Target({"kind":"cuda","arch":"sm_90"})
+         with target:
+             art=tilelang.lower(tir, target=target)
+     tag=f"{side}_{n}_{splits}"
+diff --git a/experiments/transfer/verify.py b/experiments/transfer/verify.py
+index d932b45c..0fb729fe 100644
+--- a/experiments/transfer/verify.py
++++ b/experiments/transfer/verify.py
+@@ -38,7 +38,7 @@ def from_local_build():
+             equal_files += sha(lib) == row["full"]
+             count += 1
+     assert count == 22 and total == 96
+-    print(f"Local rebuild matches {total} SM80 code sections and {count} host .text sections.")
++    print(f"Local rebuild matches {total} SM90 code sections and {count} host .text sections.")
+     print(f"{equal_files}/{count} libraries also match as complete files. File identity is not required.")
+ 
+ 
+@@ -84,7 +84,7 @@ def main():
+     parser = ArgumentParser(description=__doc__)
+     group = parser.add_mutually_exclusive_group()
+     group.add_argument("--build", action="store_true", help="check the current TRANSFER_CACHE against archived .text")
+-    group.add_argument("--raw", type=Path, help="score a separate, complete A100 replay in --out")
++    group.add_argument("--raw", type=Path, help="score a separate, complete H100 replay in --out")
+     parser.add_argument("--out", type=Path)
+     args = parser.parse_args()
+     if (args.raw is None) != (args.out is None):

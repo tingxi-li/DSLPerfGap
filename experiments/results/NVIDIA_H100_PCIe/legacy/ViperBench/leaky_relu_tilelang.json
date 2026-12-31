@@ -1,0 +1,30 @@
+{
+  "kernel": "leaky_relu_tilelang",
+  "overall": "PASS",
+  "test_cases": [
+    {
+      "name": "small_leaky_relu",
+      "status": "PASS",
+      "max_err": 0.000244140625,
+      "time_ms": 18707.737365999492
+    },
+    {
+      "name": "medium_leaky_relu",
+      "status": "PASS",
+      "max_err": 0.015625,
+      "time_ms": 19889.458565001405
+    },
+    {
+      "name": "small_no_activation",
+      "status": "PASS",
+      "max_err": 0.0,
+      "time_ms": 17299.20735199994
+    },
+    {
+      "name": "large_leaky_relu",
+      "status": "PASS",
+      "max_err": 0.03125,
+      "time_ms": 16748.135860998445
+    }
+  ]
+}

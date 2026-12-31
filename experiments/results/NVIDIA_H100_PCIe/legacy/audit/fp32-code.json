@@ -1,0 +1,106 @@
+{
+  "command": "cuobjdump --dump-sass kernel_lib.so",
+  "selection": "TileLang cache additions during exp_fp32_gemm.py, matched by symbol and build time",
+  "start_utc": "2026-12-29T05:55:57+00:00",
+  "end_utc": "2026-12-29T05:56:40+00:00",
+  "log_sha256": "8eea9279e13b9414c228ead2bf551479edbaa6896a6a2e0ed9e6c6bc363fb352",
+  "source_sha256": "98d81abe7c6af9319caf74fdaa5b5d2357bf6260db03311791a9efe4a85a6e44",
+  "images": [
+    {
+      "kernel": "manual_gemm_kernel",
+      "architecture": "sm_90a",
+      "cache_key": "6a174b2917881d888dd4735cf79985440dad46be281787ded37bc32623f99e51",
+      "generated_utc": "2026-12-29T05:56:38.837009+00:00",
+      "sha256": {
+        "kernel.cu": "cb23fb9a3a9347d753ea4d9a90f00b25494d7e50aac7bf3d6658b7fbb656abb3",
+        "wrapped_kernel.cu": "24abb5d1540f55229d602f694514492bbe5cc1e0432d04ba69ebed5c92075474",
+        "kernel_lib.so": "f4569a44243981b9cb17dc53fe37824f09ca31404dec9293df5cb7e3bbdd1f48"
+      },
+      "opcodes": [
+        "FFMA"
+      ],
+      "static_instructions": [
+        "/*0660*/                   FFMA R69, R8, R3, R69",
+        "/*0680*/                   FFMA R67, R8, R10, R67",
+        "/*06a0*/                   FFMA R65, R8, R12, R65",
+        "/*06c0*/                   FFMA R63, R8, R14, R63",
+        "/*06e0*/                   FFMA R61, R8, R16, R61",
+        "/*0700*/                   FFMA R59, R8, R18, R59",
+        "/*0720*/                   FFMA R57, R8, R20, R57",
+        "/*0740*/                   FFMA R55, R8, R22, R55",
+        "/*0760*/                   FFMA R53, R8, R24, R53",
+        "/*0780*/                   FFMA R51, R8, R26, R51",
+        "/*07a0*/                   FFMA R49, R8, R28, R49",
+        "/*07c0*/                   FFMA R47, R8, R30, R47",
+        "/*07e0*/                   FFMA R45, R8, R32, R45",
+        "/*0800*/                   FFMA R43, R8, R34, R43",
+        "/*0820*/                   FFMA R41, R8, R36, R41",
+        "/*0840*/                   FFMA R39, R8, R38, R39",
+        "/*0860*/                   FFMA R37, R8, R40, R37",
+        "/*0880*/                   FFMA R35, R8, R42, R35",
+        "/*08a0*/                   FFMA R33, R8, R44, R33",
+        "/*08c0*/                   FFMA R31, R8, R46, R31",
+        "/*08e0*/                   FFMA R29, R8, R48, R29",
+        "/*0910*/                   FFMA R27, R8.reuse, R50, R27",
+        "/*0920*/                   FFMA R25, R8.reuse, R52, R25",
+        "/*0940*/                   FFMA R23, R8, R54, R23",
+        "/*0960*/                   FFMA R21, R8.reuse, R56, R21",
+        "/*0970*/                   FFMA R19, R8.reuse, R58, R19",
+        "/*0980*/                   FFMA R17, R8.reuse, R60, R17",
+        "/*0990*/                   FFMA R15, R8.reuse, R62, R15",
+        "/*09a0*/                   FFMA R13, R8.reuse, R64, R13",
+        "/*09b0*/                   FFMA R11, R8.reuse, R66, R11",
+        "/*09c0*/                   FFMA R9, R8.reuse, R68, R9",
+        "/*09d0*/                   FFMA R7, R8, R70, R7"
+      ]
+    },
+    {
+      "kernel": "single_gemm_kernel",
+      "architecture": "sm_90a",
+      "cache_key": "d199d1bb45c4bcdc0f41a1cda2e209a7da937b4c7c8113190f1631304cc1067d",
+      "generated_utc": "2026-12-29T05:56:23.914341+00:00",
+      "sha256": {
+        "kernel.cu": "146817a998fd3028ef2e02c7bc248512216352c6894b488e48fe1ad6497fa5fd",
+        "wrapped_kernel.cu": "37bbea1380cc87b25e24e98b0abfee522685b6952d7ca86e7a3be70a16f3205f",
+        "kernel_lib.so": "f0b58cd2881de6bc6e4a46520eecbcedbdb911ad4025e0b878f2b9b6a19ba1d9"
+      },
+      "opcodes": [
+        "HMMA.1688.F32.TF32"
+      ],
+      "static_instructions": [
+        "/*0a20*/                   HMMA.1688.F32.TF32 R32, R48, R40.reuse, R32",
+        "/*0a50*/                   HMMA.1688.F32.TF32 R28, R52, R40, R28",
+        "/*0a70*/                   HMMA.1688.F32.TF32 R24, R48, R58.reuse, R24",
+        "/*0aa0*/                   HMMA.1688.F32.TF32 R20, R52.reuse, R58, R20",
+        "/*0ac0*/                   HMMA.1688.F32.TF32 R16, R52, R42.reuse, R16",
+        "/*0af0*/                   HMMA.1688.F32.TF32 R12, R48, R42, R12",
+        "/*0b10*/                   HMMA.1688.F32.TF32 R8, R52, R60, R8",
+        "/*0b50*/                   HMMA.1688.F32.TF32 R4, R48, R60, R4",
+        "/*0b80*/                   HMMA.1688.F32.TF32 R16, R68, R62, R16",
+        "/*0ba0*/                   HMMA.1688.F32.TF32 R32, R64, R40.reuse, R32",
+        "/*0bd0*/                   HMMA.1688.F32.TF32 R28, R68, R40, R28",
+        "/*0c00*/                   HMMA.1688.F32.TF32 R12, R64.reuse, R62, R12",
+        "/*0c30*/                   HMMA.1688.F32.TF32 R24, R64, R72.reuse, R24",
+        "/*0c50*/                   HMMA.1688.F32.TF32 R20, R68.reuse, R72, R20",
+        "/*0c80*/                   HMMA.1688.F32.TF32 R8, R68, R74.reuse, R8",
+        "/*0ca0*/                   HMMA.1688.F32.TF32 R4, R64, R74, R4",
+        "/*0cd0*/                   HMMA.1688.F32.TF32 R32, R48, R58.reuse, R32",
+        "/*0cf0*/                   HMMA.1688.F32.TF32 R28, R52.reuse, R58, R28",
+        "/*0d20*/                   HMMA.1688.F32.TF32 R16, R52, R60.reuse, R16",
+        "/*0d50*/                   HMMA.1688.F32.TF32 R12, R48.reuse, R60, R12",
+        "/*0d60*/                   HMMA.1688.F32.TF32 R24, R48, R76.reuse, R24",
+        "/*0d70*/                   HMMA.1688.F32.TF32 R20, R52.reuse, R76, R20",
+        "/*0d80*/                   HMMA.1688.F32.TF32 R8, R52, R78.reuse, R8",
+        "/*0d90*/                   HMMA.1688.F32.TF32 R4, R48, R78, R4",
+        "/*0da0*/                   HMMA.1688.F32.TF32 R32, R64, R40.reuse, R32",
+        "/*0db0*/                   HMMA.1688.F32.TF32 R28, R68, R40, R28",
+        "/*0dc0*/                   HMMA.1688.F32.TF32 R24, R64, R72.reuse, R24",
+        "/*0dd0*/                   HMMA.1688.F32.TF32 R20, R68.reuse, R72, R20",
+        "/*0de0*/                   HMMA.1688.F32.TF32 R16, R68, R62.reuse, R16",
+        "/*0df0*/                   HMMA.1688.F32.TF32 R12, R64, R62, R12",
+        "/*0e00*/                   HMMA.1688.F32.TF32 R8, R68, R74.reuse, R8",
+        "/*0e10*/                   HMMA.1688.F32.TF32 R4, R64, R74, R4"
+      ]
+    }
+  ]
+}

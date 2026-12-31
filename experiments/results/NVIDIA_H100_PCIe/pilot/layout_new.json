@@ -1,0 +1,39 @@
+{
+  "diff": [
+    "--- \n",
+    "+++ \n",
+    "@@ -42,2 +42,3 @@\n",
+    " ",
+    "+            T.annotate_layout({tile: T.Fragment([bM, bN], forward_thread_fn=lambda i, j: (j // 4) % threads)})",
+    "             T.fill(run_max, NEG)"
+  ],
+  "parent_sha": "825b885e36b09b751093c9a5ff707519b3428e9ff14ce64fb627ba7996eb14cb",
+  "layout_80": [
+    "float tile[32];",
+    "*(float4*)(tile + (i * 4)) = *(float4*)(A + (((((((int)blockIdx.x) * 32768) + ((i >> 2) * 16384)) + (k * 2048)) + ((i & 3) * 512)) + (((int)threadIdx.x) * 4)));",
+    "for (int rv = 0; rv < 16; ++rv) {",
+    "cmax[i_1] = tl::AllReduce<tl::MaxOp, 128, 1, 0>::run(cmax[i_1], (&(((float*)workspace_1)[0])));",
+    "csum[i_4] = tl::AllReduce<tl::SumOp, 128, 1, 0>::run(csum[i_4], (&(((float*)workspace)[0])));",
+    "C[((((int)blockIdx.x) * 2) + (((int)threadIdx.x) & 1))] = (run_max[(((int)threadIdx.x) & 1)] + logf(run_sum[0]));"
+  ],
+  "frag2048_80": [
+    "float tile[2048];",
+    "*(float4*)(tile + (i * 4)) = *(float4*)(A + ((((((int)blockIdx.x) * 32768) + ((((int)threadIdx.x) & 1) * 16384)) + (k * 2048)) + (i * 4)));",
+    "for (int rv = 0; rv < 2048; ++rv) {",
+    "C[((((int)blockIdx.x) * 2) + (((int)threadIdx.x) & 1))] = (run_max[0] + logf(run_sum[0]));"
+  ],
+  "layout_90a": [
+    "float tile[32];",
+    "*(float4*)(tile + (i * 4)) = *(float4*)(A + (((((((int)blockIdx.x) * 32768) + ((i >> 2) * 16384)) + (k * 2048)) + ((i & 3) * 512)) + (((int)threadIdx.x) * 4)));",
+    "for (int rv = 0; rv < 16; ++rv) {",
+    "cmax[i_1] = tl::AllReduce<tl::MaxOp, 128, 1, 0, tl::NamedBarrier<128>>::run(cmax[i_1], (&(((float*)workspace_1)[0])));",
+    "csum[i_4] = tl::AllReduce<tl::SumOp, 128, 1, 0, tl::NamedBarrier<128>>::run(csum[i_4], (&(((float*)workspace)[0])));",
+    "C[((((int)blockIdx.x) * 2) + (((int)threadIdx.x) & 1))] = (run_max[(((int)threadIdx.x) & 1)] + logf(run_sum[0]));"
+  ],
+  "frag2048_90a": [
+    "float tile[2048];",
+    "*(float4*)(tile + (i * 4)) = *(float4*)(A + ((((((int)blockIdx.x) * 32768) + ((((int)threadIdx.x) & 1) * 16384)) + (k * 2048)) + (i * 4)));",
+    "for (int rv = 0; rv < 2048; ++rv) {",
+    "C[((((int)blockIdx.x) * 2) + (((int)threadIdx.x) & 1))] = (run_max[0] + logf(run_sum[0]));"
+  ]
+}

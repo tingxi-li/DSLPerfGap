@@ -1,0 +1,54 @@
+{
+  "kernel": "softmax_tilelang",
+  "overall": "PASS",
+  "test_cases": [
+    {
+      "name": "small_2d",
+      "status": "PASS",
+      "max_err": 1.4901161193847656e-08,
+      "time_ms": 11736.287458999868
+    },
+    {
+      "name": "medium_2d",
+      "status": "PASS",
+      "max_err": 7.450580596923828e-09,
+      "time_ms": 14529.479797998647
+    },
+    {
+      "name": "large_cols",
+      "status": "PASS",
+      "max_err": 1.862645149230957e-09,
+      "time_ms": 550477.4530739996
+    },
+    {
+      "name": "wide",
+      "status": "PASS",
+      "max_err": 1.862645149230957e-09,
+      "time_ms": 21634.073477998754
+    },
+    {
+      "name": "square",
+      "status": "PASS",
+      "max_err": 1.4901161193847656e-08,
+      "time_ms": 14737.857135001832
+    },
+    {
+      "name": "3d_tensor",
+      "status": "PASS",
+      "max_err": 2.9802322387695312e-08,
+      "time_ms": 12182.533322000381
+    },
+    {
+      "name": "4d_tensor",
+      "status": "PASS",
+      "max_err": 2.9802322387695312e-08,
+      "time_ms": 13383.23994899838
+    },
+    {
+      "name": "1d_tensor",
+      "status": "PASS",
+      "max_err": 1.862645149230957e-09,
+      "time_ms": 14662.899304999883
+    }
+  ]
+}

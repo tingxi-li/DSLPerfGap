@@ -1,0 +1,17 @@
+{
+  "event": {
+    "utc": "2026-12-30T02:01:11+00:00",
+    "job": "preflight-gn_prefix-unet-expand",
+    "phase": "end",
+    "log": "preflight-gn_prefix-unet-expand.1798596022808968867.log",
+    "seconds": 48.86
+  },
+  "PYTORCH_CUDA_ALLOC_CONF": "expandable_segments:True",
+  "inputs": 2,
+  "checks": 152,
+  "captures": 130,
+  "changed_other": [
+    "git_p34"
+  ],
+  "original_file_sha": "5eb43602272a26177472a689a544fbbf332eaef169bae948c88803ef588a8078"
+}

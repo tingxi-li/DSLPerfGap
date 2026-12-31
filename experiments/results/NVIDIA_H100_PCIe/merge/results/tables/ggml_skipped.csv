@@ -1,0 +1,95 @@
+pr,index,rows,width,core,reason,mode
+18930,0,16,65000,1,withdrawn,all
+18930,1,1,1023,1,withdrawn,all
+18930,2,2,1023,1,withdrawn,all
+18930,3,64,1023,1,withdrawn,all
+18930,4,512,1023,1,withdrawn,all
+18930,5,1,1024,1,withdrawn,all
+18930,6,2,1024,1,withdrawn,all
+18930,7,64,1024,1,withdrawn,all
+18930,8,512,1024,1,withdrawn,all
+18930,9,1,1025,1,withdrawn,all
+18930,10,2,1025,1,withdrawn,all
+18930,11,64,1025,1,withdrawn,all
+18930,12,512,1025,1,withdrawn,all
+18930,13,1,2049,1,withdrawn,all
+18930,14,2,2049,1,withdrawn,all
+18930,15,64,2049,1,withdrawn,all
+18930,16,512,2049,1,withdrawn,all
+18930,17,1,200000,0,withdrawn,all
+18930,18,16,200000,0,withdrawn,all
+28713,14,2,1025,1,unsupported capture,graph
+28713,15,108,1025,1,unsupported capture,graph
+28713,16,109,1025,1,unsupported capture,graph
+28713,19,16,4096,0,unsupported capture,graph
+28713,21,16,8192,0,unsupported capture,graph
+28713,23,16,12288,0,unsupported capture,graph
+28713,25,16,16384,0,unsupported capture,graph
+28713,27,16,24576,0,unsupported capture,graph
+28713,29,16,32768,0,unsupported capture,graph
+28713,31,16,65536,0,unsupported capture,graph
+28713,33,16,131072,0,unsupported capture,graph
+28713,40,16,65000,0,unsupported capture,graph
+28713,41,16,200000,0,unsupported capture,graph
+28713,48,16,65000,0,unsupported capture,graph
+28713,49,16,200000,0,unsupported capture,graph
+28713,56,16,65000,0,unsupported capture,graph
+28713,57,16,200000,0,unsupported capture,graph
+28713,64,16,65000,0,unsupported capture,graph
+28713,65,16,200000,0,unsupported capture,graph
+28713,72,16,65000,0,unsupported capture,graph
+28713,73,16,200000,0,unsupported capture,graph
+28713,80,16,65000,0,unsupported capture,graph
+28713,81,16,200000,0,unsupported capture,graph
+28713,88,16,65000,0,unsupported capture,graph
+28713,89,16,200000,0,unsupported capture,graph
+28713,96,16,65000,0,unsupported capture,graph
+28713,97,16,200000,0,unsupported capture,graph
+28713,99,2,8192,0,unsupported capture,graph
+28713,100,4,8192,0,unsupported capture,graph
+28713,101,8,8192,0,unsupported capture,graph
+28713,102,16,8192,0,unsupported capture,graph
+28713,103,32,8192,0,unsupported capture,graph
+28713,105,2,32768,0,unsupported capture,graph
+28713,106,4,32768,0,unsupported capture,graph
+28713,107,8,32768,0,unsupported capture,graph
+28713,108,16,32768,0,unsupported capture,graph
+28713,109,32,32768,0,unsupported capture,graph
+28713,111,2,131072,0,unsupported capture,graph
+28713,112,4,131072,0,unsupported capture,graph
+28713,113,8,131072,0,unsupported capture,graph
+28713,114,16,131072,0,unsupported capture,graph
+28713,115,32,131072,0,unsupported capture,graph
+28713,131,2,2048,0,unsupported capture,graph
+28713,132,16,2048,0,unsupported capture,graph
+28713,133,32,2048,0,unsupported capture,graph
+28713,134,48,2048,0,unsupported capture,graph
+28713,135,64,2048,0,unsupported capture,graph
+28713,136,128,2048,0,unsupported capture,graph
+28713,137,256,2048,0,unsupported capture,graph
+28713,138,512,2048,0,unsupported capture,graph
+28713,139,2,3000,0,unsupported capture,graph
+28713,140,16,3000,0,unsupported capture,graph
+28713,141,32,3000,0,unsupported capture,graph
+28713,142,48,3000,0,unsupported capture,graph
+28713,143,64,3000,0,unsupported capture,graph
+28713,144,128,3000,0,unsupported capture,graph
+28713,145,256,3000,0,unsupported capture,graph
+28713,146,512,3000,0,unsupported capture,graph
+28713,147,2,4096,0,unsupported capture,graph
+28713,148,32,4096,0,unsupported capture,graph
+28713,149,48,4096,0,unsupported capture,graph
+28713,150,64,4096,0,unsupported capture,graph
+28713,151,128,4096,0,unsupported capture,graph
+28713,152,256,4096,0,unsupported capture,graph
+28713,153,512,4096,0,unsupported capture,graph
+28713,191,2,4095,0,unsupported capture,graph
+28713,192,4,4095,0,unsupported capture,graph
+28713,194,2,4096,0,unsupported capture,graph
+28713,195,4,4096,0,unsupported capture,graph
+28713,197,2,4097,0,unsupported capture,graph
+28713,198,4,4097,0,unsupported capture,graph
+28713,200,2,32000,0,unsupported capture,graph
+28713,201,4,32000,0,unsupported capture,graph
+28713,202,2,151936,0,unsupported capture,graph
+28713,203,4,151936,0,unsupported capture,graph

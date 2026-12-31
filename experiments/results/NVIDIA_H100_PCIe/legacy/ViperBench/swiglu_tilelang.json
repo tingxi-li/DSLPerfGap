@@ -1,0 +1,36 @@
+{
+  "kernel": "swiglu_tilelang",
+  "overall": "PASS",
+  "test_cases": [
+    {
+      "name": "small_fp32",
+      "status": "PASS",
+      "max_err": 2.384185791015625e-07,
+      "time_ms": 15687.444506002066
+    },
+    {
+      "name": "medium_fp32",
+      "status": "PASS",
+      "max_err": 4.76837158203125e-07,
+      "time_ms": 15367.717880999407
+    },
+    {
+      "name": "large_fp32",
+      "status": "PASS",
+      "max_err": 7.152557373046875e-07,
+      "time_ms": 15931.100570000126
+    },
+    {
+      "name": "edge_fp32",
+      "status": "PASS",
+      "max_err": 5.960464477539063e-08,
+      "time_ms": 15578.440085999318
+    },
+    {
+      "name": "small_fp16",
+      "status": "PASS",
+      "max_err": 0.00390625,
+      "time_ms": 13037.974250000843
+    }
+  ]
+}

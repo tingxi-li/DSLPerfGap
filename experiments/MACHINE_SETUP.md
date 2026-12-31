@@ -9,6 +9,19 @@ stacks here so cross-architecture numbers can be reconciled, and follow the
 
 > Companion: the `experiments/repro/` scripts (turnkey replay sequence).
 
+## H100 PCIe clock calibration
+
+On the 350 W H100 PCIe (SM90, 114 SMs), use **825 MHz SM** and verify
+**1593 MHz memory**. This board reports memory locking as unsupported.
+See the [dry runs and replay commands](results/NVIDIA_H100_PCIe/CLOCKS.md)
+and the [opt-in environment](repro/h100_pcie.env). Check the power limit
+again before reuse. The board default is 310 W. Keep these observations
+separate from the H100 80GB HBM3 results and the A100 archive.
+
+The [H100 PCIe replication](results/NVIDIA_H100_PCIe/RETEST.md) tracks
+coverage and links the raw measurements. Use the [isolated H100 runner](repro/h100/README.md)
+for this study. Its device guard only reads the clocks.
+
 ## Per-GPU software stacks
 
 | GPU (slug) | Arch | torch | triton | tilelang | Notes |

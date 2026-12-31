@@ -1,0 +1,42 @@
+{
+  "kernel": "layer_norm_tilelang",
+  "overall": "PASS",
+  "test_cases": [
+    {
+      "name": "128x1024_bf16",
+      "status": "PASS",
+      "max_err": 0.00390625,
+      "time_ms": 40293.466310999065
+    },
+    {
+      "name": "256x2048_bf16",
+      "status": "PASS",
+      "max_err": 0.015625,
+      "time_ms": 152115.8469840011
+    },
+    {
+      "name": "64x4096_bf16",
+      "status": "PASS",
+      "max_err": 0.015625,
+      "time_ms": 109232.48896399673
+    },
+    {
+      "name": "512x1024_bf16",
+      "status": "PASS",
+      "max_err": 0.015625,
+      "time_ms": 39935.22843599931
+    },
+    {
+      "name": "3d_4x32x1024_bf16",
+      "status": "PASS",
+      "max_err": 0.00390625,
+      "time_ms": 1.4012579995323904
+    },
+    {
+      "name": "3d_2x8x2048_bf16",
+      "status": "PASS",
+      "max_err": 0.001953125,
+      "time_ms": 158839.22182499737
+    }
+  ]
+}

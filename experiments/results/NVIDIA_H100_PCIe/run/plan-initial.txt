@@ -1,0 +1,26 @@
+0001-released-cohort /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.cohort --run 0 --only 7 8 9 10 17 18 33 36 41 48 49 50 53 78 82 83 85 91 98 100 102 106 108 116 117 126 129 131 136 138 139 151 153 56 59 65 67 80 103 107 109 111 115 121 128 133 134 146 148 158 86 88 89 90 96 141 142 143
+0002-released-cohort /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.cohort --run 0 --only 79 105
+0003-released-cohort /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.cohort --run 1 2
+0004-probe-fg_bench /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.fg_bench --probe
+0005-probe-fi_bench /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.fi_bench --probe
+0006-probe-lineage_bench /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.lineage_bench --probe
+0007-probe-native_bench /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.native_bench --probe
+0008-probe-replication_bench /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.replication_bench --probe
+0009-probe-oracle_check /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.oracle_check
+0010-probe-preflight /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.preflight
+0011-history-fi_bench /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.fi_bench
+0012-history-fg_bench /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.fg_bench --checked /home/ubuntu/DSLPerfGap/work/h100-825/source/experiments/merge/results/preflight
+0013-history-native_bench /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.native_bench
+0014-history-lineage_bench /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.lineage_bench --checked /home/ubuntu/DSLPerfGap/work/h100-825/source/experiments/merge/results/check_lineage
+0015-history-replication_bench /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.replication_bench --checked /home/ubuntu/DSLPerfGap/work/h100-825/source/experiments/merge/results/check_replication
+0016-gates-robustness /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.robustness
+0017-gates-native_report /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.native_report
+0018-cross-cross /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.cross
+0019-gates-robustness /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.robustness --study replication --dest /home/ubuntu/DSLPerfGap/work/h100-825/source/experiments/merge/results/tables/replication
+0020-ci-ci_router /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.ci_router --run 0
+0021-ci-ci_router /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.ci_router --run 1
+0022-ci-ci_router /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.ci_router --run 2
+0023-ci-router_ties /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.router_ties
+0024-ci-ci_pitch /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.ci_pitch --run 0
+0025-ci-ci_pitch /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.ci_pitch --run 1
+0026-ci-ci_pitch /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.merge.ci_pitch --run 2

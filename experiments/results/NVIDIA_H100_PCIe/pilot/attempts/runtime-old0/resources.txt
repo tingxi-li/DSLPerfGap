@@ -1,0 +1,26 @@
+
+Fatbin elf code:
+================
+arch = sm_90a
+code version = [1,7]
+host = linux
+compile_size = 64bit
+identifier = /tmp/tmp51c8f4tt.cu 
+
+Resource usage:
+ Common:
+  GLOBAL:0
+
+Fatbin elf code:
+================
+arch = sm_90a
+code version = [1,7]
+host = linux
+compile_size = 64bit
+identifier = /tmp/tmp51c8f4tt.cu
+
+Resource usage:
+ Common:
+  GLOBAL:10 CONSTANT[4]:80
+ Function func_kernel:
+  REG:128 STACK:0 SHARED:2048 LOCAL:0 CONSTANT[0]:712 TEXTURE:0 SURFACE:0 SAMPLER:0

@@ -1,0 +1,37 @@
+{"study": "bnb_scope", "name": "1746-qwen", "run": 0, "smoke": false, "start": "2026-12-30T23:59:03+00:00", "exit": 0, "elapsed_s": 141.194}
+{"study": "reductions", "name": "tile", "run": 0, "smoke": false, "start": "2026-12-31T00:01:24+00:00", "exit": 0, "elapsed_s": 81.141}
+{"study": "bnb_scope", "name": "1949-qwen", "run": 0, "smoke": false, "start": "2026-12-31T00:02:46+00:00", "exit": 0, "elapsed_s": 131.122}
+{"study": "reductions", "name": "12858", "run": 0, "smoke": false, "start": "2026-12-31T00:04:57+00:00", "exit": 0, "elapsed_s": 95.253}
+{"study": "reductions", "name": "12859", "run": 0, "smoke": false, "start": "2026-12-31T00:06:32+00:00", "exit": 0, "elapsed_s": 130.632}
+{"study": "reductions", "name": "952", "run": 0, "smoke": false, "start": "2026-12-31T00:08:43+00:00", "exit": 0, "elapsed_s": 178.54}
+{"study": "bnb_scope", "name": "1949-tiny", "run": 0, "smoke": false, "start": "2026-12-31T00:11:41+00:00", "exit": 0, "elapsed_s": 147.208}
+{"study": "bnb_scope", "name": "1949-smol17", "run": 0, "smoke": false, "start": "2026-12-31T00:14:09+00:00", "exit": 1, "elapsed_s": 17.08, "error": "RuntimeError('failed /home/ubuntu/DSLPerfGap/work/h100-825/source/experiments/merge/results/bnb_scope/1949-smol17-0.jsonl.gz')"}
+{"study": "bnb_scope", "name": "1949-smol17", "run": 0, "smoke": false, "start": "2026-12-31T00:17:23+00:00", "exit": 1, "elapsed_s": 18.746, "error": "RuntimeError('failed /home/ubuntu/DSLPerfGap/work/h100-825/source/experiments/merge/results/bnb_scope/1949-smol17-0.jsonl.gz')"}
+{"study": "bnb_scope", "name": "1949-q3", "run": 0, "smoke": false, "start": "2026-12-31T00:14:26+00:00", "exit": 0, "elapsed_s": 196.302}
+{"study": "bnb_scope", "name": "1746-tiny", "run": 0, "smoke": false, "start": "2026-12-31T00:17:42+00:00", "exit": 0, "elapsed_s": 167.158}
+{"study": "split", "name": "grid", "run": 0, "smoke": false, "start": "2026-12-31T00:20:29+00:00", "exit": 0, "elapsed_s": 24.912}
+{"study": "bnb_scope", "name": "1949-q3", "run": 1, "smoke": false, "start": "2026-12-31T00:20:54+00:00", "exit": 0, "elapsed_s": 176.308}
+{"study": "bnb_scope", "name": "1949-tiny", "run": 1, "smoke": false, "start": "2026-12-31T00:23:51+00:00", "exit": 0, "elapsed_s": 148.799}
+{"study": "bnb_scope", "name": "1746-qwen", "run": 1, "smoke": false, "start": "2026-12-31T00:26:19+00:00", "exit": 0, "elapsed_s": 141.755}
+{"study": "bnb_scope", "name": "1746-tiny", "run": 1, "smoke": false, "start": "2026-12-31T00:28:41+00:00", "exit": 0, "elapsed_s": 163.551}
+{"study": "reductions", "name": "12859", "run": 1, "smoke": false, "start": "2026-12-31T00:31:25+00:00", "exit": 0, "elapsed_s": 83.03}
+{"study": "reductions", "name": "tile", "run": 1, "smoke": false, "start": "2026-12-31T00:32:48+00:00", "exit": 0, "elapsed_s": 49.333}
+{"study": "reductions", "name": "952", "run": 1, "smoke": false, "start": "2026-12-31T00:33:37+00:00", "exit": 0, "elapsed_s": 129.093}
+{"study": "bnb_scope", "name": "1949-qwen", "run": 1, "smoke": false, "start": "2026-12-31T00:35:47+00:00", "exit": 0, "elapsed_s": 130.611}
+{"study": "bnb_scope", "name": "1949-smol17", "run": 1, "smoke": false, "start": "2026-12-31T00:37:57+00:00", "exit": 1, "elapsed_s": 3.074, "error": "RuntimeError('failed /home/ubuntu/DSLPerfGap/work/h100-825/source/experiments/merge/results/bnb_scope/1949-smol17-1.jsonl.gz')"}
+{"study": "reductions", "name": "12858", "run": 1, "smoke": false, "start": "2026-12-31T00:38:00+00:00", "exit": 0, "elapsed_s": 61.234}
+{"study": "split", "name": "grid", "run": 1, "smoke": false, "start": "2026-12-31T00:39:02+00:00", "exit": 0, "elapsed_s": 21.779}
+{"study": "bnb_scope", "name": "1949-q3", "run": 2, "smoke": false, "start": "2026-12-31T00:39:23+00:00", "exit": 0, "elapsed_s": 171.801}
+{"study": "bnb_scope", "name": "1949-smol17", "run": 2, "smoke": false, "start": "2026-12-31T00:42:15+00:00", "exit": 1, "elapsed_s": 2.331, "error": "RuntimeError('failed /home/ubuntu/DSLPerfGap/work/h100-825/source/experiments/merge/results/bnb_scope/1949-smol17-2.jsonl.gz')"}
+{"study": "bnb_scope", "name": "1949-qwen", "run": 2, "smoke": false, "start": "2026-12-31T00:42:18+00:00", "exit": 0, "elapsed_s": 130.512}
+{"study": "reductions", "name": "952", "run": 2, "smoke": false, "start": "2026-12-31T00:44:28+00:00", "exit": 0, "elapsed_s": 131.052}
+{"study": "bnb_scope", "name": "1746-qwen", "run": 2, "smoke": false, "start": "2026-12-31T00:46:39+00:00", "exit": 0, "elapsed_s": 143.688}
+{"study": "reductions", "name": "tile", "run": 2, "smoke": false, "start": "2026-12-31T00:49:03+00:00", "exit": 0, "elapsed_s": 49.013}
+{"study": "reductions", "name": "12859", "run": 2, "smoke": false, "start": "2026-12-31T00:49:52+00:00", "exit": 0, "elapsed_s": 79.644}
+{"study": "bnb_scope", "name": "1949-tiny", "run": 2, "smoke": false, "start": "2026-12-31T00:51:12+00:00", "exit": 0, "elapsed_s": 147.512}
+{"study": "reductions", "name": "12858", "run": 2, "smoke": false, "start": "2026-12-31T00:53:39+00:00", "exit": 0, "elapsed_s": 60.592}
+{"study": "bnb_scope", "name": "1746-tiny", "run": 2, "smoke": false, "start": "2026-12-31T00:54:40+00:00", "exit": 0, "elapsed_s": 162.585}
+{"study": "split", "name": "grid", "run": 2, "smoke": false, "start": "2026-12-31T00:57:23+00:00", "exit": 0, "elapsed_s": 22.414}
+{"study": "bnb_scope", "name": "1949-smol17", "run": 0, "smoke": false, "start": "2026-12-31T02:39:45+00:00", "exit": 0, "elapsed_s": 165.042}
+{"study": "bnb_scope", "name": "1949-smol17", "run": 1, "smoke": false, "start": "2026-12-31T02:42:30+00:00", "exit": 0, "elapsed_s": 167.085}
+{"study": "bnb_scope", "name": "1949-smol17", "run": 2, "smoke": false, "start": "2026-12-31T02:45:18+00:00", "exit": 0, "elapsed_s": 168.329}

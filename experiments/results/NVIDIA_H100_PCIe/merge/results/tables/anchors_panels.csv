@@ -1,0 +1,17 @@
+frame,pr,op,url,inputs,exact,alternatives,eligible,admitted,repeat,harm,held,plus2,inside,anchor,anchor_repeat,public_pass,low,high
+I,33137,norm,https://github.com/ggml-org/llama.cpp/pull/33137,6,1,0,1,1,1,0,0,0,0,0,0,1,1.051470588235294,1.5863352645056188
+I,18930,argsort,https://github.com/ggml-org/llama.cpp/pull/18930,3,1,0,0,0,0,,,,,,,,,
+I,18362,cumsum,https://github.com/ggml-org/llama.cpp/pull/18362,4,1,0,0,0,0,,,,,,,,,
+I,10441,argmax,https://github.com/ggml-org/llama.cpp/pull/10441,3,1,0,1,1,1,0,0,0,0,1,1,1,2.0289256198347108,233.69021080358888
+J,4233,transpose,https://github.com/microsoft/onnxruntime/pull/4233,3,1,0,1,1,1,0,0,0,0,1,1,1,1.363820358202908,1.8628263813565376
+J,9648,tile,https://github.com/microsoft/onnxruntime/pull/9648,1,0,0,1,1,1,0,0,0,0,1,1,,10.435986453070202,10.435986453070202
+J,10891,transpose,https://github.com/microsoft/onnxruntime/pull/10891,2,1,0,1,1,1,0,0,0,0,1,1,1,1.816067656415053,2.4528177686473938
+J,11053,tile,https://github.com/microsoft/onnxruntime/pull/11053,18,1,0,1,1,1,1,4,4,0,1,1,1,1.1138270810009177,3.6478012259943227
+J,13641,slice,https://github.com/microsoft/onnxruntime/pull/13641,2,1,0,1,1,1,0,0,0,0,1,1,1,1.3575870932824423,1.4359046900329302
+K,46170,group,https://github.com/pytorch/pytorch/pull/46170,3,1,0,1,1,1,1,2,2,0,1,1,1,1.09244196011549,2.816077732335653
+K,67977,layer,https://github.com/pytorch/pytorch/pull/67977,2,0,0,1,1,1,0,0,0,0,1,1,,2.3848997657074977,2.8941729088699955
+K,122970,softmax,https://github.com/pytorch/pytorch/pull/122970,10,1,0,1,0,0,1,4,4,0,1,1,1,0.9377142127240247,1.1327325292812103
+L,97090,histc,https://github.com/pytorch/pytorch/pull/97090,12,1,1,1,0,0,1,4,4,1,1,1,1,0.6375481296949549,28.770814791651592
+L,103314,cumsum,https://github.com/pytorch/pytorch/pull/103314,12,1,1,1,1,1,0,0,0,0,1,1,1,1.0625,1.4593691165243727
+L,115013,triangle,https://github.com/pytorch/pytorch/pull/115013,28,1,1,1,1,1,0,0,0,0,1,1,1,0.9850909820688242,4.538461161434744
+L,125362,depthwise,https://github.com/pytorch/pytorch/pull/125362,28,1,0,1,1,1,0,0,0,0,1,1,1,0.9723656702763417,1.8811834072635054

@@ -1,0 +1,101 @@
+2026-12-29T01:11:17+00:00 NVIDIA H100 PCIe, GPU-75b115fe-6b88-87ea-95ac-e576283d07b6, 825, 825, 1593, 350.00 processes=[]
+ferrum 0 timed
+ferrum 0 checked 20 cases
+ferrum 0 done
+luminal 0 timed
+luminal 0 checked 20 cases
+luminal 0 done
+locus 0 timed
+locus 0 checked 20 cases
+locus 0 done
+scx 0 timed
+scx 0 checked 20 cases
+scx 0 done
+ggml 0 timed
+ggml 0 checked 20 cases
+ggml 0 done
+goai 0 timed
+goai 0 checked 19 cases
+goai 0 done
+flash 0 timed
+flash 0 checked 12 cases
+flash 0 done
+sgl 0 timed
+sgl 0 checked 12 cases
+sgl 0 done
+ort 0 timed
+ort 0 checked 12 cases
+ort 0 done
+tona 0 timed
+tona 0 checked 8 cases
+tona 0 done
+foundry 0 timed
+foundry 0 checked 8 cases
+foundry 0 done
+ferrum 1 timed
+ferrum 1 checked 20 cases
+ferrum 1 done
+luminal 1 timed
+luminal 1 checked 20 cases
+luminal 1 done
+locus 1 timed
+locus 1 checked 20 cases
+locus 1 done
+scx 1 timed
+scx 1 checked 20 cases
+scx 1 done
+ggml 1 timed
+ggml 1 checked 20 cases
+ggml 1 done
+goai 1 timed
+goai 1 checked 19 cases
+goai 1 done
+flash 1 timed
+flash 1 checked 12 cases
+flash 1 done
+sgl 1 timed
+sgl 1 checked 12 cases
+sgl 1 done
+ort 1 timed
+ort 1 checked 12 cases
+ort 1 done
+tona 1 timed
+tona 1 checked 8 cases
+tona 1 done
+foundry 1 timed
+foundry 1 checked 8 cases
+foundry 1 done
+ferrum 2 timed
+ferrum 2 checked 20 cases
+ferrum 2 done
+luminal 2 timed
+luminal 2 checked 20 cases
+luminal 2 done
+locus 2 timed
+locus 2 checked 20 cases
+locus 2 done
+scx 2 timed
+scx 2 checked 20 cases
+scx 2 done
+ggml 2 timed
+ggml 2 checked 20 cases
+ggml 2 done
+goai 2 timed
+goai 2 checked 19 cases
+goai 2 done
+flash 2 timed
+flash 2 checked 12 cases
+flash 2 done
+sgl 2 timed
+sgl 2 checked 12 cases
+sgl 2 done
+ort 2 timed
+ort 2 checked 12 cases
+ort 2 done
+tona 2 timed
+tona 2 checked 8 cases
+tona 2 done
+foundry 2 timed
+foundry 2 checked 8 cases
+foundry 2 done
+2026-12-29T01:19:28+00:00 NVIDIA H100 PCIe, GPU-75b115fe-6b88-87ea-95ac-e576283d07b6, 825, 825, 1593, 350.00 processes=[]

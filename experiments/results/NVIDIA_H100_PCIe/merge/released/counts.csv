@@ -1,0 +1,7 @@
+subset,attempted,complete,admitted,harms,harm2,adjusted_pr,adjusted_family,repeat,repeat_harm,strict,strict_harm,all_reversal,n_held,n_harm_held
+new,35,35,31,2,2,2,2,31,2,31,2,3,302,2
+new_table,15,15,11,0,0,0,0,11,0,11,0,1,123,0
+new_documented,27,27,23,2,2,2,2,23,2,23,2,3,236,2
+pilot,17,17,13,1,1,1,1,13,1,13,1,2,148,1
+short,8,8,7,0,0,0,0,7,0,7,0,0,19,0
+released,60,60,51,3,3,3,3,51,3,51,3,5,469,3

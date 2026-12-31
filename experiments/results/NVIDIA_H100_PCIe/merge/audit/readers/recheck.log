@@ -1,0 +1,30 @@
+python -I -S experiments/merge/recheck.py
+128030a317b9bc8607e2399e831ac8b1a3683462738459e18e434c754064222c  experiments/merge/recheck.py
+174 PRs, 165 eligible. Recomputed 6687 groups × 31 pairs.
+Lower ranks at n=31, bootstrap 11, simultaneous 4.
+criterion        PRs         held inputs
+confirmed        21/133      43/1629
+plus2            21/133      42/1629
+joint            21/133      42/1629
+joint2           20/133      41/1629
+ 1/8  https://github.com/linkedin/Liger-Kernel/pull/1112
+ 1/10 https://github.com/vllm-project/vllm/pull/13321
+ 1/15 https://github.com/vllm-project/vllm/pull/20331
+ 3/12 https://github.com/flagos-ai/FlagGems/pull/952
+ 3/12 https://github.com/flagos-ai/FlagGems/pull/12859
+ 1/12 https://github.com/sgl-project/sglang/pull/47410
+ 2/12 https://github.com/vllm-project/vllm/pull/19233
+ 1/16 https://github.com/ggml-org/llama.cpp/pull/15715
+ 3/16 https://github.com/ggml-org/llama.cpp/pull/28713
+ 1/16 https://github.com/microsoft/onnxruntime/pull/2626
+ 2/16 https://github.com/microsoft/onnxruntime/pull/4012
+ 1/16 https://github.com/microsoft/onnxruntime/pull/4989
+ 4/16 https://github.com/microsoft/onnxruntime/pull/11053
+ 2/16 https://github.com/pytorch/pytorch/pull/46170
+ 4/16 https://github.com/pytorch/pytorch/pull/122970
+ 2/16 https://github.com/pytorch/pytorch/pull/144679
+ 3/16 https://github.com/pytorch/pytorch/pull/43354
+ 4/16 https://github.com/pytorch/pytorch/pull/97090
+ 2/16 https://github.com/pytorch/pytorch/pull/151917
+ 1/16 https://github.com/InternLM/lmdeploy/pull/4153
+ 1/16 https://github.com/InternLM/lmdeploy/pull/4529

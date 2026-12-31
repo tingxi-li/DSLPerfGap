@@ -1,0 +1,6 @@
+python -I -S experiments/merge/check_grid.py
+090f14f6f0e21b0b264779e2a2b67e1776024ddfff3432ca92563285c558af64  experiments/merge/check_grid.py
+10 PRs, 22 held losses, 100 combinations, 3 excluded, 82 distinct inputs, 43 additions.
+Ordinary and simultaneous lower ranks 11 5
+ordinary paired endpoints 20 one change to gain 16 in 7 PRs, flips 28 distinct scalar edges 103 interactions 19 of 46
+joint paired endpoints 20 one change to gain 16 in 7 PRs, flips 25 distinct scalar edges 103 interactions 17 of 46

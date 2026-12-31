@@ -1,0 +1,7 @@
+study,policy,pairs,prs,replicated,tested_whole,replicated_pr,any_scalar,restored,any_scalar_pr,restored_pr
+cohort,pointwise,11,6,5,9,5,4,3,4,3
+cohort,adjusted,11,6,5,9,5,4,2,4,2
+history,pointwise,5,2,5,5,2,5,3,2,1
+history,adjusted,5,2,5,5,2,5,3,2,1
+native,pointwise,5,2,3,5,2,2,1,2,1
+native,adjusted,5,2,3,5,2,1,1,1,1

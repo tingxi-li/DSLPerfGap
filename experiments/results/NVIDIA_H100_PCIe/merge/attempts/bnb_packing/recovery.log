@@ -1,0 +1,84 @@
+BEGIN {'study': 'bnb_scope', 'name': '1949-smol17', 'run': 0, 'smoke': False, 'start': '2026-12-31T02:39:45+00:00'}
+WARNING: BNB_CUDA_VERSION=128 environment variable detected; loading libbnbpair_e55b5c015dba_cuda128.so.
+This can be used to load a bnbpair_e55b5c015dba version built with a CUDA version that is different from the PyTorch CUDA version.
+If this was unintended clear the variable and retry: unset BNB_CUDA_VERSION
+
+WARNING: BNB_CUDA_VERSION=128 environment variable detected; loading libbnbpair_5453368bed15_cuda128.so.
+This can be used to load a bnbpair_5453368bed15 version built with a CUDA version that is different from the PyTorch CUDA version.
+If this was unintended clear the variable and retry: unset BNB_CUDA_VERSION
+
+begin 1949-smol17 4
+complete 1949-smol17 4
+begin 1949-smol17 5
+complete 1949-smol17 5
+begin 1949-smol17 512
+complete 1949-smol17 512
+begin 1949-smol17 16
+complete 1949-smol17 16
+begin 1949-smol17 1
+complete 1949-smol17 1
+begin 1949-smol17 64
+complete 1949-smol17 64
+begin 1949-smol17 2
+complete 1949-smol17 2
+begin 1949-smol17 32
+complete 1949-smol17 32
+begin 1949-smol17 128
+complete 1949-smol17 128
+END {'study': 'bnb_scope', 'name': '1949-smol17', 'run': 0, 'smoke': False, 'start': '2026-12-31T02:39:45+00:00', 'exit': 0, 'elapsed_s': 165.042}
+BEGIN {'study': 'bnb_scope', 'name': '1949-smol17', 'run': 1, 'smoke': False, 'start': '2026-12-31T02:42:30+00:00'}
+WARNING: BNB_CUDA_VERSION=128 environment variable detected; loading libbnbpair_e55b5c015dba_cuda128.so.
+This can be used to load a bnbpair_e55b5c015dba version built with a CUDA version that is different from the PyTorch CUDA version.
+If this was unintended clear the variable and retry: unset BNB_CUDA_VERSION
+
+WARNING: BNB_CUDA_VERSION=128 environment variable detected; loading libbnbpair_5453368bed15_cuda128.so.
+This can be used to load a bnbpair_5453368bed15 version built with a CUDA version that is different from the PyTorch CUDA version.
+If this was unintended clear the variable and retry: unset BNB_CUDA_VERSION
+
+begin 1949-smol17 512
+complete 1949-smol17 512
+begin 1949-smol17 2
+complete 1949-smol17 2
+begin 1949-smol17 4
+complete 1949-smol17 4
+begin 1949-smol17 5
+complete 1949-smol17 5
+begin 1949-smol17 64
+complete 1949-smol17 64
+begin 1949-smol17 128
+complete 1949-smol17 128
+begin 1949-smol17 32
+complete 1949-smol17 32
+begin 1949-smol17 1
+complete 1949-smol17 1
+begin 1949-smol17 16
+complete 1949-smol17 16
+END {'study': 'bnb_scope', 'name': '1949-smol17', 'run': 1, 'smoke': False, 'start': '2026-12-31T02:42:30+00:00', 'exit': 0, 'elapsed_s': 167.085}
+BEGIN {'study': 'bnb_scope', 'name': '1949-smol17', 'run': 2, 'smoke': False, 'start': '2026-12-31T02:45:18+00:00'}
+WARNING: BNB_CUDA_VERSION=128 environment variable detected; loading libbnbpair_e55b5c015dba_cuda128.so.
+This can be used to load a bnbpair_e55b5c015dba version built with a CUDA version that is different from the PyTorch CUDA version.
+If this was unintended clear the variable and retry: unset BNB_CUDA_VERSION
+
+WARNING: BNB_CUDA_VERSION=128 environment variable detected; loading libbnbpair_5453368bed15_cuda128.so.
+This can be used to load a bnbpair_5453368bed15 version built with a CUDA version that is different from the PyTorch CUDA version.
+If this was unintended clear the variable and retry: unset BNB_CUDA_VERSION
+
+begin 1949-smol17 5
+complete 1949-smol17 5
+begin 1949-smol17 32
+complete 1949-smol17 32
+begin 1949-smol17 16
+complete 1949-smol17 16
+begin 1949-smol17 512
+complete 1949-smol17 512
+begin 1949-smol17 64
+complete 1949-smol17 64
+begin 1949-smol17 2
+complete 1949-smol17 2
+begin 1949-smol17 4
+complete 1949-smol17 4
+begin 1949-smol17 1
+complete 1949-smol17 1
+begin 1949-smol17 128
+complete 1949-smol17 128
+END {'study': 'bnb_scope', 'name': '1949-smol17', 'run': 2, 'smoke': False, 'start': '2026-12-31T02:45:18+00:00', 'exit': 0, 'elapsed_s': 168.329}

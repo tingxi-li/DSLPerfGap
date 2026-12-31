@@ -1,0 +1,553 @@
+pr,table,model,setting,eligible,status,ratio,pct
+46170,deployment_warning_settings,bit,guard-bit-0-46170,1,gain,0.9829130956756758,-1.7086904324324248
+46170,deployment_warning_settings,bit,guard-bit-1-46170,1,bounded,1.007028227598688,0.7028227598687931
+46170,deployment_warning_settings,bit,guard-bit-2-46170,1,bounded,1.0088256156265036,0.8825615626503636
+46170,deployment_warning_settings,bit,guard-bit-3-46170,1,unresolved,1.0114987710511407,1.1498771051140722
+46170,deployment_warning_settings,bit,guard-bit-4-46170,1,bounded,1.0089669033517379,0.8966903351737887
+46170,deployment_warning_settings,bit,guard-bit-5-46170,1,loss,1.0117961842095675,1.1796184209567517
+46170,deployment_warning_settings,bit,guard-bit-6-46170,1,bounded,1.0033744746253408,0.33744746253407953
+46170,deployment_warning_settings,bit,guard-bit-7-46170,1,bounded,1.0076194710786828,0.7619471078682771
+46170,deployment_warning_settings,resnet,guard-resnet-0-46170,1,bounded,0.9958930417518106,-0.41069582481894074
+46170,deployment_warning_settings,resnet,guard-resnet-1-46170,1,loss,1.0115873991654598,1.158739916545981
+46170,deployment_warning_settings,resnet,guard-resnet-2-46170,1,bounded,1.0093464206485754,0.9346420648575382
+46170,deployment_warning_settings,resnet,guard-resnet-3-46170,1,loss,1.0176563778331997,1.7656377833199732
+46170,deployment_warning_settings,resnet,guard-resnet-4-46170,1,unresolved,1.0095971052656418,0.9597105265641837
+46170,deployment_warning_settings,resnet,guard-resnet-5-46170,1,loss,1.016774534926352,1.6774534926351947
+46170,deployment_warning_settings,resnet,guard-resnet-6-46170,1,bounded,1.0022064217095756,0.22064217095756344
+46170,deployment_warning_settings,resnet,guard-resnet-7-46170,1,loss,1.0139021083599395,1.3902108359939547
+46170,deployment_warning_settings,resnet,guard-resnet-8-46170,1,gain,0.9869746761591833,-1.3025323840816672
+46170,deployment_warning_settings,resnet,guard-resnet-9-46170,1,loss,1.0115463072143185,1.1546307214318485
+46170,deployment_warning_settings,unet,guard-unet-0-46170,1,bounded,1.0045564487775862,0.45564487775862084
+46170,deployment_warning_settings,unet,guard-unet-1-46170,1,bounded,1.0034717204296806,0.34717204296805804
+122970,deployment_warning_settings,p70,score_fp-p70-0-122970,1,bounded,1.0003005070836777,0.03005070836776813
+122970,deployment_warning_settings,p70,score_fp-p70-2-122970,1,loss,1.1165700104559524,11.657001045595239
+122970,deployment_warning_settings,p70,score_fp-p70-3-122970,1,loss,1.0957189662583726,9.571896625837262
+122970,deployment_warning_settings,p70,score_fp-p70-4-122970,1,loss,1.046082727066539,4.608272706653893
+122970,deployment_warning_settings,p70,score_fp-p70-5-122970,1,gain,0.9812680208598075,-1.8731979140192534
+122970,deployment_warning_settings,pythia,score_fp-pythia-0-122970,1,bounded,1.0000386186379688,0.003861863796883469
+122970,deployment_warning_settings,pythia,score_fp-pythia-1-122970,1,loss,1.1268693348594327,12.686933485943275
+122970,deployment_warning_settings,pythia,score_fp-pythia-2-122970,1,loss,1.0920597992077212,9.205979920772123
+122970,deployment_warning_settings,pythia,score_fp-pythia-3-122970,1,loss,1.0754777294186457,7.547772941864572
+122970,deployment_warning_settings,pythia,score_fp-pythia-4-122970,1,loss,1.0548797503838003,5.487975038380033
+122970,deployment_warning_settings,pythia,score_fp-pythia-5-122970,1,gain,0.9866333148610162,-1.3366685138983758
+122970,deployment_warning_settings,q3,score_fp-q3-0-122970,1,bounded,0.9999725929832113,-0.0027407016788716376
+122970,deployment_warning_settings,q3,score_fp-q3-1-122970,1,loss,1.1017647659971082,10.176476599710815
+122970,deployment_warning_settings,q3,score_fp-q3-10-122970,1,bounded,1.0014899212403283,0.1489921240328318
+122970,deployment_warning_settings,q3,score_fp-q3-11-122970,1,bounded,1.0093285240463388,0.9328524046338771
+122970,deployment_warning_settings,q3,score_fp-q3-12-122970,1,bounded,0.9958616545308374,-0.41383454691625854
+122970,deployment_warning_settings,q3,score_fp-q3-2-122970,1,loss,1.0739428078680278,7.394280786802776
+122970,deployment_warning_settings,q3,score_fp-q3-3-122970,1,loss,1.0614424629030208,6.14424629030208
+122970,deployment_warning_settings,q3,score_fp-q3-4-122970,1,loss,1.0528728598937893,5.2872859893789315
+122970,deployment_warning_settings,q3,score_fp-q3-5-122970,1,bounded,0.992678521162764,-0.7321478837235995
+122970,deployment_warning_settings,q3,score_fp-q3-6-122970,1,loss,1.0225666976733208,2.2566697673320757
+122970,deployment_warning_settings,q3,score_fp-q3-7-122970,1,loss,1.0412958995839543,4.12958995839543
+122970,deployment_warning_settings,q3,score_fp-q3-8-122970,1,bounded,1.0002104578550761,0.021045785507611825
+122970,deployment_warning_settings,q3,score_fp-q3-9-122970,1,bounded,1.0091151005811554,0.9115100581155389
+122970,deployment_warning_settings,qwen,score_fp-qwen-0-122970,1,bounded,0.9999406346740356,-0.005936532596440003
+122970,deployment_warning_settings,qwen,score_fp-qwen-10-122970,1,bounded,1.001443650191046,0.14436501910459754
+122970,deployment_warning_settings,qwen,score_fp-qwen-11-122970,1,loss,1.0105544788111724,1.055447881117244
+122970,deployment_warning_settings,qwen,score_fp-qwen-12-122970,1,unresolved,0.9905182776149769,-0.9481722385023095
+122970,deployment_warning_settings,qwen,score_fp-qwen-2-122970,1,loss,1.0699400655995306,6.994006559953059
+122970,deployment_warning_settings,qwen,score_fp-qwen-3-122970,1,loss,1.0603100964455165,6.031009644551655
+122970,deployment_warning_settings,qwen,score_fp-qwen-4-122970,0,unstable,,
+122970,deployment_warning_settings,qwen,score_fp-qwen-5-122970,1,unresolved,0.9899575724393206,-1.0042427560679412
+122970,deployment_warning_settings,qwen,score_fp-qwen-6-122970,1,loss,1.022688099980988,2.2688099980987975
+122970,deployment_warning_settings,qwen,score_fp-qwen-7-122970,1,loss,1.0392381484761042,3.9238148476104184
+122970,deployment_warning_settings,qwen,score_fp-qwen-8-122970,1,bounded,0.9995412903369143,-0.045870966308569905
+122970,deployment_warning_settings,qwen,score_fp-qwen-9-122970,1,unresolved,1.0104946229532765,1.0494622953276522
+122970,deployment_warning_settings,p70,score_path-p70-0-122970,1,bounded,1.0001358212548577,0.013582125485767094
+122970,deployment_warning_settings,p70,score_path-p70-1-122970,1,loss,1.310839689838959,31.083968983895893
+122970,deployment_warning_settings,p70,score_path-p70-2-122970,1,loss,1.2390057324973407,23.90057324973407
+122970,deployment_warning_settings,p70,score_path-p70-3-122970,1,loss,1.2185009874989636,21.85009874989636
+122970,deployment_warning_settings,p70,score_path-p70-4-122970,1,loss,1.07044107465208,7.044107465208005
+122970,deployment_warning_settings,p70,score_path-p70-5-122970,1,gain,0.9807658451466028,-1.923415485339719
+122970,deployment_warning_settings,p70,score_path-p70-6-122970,1,loss,1.1552407045122641,15.524070451226413
+122970,deployment_warning_settings,pythia,score_path-pythia-0-122970,1,bounded,1.0003729993293118,0.0372999329311785
+122970,deployment_warning_settings,pythia,score_path-pythia-1-122970,0,invalid,,
+122970,deployment_warning_settings,pythia,score_path-pythia-2-122970,0,invalid,,
+122970,deployment_warning_settings,pythia,score_path-pythia-3-122970,0,invalid,,
+122970,deployment_warning_settings,pythia,score_path-pythia-4-122970,0,invalid,,
+122970,deployment_warning_settings,pythia,score_path-pythia-5-122970,0,invalid,,
+122970,deployment_warning_settings,q3,score_path-q3-0-122970,1,bounded,0.9997747821375125,-0.022521786248752562
+122970,deployment_warning_settings,q3,score_path-q3-1-122970,0,invalid,,
+122970,deployment_warning_settings,q3,score_path-q3-10-122970,0,invalid,,
+122970,deployment_warning_settings,q3,score_path-q3-11-122970,0,invalid,,
+122970,deployment_warning_settings,q3,score_path-q3-12-122970,1,bounded,0.9952670778709396,-0.4732922129060402
+122970,deployment_warning_settings,q3,score_path-q3-2-122970,0,invalid,,
+122970,deployment_warning_settings,q3,score_path-q3-3-122970,0,invalid,,
+122970,deployment_warning_settings,q3,score_path-q3-4-122970,0,invalid,,
+122970,deployment_warning_settings,q3,score_path-q3-5-122970,0,invalid,,
+122970,deployment_warning_settings,q3,score_path-q3-6-122970,0,invalid,,
+122970,deployment_warning_settings,q3,score_path-q3-7-122970,0,invalid,,
+122970,deployment_warning_settings,q3,score_path-q3-8-122970,0,invalid,,
+122970,deployment_warning_settings,q3,score_path-q3-9-122970,0,invalid,,
+122970,deployment_warning_settings,qwen,score_path-qwen-0-122970,1,bounded,1.0004035938978184,0.04035938978184106
+122970,deployment_warning_settings,qwen,score_path-qwen-1-122970,0,invalid,,
+122970,deployment_warning_settings,qwen,score_path-qwen-10-122970,0,invalid,,
+122970,deployment_warning_settings,qwen,score_path-qwen-11-122970,0,invalid,,
+122970,deployment_warning_settings,qwen,score_path-qwen-12-122970,1,bounded,0.990777968860928,-0.9222031139072051
+122970,deployment_warning_settings,qwen,score_path-qwen-13-122970,1,loss,1.096962478805399,9.69624788053991
+122970,deployment_warning_settings,qwen,score_path-qwen-2-122970,0,invalid,,
+122970,deployment_warning_settings,qwen,score_path-qwen-3-122970,1,loss,1.2013784123512068,20.13784123512068
+122970,deployment_warning_settings,qwen,score_path-qwen-4-122970,1,loss,1.112035358732005,11.20353587320051
+122970,deployment_warning_settings,qwen,score_path-qwen-5-122970,1,unresolved,0.9895711870222037,-1.0428812977796298
+122970,deployment_warning_settings,qwen,score_path-qwen-6-122970,0,invalid,,
+122970,deployment_warning_settings,qwen,score_path-qwen-7-122970,0,invalid,,
+122970,deployment_warning_settings,qwen,score_path-qwen-8-122970,0,invalid,,
+122970,deployment_warning_settings,qwen,score_path-qwen-9-122970,0,invalid,,
+11053,deployment_warning_settings,T5,zoo_replay-10-0-11053,1,bounded,1.0002262294393232,0.022622943932315565
+11053,deployment_warning_settings,T5,zoo_replay-10-1-11053,1,bounded,1.000591756526561,0.059175652656096034
+11053,deployment_warning_settings,T5,zoo_replay-10-10-11053,1,bounded,1.0007357676114812,0.07357676114811973
+11053,deployment_warning_settings,T5,zoo_replay-10-11-11053,1,bounded,1.0013644276791018,0.13644276791018317
+11053,deployment_warning_settings,T5,zoo_replay-10-12-11053,1,bounded,1.0030703914382342,0.3070391438234177
+11053,deployment_warning_settings,T5,zoo_replay-10-13-11053,1,bounded,1.0037076379024932,0.3707637902493177
+11053,deployment_warning_settings,T5,zoo_replay-10-14-11053,1,loss,1.0153080732282307,1.530807322823069
+11053,deployment_warning_settings,T5,zoo_replay-10-15-11053,1,bounded,1.0035553208853445,0.3555320885344493
+11053,deployment_warning_settings,T5,zoo_replay-10-16-11053,1,bounded,1.0033448604361683,0.3344860436168329
+11053,deployment_warning_settings,T5,zoo_replay-10-17-11053,1,loss,1.0277215741166184,2.7721574116618353
+11053,deployment_warning_settings,T5,zoo_replay-10-18-11053,1,bounded,1.0030268086362435,0.3026808636243494
+11053,deployment_warning_settings,T5,zoo_replay-10-19-11053,1,loss,1.0195999828605777,1.9599982860577736
+11053,deployment_warning_settings,T5,zoo_replay-10-2-11053,1,bounded,1.0017945129460122,0.17945129460121834
+11053,deployment_warning_settings,T5,zoo_replay-10-3-11053,1,bounded,1.0027041383497823,0.2704138349782337
+11053,deployment_warning_settings,T5,zoo_replay-10-4-11053,1,loss,1.01093128308305,1.0931283083049914
+11053,deployment_warning_settings,T5,zoo_replay-10-5-11053,1,bounded,1.0024550364796818,0.24550364796818158
+11053,deployment_warning_settings,T5,zoo_replay-10-6-11053,1,bounded,1.0027783506745207,0.2778350674520702
+11053,deployment_warning_settings,T5,zoo_replay-10-7-11053,1,loss,1.0230649664430613,2.306496644306133
+11053,deployment_warning_settings,T5,zoo_replay-10-8-11053,1,bounded,1.0025453414787608,0.2545341478760843
+11053,deployment_warning_settings,T5,zoo_replay-10-9-11053,1,loss,1.0178841828807887,1.7884182880788746
+11053,deployment_warning_settings,SSD,zoo_replay-159-0-11053,1,bounded,0.9981882037046919,-0.18117962953081435
+11053,deployment_warning_settings,SSD,zoo_replay-159-1-11053,1,bounded,0.9993607304875768,-0.06392695124232128
+11053,deployment_warning_settings,SSD,zoo_replay-159-2-11053,1,bounded,1.0005066601936825,0.05066601936825066
+11053,deployment_warning_settings,YOLO-11,zoo_replay-167-0-11053,1,bounded,0.999613307614488,-0.0386692385512033
+11053,deployment_warning_settings,YOLO-11,zoo_replay-167-1-11053,1,bounded,0.9999490862807769,-0.0050913719223055764
+11053,deployment_warning_settings,YOLO-11,zoo_replay-167-2-11053,1,bounded,0.9988966348637238,-0.11033651362761798
+11053,deployment_warning_settings,YOLO-12,zoo_replay-171-0-11053,1,bounded,0.9991317494095324,-0.08682505904675786
+11053,deployment_warning_settings,YOLO-12,zoo_replay-171-1-11053,1,bounded,1.000184198687242,0.018419868724195432
+11053,deployment_warning_settings,YOLO-12,zoo_replay-171-2-11053,1,bounded,1.0002241254432032,0.02241254432031603
+11053,deployment_warning_settings,BERT,zoo_replay-3-0-11053,1,bounded,0.9995318608593187,-0.0468139140681334
+11053,deployment_warning_settings,BERT,zoo_replay-3-1-11053,1,bounded,1.0006977771678254,0.06977771678253752
+11053,deployment_warning_settings,BERT,zoo_replay-3-2-11053,1,bounded,1.0006461150682333,0.06461150682333106
+40941,warper_effects,pythia,decode batch=1 prefix=511 k=1,1,loss,1.0598155542506054,5.981555425060536
+45312,warper_effects,pythia,decode batch=1 prefix=511 k=1,1,bounded,0.9998139485163609,-0.018605148363914914
+40941,warper_effects,pythia,decode batch=1 prefix=511 k=2,1,loss,1.0649486319416508,6.494863194165079
+45312,warper_effects,pythia,decode batch=1 prefix=511 k=2,1,bounded,1.0002007798928847,0.02007798928846949
+78409,warper_effects,pythia,decode batch=1 prefix=511 k=2,1,unresolved,0.9885237835783346,-1.1476216421665408
+40941,warper_effects,pythia,decode batch=1 prefix=511 k=8,1,loss,1.0492948705172935,4.929487051729353
+45312,warper_effects,pythia,decode batch=1 prefix=511 k=8,1,loss,1.02531138573229,2.531138573228997
+78409,warper_effects,pythia,decode batch=1 prefix=511 k=8,1,gain,0.94474403346078,-5.525596653922005
+40941,warper_effects,pythia,decode batch=1 prefix=511 k=16,1,loss,1.0404810620690967,4.048106206909674
+45312,warper_effects,pythia,decode batch=1 prefix=511 k=16,1,gain,0.9835043089755235,-1.6495691024476455
+78409,warper_effects,pythia,decode batch=1 prefix=511 k=16,1,gain,0.9826408751673573,-1.735912483264268
+40941,warper_effects,pythia,decode batch=1 prefix=511 k=20,1,loss,1.0352186344233552,3.5218634423355155
+45312,warper_effects,pythia,decode batch=1 prefix=511 k=20,1,gain,0.9853619046003735,-1.463809539962646
+78409,warper_effects,pythia,decode batch=1 prefix=511 k=20,1,gain,0.9755603088053277,-2.4439691194672264
+40941,warper_effects,pythia,decode batch=1 prefix=511 k=32,1,loss,1.0268410330166313,2.684103301663132
+45312,warper_effects,pythia,decode batch=1 prefix=511 k=32,1,gain,0.986758471087279,-1.3241528912721012
+78409,warper_effects,pythia,decode batch=1 prefix=511 k=32,1,gain,0.9700220691458749,-2.9977930854125145
+40941,warper_effects,pythia,decode batch=1 prefix=511 k=50,1,loss,1.037098704401119,3.7098704401119065
+45312,warper_effects,pythia,decode batch=1 prefix=511 k=50,1,gain,0.9808756739208037,-1.912432607919634
+78409,warper_effects,pythia,decode batch=1 prefix=511 k=50,1,gain,0.9625847667090852,-3.7415233290914784
+40941,warper_effects,pythia,decode batch=1 prefix=511 k=64,1,unresolved,1.0271903932720297,2.7190393272029656
+45312,warper_effects,pythia,decode batch=1 prefix=511 k=64,1,gain,0.9792188024865465,-2.078119751345353
+78409,warper_effects,pythia,decode batch=1 prefix=511 k=64,1,gain,0.9592318539088773,-4.076814609112267
+40941,warper_effects,pythia,decode batch=1 prefix=511 k=128,1,unresolved,0.9744227967138737,-2.5577203286126338
+45312,warper_effects,pythia,decode batch=1 prefix=511 k=128,1,gain,0.956346396276992,-4.365360372300797
+78409,warper_effects,pythia,decode batch=1 prefix=511 k=128,1,gain,0.9345770898967589,-6.542291010324108
+40941,warper_effects,pythia,decode batch=1 prefix=511 k=256,1,gain,0.8812606591856347,-11.873934081436532
+45312,warper_effects,pythia,decode batch=1 prefix=511 k=256,1,gain,0.9186563327333266,-8.134366726667341
+78409,warper_effects,pythia,decode batch=1 prefix=511 k=256,1,gain,0.8936054854745965,-10.63945145254035
+40941,warper_effects,pythia,prefill batch=1 prefix=0 k=1,1,loss,1.036010086029123,3.6010086029123034
+45312,warper_effects,pythia,prefill batch=1 prefix=0 k=1,1,bounded,1.000045796819641,0.004579681964100857
+40941,warper_effects,pythia,prefill batch=1 prefix=0 k=2,1,loss,1.0412018762330217,4.120187623302174
+45312,warper_effects,pythia,prefill batch=1 prefix=0 k=2,1,bounded,1.0019017299885618,0.1901729988561751
+78409,warper_effects,pythia,prefill batch=1 prefix=0 k=2,1,bounded,0.994301128353126,-0.5698871646873993
+40941,warper_effects,pythia,prefill batch=1 prefix=0 k=8,1,loss,1.0319296712334571,3.1929671233457135
+45312,warper_effects,pythia,prefill batch=1 prefix=0 k=8,1,loss,1.0155295385828729,1.552953858287287
+78409,warper_effects,pythia,prefill batch=1 prefix=0 k=8,1,gain,0.9622299651214996,-3.777003487850039
+40941,warper_effects,pythia,prefill batch=1 prefix=0 k=16,1,loss,1.0257640268325374,2.5764026832537423
+45312,warper_effects,pythia,prefill batch=1 prefix=0 k=16,1,gain,0.9878698825876904,-1.2130117412309627
+78409,warper_effects,pythia,prefill batch=1 prefix=0 k=16,1,unresolved,0.9901444010749855,-0.985559892501453
+40941,warper_effects,pythia,prefill batch=1 prefix=0 k=20,1,loss,1.0231667389350947,2.316673893509469
+45312,warper_effects,pythia,prefill batch=1 prefix=0 k=20,1,unresolved,0.9910828827214353,-0.8917117278564701
+78409,warper_effects,pythia,prefill batch=1 prefix=0 k=20,1,gain,0.9855032451605729,-1.449675483942714
+40941,warper_effects,pythia,prefill batch=1 prefix=0 k=32,1,loss,1.0159591963360475,1.5959196336047476
+45312,warper_effects,pythia,prefill batch=1 prefix=0 k=32,1,bounded,0.992678250528617,-0.7321749471382977
+78409,warper_effects,pythia,prefill batch=1 prefix=0 k=32,1,gain,0.9791411662364805,-2.085883376351949
+40941,warper_effects,pythia,prefill batch=1 prefix=0 k=50,1,unresolved,1.0138533523192015,1.3853352319201484
+45312,warper_effects,pythia,prefill batch=1 prefix=0 k=50,1,gain,0.9889233144106333,-1.1076685589366697
+78409,warper_effects,pythia,prefill batch=1 prefix=0 k=50,1,gain,0.9746728562371979,-2.5327143762802096
+40941,warper_effects,pythia,prefill batch=1 prefix=0 k=64,1,unresolved,1.0043068620982436,0.43068620982436023
+45312,warper_effects,pythia,prefill batch=1 prefix=0 k=64,1,gain,0.9853181141545514,-1.4681885845448606
+78409,warper_effects,pythia,prefill batch=1 prefix=0 k=64,1,gain,0.9722933865048383,-2.770661349516168
+40941,warper_effects,pythia,prefill batch=1 prefix=0 k=128,1,unresolved,0.9833344603577258,-1.666553964227424
+45312,warper_effects,pythia,prefill batch=1 prefix=0 k=128,1,gain,0.9707814759788551,-2.9218524021144887
+78409,warper_effects,pythia,prefill batch=1 prefix=0 k=128,1,gain,0.9589636007840756,-4.103639921592439
+40941,warper_effects,pythia,prefill batch=1 prefix=0 k=256,1,gain,0.9283252610158574,-7.167473898414256
+45312,warper_effects,pythia,prefill batch=1 prefix=0 k=256,1,gain,0.9433622176712159,-5.663778232878414
+78409,warper_effects,pythia,prefill batch=1 prefix=0 k=256,1,gain,0.9304093558249855,-6.959064417501448
+40941,warper_effects,q25_3,decode batch=1 prefix=511 k=1,1,loss,1.068908932688237,6.890893268823706
+45312,warper_effects,q25_3,decode batch=1 prefix=511 k=1,1,unresolved,0.9834925666558509,-1.6507433344149058
+40941,warper_effects,q25_3,decode batch=1 prefix=511 k=2,1,loss,1.0719442505414865,7.194425054148645
+45312,warper_effects,q25_3,decode batch=1 prefix=511 k=2,1,bounded,0.9970826487366764,-0.29173512633235976
+78409,warper_effects,q25_3,decode batch=1 prefix=511 k=2,1,unresolved,0.990473782931445,-0.9526217068555054
+40941,warper_effects,q25_3,decode batch=1 prefix=511 k=8,1,loss,1.0846758515425536,8.467585154255364
+45312,warper_effects,q25_3,decode batch=1 prefix=511 k=8,1,loss,1.0327408428076197,3.2740842807619686
+78409,warper_effects,q25_3,decode batch=1 prefix=511 k=8,1,gain,0.9373257558695647,-6.267424413043532
+40941,warper_effects,q25_3,decode batch=1 prefix=511 k=16,1,loss,1.0872158442096154,8.721584420961538
+45312,warper_effects,q25_3,decode batch=1 prefix=511 k=16,1,gain,0.9764389153196079,-2.3561084680392086
+78409,warper_effects,q25_3,decode batch=1 prefix=511 k=16,1,bounded,0.9972881193356767,-0.2711880664323263
+40941,warper_effects,q25_3,decode batch=1 prefix=511 k=20,1,loss,1.0748918591194643,7.489185911946428
+45312,warper_effects,q25_3,decode batch=1 prefix=511 k=20,1,gain,0.9816571904731817,-1.8342809526818327
+78409,warper_effects,q25_3,decode batch=1 prefix=511 k=20,1,unresolved,0.9913127539468168,-0.8687246053183162
+40941,warper_effects,q25_3,decode batch=1 prefix=511 k=32,1,loss,1.0862992121382262,8.629921213822623
+45312,warper_effects,q25_3,decode batch=1 prefix=511 k=32,1,gain,0.9861025026864125,-1.389749731358747
+78409,warper_effects,q25_3,decode batch=1 prefix=511 k=32,1,gain,0.9836395334224128,-1.6360466577587163
+40941,warper_effects,q25_3,decode batch=1 prefix=511 k=50,1,loss,1.076402059852247,7.640205985224702
+45312,warper_effects,q25_3,decode batch=1 prefix=511 k=50,1,gain,0.9850949231244428,-1.49050768755572
+78409,warper_effects,q25_3,decode batch=1 prefix=511 k=50,1,unresolved,0.9847983326547977,-1.520166734520234
+40941,warper_effects,q25_3,decode batch=1 prefix=511 k=64,1,loss,1.0687582596744483,6.875825967444826
+45312,warper_effects,q25_3,decode batch=1 prefix=511 k=64,1,gain,0.9838453403092964,-1.615465969070362
+78409,warper_effects,q25_3,decode batch=1 prefix=511 k=64,1,gain,0.9803366234546518,-1.9663376545348221
+40941,warper_effects,q25_3,decode batch=1 prefix=511 k=128,1,loss,1.1190697233074212,11.906972330742116
+45312,warper_effects,q25_3,decode batch=1 prefix=511 k=128,1,gain,0.9727688020200724,-2.723119797992757
+78409,warper_effects,q25_3,decode batch=1 prefix=511 k=128,1,gain,0.9723106926838284,-2.7689307316171585
+40941,warper_effects,q25_3,decode batch=1 prefix=511 k=256,1,unresolved,1.037346552698089,3.7346552698088953
+45312,warper_effects,q25_3,decode batch=1 prefix=511 k=256,1,gain,0.9446357848176724,-5.536421518232759
+78409,warper_effects,q25_3,decode batch=1 prefix=511 k=256,1,gain,0.9620693056729046,-3.7930694327095393
+40941,warper_effects,q25_3,prefill batch=1 prefix=0 k=1,1,loss,1.0324538724788561,3.2453872478856116
+45312,warper_effects,q25_3,prefill batch=1 prefix=0 k=1,1,bounded,0.9931880421663011,-0.6811957833698923
+40941,warper_effects,q25_3,prefill batch=1 prefix=0 k=2,1,loss,1.0351181847480002,3.5118184748000214
+45312,warper_effects,q25_3,prefill batch=1 prefix=0 k=2,1,bounded,0.9970155106309164,-0.2984489369083576
+78409,warper_effects,q25_3,prefill batch=1 prefix=0 k=2,1,bounded,0.9944736817469959,-0.5526318253004092
+40941,warper_effects,q25_3,prefill batch=1 prefix=0 k=8,1,loss,1.0383370669239138,3.833706692391381
+45312,warper_effects,q25_3,prefill batch=1 prefix=0 k=8,1,loss,1.0195293851547784,1.9529385154778423
+78409,warper_effects,q25_3,prefill batch=1 prefix=0 k=8,1,gain,0.9683965460915045,-3.1603453908495505
+40941,warper_effects,q25_3,prefill batch=1 prefix=0 k=16,1,loss,1.039484395079352,3.9484395079351975
+45312,warper_effects,q25_3,prefill batch=1 prefix=0 k=16,1,unresolved,0.9898548265109471,-1.014517348905286
+78409,warper_effects,q25_3,prefill batch=1 prefix=0 k=16,1,bounded,0.9961003665638574,-0.38996334361426355
+40941,warper_effects,q25_3,prefill batch=1 prefix=0 k=20,1,loss,1.0389836747383314,3.898367473833142
+45312,warper_effects,q25_3,prefill batch=1 prefix=0 k=20,1,bounded,0.9917267014001505,-0.8273298599849488
+78409,warper_effects,q25_3,prefill batch=1 prefix=0 k=20,1,bounded,0.9941888330956092,-0.5811166904390763
+40941,warper_effects,q25_3,prefill batch=1 prefix=0 k=32,1,loss,1.040272020253048,4.027202025304799
+45312,warper_effects,q25_3,prefill batch=1 prefix=0 k=32,1,bounded,0.9922009781552048,-0.7799021844795195
+78409,warper_effects,q25_3,prefill batch=1 prefix=0 k=32,1,bounded,0.993062615267177,-0.6937384732823015
+40941,warper_effects,q25_3,prefill batch=1 prefix=0 k=50,1,loss,1.0384935193745186,3.8493519374518614
+45312,warper_effects,q25_3,prefill batch=1 prefix=0 k=50,1,unresolved,0.9902067739200214,-0.9793226079978568
+78409,warper_effects,q25_3,prefill batch=1 prefix=0 k=50,1,bounded,0.9912698520473844,-0.8730147952615619
+40941,warper_effects,q25_3,prefill batch=1 prefix=0 k=64,1,loss,1.036248867827068,3.6248867827068043
+45312,warper_effects,q25_3,prefill batch=1 prefix=0 k=64,1,bounded,0.9911393775633406,-0.8860622436659416
+78409,warper_effects,q25_3,prefill batch=1 prefix=0 k=64,1,unresolved,0.9892043799716194,-1.0795620028380637
+40941,warper_effects,q25_3,prefill batch=1 prefix=0 k=128,1,loss,1.0453370557559611,4.533705575596114
+45312,warper_effects,q25_3,prefill batch=1 prefix=0 k=128,1,gain,0.9871473131308686,-1.2852686869131436
+78409,warper_effects,q25_3,prefill batch=1 prefix=0 k=128,1,gain,0.9880254871625269,-1.1974512837473084
+40941,warper_effects,q25_3,prefill batch=1 prefix=0 k=256,1,unresolved,1.0249024157803648,2.4902415780364784
+45312,warper_effects,q25_3,prefill batch=1 prefix=0 k=256,1,gain,0.9733725009417438,-2.662749905825623
+78409,warper_effects,q25_3,prefill batch=1 prefix=0 k=256,1,gain,0.9797337725090663,-2.0266227490933653
+40941,warper_effects,qwen,decode batch=1 prefix=511 k=1,1,loss,1.1466270285719682,14.66270285719682
+45312,warper_effects,qwen,decode batch=1 prefix=511 k=1,1,gain,0.9726752471689313,-2.732475283106872
+40941,warper_effects,qwen,decode batch=1 prefix=511 k=2,1,loss,1.1478833076936281,14.788330769362812
+45312,warper_effects,qwen,decode batch=1 prefix=511 k=2,1,unresolved,0.9947131590230052,-0.5286840976994833
+78409,warper_effects,qwen,decode batch=1 prefix=511 k=2,1,gain,0.9693512533524229,-3.0648746647577108
+40941,warper_effects,qwen,decode batch=1 prefix=511 k=8,1,loss,1.1688016490923516,16.880164909235162
+45312,warper_effects,qwen,decode batch=1 prefix=511 k=8,1,loss,1.0780711692077691,7.807116920776913
+78409,warper_effects,qwen,decode batch=1 prefix=511 k=8,1,gain,0.8731827732862942,-12.681722671370576
+40941,warper_effects,qwen,decode batch=1 prefix=511 k=16,1,loss,1.1586220309421111,15.862203094211115
+45312,warper_effects,qwen,decode batch=1 prefix=511 k=16,1,gain,0.9570621749942568,-4.293782500574316
+78409,warper_effects,qwen,decode batch=1 prefix=511 k=16,1,gain,0.9786428904021571,-2.135710959784287
+40941,warper_effects,qwen,decode batch=1 prefix=511 k=20,1,loss,1.1753599546584854,17.535995465848544
+45312,warper_effects,qwen,decode batch=1 prefix=511 k=20,0,unstable,,
+78409,warper_effects,qwen,decode batch=1 prefix=511 k=20,1,unresolved,0.9783825963088113,-2.1617403691188697
+40941,warper_effects,qwen,decode batch=1 prefix=511 k=32,1,loss,1.1600446325867924,16.004463258679237
+45312,warper_effects,qwen,decode batch=1 prefix=511 k=32,1,gain,0.9684742877179084,-3.1525712282091556
+78409,warper_effects,qwen,decode batch=1 prefix=511 k=32,1,gain,0.9676199549821994,-3.2380045017800563
+40941,warper_effects,qwen,decode batch=1 prefix=511 k=50,1,loss,1.153677017810907,15.367701781090704
+45312,warper_effects,qwen,decode batch=1 prefix=511 k=50,1,gain,0.9633125640263991,-3.6687435973600913
+78409,warper_effects,qwen,decode batch=1 prefix=511 k=50,1,gain,0.9688979764600338,-3.110202353996616
+40941,warper_effects,qwen,decode batch=1 prefix=511 k=64,1,loss,1.1602504694795237,16.02504694795237
+45312,warper_effects,qwen,decode batch=1 prefix=511 k=64,1,gain,0.9561698565965833,-4.383014340341673
+78409,warper_effects,qwen,decode batch=1 prefix=511 k=64,1,gain,0.9629741252302686,-3.7025874769731404
+40941,warper_effects,qwen,decode batch=1 prefix=511 k=128,1,loss,1.1058454313190378,10.584543131903779
+45312,warper_effects,qwen,decode batch=1 prefix=511 k=128,1,gain,0.949225976103777,-5.077402389622298
+78409,warper_effects,qwen,decode batch=1 prefix=511 k=128,1,gain,0.9426149403219268,-5.738505967807317
+40941,warper_effects,qwen,decode batch=1 prefix=511 k=256,1,unresolved,1.1179620089161255,11.796200891612552
+45312,warper_effects,qwen,decode batch=1 prefix=511 k=256,1,gain,0.8952301137878286,-10.476988621217142
+78409,warper_effects,qwen,decode batch=1 prefix=511 k=256,1,gain,0.9158885400620993,-8.41114599379007
+40941,warper_effects,qwen,prefill batch=1 prefix=0 k=1,1,loss,1.091263470758248,9.126347075824803
+45312,warper_effects,qwen,prefill batch=1 prefix=0 k=1,1,gain,0.9833692564682993,-1.6630743531700687
+40941,warper_effects,qwen,prefill batch=1 prefix=0 k=2,1,loss,1.1011102949302436,10.11102949302436
+45312,warper_effects,qwen,prefill batch=1 prefix=0 k=2,1,bounded,0.9923715823144035,-0.7628417685596522
+78409,warper_effects,qwen,prefill batch=1 prefix=0 k=2,1,gain,0.9853628749290024,-1.463712507099757
+40941,warper_effects,qwen,prefill batch=1 prefix=0 k=8,1,loss,1.104249542712144,10.424954271214393
+45312,warper_effects,qwen,prefill batch=1 prefix=0 k=8,1,loss,1.0524842210576335,5.248422105763351
+78409,warper_effects,qwen,prefill batch=1 prefix=0 k=8,1,gain,0.9119187077018001,-8.808129229819993
+40941,warper_effects,qwen,prefill batch=1 prefix=0 k=16,1,loss,1.107191907858993,10.71919078589929
+45312,warper_effects,qwen,prefill batch=1 prefix=0 k=16,1,gain,0.9727303236553781,-2.726967634462185
+78409,warper_effects,qwen,prefill batch=1 prefix=0 k=16,1,unresolved,0.9891513730817278,-1.0848626918272153
+40941,warper_effects,qwen,prefill batch=1 prefix=0 k=20,1,loss,1.1040027743424625,10.400277434246252
+45312,warper_effects,qwen,prefill batch=1 prefix=0 k=20,1,gain,0.9759907457526372,-2.4009254247362777
+78409,warper_effects,qwen,prefill batch=1 prefix=0 k=20,1,gain,0.9859282905575965,-1.4071709442403546
+40941,warper_effects,qwen,prefill batch=1 prefix=0 k=32,1,loss,1.1038236101074603,10.382361010746033
+45312,warper_effects,qwen,prefill batch=1 prefix=0 k=32,1,gain,0.9777995432635402,-2.220045673645976
+78409,warper_effects,qwen,prefill batch=1 prefix=0 k=32,1,gain,0.9814747062053069,-1.8525293794693143
+40941,warper_effects,qwen,prefill batch=1 prefix=0 k=50,1,loss,1.1052148825073522,10.521488250735223
+45312,warper_effects,qwen,prefill batch=1 prefix=0 k=50,1,gain,0.9761282212562589,-2.3871778743741134
+78409,warper_effects,qwen,prefill batch=1 prefix=0 k=50,1,gain,0.9775593294312674,-2.2440670568732557
+40941,warper_effects,qwen,prefill batch=1 prefix=0 k=64,1,loss,1.1123010755838858,11.23010755838858
+45312,warper_effects,qwen,prefill batch=1 prefix=0 k=64,1,gain,0.9731128209612334,-2.6887179038766584
+78409,warper_effects,qwen,prefill batch=1 prefix=0 k=64,1,gain,0.9735589546807812,-2.644104531921876
+40941,warper_effects,qwen,prefill batch=1 prefix=0 k=128,1,loss,1.0805964116691884,8.05964116691884
+45312,warper_effects,qwen,prefill batch=1 prefix=0 k=128,1,gain,0.9640760156204822,-3.5923984379517826
+78409,warper_effects,qwen,prefill batch=1 prefix=0 k=128,1,gain,0.9625382997130791,-3.7461700286920863
+40941,warper_effects,qwen,prefill batch=1 prefix=0 k=256,1,unresolved,1.0771958817736302,7.719588177363024
+45312,warper_effects,qwen,prefill batch=1 prefix=0 k=256,1,gain,0.9215187149968762,-7.848128500312379
+78409,warper_effects,qwen,prefill batch=1 prefix=0 k=256,1,gain,0.9448094616715911,-5.519053832840893
+40941,warper_effects,qwen,two batch=2 prefix=511 k=1,1,bounded,0.9999602751988459,-0.003972480115410626
+45312,warper_effects,qwen,two batch=2 prefix=511 k=1,1,gain,0.9717647769793549,-2.8235223020645073
+40941,warper_effects,qwen,two batch=2 prefix=511 k=2,1,bounded,0.9995135669799751,-0.04864330200249345
+45312,warper_effects,qwen,two batch=2 prefix=511 k=2,1,gain,0.9881060181094967,-1.189398189050328
+78409,warper_effects,qwen,two batch=2 prefix=511 k=2,1,gain,0.9787239680408673,-2.1276031959132746
+40941,warper_effects,qwen,two batch=2 prefix=511 k=8,1,bounded,0.9998240365409024,-0.017596345909765
+45312,warper_effects,qwen,two batch=2 prefix=511 k=8,1,loss,1.0761084487756483,7.610844877564826
+78409,warper_effects,qwen,two batch=2 prefix=511 k=8,1,gain,0.8752184736093453,-12.478152639065465
+40941,warper_effects,qwen,two batch=2 prefix=511 k=16,1,bounded,0.9983230588497933,-0.16769411502066678
+45312,warper_effects,qwen,two batch=2 prefix=511 k=16,1,gain,0.9579075583218837,-4.209244167811632
+78409,warper_effects,qwen,two batch=2 prefix=511 k=16,1,unresolved,0.9871065372379766,-1.289346276202341
+40941,warper_effects,qwen,two batch=2 prefix=511 k=20,1,bounded,0.9999656532022417,-0.0034346797758266767
+45312,warper_effects,qwen,two batch=2 prefix=511 k=20,1,gain,0.9651562399288094,-3.484376007119061
+78409,warper_effects,qwen,two batch=2 prefix=511 k=20,1,gain,0.9778148601060783,-2.218513989392168
+40941,warper_effects,qwen,two batch=2 prefix=511 k=32,1,bounded,1.000199829228079,0.019982922807892933
+45312,warper_effects,qwen,two batch=2 prefix=511 k=32,1,gain,0.9661079996650619,-3.389200033493811
+78409,warper_effects,qwen,two batch=2 prefix=511 k=32,1,gain,0.9725298918203176,-2.747010817968243
+40941,warper_effects,qwen,two batch=2 prefix=511 k=50,1,bounded,1.0004833900808956,0.0483390080895596
+45312,warper_effects,qwen,two batch=2 prefix=511 k=50,1,gain,0.9653146866652811,-3.4685313334718915
+78409,warper_effects,qwen,two batch=2 prefix=511 k=50,1,gain,0.9663519789490336,-3.3648021050966426
+40941,warper_effects,qwen,two batch=2 prefix=511 k=64,1,bounded,0.9993737227089805,-0.06262772910194947
+45312,warper_effects,qwen,two batch=2 prefix=511 k=64,1,gain,0.9583565525152766,-4.164344748472337
+78409,warper_effects,qwen,two batch=2 prefix=511 k=64,1,gain,0.9613900050043616,-3.860999499563844
+40941,warper_effects,qwen,two batch=2 prefix=511 k=128,1,bounded,0.9966588975407801,-0.33411024592199245
+45312,warper_effects,qwen,two batch=2 prefix=511 k=128,1,gain,0.9481389565267113,-5.186104347328868
+78409,warper_effects,qwen,two batch=2 prefix=511 k=128,1,gain,0.9440920975994562,-5.590790240054377
+40941,warper_effects,qwen,two batch=2 prefix=511 k=256,1,bounded,0.9976109279861496,-0.2389072013850413
+45312,warper_effects,qwen,two batch=2 prefix=511 k=256,1,gain,0.8898809734016708,-11.011902659832916
+78409,warper_effects,qwen,two batch=2 prefix=511 k=256,1,gain,0.9206197091447894,-7.938029085521059
+40941,warper_effects,smol17,decode batch=1 prefix=511 k=1,1,loss,1.0283676331116038,2.836763311160384
+45312,warper_effects,smol17,decode batch=1 prefix=511 k=1,1,bounded,0.9970670996555542,-0.2932900344445821
+40941,warper_effects,smol17,decode batch=1 prefix=511 k=2,1,loss,1.0267131608662134,2.671316086621345
+45312,warper_effects,smol17,decode batch=1 prefix=511 k=2,1,bounded,1.001014111762938,0.10141117629380858
+78409,warper_effects,smol17,decode batch=1 prefix=511 k=2,1,unresolved,0.9979374226657458,-0.20625773342541898
+40941,warper_effects,smol17,decode batch=1 prefix=511 k=8,1,unresolved,1.0234425637791889,2.344256377918885
+45312,warper_effects,smol17,decode batch=1 prefix=511 k=8,1,unresolved,1.0117876460844597,1.1787646084459702
+78409,warper_effects,smol17,decode batch=1 prefix=511 k=8,1,gain,0.9692493665604502,-3.0750633439549757
+40941,warper_effects,smol17,decode batch=1 prefix=511 k=16,1,loss,1.0255305073188166,2.5530507318816564
+45312,warper_effects,smol17,decode batch=1 prefix=511 k=16,1,unresolved,0.9929916455373473,-0.7008354462652688
+78409,warper_effects,smol17,decode batch=1 prefix=511 k=16,1,unresolved,0.9952304379428405,-0.47695620571595043
+40941,warper_effects,smol17,decode batch=1 prefix=511 k=20,1,loss,1.022127737191803,2.2127737191802943
+45312,warper_effects,smol17,decode batch=1 prefix=511 k=20,1,bounded,0.995693808704508,-0.43061912954920345
+78409,warper_effects,smol17,decode batch=1 prefix=511 k=20,1,unresolved,0.9862484051666804,-1.3751594833319558
+40941,warper_effects,smol17,decode batch=1 prefix=511 k=32,1,loss,1.0160704033892722,1.6070403389272236
+45312,warper_effects,smol17,decode batch=1 prefix=511 k=32,1,unresolved,0.9913416385013567,-0.8658361498643297
+78409,warper_effects,smol17,decode batch=1 prefix=511 k=32,1,unresolved,0.9864223689800689,-1.3577631019931147
+40941,warper_effects,smol17,decode batch=1 prefix=511 k=50,1,unresolved,1.010794195301052,1.0794195301051968
+45312,warper_effects,smol17,decode batch=1 prefix=511 k=50,1,unresolved,0.9882615356419664,-1.1738464358033607
+78409,warper_effects,smol17,decode batch=1 prefix=511 k=50,1,gain,0.9769471098851998,-2.305289011480016
+40941,warper_effects,smol17,decode batch=1 prefix=511 k=64,1,unresolved,1.0033021965338549,0.3302196533854884
+45312,warper_effects,smol17,decode batch=1 prefix=511 k=64,1,gain,0.9815806270154424,-1.8419372984557647
+78409,warper_effects,smol17,decode batch=1 prefix=511 k=64,1,gain,0.9778452227434918,-2.2154777256508162
+40941,warper_effects,smol17,decode batch=1 prefix=511 k=128,1,unresolved,0.9956496582903198,-0.43503417096801833
+45312,warper_effects,smol17,decode batch=1 prefix=511 k=128,1,gain,0.9738463657727328,-2.615363422726724
+78409,warper_effects,smol17,decode batch=1 prefix=511 k=128,1,gain,0.9668165807529376,-3.3183419247062362
+40941,warper_effects,smol17,decode batch=1 prefix=511 k=256,1,gain,0.9350847237314714,-6.4915276268528554
+45312,warper_effects,smol17,decode batch=1 prefix=511 k=256,1,gain,0.9559499304559134,-4.405006954408663
+78409,warper_effects,smol17,decode batch=1 prefix=511 k=256,1,gain,0.9429328259940533,-5.706717400594674
+40941,warper_effects,smol17,prefill batch=1 prefix=0 k=1,1,loss,1.014558398535664,1.4558398535664097
+45312,warper_effects,smol17,prefill batch=1 prefix=0 k=1,1,bounded,0.9996672515617273,-0.033274843827268974
+40941,warper_effects,smol17,prefill batch=1 prefix=0 k=2,1,loss,1.0144357895679197,1.4435789567919688
+45312,warper_effects,smol17,prefill batch=1 prefix=0 k=2,1,bounded,1.000745692282139,0.07456922821389433
+78409,warper_effects,smol17,prefill batch=1 prefix=0 k=2,1,bounded,0.9976223210042696,-0.23776789957303812
+40941,warper_effects,smol17,prefill batch=1 prefix=0 k=8,1,unresolved,1.0121063374721793,1.2106337472179263
+45312,warper_effects,smol17,prefill batch=1 prefix=0 k=8,1,bounded,1.0068282141931064,0.6828214193106419
+78409,warper_effects,smol17,prefill batch=1 prefix=0 k=8,1,gain,0.9841880887888574,-1.581191121114256
+40941,warper_effects,smol17,prefill batch=1 prefix=0 k=16,1,unresolved,1.0122068693840496,1.220686938404958
+45312,warper_effects,smol17,prefill batch=1 prefix=0 k=16,1,bounded,0.9952940845468138,-0.4705915453186216
+78409,warper_effects,smol17,prefill batch=1 prefix=0 k=16,1,bounded,0.9967987727393945,-0.3201227260605455
+40941,warper_effects,smol17,prefill batch=1 prefix=0 k=20,1,unresolved,1.011097908533991,1.1097908533991063
+45312,warper_effects,smol17,prefill batch=1 prefix=0 k=20,1,bounded,0.9963868572354727,-0.36131427645272884
+78409,warper_effects,smol17,prefill batch=1 prefix=0 k=20,1,bounded,0.9943346534656565,-0.5665346534343474
+40941,warper_effects,smol17,prefill batch=1 prefix=0 k=32,1,unresolved,1.0090529389972747,0.9052938997274662
+45312,warper_effects,smol17,prefill batch=1 prefix=0 k=32,1,bounded,0.9968234078774143,-0.31765921225856975
+78409,warper_effects,smol17,prefill batch=1 prefix=0 k=32,1,bounded,0.9923642577632521,-0.76357422367479
+40941,warper_effects,smol17,prefill batch=1 prefix=0 k=50,1,unresolved,1.003906933513254,0.3906933513253996
+45312,warper_effects,smol17,prefill batch=1 prefix=0 k=50,1,bounded,0.9956725805370459,-0.43274194629541185
+78409,warper_effects,smol17,prefill batch=1 prefix=0 k=50,1,unresolved,0.9897841123836942,-1.0215887616305763
+40941,warper_effects,smol17,prefill batch=1 prefix=0 k=64,1,unresolved,1.0027492798281759,0.27492798281758546
+45312,warper_effects,smol17,prefill batch=1 prefix=0 k=64,1,bounded,0.9936292166826969,-0.6370783317303119
+78409,warper_effects,smol17,prefill batch=1 prefix=0 k=64,1,gain,0.988699052974744,-1.130094702525597
+40941,warper_effects,smol17,prefill batch=1 prefix=0 k=128,1,unresolved,0.9970741805143051,-0.2925819485694925
+45312,warper_effects,smol17,prefill batch=1 prefix=0 k=128,1,gain,0.9874578376478256,-1.2542162352174424
+78409,warper_effects,smol17,prefill batch=1 prefix=0 k=128,1,gain,0.9834728932376466,-1.652710676235336
+40941,warper_effects,smol17,prefill batch=1 prefix=0 k=256,1,gain,0.963484302849645,-3.6515697150354964
+45312,warper_effects,smol17,prefill batch=1 prefix=0 k=256,1,gain,0.9750187781872242,-2.4981221812775845
+78409,warper_effects,smol17,prefill batch=1 prefix=0 k=256,1,gain,0.9708291343853694,-2.917086561463056
+40941,warper_effects,tiny,decode batch=1 prefix=511 k=1,0,unstable,,
+45312,warper_effects,tiny,decode batch=1 prefix=511 k=1,0,unstable,,
+40941,warper_effects,tiny,decode batch=1 prefix=511 k=2,0,unstable,,
+45312,warper_effects,tiny,decode batch=1 prefix=511 k=2,1,bounded,1.0005568725350393,0.05568725350393322
+78409,warper_effects,tiny,decode batch=1 prefix=511 k=2,0,unstable,,
+40941,warper_effects,tiny,decode batch=1 prefix=511 k=8,0,unstable,,
+45312,warper_effects,tiny,decode batch=1 prefix=511 k=8,0,unstable,,
+78409,warper_effects,tiny,decode batch=1 prefix=511 k=8,0,unstable,,
+40941,warper_effects,tiny,decode batch=1 prefix=511 k=16,1,unresolved,1.01377831906682,1.3778319066819922
+45312,warper_effects,tiny,decode batch=1 prefix=511 k=16,0,unstable,,
+78409,warper_effects,tiny,decode batch=1 prefix=511 k=16,0,unstable,,
+40941,warper_effects,tiny,decode batch=1 prefix=511 k=20,0,unstable,,
+45312,warper_effects,tiny,decode batch=1 prefix=511 k=20,0,unstable,,
+78409,warper_effects,tiny,decode batch=1 prefix=511 k=20,0,unstable,,
+40941,warper_effects,tiny,decode batch=1 prefix=511 k=32,0,unstable,,
+45312,warper_effects,tiny,decode batch=1 prefix=511 k=32,0,unstable,,
+78409,warper_effects,tiny,decode batch=1 prefix=511 k=32,0,unstable,,
+40941,warper_effects,tiny,decode batch=1 prefix=511 k=50,1,unresolved,0.9871031376289147,-1.2896862371085338
+45312,warper_effects,tiny,decode batch=1 prefix=511 k=50,1,gain,0.98788899742081,-1.2111002579189956
+78409,warper_effects,tiny,decode batch=1 prefix=511 k=50,0,unstable,,
+40941,warper_effects,tiny,decode batch=1 prefix=511 k=64,0,unstable,,
+45312,warper_effects,tiny,decode batch=1 prefix=511 k=64,0,unstable,,
+78409,warper_effects,tiny,decode batch=1 prefix=511 k=64,1,gain,0.9705859891764088,-2.9414010823591186
+40941,warper_effects,tiny,decode batch=1 prefix=511 k=128,0,unstable,,
+45312,warper_effects,tiny,decode batch=1 prefix=511 k=128,0,unstable,,
+78409,warper_effects,tiny,decode batch=1 prefix=511 k=128,0,unstable,,
+40941,warper_effects,tiny,decode batch=1 prefix=511 k=256,0,unstable,,
+45312,warper_effects,tiny,decode batch=1 prefix=511 k=256,1,gain,0.946063546928549,-5.393645307145101
+78409,warper_effects,tiny,decode batch=1 prefix=511 k=256,0,unstable,,
+40941,warper_effects,tiny,prefill batch=1 prefix=0 k=1,1,loss,1.015094062752942,1.5094062752941895
+45312,warper_effects,tiny,prefill batch=1 prefix=0 k=1,1,bounded,1.0000557600172273,0.005576001722729096
+40941,warper_effects,tiny,prefill batch=1 prefix=0 k=2,1,loss,1.0136749504831357,1.3674950483135717
+45312,warper_effects,tiny,prefill batch=1 prefix=0 k=2,1,bounded,0.9997970554753095,-0.020294452469049595
+78409,warper_effects,tiny,prefill batch=1 prefix=0 k=2,1,bounded,1.000257115837953,0.025711583795295923
+40941,warper_effects,tiny,prefill batch=1 prefix=0 k=8,1,unresolved,1.009694432109285,0.969443210928489
+45312,warper_effects,tiny,prefill batch=1 prefix=0 k=8,1,bounded,1.0022830663107083,0.22830663107082927
+78409,warper_effects,tiny,prefill batch=1 prefix=0 k=8,1,unresolved,0.9886284721101408,-1.1371527889859179
+40941,warper_effects,tiny,prefill batch=1 prefix=0 k=16,1,bounded,1.007565489845748,0.7565489845748008
+45312,warper_effects,tiny,prefill batch=1 prefix=0 k=16,1,bounded,0.9928472595021919,-0.7152740497808119
+78409,warper_effects,tiny,prefill batch=1 prefix=0 k=16,1,bounded,0.997761854456419,-0.22381455435810382
+40941,warper_effects,tiny,prefill batch=1 prefix=0 k=20,1,bounded,1.0061344663293574,0.6134466329357435
+45312,warper_effects,tiny,prefill batch=1 prefix=0 k=20,1,bounded,0.9954938758298566,-0.45061241701433996
+78409,warper_effects,tiny,prefill batch=1 prefix=0 k=20,1,bounded,0.9950429538403952,-0.49570461596047943
+40941,warper_effects,tiny,prefill batch=1 prefix=0 k=32,1,bounded,1.003047901133972,0.30479011339719086
+45312,warper_effects,tiny,prefill batch=1 prefix=0 k=32,1,bounded,0.9961409665671925,-0.3859033432807468
+78409,warper_effects,tiny,prefill batch=1 prefix=0 k=32,1,bounded,0.9917084695120904,-0.8291530487909649
+40941,warper_effects,tiny,prefill batch=1 prefix=0 k=50,1,bounded,0.9979917680488564,-0.20082319511436353
+45312,warper_effects,tiny,prefill batch=1 prefix=0 k=50,1,bounded,0.9932463154754032,-0.6753684524596792
+78409,warper_effects,tiny,prefill batch=1 prefix=0 k=50,1,unresolved,0.9899037175245946,-1.0096282475405394
+40941,warper_effects,tiny,prefill batch=1 prefix=0 k=64,1,bounded,0.9938571898970774,-0.6142810102922613
+45312,warper_effects,tiny,prefill batch=1 prefix=0 k=64,1,bounded,0.9924253083668767,-0.7574691633123298
+78409,warper_effects,tiny,prefill batch=1 prefix=0 k=64,1,gain,0.9887943875323003,-1.1205612467699688
+40941,warper_effects,tiny,prefill batch=1 prefix=0 k=128,1,unresolved,0.9818940651634551,-1.810593483654488
+45312,warper_effects,tiny,prefill batch=1 prefix=0 k=128,1,gain,0.9843036910909374,-1.5696308909062595
+78409,warper_effects,tiny,prefill batch=1 prefix=0 k=128,1,gain,0.9801505329532945,-1.9849467046705538
+40941,warper_effects,tiny,prefill batch=1 prefix=0 k=256,1,gain,0.946168605082563,-5.383139491743705
+45312,warper_effects,tiny,prefill batch=1 prefix=0 k=256,1,gain,0.9683372909766979,-3.166270902330215
+78409,warper_effects,tiny,prefill batch=1 prefix=0 k=256,1,gain,0.9671349618267188,-3.2865038173281236
+40941,warper_effects,tiny,two batch=2 prefix=511 k=1,1,bounded,0.9994271067773572,-0.05728932226427563
+45312,warper_effects,tiny,two batch=2 prefix=511 k=1,1,bounded,1.0004894547808405,0.048945478084050364
+40941,warper_effects,tiny,two batch=2 prefix=511 k=2,1,bounded,1.0005307836443706,0.05307836443706471
+45312,warper_effects,tiny,two batch=2 prefix=511 k=2,1,bounded,1.0015190262342382,0.15190262342381633
+78409,warper_effects,tiny,two batch=2 prefix=511 k=2,1,bounded,0.9994867031951604,-0.05132968048395803
+40941,warper_effects,tiny,two batch=2 prefix=511 k=8,1,bounded,1.0008783895546518,0.08783895546518039
+45312,warper_effects,tiny,two batch=2 prefix=511 k=8,1,bounded,1.0044595994248973,0.4459599424897265
+78409,warper_effects,tiny,two batch=2 prefix=511 k=8,1,gain,0.97942372838362,-2.057627161637998
+40941,warper_effects,tiny,two batch=2 prefix=511 k=16,1,bounded,0.9999001777546355,-0.009982224536453366
+45312,warper_effects,tiny,two batch=2 prefix=511 k=16,1,gain,0.9877290216703112,-1.227097832968882
+78409,warper_effects,tiny,two batch=2 prefix=511 k=16,1,bounded,0.995471026857589,-0.45289731424109636
+40941,warper_effects,tiny,two batch=2 prefix=511 k=20,1,bounded,1.0013382573772318,0.13382573772318107
+45312,warper_effects,tiny,two batch=2 prefix=511 k=20,1,unresolved,0.9898788824082219,-1.012111759177814
+78409,warper_effects,tiny,two batch=2 prefix=511 k=20,1,unresolved,0.9911479579437608,-0.885204205623924
+40941,warper_effects,tiny,two batch=2 prefix=511 k=32,1,bounded,1.0017140193802785,0.17140193802784864
+45312,warper_effects,tiny,two batch=2 prefix=511 k=32,1,bounded,0.9935453917848382,-0.645460821516175
+78409,warper_effects,tiny,two batch=2 prefix=511 k=32,1,gain,0.9837657694394684,-1.6234230560531637
+40941,warper_effects,tiny,two batch=2 prefix=511 k=50,1,bounded,0.9984809143453466,-0.15190856546534182
+45312,warper_effects,tiny,two batch=2 prefix=511 k=50,1,gain,0.988272066474247,-1.1727933525752965
+78409,warper_effects,tiny,two batch=2 prefix=511 k=50,1,gain,0.9807854218079644,-1.9214578192035647
+40941,warper_effects,tiny,two batch=2 prefix=511 k=64,1,bounded,0.9999402271571449,-0.0059772842855077
+45312,warper_effects,tiny,two batch=2 prefix=511 k=64,1,gain,0.9852840347185303,-1.4715965281469678
+78409,warper_effects,tiny,two batch=2 prefix=511 k=64,1,gain,0.9774751169848781,-2.25248830151219
+40941,warper_effects,tiny,two batch=2 prefix=511 k=128,1,bounded,0.9994102333090651,-0.058976669093491196
+45312,warper_effects,tiny,two batch=2 prefix=511 k=128,1,gain,0.9712121827591159,-2.8787817240884084
+78409,warper_effects,tiny,two batch=2 prefix=511 k=128,1,gain,0.9634864071442572,-3.651359285574285
+40941,warper_effects,tiny,two batch=2 prefix=511 k=256,1,bounded,1.0014300790045438,0.14300790045438383
+45312,warper_effects,tiny,two batch=2 prefix=511 k=256,1,gain,0.9451722434732708,-5.482775652672922
+78409,warper_effects,tiny,two batch=2 prefix=511 k=256,1,gain,0.936516313943052,-6.348368605694798
+72225,bias_full_summary,g02n,fp16 batch=1,1,bounded,1.00612606449807,0.6126064498070072
+72225,bias_full_summary,g02n,fp16 batch=16,1,bounded,1.00083710383162,0.08371038316199453
+72225,bias_full_summary,g02n,fp32 batch=1,1,bounded,1.0033197573563908,0.33197573563907845
+72225,bias_full_summary,g02n,fp32 batch=16,1,bounded,1.000748122947781,0.0748122947781038
+72225,bias_full_summary,g02p,fp16 batch=1,1,loss,1.017740082160632,1.7740082160631943
+72225,bias_full_summary,g02p,fp16 batch=16,1,bounded,1.0057314401722932,0.5731440172293212
+72225,bias_full_summary,g02p,fp32 batch=1,1,loss,1.0127965792472313,1.2796579247231321
+72225,bias_full_summary,g02p,fp32 batch=16,1,bounded,1.003161046001672,0.31610460016719966
+72225,bias_full_summary,g04n,fp16 batch=1,1,loss,1.015640345364877,1.5640345364877017
+72225,bias_full_summary,g04n,fp16 batch=16,1,bounded,1.0049525345276926,0.495253452769262
+72225,bias_full_summary,g04n,fp32 batch=1,1,bounded,1.008035844153496,0.8035844153496008
+72225,bias_full_summary,g04n,fp32 batch=16,1,bounded,1.0017516929292158,0.17516929292158423
+72225,bias_full_summary,g04p,fp16 batch=1,1,loss,1.025978738598396,2.5978738598396056
+72225,bias_full_summary,g04p,fp16 batch=16,1,loss,1.010763851541942,1.0763851541941927
+72225,bias_full_summary,g04p,fp32 batch=1,1,loss,1.0203131080611074,2.031310806110742
+72225,bias_full_summary,g04p,fp32 batch=16,1,bounded,1.0063239477639994,0.632394776399936
+72225,bias_full_summary,g06n,fp16 batch=1,1,loss,1.0113142755662108,1.1314275566210785
+72225,bias_full_summary,g06n,fp16 batch=16,1,bounded,1.0014905621963406,0.14905621963405835
+72225,bias_full_summary,g06n,fp32 batch=1,1,bounded,1.0043846278310555,0.4384627831055532
+72225,bias_full_summary,g06n,fp32 batch=16,1,bounded,1.000495360194189,0.0495360194189054
+72225,bias_full_summary,g06p,fp16 batch=1,1,loss,1.0205837979470092,2.0583797947009153
+72225,bias_full_summary,g06p,fp16 batch=16,1,bounded,1.004544863035875,0.4544863035875091
+72225,bias_full_summary,g06p,fp32 batch=1,1,unresolved,1.0098410977667,0.9841097766700058
+72225,bias_full_summary,g06p,fp32 batch=16,1,bounded,1.0018096615759384,0.1809661575938426
+72225,bias_full_summary,g07n,fp16 batch=1,1,gain,0.9822027291598745,-1.77972708401255
+72225,bias_full_summary,g07n,fp16 batch=16,1,bounded,0.9965085248073986,-0.3491475192601401
+72225,bias_full_summary,g07n,fp32 batch=1,1,bounded,0.9917265237505328,-0.8273476249467171
+72225,bias_full_summary,g07n,fp32 batch=16,1,bounded,0.9989078160507668,-0.10921839492331609
+72225,bias_full_summary,g07p,fp16 batch=1,1,bounded,0.999683323012414,-0.03166769875859732
+72225,bias_full_summary,g07p,fp16 batch=16,1,bounded,0.9999712562967629,-0.0028743703237132934
+72225,bias_full_summary,g07p,fp32 batch=1,1,bounded,0.9998956219300158,-0.010437806998420118
+72225,bias_full_summary,g07p,fp32 batch=16,1,bounded,0.9995986997655473,-0.04013002344527283
+72225,bias_full_summary,g10n,fp16 batch=1,1,unresolved,1.0104083615629857,1.0408361562985746
+72225,bias_full_summary,g10n,fp16 batch=16,1,bounded,1.003975407540144,0.3975407540143916
+72225,bias_full_summary,g10n,fp32 batch=1,1,bounded,1.006081532721383,0.608153272138301
+72225,bias_full_summary,g10n,fp32 batch=16,1,bounded,1.0010528558510237,0.10528558510236596
+72225,bias_full_summary,g10p,fp16 batch=1,1,bounded,1.0039372362185548,0.3937236218554796
+72225,bias_full_summary,g10p,fp16 batch=16,1,bounded,1.0018187103444718,0.18187103444717856
+72225,bias_full_summary,g10p,fp32 batch=1,1,bounded,1.0020604578974053,0.20604578974052767
+72225,bias_full_summary,g10p,fp32 batch=16,1,bounded,1.000256759897614,0.025675989761397844
+72225,bias_full_summary,swin,fp16 batch=1,1,loss,1.035264392693821,3.526439269382098
+72225,bias_full_summary,swin,fp16 batch=16,1,unresolved,1.008855423725025,0.8855423725024902
+72225,bias_full_summary,swin,fp32 batch=1,1,loss,1.0144534762195656,1.4453476219565609
+72225,bias_full_summary,swin,fp32 batch=16,1,bounded,1.0026034659938978,0.26034659938978244
+72225,bias_full_summary,swin2t,fp16 batch=1,1,loss,1.0228523198395019,2.2852319839501867
+72225,bias_full_summary,swin2t,fp16 batch=16,1,bounded,1.0053398309499233,0.5339830949923297
+72225,bias_full_summary,swin2t,fp32 batch=1,1,loss,1.014165541992679,1.4165541992678943
+72225,bias_full_summary,swin2t,fp32 batch=16,1,bounded,1.0024230835591053,0.24230835591052546
+72225,bias_full_summary,swins,fp16 batch=1,1,loss,1.0358118685372566,3.5811868537256597
+72225,bias_full_summary,swins,fp16 batch=16,1,loss,1.011388114706825,1.1388114706825103
+72225,bias_full_summary,swins,fp32 batch=1,1,loss,1.018510616161508,1.8510616161508064
+72225,bias_full_summary,swins,fp32 batch=16,1,bounded,1.0042254749298516,0.42254749298515915
+72225,bias_full_summary,swint,fp16 batch=1,1,loss,1.0342805941088504,3.4280594108850426
+72225,bias_full_summary,swint,fp16 batch=16,1,bounded,1.0091404653651033,0.9140465365103267
+72225,bias_full_summary,swint,fp32 batch=1,1,loss,1.0185619709041358,1.8561970904135805
+72225,bias_full_summary,swint,fp32 batch=16,1,bounded,1.003526152472768,0.3526152472768107
+38602,coat_models,lite_tiny,f32 batch=8 together,1,gain,0.5028291868278617,-49.71708131721383
+38602,coat_models,lite_tiny,f16 batch=1 together,1,loss,1.0635610434932343,6.356104349323433
+38602,coat_models,lite_tiny,f16 batch=8 together,1,gain,0.3887139153653075,-61.12860846346925
+38602,coat_models,lite_tiny,f32 batch=1 together,1,loss,1.0671413660140336,6.714136601403364
+38602,coat_models,lite_mini,f32 batch=1 together,1,gain,0.9761981454905315,-2.380185450946848
+38602,coat_models,lite_mini,f16 batch=8 together,1,gain,0.3951818610184674,-60.481813898153256
+38602,coat_models,lite_mini,f32 batch=8 together,1,gain,0.5303788270694364,-46.96211729305636
+38602,coat_models,lite_mini,f16 batch=1 together,1,loss,1.0162347819896604,1.623478198966044
+38602,coat_models,lite_small,f32 batch=1 together,1,gain,0.9189828508819593,-8.10171491180407
+38602,coat_models,lite_small,f16 batch=8 together,1,gain,0.4151654640714204,-58.483453592857956
+38602,coat_models,lite_small,f16 batch=1 together,1,gain,0.9713972247749285,-2.8602775225071486
+38602,coat_models,lite_small,f32 batch=8 together,1,gain,0.5557969571497361,-44.42030428502639
+38602,coat_models,lite_medium,f16 batch=8 together,1,gain,0.49366559004384836,-50.63344099561517
+38602,coat_models,lite_medium,f32 batch=1 together,1,gain,0.8877809958377874,-11.221900416221263
+38602,coat_models,lite_medium,f16 batch=1 together,1,gain,0.9087616961034274,-9.123830389657261
+38602,coat_models,lite_medium,f32 batch=8 together,1,gain,0.6740878650479927,-32.59121349520073
+38602,coat_models,lite_medium_384,f32 batch=8 together,1,gain,0.544934813452269,-45.506518654773096
+38602,coat_models,lite_medium_384,f32 batch=1 together,1,gain,0.8081533788621282,-19.184662113787176
+38602,coat_models,lite_medium_384,f16 batch=8 together,1,gain,0.38121253538320177,-61.878746461679825
+38602,coat_models,lite_medium_384,f16 batch=1 together,1,gain,0.6893520948102965,-31.064790518970355

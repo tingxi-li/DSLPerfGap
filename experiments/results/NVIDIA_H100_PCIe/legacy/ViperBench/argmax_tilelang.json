@@ -1,0 +1,30 @@
+{
+  "kernel": "argmax_tilelang",
+  "overall": "PASS",
+  "test_cases": [
+    {
+      "name": "2D_dim0",
+      "status": "PASS",
+      "max_err": 0.0,
+      "time_ms": 13323.066340002697
+    },
+    {
+      "name": "2D_dim1",
+      "status": "PASS",
+      "max_err": 0.0,
+      "time_ms": 15211.739247002697
+    },
+    {
+      "name": "3D_dim2",
+      "status": "PASS",
+      "max_err": 0.0,
+      "time_ms": 15010.381363998022
+    },
+    {
+      "name": "3D_dim1_keepdim",
+      "status": "PASS",
+      "max_err": 0.0,
+      "time_ms": 14391.1851749981
+    }
+  ]
+}

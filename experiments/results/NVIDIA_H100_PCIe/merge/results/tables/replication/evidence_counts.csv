@@ -1,0 +1,9 @@
+arm,series,filter,prs,complete,admitted,repeated,confirmed,confirmed_repeat,held,confirmed_inputs,confirmed_prs
+F,all,all,3,3,2,2,0,0,24,0,
+F,all,numeric,1,1,1,1,0,0,12,0,
+F,all,numeric_pair,0,0,0,0,0,0,0,0,
+F,all,operator_included,1,1,1,1,0,0,12,0,
+F,all,operator_included_pair,0,0,0,0,0,0,0,0,
+F,all,model_only,0,0,0,0,0,0,0,0,
+F,all,model_only_pair,0,0,0,0,0,0,0,0,
+F,all,missing_comparator,2,2,1,1,0,0,12,0,

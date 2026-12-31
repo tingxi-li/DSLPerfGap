@@ -1,0 +1,50 @@
+A100 input files 451
+change_index 174
+workload_index 2367
+cells 3690
+changes 289
+summary 39
+gates 112
+cases 5616
+summary 1008
+pairs 124
+bounds 144
+A100 parity 10 index, retention and width tables byte-identical.
+174 PRs, 164 eligible. Recomputed 6648 groups × 31 pairs.
+Lower ranks at n=31, bootstrap 11, simultaneous 4.
+criterion        PRs         held inputs
+confirmed        18/125      38/1533
+plus2            18/125      38/1533
+joint            17/125      37/1533
+joint2           17/125      37/1533
+ 3/11 https://github.com/NVIDIA/TensorRT-LLM/pull/6818
+ 1/11 https://github.com/flashinfer-ai/flashinfer/pull/2752
+ 1/8  https://github.com/linkedin/Liger-Kernel/pull/1112
+ 1/10 https://github.com/vllm-project/vllm/pull/13321
+ 4/10 https://github.com/vllm-project/vllm/pull/16828
+ 1/15 https://github.com/vllm-project/vllm/pull/20331
+ 2/12 https://github.com/flagos-ai/FlagGems/pull/952
+ 3/12 https://github.com/flagos-ai/FlagGems/pull/12859
+ 3/16 https://github.com/ggml-org/llama.cpp/pull/28713
+ 1/16 https://github.com/microsoft/onnxruntime/pull/4012
+ 1/16 https://github.com/microsoft/onnxruntime/pull/4989
+ 4/16 https://github.com/microsoft/onnxruntime/pull/11053
+ 2/16 https://github.com/pytorch/pytorch/pull/46170
+ 3/16 https://github.com/pytorch/pytorch/pull/122970
+ 2/16 https://github.com/pytorch/pytorch/pull/144679
+ 3/16 https://github.com/pytorch/pytorch/pull/43354
+ 2/16 https://github.com/pytorch/pytorch/pull/151917
+ 1/16 https://github.com/InternLM/lmdeploy/pull/4529
+Rechecked PR summaries 289
+mean 99 with confirmed losses 7
+sum 103 with confirmed losses 10
+maximum 106 with confirmed losses 0
+mean_guard 91 with confirmed losses 0
+sum_guard 92 with confirmed losses 0
+every 36 with confirmed losses 0
+joint 125 with simultaneous aggregate gain and loss 5
+both 39 with simultaneous aggregate gain and loss 2
+k 2 mean misses 4.2 visible 0.36666666666666664 guarded misses 3.816666666666667
+k 8 mean misses 3.804972804972805 visible 2.3153846153846156 guarded misses 1.4329448329448329
+k 16 mean misses 4.0 visible 4.0 guarded misses 0.0
+Verified 39 × 65,535 nonempty subsets and all 48 ordinary threshold bounds.

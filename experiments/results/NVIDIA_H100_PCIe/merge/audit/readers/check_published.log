@@ -1,0 +1,4 @@
+python -I -S experiments/merge/check_published.py
+80f28e0b8c044c081810681a95832a28f044a89ebd2d4c5f1c00d84f7431212c  experiments/merge/check_published.py
+Verified 15 CoaT measurements and 420 model comparisons
+Verified links between all 17 public admissions and the 552 outcomes for eight selected changes

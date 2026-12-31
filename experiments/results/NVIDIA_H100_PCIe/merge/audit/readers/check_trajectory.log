@@ -1,0 +1,11 @@
+python -I -S experiments/merge/check_trajectory.py
+6de5cdf96bd8fe3f8e0c52801e72e0685e4c3319232914d53f963bcc9595685f  experiments/merge/check_trajectory.py
+Git and extracted change, 64 first/all checks. Git graphs, all 412 prefixes, 264 inputs.
+resnet 224 1 first/all % +2.074 -14.892 primary loss gain simultaneous loss gain
+resnet 224 16 first/all % +3.690 -2.511 primary loss gain simultaneous loss gain
+resnet 288 1 first/all % +2.393 -20.747 primary loss gain simultaneous loss gain
+resnet 288 16 first/all % +2.242 -13.157 primary loss gain simultaneous loss gain
+bit 448 1 first/all % +0.748 -18.770 primary bounded gain simultaneous bounded gain
+bit 448 4 first/all % +0.785 -13.036 primary bounded gain simultaneous bounded gain
+unet 32 1 first/all % -0.035 -2.249 primary bounded gain simultaneous bounded gain
+unet 32 16 first/all % -0.023 -2.184 primary bounded gain simultaneous bounded gain

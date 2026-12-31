@@ -1,0 +1,5 @@
+A100 offline pilot analysis parity
+Matched 144 fixed policy orders
+Recomputed 64 summary CSVs, identical to archive
+Verified 215 generated CUDA files
+Verified external sample, decision accounting and summary coverage

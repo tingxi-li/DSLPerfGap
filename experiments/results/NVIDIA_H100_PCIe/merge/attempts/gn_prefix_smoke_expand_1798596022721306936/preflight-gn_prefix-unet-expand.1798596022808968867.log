@@ -1,0 +1,5 @@
+Begin {'model': 'unet', 'pr': 1112, 'run': 0, 'size': 32, 'batch': 16}
+Request unet 32 16 0 29.28
+Begin {'model': 'unet', 'pr': 1112, 'run': 0, 'size': 32, 'batch': 1}
+Request unet 32 1 0 12.39
+Complete unet 0

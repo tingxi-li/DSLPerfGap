@@ -1,0 +1,22 @@
+python -I -S experiments/merge/check_framework.py
+090d1ae95c96ee84e0aa1335a9ef780d83d74a93c3598dda68a81f3f60d06cae  experiments/merge/check_framework.py
+31 paired observations. Bootstrap ranks 11 and 21. Simultaneous lower ranks {'framework': 3, 'burst': 3, 'properties': 3, 'geometry': 3, 'fw_dispatch': 2}
+graph   accepted 25/37, fixed 25 with losses 9, held losses 30/400, at the same input 30/30, public 3/6
+direct  accepted 22/37, fixed 22 with losses 8, held losses 37/352, at the same input 37/37, public 2/5
+First confirmed alarm observed, two tests 6.0000/9, 100 ms 2.0000/9
+First confirmed alarm extremes, two tests 5.0000/9, 100 ms 4.0000/9
+First confirmed alarm uniform , two tests 3.3333/9, 100 ms 2.8923/9
+cold    accepted 25/37, fixed 25 with losses 10, held losses 31/400, at the same input 30/30, public 3/6
+repeat  accepted 24/37, fixed 25 with losses 10, held losses 32/400, at the same input 28/30, public 3/6
+eight   accepted 26/37, fixed 25 with losses 10, held losses 39/400, at the same input 30/30, public 3/6
+Query replacement resolved 68/113 increased-query inputs, 61 under simultaneous bounds, 0/584 no-query controls
+Grid-only rescues 12/12 earlier, simultaneous 12/12
+Grid-only rescues 508/508 common, simultaneous 492/492
+Identical value/index/output digests on 226 triples
+#38602 x4, rescues 1/19, additional regressions 2
+#38602 x4wide, rescues 19/19, additional regressions 3
+#78321 bypass, rescues 115/115, additional regressions 0
+#78409 opposite, rescues 6/83, additional regressions 12
+Fixed inputs, vary k. cold reversals 35/61
+Fixed inputs, vary k. repeat reversals 37/61
+OK. Checked 60 raw files, one GPU and toolchain configuration

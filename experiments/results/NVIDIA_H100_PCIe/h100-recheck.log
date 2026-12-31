@@ -1,0 +1,612 @@
+merge 160 manifests, 3517 files verified
+pilot 4 manifests, 847 files verified
+transfer 1 manifests, 73 files verified
+2026-12-31T05:39:43+00:00 2100/2100 matched, 0 outstanding, 12 incompatible, 112 skipped by request
+Verified 408 author jobs, 5 CoaT preflights and 15 measurements. Last launch 0938-coat-coat_suite queue closed 2026-12-31T05:38:27+00:00
+Verified 96 ordered commands through CoaT and 1 group retry
+NF4 setup evidence and three recovered recordings verified. Other 30 workers ran once.
+2137 files copied to /tmp/h100-archive-qgla1ng0/source
+This is a measurement directory with no checkout. Do not stage or commit its contents.
+source 100 H100 source changes verified
+early 16 H100 source changes verified
+Reader coverage 21 of 21
+device 36 of 36 panels
+audit/inputs 18 of 18 panels
+Raw log inventory and hardware samples reproduced
+lm_grid.csv 940 fixed inputs, 50 changed prediction rows
+ggml_inputs.csv 439 fixed inputs, 25 changed prediction rows
+topk_grid.csv 330 fixed inputs, 7 changed prediction rows
+residency_grid.csv 288 fixed inputs, 40 changed prediction rows
+Verified 649 process logs, 10921 timing batches, 809406 timed intervals, 162 model documents, 48 lookup documents, 640 unique test images
+Verified 215 generated CUDA files
+Verified external sample, decision accounting and summary coverage
+Recomputed 64 summary CSVs, identical to archive
+Audited files 44 samples 250914
+Multiplicity {'method': 'joint', 'rank_low': 3, 'rank_high': 29, 'tails': 58840, 'records': 13092, 'one_tail': 2.314336597919464e-07, 'union_bound': 0.013617556542158127}
+Quality Counter({1: 1025, 0: 1})
+ferrum 0.258 7.239 28.069 support support support support support
+luminal 0.928 5.646 6.075 refute refute support support support
+locus 0.489 6.710 13.731 support support support support support
+scx 0.350 1.010 2.891 support refute support support support
+ggml 1.258 1.004 0.800 refute refute support support support
+goai 0.716 1.080 1.510 support refute - - -
+flash 1.000 0.432 0.433 support refute support - support
+sgl 1.004 0.602 0.602 support refute support - support
+ort 0.009 0.022 2.336 refute refute refute - support
+tona 1.005 0.643 0.639 support refute support - support
+foundry 0.845 0.227 0.268 support refute support - support
+Decompositions 2420 total one-sided tails 68520 union bound 0.015857834368944168
+All 21 archived tables match byte for byte.
+Independent check passed on 39276 intervals and 9576 decisions
+Reconciled 2420 supplementary effects and the primary exclusion summaries
+Reconciled all PR endpoint sets and study-wide alignment counts
+Reconciled the five original wide branches and 200 comparisons with actual paths
+.....
+----------------------------------------------------------------------
+Ran 5 tests in 0.093s
+
+OK
+Identical device sections 96 host text 22 whole files 0 out of 22
+Verified and installed H100 pilot references in the temporary copy 57
+Rebuilding 156 completed stages
+Recompute experiments.merge.robustness
+Recompute experiments.merge.clean_code
+Recompute experiments.merge.robustness --study replication --dest experiments/merge/results/tables/replication
+Recompute experiments.merge.clean_extended
+Recompute experiments.merge.parallel_report
+Recompute experiments.merge.ledger --replica
+Recompute experiments.merge.exposure --replica
+Recompute experiments.merge.stability --replica
+Recompute experiments.merge.precision --replica
+Recompute experiments.merge.match --replica
+Recompute experiments.merge.opportunities --replica
+Recompute experiments.merge.cross_report
+Recompute experiments.merge.air_test_report
+Recompute experiments.merge.functional_report
+Recompute experiments.merge.cross_effects
+Recompute experiments.merge.int4_report
+Recompute experiments.merge.radix_report
+Recompute experiments.merge.scaled_report
+Recompute experiments.merge.preflight
+Recompute experiments.merge.native_report
+Recompute experiments.merge.ci_audit
+Recompute experiments.merge.ci_report
+Recompute experiments.merge.ci_pitch --report
+Recompute experiments.merge.router_ties --report
+Recompute experiments.merge.oracle_check --report
+Recompute experiments.merge.warp_report
+Recompute experiments.merge.binding_trace
+Recompute experiments.merge.ledger
+Recompute experiments.merge.repetitions
+Recompute experiments.merge.quick
+Recompute experiments.merge.decision
+Recompute experiments.merge.exposure
+Recompute experiments.merge.ggml_report
+Recompute experiments.merge.public_panels
+Recompute experiments.merge.external
+Recompute experiments.merge.stability
+Recompute experiments.merge.precision
+Recompute experiments.merge.ort_report
+Recompute experiments.merge.release_record
+Recompute experiments.merge.origin
+Recompute experiments.merge.topk_report
+Recompute experiments.merge.match
+Recompute experiments.merge.identity
+Recompute experiments.merge.opportunities
+Recompute experiments.merge.pilot_bridge
+Recompute experiments.merge.transport_report
+Recompute experiments.merge.transport_bounds
+Recompute experiments.merge.framework_report
+Recompute experiments.merge.submit_report
+Recompute experiments.merge.suite_evidence
+Recompute experiments.merge.suite_report
+Recompute experiments.merge.legacy_locality
+Recompute experiments.merge.fw_evidence
+Recompute experiments.merge.launch_classes
+Recompute experiments.merge.fw_lineage
+Recompute experiments.merge.burst_report
+Recompute experiments.merge.properties_report
+Recompute experiments.merge.geometry_report
+Recompute experiments.merge.fw_dispatch_report
+Recompute experiments.merge.fw_budgets
+Recompute experiments.merge.bias_local_report
+Recompute experiments.merge.bias_full_report
+Recompute experiments.merge.geometry_matched
+Recompute experiments.merge.warper_report
+Recompute experiments.merge.bias_batch
+Recompute experiments.merge.bounds_report
+Recompute experiments.merge.fw_dispatch_pairs
+Recompute experiments.merge.proposals_report
+Recompute experiments.merge.vtrace_report
+Recompute experiments.merge.tail_order_report
+Recompute experiments.merge.topk_switch_report
+Recompute experiments.merge.switch_steps
+Recompute experiments.merge.pd_rank_report
+Recompute experiments.merge.soft_round_report
+Recompute experiments.merge.round_listing
+Recompute experiments.merge.soft_pad_report
+Recompute experiments.merge.soft_scope_report
+Recompute experiments.merge.shift_report
+Recompute experiments.merge.coat_report
+Recompute experiments.merge.shift_full_report
+Recompute experiments.merge.shift_budget
+Recompute experiments.merge.rollback_report
+Recompute experiments.merge.zoo_profile_report
+Recompute experiments.merge.zoo_report
+Recompute experiments.merge.vtrace_budget
+Recompute experiments.merge.granule_report
+Recompute experiments.merge.launch_classes --vision
+Recompute experiments.merge.aten_report
+Recompute experiments.merge.zoo_contrasts
+Recompute experiments.merge.spread_report
+Recompute experiments.merge.lanes_report
+Recompute experiments.merge.lm_report
+Recompute experiments.merge.preceding_inputs_report
+Recompute experiments.merge.snap_report
+Recompute experiments.merge.packing_report
+Recompute experiments.merge.gat_report
+Recompute experiments.merge.chain_report
+Recompute experiments.merge.dispatch_trace_report
+Recompute experiments.merge.flash_tiles_report
+Recompute experiments.merge.predecessor_report
+Recompute experiments.merge.review_fix_report
+Recompute experiments.merge.split_grid_report
+Recompute experiments.merge.decode_history_report
+Recompute experiments.merge.backend_report
+Recompute experiments.merge.soft_report
+Recompute experiments.merge.tuning_report
+Recompute experiments.merge.decode_split_report
+Recompute experiments.merge.decode_heads_report
+Recompute experiments.merge.head_exact
+Recompute experiments.merge.joint_report
+Recompute experiments.merge.guard_report
+Recompute experiments.merge.score_path_report
+Recompute experiments.merge.sdpa_internal_report
+Recompute experiments.merge.flat_catalog_report
+Recompute experiments.merge.flat_report
+Recompute experiments.merge.score_fp_report
+Recompute experiments.merge.guard_policy
+Recompute experiments.merge.family_report
+Recompute experiments.merge.sdpa_link
+Recompute experiments.merge.checkpoint_report
+Recompute experiments.merge.checkpoint_forward_report
+Recompute experiments.merge.budget_portability
+Recompute experiments.merge.recurrence
+Recompute experiments.merge.divisibility_report
+Recompute experiments.merge.frontier
+Recompute experiments.merge.review_coordinates
+Recompute experiments.merge.charge_report
+Recompute experiments.merge.later_grid_report
+Recompute experiments.merge.address_transfer --new-recording
+Recompute experiments.merge.confirm_budget
+Recompute experiments.merge.criteria
+Recompute experiments.merge.simultaneous
+Recompute experiments.merge.later_transfer
+Recompute experiments.merge.order_review
+Recompute experiments.merge.review_sources
+Recompute experiments.merge.review_report
+Recompute experiments.merge.anchors
+Recompute experiments.merge.augment
+Recompute experiments.merge.neighbors_report
+Recompute experiments.merge.account_source
+Recompute experiments.merge.account_report
+Recompute experiments.merge.landing
+Recompute experiments.merge.later_lineage
+Recompute experiments.merge.later_lineage_text
+Recompute experiments.merge.later_lineage_ggml
+Recompute experiments.merge.timeline_source
+Recompute experiments.merge.timeline_report
+Recompute experiments.merge.device_review
+Recompute experiments.merge.tile_report
+Recompute experiments.merge.augment_sum
+Recompute experiments.merge.site_report
+Recompute experiments.merge.stock_report
+Recompute experiments.merge.model_sensitivity
+Recompute experiments.merge.neighbors_budget
+Recompute experiments.merge.add_one
+Recompute experiments.merge.site_time
+Recompute experiments.merge.neighbors_limits
+Recompute experiments.merge.author_report
+Recompute experiments.merge.fidelity
+Recompute experiments.merge.balanced
+Recompute experiments.merge.transfer
+Recompute experiments.merge.mix_report
+Recompute experiments.merge.mix_decode_report
+Recompute experiments.merge.coat_layout
+Recompute experiments.merge.support_report
+Recompute experiments.merge.control_history
+Recompute experiments.merge.position
+Recompute experiments.merge.transfer_views
+Recompute experiments.merge.model_pairs
+Recompute experiments.merge.deployment_warnings
+Recompute experiments.merge.device_model
+Recompute experiments.merge.rollout_report
+Recompute experiments.merge.factor_controls
+Recompute experiments.merge.gn_prefix_report
+Recompute experiments.merge.traffic_report
+Recompute experiments.merge.published_models
+Recompute experiments.merge.public_chain
+Recompute experiments.merge.deployment_budget
+Recompute experiments.merge.scope_report
+Recompute experiments.merge.deployment_budget_check
+Recompute experiments.merge.awq_report
+Recompute experiments.merge.kv_report
+Recompute experiments.merge.pivot_report
+Recompute experiments.merge.deployment
+Recompute experiments.merge.dtype_report
+Recompute experiments.merge.layout_report
+Recompute experiments.merge.graph_report --study rank_local
+Recompute experiments.merge.index_effect
+Recompute experiments.merge.iteration_report
+Recompute experiments.merge.lookup_selection
+Recompute experiments.merge.mechanisms
+Recompute experiments.merge.reduction_report
+Recompute experiments.merge.split_report
+Recompute experiments.merge.bnb_report
+Recompute experiments.merge.reduction_bounds
+Recompute experiments.merge.bags_report
+Recompute experiments.merge.segments_report
+Recompute experiments.merge.vector_report
+Recompute experiments.merge.air_support
+Recompute experiments.merge.host_report
+Recompute experiments.merge.group_report
+Recompute experiments.merge.mapping_report
+Recompute experiments.merge.mapping_rebuild
+Recompute experiments.merge.vmoba_report
+Recompute experiments.merge.append_report
+Recompute experiments.merge.routing_report
+Recompute experiments.merge.prefill_report
+Recompute experiments.merge.prefill_compare
+Recompute experiments.merge.prompt_geometry_report
+Recompute experiments.merge.long_report
+Recompute experiments.merge.binding --report
+Recompute experiments.merge.devices
+Recompute experiments.merge.result_index
+Recompute experiments.merge.long_transfer
+Recompute experiments.merge.audit --sm 825 --mem 1593
+Recompute experiments.merge.interventions
+Recompute experiments.merge.retention
+Recompute experiments.merge.sparse_transfer
+Recompute experiments.merge.pilot_overlap
+Recompute experiments.merge.width
+Recompute experiments.merge.rq_evidence
+Byte-identical tables 1097
+Verified 588 K2f predictions from the local first processes
+backend_requests 870 positions
+token_digest equal 870 different 0 absent or empty 0
+inputs equal 53 different 817 absent or empty 0
+history equal 0 different 510 absent or empty 360
+traffic_exposure 36 paired estimates
+traffic_impact 40 paired estimates
+bias_full_requests 1728 positions
+image equal 1728 different 0 absent or empty 0
+reference equal 0 different 1728 absent or empty 0
+bias_local_runs 1584 positions
+table equal 1002 different 582 absent or empty 0
+ids equal 1584 different 0 absent or empty 0
+target equal 1002 different 582 absent or empty 0
+checkpoint_forward_checks 105 positions
+input equal 105 different 0 absent or empty 0
+old equal 0 different 105 absent or empty 0
+native equal 0 different 105 absent or empty 0
+coat 10740 valid A100 10740 H100 PCIe 10740 both 10740
+decode_split_checks 360 positions
+token_digest equal 360 different 0 absent or empty 0
+history equal 0 different 360 absent or empty 0
+inputs equal 55 different 305 absent or empty 0
+page_digest equal 0 different 360 absent or empty 0
+decode_heads_checks 45 positions
+token_digest equal 45 different 0 absent or empty 0
+inputs equal 10 different 35 absent or empty 0
+history equal 0 different 45 absent or empty 0
+page_digest equal 0 different 45 absent or empty 0
+reference equal 0 different 45 absent or empty 0
+source equal 0 different 45 absent or empty 0
+family_checks 882 positions
+input equal 882 different 0 absent or empty 0
+single 238 all {'a100_w4_harm': 0, 'a100_w4_gain': 115, 'a100_w8_harm': 160, 'a100_w8_gain': 0, 'h100_pcie_w8_harm': 63, 'h100_pcie_w8_gain': 0, 'h100_pcie_w4_harm': 0, 'h100_pcie_w4_gain': 164}
+single 84 matched {'a100_w4_harm': 0, 'a100_w4_gain': 43, 'a100_w8_harm': 82, 'a100_w8_gain': 0, 'h100_pcie_w8_harm': 44, 'h100_pcie_w8_gain': 0, 'h100_pcie_w4_harm': 0, 'h100_pcie_w4_gain': 59}
+series 238 all {'a100_w4_harm': 2, 'a100_w4_gain': 103, 'a100_w8_harm': 177, 'a100_w8_gain': 0, 'h100_pcie_w8_harm': 91, 'h100_pcie_w8_gain': 0, 'h100_pcie_w4_harm': 3, 'h100_pcie_w4_gain': 155}
+series 84 matched {'a100_w4_harm': 0, 'a100_w4_gain': 34, 'a100_w8_harm': 84, 'a100_w8_gain': 0, 'h100_pcie_w8_harm': 49, 'h100_pcie_w8_gain': 0, 'h100_pcie_w4_harm': 0, 'h100_pcie_w4_gain': 55}
+flat_checks 1680 positions
+input equal 1680 different 0 absent or empty 0
+flat_signatures 2472 positions
+activation equal 432 different 2040 absent or empty 0
+kernels 1483 valid A100 1408 H100 PCIe 1432 both 1408
+review 884 valid A100 860 H100 PCIe 864 both 860
+framework 1800 valid A100 1790 H100 PCIe 1790 both 1790
+bags 968 valid A100 968 H100 PCIe 968 both 968
+segments 1145 valid A100 1145 H100 PCIe 1145 both 1145
+A100 gate 1533 comparable 1533 PRs 125
+a100 losses 38 PRs 18
+h100_pcie losses 47 PRs 22
+later_models 314 valid A100 273 H100 PCIe 270 both 265
+sequences 324 valid A100 247 H100 PCIe 324 both 247
+models 281 valid A100 279 H100 PCIe 280 both 278
+neighbors 4910 valid A100 4910 H100 PCIe 4910 both 4910
+review 884 valid A100 860 H100 PCIe 864 both 860
+framework 1800 valid A100 1790 H100 PCIe 1790 both 1790
+score_fp_records 324 positions
+token_hash equal 324 different 0 absent or empty 0
+ids equal 324 different 0 absent or empty 0
+prefix_hash equal 36 different 162 absent or empty 126
+actual equal 63 different 261 absent or empty 0
+fp32 equal 63 different 261 absent or empty 0
+model_sha equal 324 different 0 absent or empty 0
+eager equal 324 different 0 absent or empty 0
+score_path_records 360 positions
+token_hash equal 360 different 0 absent or empty 0
+ids equal 360 different 0 absent or empty 0
+prefix_hash equal 0 different 198 absent or empty 162
+actual equal 31 different 329 absent or empty 0
+fp32 equal 31 different 329 absent or empty 0
+model_sha equal 360 different 0 absent or empty 0
+eager equal 360 different 0 absent or empty 0
+sdpa_internal_records 72 positions
+token_hash equal 72 different 0 absent or empty 0
+ids equal 72 different 0 absent or empty 0
+prefix_hash equal 0 different 36 absent or empty 36
+sdpa equal 72 different 0 absent or empty 0
+digest_source equal 72 different 0 absent or empty 0
+digest_model equal 72 different 0 absent or empty 0
+digest_cache equal 72 different 0 absent or empty 0
+digest_softmax equal 72 different 0 absent or empty 0
+shift_checks 2766 positions
+image equal 2766 different 0 absent or empty 0
+before equal 72 different 2694 absent or empty 0
+indicator equal 2490 different 0 absent or empty 276
+x equal 72 different 2694 absent or empty 0
+gold equal 72 different 2694 absent or empty 0
+shift_full_checks 216 positions
+image equal 216 different 0 absent or empty 0
+soft_scope_requests 216 positions
+image equal 216 different 0 absent or empty 0
+soft_round_checks 15 positions
+image equal 15 different 0 absent or empty 0
+input equal 3 different 12 absent or empty 0
+gold equal 3 different 12 absent or empty 0
+mask equal 15 different 0 absent or empty 0
+soft_pad_checks 15 positions
+image equal 15 different 0 absent or empty 0
+input equal 3 different 12 absent or empty 0
+gold equal 3 different 12 absent or empty 0
+mask equal 15 different 0 absent or empty 0
+spread_checks 189 positions
+local equal 189 different 0 absent or empty 0
+input_ids equal 189 different 0 absent or empty 0
+encoder_ids equal 189 different 0 absent or empty 0
+encoded equal 0 different 189 absent or empty 0
+tail_order 1716 matched input sets and 3432 matching timing orders
+a100 on the original 11 {'signal': 11, 'confirmed': 11, 'valid': 11, 'task_loss': 11, 'git_loss': 8, 'both_loss': 8, 'both_bounds': 8}
+h100_pcie on the original 11 {'signal': 7, 'confirmed': 3, 'valid': 11, 'task_loss': 7, 'git_loss': 7, 'both_loss': 7, 'both_bounds': 7}
+tuning_checks 90 positions
+prefix equal 90 different 0 absent or empty 0
+inputs equal 12 different 78 absent or empty 0
+vtrace_settings 204 positions
+image equal 204 different 0 absent or empty 0
+logits equal 0 different 204 absent or empty 0
+vtrace_checks 5460 positions
+x equal 390 different 5070 absent or empty 0
+parameters equal 3504 different 0 absent or empty 1956
+vtrace 54 file counts reconciled, 87 positions excluded on at least one card
+warper_documents 3240 positions
+ids equal 3240 different 0 absent or empty 0
+cache equal 0 different 1890 absent or empty 1350
+logits equal 0 different 3240 absent or empty 0
+result equal 333 different 2907 absent or empty 0
+zoo_sites 168 positions
+digest equal 168 different 0 absent or empty 0
+bounds 1116 matched cases, positions and seeds
+match_flat equal 486 different 630 unrecorded 0
+match_reference equal 486 different 630 unrecorded 0
+burst 2538 matched cases, positions and seeds
+match_prefix equal 2022 different 516 unrecorded 0
+CoaT matched 540 matched blocks 11340 same inputs 540
+CoaT key 1032 matched blocks 63984 same inputs 138
+guard 420 requests with matched source, input tensor and timing order
+mix 288 slots {'match_input': 288, 'match_endpoint0': 288, 'match_endpoint1': 288}
+mix_decode 96 slots {'match_input': 96, 'match_endpoint0': 0, 'match_endpoint1': 0}
+ort 1740 matched cases, positions and seeds
+match_prefix equal 1578 different 162 unrecorded 0
+aten 3669 matched cases, positions and seeds
+match_x equal 765 different 2904 unrecorded 0
+match_weight equal 3588 different 81 unrecorded 0
+match_bias equal 3669 different 0 unrecorded 0
+lanes 2412 matched cases, positions and seeds
+match_source equal 804 different 1608 unrecorded 0
+lm 2820 matched cases, positions and seeds
+match_immutable equal 1758 different 1062 unrecorded 0
+framework 2700 matched cases, positions and seeds
+match_prefix equal 2142 different 558 unrecorded 0
+properties 2538 matched cases, positions and seeds
+match_prefix equal 2022 different 516 unrecorded 0
+geometry 2178 matched cases, positions and seeds
+match_prefix equal 2016 different 162 unrecorded 0
+match_x_fp32 equal 1062 different 972 unrecorded 144
+match_indices equal 1926 different 108 unrecorded 144
+match_reference_fp32 equal 1206 different 828 unrecorded 144
+fw_dispatch 2016 matched cases, positions and seeds
+match_prefix equal 1908 different 108 unrecorded 0
+match_x equal 522 different 1494 unrecorded 0
+proposals 648 requests with aligned image IDs, level geometry and timing orders
+{'matching_score_levels': 0, 'match_image': 648, 'match_scores': 0, 'match_native': 0, 'match_parent': 0}
+soft 780 matched cases, positions and seeds
+match_source equal 66 different 714 unrecorded 0
+rollback 468 matched cases, positions and seeds
+match_reference equal 120 different 0 unrecorded 348
+traffic 55002 matched requests and orders 16397 matching input digests
+a100 126936 checks, 250 rejected {'sites': 198, 'air_model': 3, 'air': 30, 'kv_history': 9, 'attention_scope': 9, 'lm_scope': 1}
+h100 126936 checks, 244 rejected {'kv_history': 17, 'sites': 198, 'attention_scope': 17, 'air': 10, 'lm_scope': 2}
+Reproduced 64 cross-device and model audit files
+Rechecking check_augment
+Adjacent extensions and first-transition counts verified for 18 panels and 2 scores
+18 original panels and 18 x 65,535 nonempty augmentations reproduced from 457 local inputs
+Rechecking check_author_orders
+Checked simultaneous bounds for both panels
+Checked 408 separate jobs, 9,792 decisions and 384 summary rows
+Rechecking check_bags
+FBGEMM, 8 logs, 438 inputs, 968 settings, 600 paired views, 36 negative controls, 8452 effects checked
+Rechecking check_balanced
+Verified allocation of 2, 4, 8, 16 tests. Re-read 272 holdouts. Checked 612 decisions and 1,368 masses.
+Rechecking check_coat_layout
+Verified 540 matched batches and 24 layout selection summaries
+Speedup-based choices Counter({'faster': 9, 'slower': 6, 'unstable': 5})
+Rechecking check_consumers-full
+bias_full_summary 896 reproduced
+bias_batch_pairs 56 reproduced
+bias_batch_contrasts 224 reproduced
+bias_batch_forecasts 1568 reproduced
+bias_batch_policy 84 reproduced
+Rechecking check_consumers-lm
+warper_decisions 1764 reproduced
+Rechecking check_consumers-local
+bias_local_cases 2112 reproduced
+Rechecking check_consumers-numerators-padding-remedies
+soft_round_effects 1140 reproduced
+soft_pad_effects 490 reproduced
+soft_scope_sites 2016 reproduced
+soft_scope_models 56 reproduced
+soft_scope_predictions 112 reproduced
+Rechecking check_consumers-shift_full
+shift_budget_examples 320 reproduced
+shift_budget_totals 40 reproduced
+shift_full_effects 144 reproduced
+Rechecking check_consumers-vision-tails-choices-ranks-penalties
+vtrace_pair_estimates 14976 reproduced
+vtrace_cases 31456 reproduced
+tail_order_variants 4576 reproduced
+tail_order_order 3432 reproduced
+topk_switch_versions 1344 reproduced
+topk_switch_contrasts 1026 reproduced
+pd_rank_cases 414 reproduced
+shift_shapes 1920 reproduced
+shift_policy 50 reproduced
+shift_cases 7192 reproduced
+shift_changes 14112 reproduced
+Rechecking check_core
+GroupNorm 2520 effects at 60 shapes and two input preparations
+Combined BF16 checks above .002: 92
+Attention 768 mixed effects and 96 original reference checks
+29512 decode 1 1 -37.61% faster +0.28% inside -0.86% unresolved
+16828 2048 1 +71.08% slower +0.86% unresolved +40.57% slower
+16828 2048 2 +13.09% other +0.28% inside +8.70% slower
+Rechecking check_framework
+31 paired observations. Bootstrap ranks 11 and 21. Simultaneous lower ranks {'framework': 3, 'burst': 3, 'properties': 3, 'geometry': 3, 'fw_dispatch': 2}
+graph   accepted 25/37, fixed 25 with losses 9, held losses 30/400, at the same input 30/30, public 3/6
+direct  accepted 22/37, fixed 22 with losses 8, held losses 37/352, at the same input 37/37, public 2/5
+First confirmed alarm observed, two tests 6.0000/9, 100 ms 2.0000/9
+First confirmed alarm extremes, two tests 5.0000/9, 100 ms 4.0000/9
+First confirmed alarm uniform , two tests 3.3333/9, 100 ms 2.8923/9
+cold    accepted 25/37, fixed 25 with losses 10, held losses 31/400, at the same input 30/30, public 3/6
+repeat  accepted 24/37, fixed 25 with losses 10, held losses 32/400, at the same input 28/30, public 3/6
+eight   accepted 26/37, fixed 25 with losses 10, held losses 39/400, at the same input 30/30, public 3/6
+Query replacement resolved 68/113 increased-query inputs, 61 under simultaneous bounds, 0/584 no-query controls
+Grid-only rescues 12/12 earlier, simultaneous 12/12
+Grid-only rescues 508/508 common, simultaneous 492/492
+Identical value/index/output digests on 226 triples
+#38602 x4, rescues 1/19, additional regressions 2
+#38602 x4wide, rescues 19/19, additional regressions 3
+#78321 bypass, rescues 115/115, additional regressions 0
+#78409 opposite, rescues 6/83, additional regressions 12
+Fixed inputs, vary k. cold reversals 35/61
+Fixed inputs, vary k. repeat reversals 37/61
+OK. Checked 60 raw files, one GPU and toolchain configuration
+Rechecking check_grid
+10 PRs, 22 held losses, 100 combinations, 3 excluded, 82 distinct inputs, 43 additions.
+Ordinary and simultaneous lower ranks 11 5
+ordinary paired endpoints 20 one change to gain 16 in 7 PRs, flips 28 distinct scalar edges 103 interactions 19 of 46
+joint paired endpoints 20 one change to gain 16 in 7 PRs, flips 25 distinct scalar edges 103 interactions 17 of 46
+Rechecking check_limits-detector
+648 detector requests, 2,808 TopK sites, 792 decisions reproduced
+{('detector', 'wall', 'bounded'): 3, ('detector', 'wall', 'loss'): 11, ('detector', 'wall', 'unresolved'): 4, ('level', 'cold', 'bounded'): 47, ('level', 'cold', 'loss'): 28, ('level', 'cold', 'unresolved'): 3, ('level', 'repeat', 'bounded'): 50, ('level', 'repeat', 'loss'): 27, ('level', 'repeat', 'unresolved'): 1, ('selector', 'cold', 'bounded'): 6, ('selector', 'cold', 'loss'): 12, ('selector', 'repeat', 'bounded'): 6, ('selector', 'repeat', 'loss'): 12}
+Rechecking check_limits-operators
+372 inputs, both schedules and source pairs, 4,464 decisions reproduced
+initial {(60314, 'gain'): 8, (63431, 'gain'): 8}
+field {(60314, 'loss'): 4, (63431, 'loss'): 4}
+Rechecking check_mapping
+Verified 1832 graph configurations, 968 probes, 5064 effects, 16640 tails and 48 prediction rows from 16 logs.
+Rechecking check_neighbors
+Checked 17 preflights and 51 timing logs {(825, 1593): 30094}
+later fixed unit reversal 1 / 9 simultaneous 1
+later replay unit reversal 0 / 8 simultaneous 0
+later repeat unit reversal 0 / 8 simultaneous 0
+framework fixed unit reversal 2 / 8 simultaneous 2
+framework replay unit reversal 2 / 7 simultaneous 2
+framework repeat unit reversal 2 / 7 simultaneous 2
+Checked 1,360 PR decisions and 160 aggregate budget rows
+Rechecking check_published
+Verified 15 CoaT measurements and 420 model comparisons
+Verified links between all 17 public admissions and the 552 outcomes for eight selected changes
+Rechecking check_published_points
+Checked 552 local assignments, 128 three-run estimates, 103 eligible, max absolute screening-to-confirmation shift 0.8811752385965423 pp
+Rechecking check_retention
+Rechecked PR summaries 310
+mean 117 with confirmed losses 12
+sum 119 with confirmed losses 12
+maximum 112 with confirmed losses 0
+mean_guard 105 with confirmed losses 0
+sum_guard 107 with confirmed losses 0
+every 38 with confirmed losses 0
+joint 133 with simultaneous aggregate gain and loss 10
+both 44 with simultaneous aggregate gain and loss 7
+Rechecking check_rq
+Checked 1629 held inputs, 30 screening comparisons, 65,536 subsets, 103 single-parameter contrasts and the matched controls at both levels.
+Rechecking check_segments
+Checked #6998, 459 inputs, 1145 timings, 906 pairs and 7695 effects from four raw logs
+Rechecking check_tile
+A. 18/18 public inputs faster. Geomean speedups 2.1208 2.1126 2.1119
+   4/16 held regressions, indices [10, 11, 12, 16]
+B. 1023 FP32, input grid 4 input/output microseconds 36.256 8.576
+B. 1024 FP32, input grid 1 input/output microseconds 86.624 8.288
+B. 1025 FP32, input grid 5 input/output microseconds 35.84 8.64
+C. 1023 T5 decoder, new/fix vs old (%) 0.3345 -0.0026
+C. 1024 T5 decoder, new/fix vs old (%) 2.7722 -0.0012
+C. 1025 T5 decoder, new/fix vs old (%) 0.3027 -0.0013
+   32 model settings new {'inside': 26, 'slower': 6}
+   32 model settings fix {'inside': 32}
+Verified against three published tables
+Rechecking check_trajectory
+Git and extracted change, 64 first/all checks. Git graphs, all 412 prefixes, 264 inputs.
+resnet 224 1 first/all % +2.074 -14.892 primary loss gain simultaneous loss gain
+resnet 224 16 first/all % +3.690 -2.511 primary loss gain simultaneous loss gain
+resnet 288 1 first/all % +2.393 -20.747 primary loss gain simultaneous loss gain
+resnet 288 16 first/all % +2.242 -13.157 primary loss gain simultaneous loss gain
+bit 448 1 first/all % +0.748 -18.770 primary bounded gain simultaneous bounded gain
+bit 448 4 first/all % +0.785 -13.036 primary bounded gain simultaneous bounded gain
+unet 32 1 first/all % -0.035 -2.249 primary bounded gain simultaneous bounded gain
+unet 32 16 first/all % -0.023 -2.184 primary bounded gain simultaneous bounded gain
+Rechecking check_width
+k 2 mean misses 6.533333333333333 visible 0.5583333333333333 guarded misses 5.966666666666667
+k 8 mean misses 7.243978243978244 visible 4.445532245532245 guarded misses 2.7702408702408703
+k 16 mean misses 8.0 visible 8.0 guarded misses 0.0
+Verified 44 × 65,535 nonempty subsets and all 48 ordinary threshold bounds.
+Rechecking recheck
+174 PRs, 165 eligible. Recomputed 6687 groups × 31 pairs.
+Lower ranks at n=31, bootstrap 11, simultaneous 4.
+criterion        PRs         held inputs
+confirmed        21/133      43/1629
+plus2            21/133      42/1629
+joint            21/133      42/1629
+joint2           20/133      41/1629
+ 1/8  https://github.com/linkedin/Liger-Kernel/pull/1112
+ 1/10 https://github.com/vllm-project/vllm/pull/13321
+ 1/15 https://github.com/vllm-project/vllm/pull/20331
+ 3/12 https://github.com/flagos-ai/FlagGems/pull/952
+ 3/12 https://github.com/flagos-ai/FlagGems/pull/12859
+ 1/12 https://github.com/sgl-project/sglang/pull/47410
+ 2/12 https://github.com/vllm-project/vllm/pull/19233
+ 1/16 https://github.com/ggml-org/llama.cpp/pull/15715
+ 3/16 https://github.com/ggml-org/llama.cpp/pull/28713
+ 1/16 https://github.com/microsoft/onnxruntime/pull/2626
+ 2/16 https://github.com/microsoft/onnxruntime/pull/4012
+ 1/16 https://github.com/microsoft/onnxruntime/pull/4989
+ 4/16 https://github.com/microsoft/onnxruntime/pull/11053
+ 2/16 https://github.com/pytorch/pytorch/pull/46170
+ 4/16 https://github.com/pytorch/pytorch/pull/122970
+ 2/16 https://github.com/pytorch/pytorch/pull/144679
+ 3/16 https://github.com/pytorch/pytorch/pull/43354
+ 4/16 https://github.com/pytorch/pytorch/pull/97090
+ 2/16 https://github.com/pytorch/pytorch/pull/151917
+ 1/16 https://github.com/InternLM/lmdeploy/pull/4153
+ 1/16 https://github.com/InternLM/lmdeploy/pull/4529
+Offline rebuild verified 156 main stages and 27 standalone checks

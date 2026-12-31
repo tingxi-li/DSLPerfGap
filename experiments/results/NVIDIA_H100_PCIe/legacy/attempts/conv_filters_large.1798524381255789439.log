@@ -1,0 +1,15 @@
+========================================================================
+  Experiment: Conv filter-size coverage sweep (RC3)
+  GPU: NVIDIA H100 PCIe  (sm_90, 114 SMs, 79.18 GB, L2=50.0 MB)
+  torch 2.8.0+cu126 / cuda 12.6 / driver 580.105.08
+========================================================================
+  Shape preset: large = (N=32, C=256, H=128, W=128)  dtype=float16
+  Timing: warmup=15, reps=50   Correctness tol: atol=0.05, rtol=0.05
+
+
+[1x1_s1] 32x256x128x128 -> out 32x256x128x128  groups=1  (est im2col ~0.50 GB, free ~78.7 GB)
+  pytorch (cuDNN): median 0.3478 ms  (mean 0.3479 +/- 0.0045)
+  triton  RC3: n_regs=64 n_spills=0 num_warps=4
+  triton  : median 1.3668 ms  (mean 1.3698 +/- 0.0131)  E_lib=25.45%  correct=True maxerr=0.00e+00
+2026-12-29 06:06:25  [TileLang:tilelang.jit.kernel:INFO]: TileLang begins to compile kernel `func` with `out_idx=None`
+2026-12-29 06:06:42  [TileLang:tilelang.jit.kernel:INFO]: TileLang completes to compile kernel `func`

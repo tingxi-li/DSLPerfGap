@@ -1,0 +1,45 @@
+========================================================================
+  Experiment: exp_fp32_gemm  (FP32 GEMM TF32-truncation root-cause)
+  GPU: NVIDIA H100 PCIe  (sm_90, 114 SMs, 79.18 GB, L2=50.0 MB)
+  torch 2.8.0+cu126 / cuda 12.6 / driver 580.105.08
+========================================================================
+  [FULL]  shape M,K,N = 4096,2048,1024  (the reported failing shape)
+
+  [CONTROL] cuBLAS-TF32 vs fp32-ref: max_abs=0.07104  max_rel=1.164e+04  pct_mismatch=18.17%  worst-rel @ idx (382, 562) (ref_mag=1.907e-06)
+            => an INDEPENDENT TF32 GEMM (cuBLAS) shows the same near-zero rel-err signature; this is the format, not a DSL bug.
+
+  --- Arm A: TileLang T.gemm  dtype=float32, accum=float ---
+2026-12-29 05:56:01  [TileLang:tilelang.jit.kernel:INFO]: TileLang begins to compile kernel `single_gemm` with `out_idx=[-1]`
+2026-12-29 05:56:23  [TileLang:tilelang.jit.kernel:INFO]: TileLang completes to compile kernel `single_gemm`
+    vs fp32-ref : max_abs=0.1795  max_rel=7576  pct_mismatch=31.72%  passes_fp32(1e-5)=False
+    worst rel-err @ idx (382, 562): ref_mag=1.907e-06  abs_err_there=0.01445
+    vs TF32-ref : max_abs=0.2132  allclose@(atol=0.1,rtol=0.01)=True
+    error-class : Arm-A max_abs vs fp32 = 0.1795  ~  cuBLAS-TF32 max_abs vs fp32 = 0.07104  (same TF32 class=True)
+
+  --- Arm B: TileLang manual fp32 MAC (no T.gemm) ---
+2026-12-29 05:56:24  [TileLang:tilelang.jit.kernel:INFO]: TileLang begins to compile kernel `manual_gemm` with `out_idx=[-1]`
+2026-12-29 05:56:38  [TileLang:tilelang.jit.kernel:INFO]: TileLang completes to compile kernel `manual_gemm`
+    vs fp32-ref : max_abs=0.0005798  max_rel=14.88  pct_mismatch=0.033%
+    mean_abs/mean|ref| = 7.99e-07 (fp32-ULP class <1e-5: True); strict(1e-5)=False accum(1e-4)=False
+    Arm A max_abs=0.1795 vs Arm B max_abs=0.0005798 => Arm B ~310x more accurate
+
+  --- Arm C: Arm-A output vs TF32 reference (decisive diagnostic) ---
+    Arm-A err vs fp32   : max_abs=0.1795
+    cuBLAS-TF32 err vs fp32: max_abs=0.07104  (Arm A in same TF32 error class=True)
+    Arm-A vs TF32 ref absolute allclose(atol=0.1): True
+    => Arm A behaves like a TF32 GEMM (matches the TF32 error budget) and fails the fp32 bar: TF32 truncation confirmed = True
+
+  --- Arm D: scan installed tilelang for a user-space TF32 disable knob ---
+    has user-space tf32 knob: False
+    detail: PassConfigKey precision/tf32 entries: NONE | T.gemm params: ['A', 'B', 'C', 'transpose_A', 'transpose_B', 'policy', 'clear_accum', 'k_pack', 'wg_wait']; precision/tf32 params: ['clear_accum'] | tilelang python-api files mentioning a tf32 *knob*: NONE | float32 MMA atom hardcoded in CUDA templates: ['src/tl_templates/cuda/gemm_mma.h:SM80_16x8x8_F32TF32TF32F32_TN']
+
+  --- Magnitude / error-pattern signature check ---
+    mean |ref| = 36.12;  mean |Arm A - fp32| = 0.02797 (small vs output scale=True)
+    worst-rel-err output magnitude = 1.907e-06 (near-zero, i.e. < 5% of mean=True)
+    abs err at that worst-rel element = 0.01445 (vs global max_abs=0.1795)
+    => matches TF32 signature (huge REL err at near-zero output via cancellation, small MEAN abs err elsewhere): True
+  -> wrote 5 rows to /home/ubuntu/DSLPerfGap/work/h100-825/legacy/experiments/results/NVIDIA_H100_PCIe/fp32_gemm.csv
+
+========================================================================
+ROOT-CAUSE VERDICT: NOT A BUG — TileLang's T.gemm lowers dtype=float32 to the TF32 tensor-core MMA path (SM80 F32TF32TF32F32, 10-bit mantissa); Arm A fails the fp32 reference (31.7% mismatch, max_rel=7576) with an error the SAME magnitude class as cuBLAS's own TF32 path (Arm A max_abs=0.1795 vs cuBLAS-TF32 0.07104), the worst rel err sits at a near-zero output via cancellation (TF32 signature, not a layout bug), the non-T.gemm manual MAC (Arm B) is true-fp32 class, and NO user-space knob disables TF32 in T.gemm (Arm D).
+========================================================================

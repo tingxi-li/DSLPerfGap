@@ -1,0 +1,13 @@
+python -I -S experiments/merge/check_tile.py
+b8607cfaf7c9344ab5709c3670a97cd03f86be677631447006066dfab05814da  experiments/merge/check_tile.py
+A. 18/18 public inputs faster. Geomean speedups 2.1208 2.1126 2.1119
+   4/16 held regressions, indices [10, 11, 12, 16]
+B. 1023 FP32, input grid 4 input/output microseconds 36.256 8.576
+B. 1024 FP32, input grid 1 input/output microseconds 86.624 8.288
+B. 1025 FP32, input grid 5 input/output microseconds 35.84 8.64
+C. 1023 T5 decoder, new/fix vs old (%) 0.3345 -0.0026
+C. 1024 T5 decoder, new/fix vs old (%) 2.7722 -0.0012
+C. 1025 T5 decoder, new/fix vs old (%) 0.3027 -0.0013
+   32 model settings new {'inside': 26, 'slower': 6}
+   32 model settings fix {'inside': 32}
+Verified against three published tables

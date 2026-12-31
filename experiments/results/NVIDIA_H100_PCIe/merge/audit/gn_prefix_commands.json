@@ -1,0 +1,149 @@
+[
+  {
+    "utc": "2026-12-30T00:54:33+00:00",
+    "job": "0070-gn_prefix-gn_prefix",
+    "phase": "begin",
+    "log": "0070-gn_prefix-gn_prefix.1798592073589433510.log",
+    "command": [
+      "/home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python",
+      "-u",
+      "-m",
+      "experiments.merge.gn_prefix",
+      "--model",
+      "resnet",
+      "--run",
+      "0"
+    ]
+  },
+  {
+    "utc": "2026-12-30T01:20:40+00:00",
+    "job": "0071-gn_prefix-gn_prefix",
+    "phase": "begin",
+    "log": "0071-gn_prefix-gn_prefix.1798593640637559428.log",
+    "command": [
+      "/home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python",
+      "-u",
+      "-m",
+      "experiments.merge.gn_prefix",
+      "--model",
+      "bit",
+      "--run",
+      "0"
+    ]
+  },
+  {
+    "utc": "2026-12-30T01:34:59+00:00",
+    "job": "0073-gn_prefix-gn_prefix",
+    "phase": "begin",
+    "log": "0073-gn_prefix-gn_prefix.1798594499673858411.log",
+    "command": [
+      "/home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python",
+      "-u",
+      "-m",
+      "experiments.merge.gn_prefix",
+      "--model",
+      "resnet",
+      "--run",
+      "1"
+    ]
+  },
+  {
+    "utc": "2026-12-30T02:03:06+00:00",
+    "job": "0072-gn_prefix-gn_prefix",
+    "phase": "begin",
+    "log": "0072-gn_prefix-gn_prefix.1798596186976416924.log",
+    "command": [
+      "/home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python",
+      "-u",
+      "-m",
+      "experiments.merge.gn_prefix",
+      "--model",
+      "unet",
+      "--run",
+      "0"
+    ],
+    "PYTORCH_CUDA_ALLOC_CONF": "expandable_segments:True"
+  },
+  {
+    "utc": "2026-12-30T02:15:19+00:00",
+    "job": "0074-gn_prefix-gn_prefix",
+    "phase": "begin",
+    "log": "0074-gn_prefix-gn_prefix.1798596919179883658.log",
+    "command": [
+      "/home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python",
+      "-u",
+      "-m",
+      "experiments.merge.gn_prefix",
+      "--model",
+      "bit",
+      "--run",
+      "1"
+    ]
+  },
+  {
+    "utc": "2026-12-30T02:28:50+00:00",
+    "job": "0075-gn_prefix-gn_prefix",
+    "phase": "begin",
+    "log": "0075-gn_prefix-gn_prefix.1798597730528206705.log",
+    "command": [
+      "/home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python",
+      "-u",
+      "-m",
+      "experiments.merge.gn_prefix",
+      "--model",
+      "unet",
+      "--run",
+      "1"
+    ],
+    "PYTORCH_CUDA_ALLOC_CONF": "expandable_segments:True"
+  },
+  {
+    "utc": "2026-12-30T02:40:58+00:00",
+    "job": "0076-gn_prefix-gn_prefix",
+    "phase": "begin",
+    "log": "0076-gn_prefix-gn_prefix.1798598458616562958.log",
+    "command": [
+      "/home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python",
+      "-u",
+      "-m",
+      "experiments.merge.gn_prefix",
+      "--model",
+      "resnet",
+      "--run",
+      "2"
+    ]
+  },
+  {
+    "utc": "2026-12-30T03:06:01+00:00",
+    "job": "0077-gn_prefix-gn_prefix",
+    "phase": "begin",
+    "log": "0077-gn_prefix-gn_prefix.1798599961996594700.log",
+    "command": [
+      "/home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python",
+      "-u",
+      "-m",
+      "experiments.merge.gn_prefix",
+      "--model",
+      "bit",
+      "--run",
+      "2"
+    ]
+  },
+  {
+    "utc": "2026-12-30T03:19:29+00:00",
+    "job": "0078-gn_prefix-gn_prefix",
+    "phase": "begin",
+    "log": "0078-gn_prefix-gn_prefix.1798600769436048532.log",
+    "command": [
+      "/home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python",
+      "-u",
+      "-m",
+      "experiments.merge.gn_prefix",
+      "--model",
+      "unet",
+      "--run",
+      "2"
+    ],
+    "PYTORCH_CUDA_ALLOC_CONF": "expandable_segments:True"
+  }
+]

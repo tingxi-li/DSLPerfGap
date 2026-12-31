@@ -1,0 +1,13 @@
+sample,phase,joint,n,bounds_gain_loss,sum_gain_loss,both_gain_loss,bounds_loss_gain,sum_loss_gain,both_loss_gain
+skew,write,0,63,6,32,6,0,0,0
+skew,write,1,63,6,32,6,0,0,0
+skew,repeat,0,63,8,36,8,0,0,0
+skew,repeat,1,63,8,36,8,0,0,0
+histogram,write,0,63,0,0,0,0,0,0
+histogram,write,1,63,0,0,0,0,0,0
+histogram,repeat,0,63,0,0,0,0,0,0
+histogram,repeat,1,63,0,0,0,0,0,0
+order,write,0,12,0,0,0,0,0,0
+order,write,1,12,0,0,0,0,0,0
+order,repeat,0,12,0,0,0,0,0,0
+order,repeat,1,12,0,0,0,0,0,0

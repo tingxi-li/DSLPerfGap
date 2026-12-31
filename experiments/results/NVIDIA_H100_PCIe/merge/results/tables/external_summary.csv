@@ -1,0 +1,7 @@
+frame,source,changes,inputs,published_admit,published_flag,split_flag,published_pass_all,local_admit,local_harm,flag_here,flag_harm,same_input,held_pos,same_rows,average_center_change,admitted_both,both_confirmed,both_same,joint_full,joint_full_harm
+released,all,60,642,47,3,3,44,51,3,5,3,3,3,3,0,46,2,2,41,0
+released,direct,48,522,40,2,2,37,41,3,3,3,3,3,3,0,39,2,2,34,0
+released,compile_default,12,120,7,1,1,7,10,0,2,0,0,0,0,0,7,0,0,7,0
+new,all,35,407,29,3,3,25,31,2,4,2,2,2,2,0,28,2,2,24,0
+new,direct,28,320,26,2,2,22,25,2,2,2,2,2,2,0,25,2,2,21,0
+new,compile_default,7,87,3,1,1,3,6,0,2,0,0,0,0,0,3,0,0,3,0

@@ -1,0 +1,4 @@
+Verified 649 process logs, 10921 timing batches, 809406 timed intervals, 162 model documents, 48 lookup documents, 640 unique test images
+Verified 215 generated CUDA files
+Verified external sample, decision accounting and summary coverage
+Recomputed 64 summary CSVs, identical to archive

@@ -1,0 +1,54 @@
+{
+  "kernel": "relu_tilelang",
+  "overall": "PASS",
+  "test_cases": [
+    {
+      "name": "small_f32",
+      "status": "PASS",
+      "max_err": 0.0,
+      "time_ms": 11894.718060997548
+    },
+    {
+      "name": "medium_f32",
+      "status": "PASS",
+      "max_err": 0.0,
+      "time_ms": 0.25497100068605505
+    },
+    {
+      "name": "large_f32",
+      "status": "PASS",
+      "max_err": 0.0,
+      "time_ms": 13341.106177002075
+    },
+    {
+      "name": "2d_f32",
+      "status": "PASS",
+      "max_err": 0.0,
+      "time_ms": 11157.940223001788
+    },
+    {
+      "name": "small_f16",
+      "status": "PASS",
+      "max_err": 0.0,
+      "time_ms": 9936.430355999619
+    },
+    {
+      "name": "large_f16",
+      "status": "PASS",
+      "max_err": 0.0,
+      "time_ms": 13130.917084999965
+    },
+    {
+      "name": "negatives_f32",
+      "status": "PASS",
+      "max_err": 0.0,
+      "time_ms": 0.46088899762253277
+    },
+    {
+      "name": "mixed_f32",
+      "status": "PASS",
+      "max_err": 0.0,
+      "time_ms": 0.3657710003608372
+    }
+  ]
+}

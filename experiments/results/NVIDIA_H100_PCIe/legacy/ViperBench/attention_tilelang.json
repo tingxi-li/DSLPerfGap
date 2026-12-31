@@ -1,0 +1,36 @@
+{
+  "kernel": "attention_tilelang",
+  "overall": "PASS",
+  "test_cases": [
+    {
+      "name": "basic_no_flags",
+      "status": "PASS",
+      "max_err": 7.62939453125e-06,
+      "time_ms": 25999.608044003253
+    },
+    {
+      "name": "medium_no_flags",
+      "status": "PASS",
+      "max_err": 1.71661376953125e-05,
+      "time_ms": 59957.02563899977
+    },
+    {
+      "name": "ifcond_true",
+      "status": "PASS",
+      "max_err": 7.62939453125e-06,
+      "time_ms": 2.4551560018153396
+    },
+    {
+      "name": "small_seq",
+      "status": "PASS",
+      "max_err": 0.0,
+      "time_ms": 1.1311050002404954
+    },
+    {
+      "name": "store_true",
+      "status": "PASS",
+      "max_err": 8.58306884765625e-06,
+      "time_ms": 2.0078919988009147
+    }
+  ]
+}

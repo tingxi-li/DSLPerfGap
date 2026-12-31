@@ -1,0 +1,451 @@
+url,frame,study,pr,op,phase,complete,original,fixed,anchor,repeat,alarm,alarm_ids,harmed,harmed_ids,gain,gain_ids,plus2,plus2_ids,speed,admission_change,unstable,stable_losses,harmed_added,harmed_lost,gain_added,gain_lost,alarm_added,alarm_lost,plus2_added,plus2_lost
+https://github.com/pytorch/pytorch/pull/38557,K,aten,38557,softmax,original,1,1,1,1,1,0,,0,,12,2 4 7 8 9 10 11 12 13 14 15 16,0,,1.1902173576138657,0,0,0,0,0,0,0,0,0,0,0
+https://github.com/pytorch/pytorch/pull/38557,K,aten,38557,softmax,two_old,1,1,1,1,1,0,,0,,12,2 4 7 8 9 10 11 12 13 14 15 16,0,,1.1949229319208146,0,0,0,0,0,0,0,0,0,0,0
+https://github.com/pytorch/pytorch/pull/38557,K,aten,38557,softmax,two_new,1,1,1,1,1,0,,0,,12,2 4 7 8 9 10 11 12 13 14 15 16,0,,1.1956124426195407,0,0,0,0,0,0,0,0,0,0,0
+https://github.com/pytorch/pytorch/pull/38557,K,aten,38557,softmax,pair,1,1,1,1,1,0,,0,,12,2 4 7 8 9 10 11 12 13 14 15 16,0,,1.1978221699183302,0,,,0,0,0,0,0,0,0,0
+https://github.com/pytorch/pytorch/pull/38557,K,aten,38557,softmax,after_old,1,1,1,1,1,0,,0,,12,2 4 7 8 9 10 11 12 13 14 15 16,0,,1.1927272443181816,0,0,0,0,0,0,0,0,0,0,0
+https://github.com/pytorch/pytorch/pull/38557,K,aten,38557,softmax,after_new,1,1,1,1,1,0,,0,,12,2 4 7 8 9 10 11 12 13 14 15 16,0,,1.1938125284349408,0,0,0,0,0,0,0,0,0,0,0
+https://github.com/pytorch/pytorch/pull/38557,K,aten,38557,softmax,self,1,1,1,1,1,0,,0,,12,2 4 7 8 9 10 11 12 13 14 15 16,0,,1.1943942361439241,0,0,0,0,0,0,0,0,0,0,0
+https://github.com/pytorch/pytorch/pull/38557,K,aten,38557,softmax,opposite,1,1,1,1,1,0,,0,,12,2 4 7 8 9 10 11 12 13 14 15 16,0,,1.1941923774954626,0,0,0,0,0,0,0,0,0,0,0
+https://github.com/pytorch/pytorch/pull/38557,K,aten,38557,softmax,balanced,1,1,1,1,1,0,,0,,12,2 4 7 8 9 10 11 12 13 14 15 16,0,,1.193955810216509,0,0,0,0,0,0,0,0,0,0,0
+https://github.com/pytorch/pytorch/pull/46170,K,aten,46170,group,original,1,1,1,1,1,3,7 13 16,2,7 13,4,1 2 3 5,2,7 13,2.816077732335653,0,0,2,0,0,0,0,0,0,0,0
+https://github.com/pytorch/pytorch/pull/46170,K,aten,46170,group,two_old,1,1,1,1,1,2,7 13,2,7 13,4,1 2 3 5,2,7 13,2.821516045232274,0,0,2,0,0,0,0,0,1,0,0
+https://github.com/pytorch/pytorch/pull/46170,K,aten,46170,group,two_new,1,1,1,1,1,2,7 13,2,7 13,4,1 2 3 5,2,7 13,2.8017033455635394,0,0,2,0,0,0,0,0,1,0,0
+https://github.com/pytorch/pytorch/pull/46170,K,aten,46170,group,pair,1,1,1,1,1,2,7 13,2,7 13,4,1 2 3 5,2,7 13,2.8118931280339807,0,,,0,0,0,0,0,1,0,0
+https://github.com/pytorch/pytorch/pull/46170,K,aten,46170,group,after_old,1,1,1,1,1,2,7 13,2,7 13,4,1 2 3 5,2,7 13,2.8021843143203884,0,0,2,0,0,0,0,0,1,0,0
+https://github.com/pytorch/pytorch/pull/46170,K,aten,46170,group,after_new,1,1,1,1,1,2,7 13,2,7 13,4,1 2 3 5,2,7 13,2.8135593220338984,0,0,2,0,0,0,0,0,1,0,0
+https://github.com/pytorch/pytorch/pull/46170,K,aten,46170,group,self,1,1,1,1,1,2,7 13,2,7 13,4,1 2 3 5,2,7 13,2.814181005501222,0,0,2,0,0,0,0,0,1,0,0
+https://github.com/pytorch/pytorch/pull/46170,K,aten,46170,group,opposite,1,1,1,1,1,2,7 13,2,7 13,4,1 2 3 5,2,7 13,2.8077861468896796,0,0,2,0,0,0,0,0,1,0,0
+https://github.com/pytorch/pytorch/pull/46170,K,aten,46170,group,balanced,1,1,1,1,1,2,7 13,2,7 13,4,1 2 3 5,2,7 13,2.809494826536823,0,0,2,0,0,0,0,0,1,0,0
+https://github.com/pytorch/pytorch/pull/67977,K,aten,67977,layer,original,1,1,1,1,1,0,,0,,11,1 2 3 4 5 6 8 11 14 15 16,0,,2.3848997657074977,0,0,0,0,0,0,0,0,0,0,0
+https://github.com/pytorch/pytorch/pull/67977,K,aten,67977,layer,two_old,1,1,1,1,1,0,,0,,11,1 2 3 4 5 6 8 11 14 15 16,0,,2.364349304103502,0,0,0,0,0,0,0,0,0,0,0
+https://github.com/pytorch/pytorch/pull/67977,K,aten,67977,layer,two_new,1,1,1,1,1,0,,0,,11,1 2 3 4 5 6 8 11 14 15 16,0,,2.3684210809152257,0,0,0,0,0,0,0,0,0,0,0
+https://github.com/pytorch/pytorch/pull/67977,K,aten,67977,layer,pair,1,1,1,1,1,0,,0,,11,1 2 3 4 5 6 8 11 14 15 16,0,,2.3667711375592484,0,,,0,0,0,0,0,0,0,0
+https://github.com/pytorch/pytorch/pull/67977,K,aten,67977,layer,after_old,1,1,1,1,1,0,,0,,11,1 2 3 4 5 6 8 11 14 15 16,0,,2.3597496624169167,0,0,0,0,0,0,0,0,0,0,0
+https://github.com/pytorch/pytorch/pull/67977,K,aten,67977,layer,after_new,1,1,1,1,1,0,,0,,11,1 2 3 4 5 6 8 11 14 15 16,0,,2.370234882992251,0,0,0,0,0,0,0,0,0,0,0
+https://github.com/pytorch/pytorch/pull/67977,K,aten,67977,layer,self,1,1,1,1,1,0,,0,,11,1 2 3 4 5 6 8 11 14 15 16,0,,2.3629706786087867,0,0,0,0,0,0,0,0,0,0,0
+https://github.com/pytorch/pytorch/pull/67977,K,aten,67977,layer,opposite,1,1,1,1,1,0,,0,,11,1 2 3 4 5 6 8 11 14 15 16,0,,2.3656251421101935,0,0,0,0,0,0,0,0,0,0,0
+https://github.com/pytorch/pytorch/pull/67977,K,aten,67977,layer,balanced,1,1,1,1,1,0,,0,,11,1 2 3 4 5 6 8 11 14 15 16,0,,2.3649425554313193,0,0,0,0,0,0,0,0,0,0,0
+https://github.com/pytorch/pytorch/pull/70271,K,aten,70271,masked,original,1,1,1,1,1,0,,0,,8,4 5 6 7 12 13 14 15,0,,1.5030030968468466,0,0,0,0,0,0,0,0,0,0,0
+https://github.com/pytorch/pytorch/pull/70271,K,aten,70271,masked,two_old,1,1,1,1,1,0,,0,,8,4 5 6 7 12 13 14 15,0,,1.5184639271816802,0,1,0,0,0,0,0,0,0,0,0
+https://github.com/pytorch/pytorch/pull/70271,K,aten,70271,masked,two_new,1,1,1,1,1,0,,0,,8,4 5 6 7 12 13 14 15,0,,1.5332349304484365,0,0,0,0,0,0,0,0,0,0,0
+https://github.com/pytorch/pytorch/pull/70271,K,aten,70271,masked,pair,1,1,1,1,1,0,,0,,8,4 5 6 7 12 13 14 15,0,,1.523598798100977,0,,,0,0,0,0,0,0,0,0
+https://github.com/pytorch/pytorch/pull/70271,K,aten,70271,masked,after_old,1,1,1,1,1,0,,0,,8,4 5 6 7 12 13 14 15,0,,1.512555461251637,0,1,0,0,0,0,0,0,0,0,0
+https://github.com/pytorch/pytorch/pull/70271,K,aten,70271,masked,after_new,1,1,1,1,1,0,,0,,8,4 5 6 7 12 13 14 15,0,,1.5243722084736062,0,1,0,0,0,0,0,0,0,0,0
+https://github.com/pytorch/pytorch/pull/70271,K,aten,70271,masked,self,1,1,1,1,1,0,,0,,8,4 5 6 7 12 13 14 15,0,,1.5140325661942653,0,1,0,0,0,0,0,0,0,0,0
+https://github.com/pytorch/pytorch/pull/70271,K,aten,70271,masked,opposite,1,1,1,1,1,0,,0,,8,4 5 6 7 12 13 14 15,0,,1.5206491298234297,0,1,0,0,0,0,0,0,0,0,0
+https://github.com/pytorch/pytorch/pull/70271,K,aten,70271,masked,balanced,1,1,1,1,1,0,,0,,8,4 5 6 7 12 13 14 15,0,,1.5199999879629633,0,1,0,0,0,0,0,0,0,0,0
+https://github.com/pytorch/pytorch/pull/83971,K,aten,83971,layer,original,1,1,1,1,1,0,,0,,11,1 2 3 4 5 6 8 11 14 15 16,0,,2.8472679425759555,0,0,0,0,0,0,0,0,0,0,0
+https://github.com/pytorch/pytorch/pull/83971,K,aten,83971,layer,two_old,1,1,1,1,1,0,,0,,11,1 2 3 4 5 6 8 11 14 15 16,0,,2.840131482724857,0,0,0,0,0,0,0,0,0,0,0
+https://github.com/pytorch/pytorch/pull/83971,K,aten,83971,layer,two_new,1,1,1,1,1,0,,0,,11,1 2 3 4 5 6 8 11 14 15 16,0,,2.842829219875573,0,0,0,0,0,0,0,0,0,0,0
+https://github.com/pytorch/pytorch/pull/83971,K,aten,83971,layer,pair,1,1,1,1,1,0,,0,,11,1 2 3 4 5 6 8 11 14 15 16,0,,2.8508251237623763,0,,,0,0,0,0,0,0,0,0
+https://github.com/pytorch/pytorch/pull/83971,K,aten,83971,layer,after_old,1,1,1,1,1,0,,0,,11,1 2 3 4 5 6 8 11 14 15 16,0,,2.8440367554889567,0,0,0,0,0,0,0,0,0,0,0
+https://github.com/pytorch/pytorch/pull/83971,K,aten,83971,layer,after_new,1,1,1,1,1,0,,0,,11,1 2 3 4 5 6 8 11 14 15 16,0,,2.8521452557755778,0,0,0,0,0,0,0,0,0,0,0
+https://github.com/pytorch/pytorch/pull/83971,K,aten,83971,layer,self,1,1,1,1,1,0,,0,,11,1 2 3 4 5 6 8 11 14 15 16,0,,2.8499998416940855,0,0,0,0,0,0,0,0,0,0,0
+https://github.com/pytorch/pytorch/pull/83971,K,aten,83971,layer,opposite,1,1,1,1,1,0,,0,,11,1 2 3 4 5 6 8 11 14 15 16,0,,2.8496040598284123,0,0,0,0,0,0,0,0,0,0,0
+https://github.com/pytorch/pytorch/pull/83971,K,aten,83971,layer,balanced,1,1,1,1,1,0,,0,,11,1 2 3 4 5 6 8 11 14 15 16,0,,2.8509727018723017,0,0,0,0,0,0,0,0,0,0,0
+https://github.com/pytorch/pytorch/pull/107287,K,aten,107287,layer,original,1,1,0,0,0,2,14 15,2,14 15,0,,2,14 15,0.9544041620077046,0,0,2,0,0,0,0,0,0,0,0
+https://github.com/pytorch/pytorch/pull/107287,K,aten,107287,layer,two_old,1,1,0,0,0,2,14 15,2,14 15,0,,2,14 15,0.9510056722377138,0,0,2,0,0,0,0,0,0,0,0
+https://github.com/pytorch/pytorch/pull/107287,K,aten,107287,layer,two_new,1,1,0,0,0,2,14 15,2,14 15,0,,2,14 15,0.9530927835051547,0,0,2,0,0,0,0,0,0,0,0
+https://github.com/pytorch/pytorch/pull/107287,K,aten,107287,layer,pair,1,1,0,0,0,2,14 15,2,14 15,0,,2,14 15,0.9519876089311372,0,,,0,0,0,0,0,0,0,0
+https://github.com/pytorch/pytorch/pull/107287,K,aten,107287,layer,after_old,1,1,0,0,0,2,14 15,2,14 15,0,,2,14 15,0.9535123959438339,0,0,2,0,0,0,0,0,0,0,0
+https://github.com/pytorch/pytorch/pull/107287,K,aten,107287,layer,after_new,1,1,0,0,0,2,14 15,2,14 15,0,,2,14 15,0.9530927835051547,0,0,2,0,0,0,0,0,0,0,0
+https://github.com/pytorch/pytorch/pull/107287,K,aten,107287,layer,self,1,1,0,0,0,2,14 15,2,14 15,0,,2,14 15,0.9538381904823651,0,0,2,0,0,0,0,0,0,0,0
+https://github.com/pytorch/pytorch/pull/107287,K,aten,107287,layer,opposite,1,1,0,0,0,2,14 15,2,14 15,0,,2,14 15,0.9520371317695516,0,0,2,0,0,0,0,0,0,0,0
+https://github.com/pytorch/pytorch/pull/107287,K,aten,107287,layer,balanced,1,1,0,0,0,2,14 15,2,14 15,0,,2,14 15,0.9531936901991207,0,0,2,0,0,0,0,0,0,0,0
+https://github.com/pytorch/pytorch/pull/122970,K,aten,122970,softmax,original,1,1,1,1,1,4,7 8 9 10,4,7 8 9 10,2,2 3,4,7 8 9 10,1.1327325292812103,0,0,4,0,0,0,0,0,0,0,0
+https://github.com/pytorch/pytorch/pull/122970,K,aten,122970,softmax,two_old,1,1,1,1,1,4,7 8 9 10,4,7 8 9 10,2,2 3,4,7 8 9 10,1.1356683624565407,0,0,4,0,0,0,0,0,0,0,0
+https://github.com/pytorch/pytorch/pull/122970,K,aten,122970,softmax,two_new,1,1,1,1,1,4,7 8 9 10,4,7 8 9 10,2,2 3,4,7 8 9 10,1.1352673349852866,0,0,4,0,0,0,0,0,0,0,0
+https://github.com/pytorch/pytorch/pull/122970,K,aten,122970,softmax,pair,1,1,1,1,1,4,7 8 9 10,4,7 8 9 10,2,2 3,4,7 8 9 10,1.1374945146339115,0,,,0,0,0,0,0,0,0,0
+https://github.com/pytorch/pytorch/pull/122970,K,aten,122970,softmax,after_old,1,1,1,1,1,4,7 8 9 10,4,7 8 9 10,2,2 3,4,7 8 9 10,1.1355856812931646,0,0,4,0,0,0,0,0,0,0,0
+https://github.com/pytorch/pytorch/pull/122970,K,aten,122970,softmax,after_new,1,1,1,1,1,4,7 8 9 10,4,7 8 9 10,2,2 3,4,7 8 9 10,1.1359902599075218,0,0,4,0,0,0,0,0,0,0,0
+https://github.com/pytorch/pytorch/pull/122970,K,aten,122970,softmax,self,1,1,1,1,1,4,7 8 9 10,4,7 8 9 10,2,2 3,4,7 8 9 10,1.136318168403479,0,0,4,0,0,0,0,0,0,0,0
+https://github.com/pytorch/pytorch/pull/122970,K,aten,122970,softmax,opposite,1,1,1,1,1,4,7 8 9 10,4,7 8 9 10,2,2 3,4,7 8 9 10,1.1364294719548829,0,0,4,0,0,0,0,0,0,0,0
+https://github.com/pytorch/pytorch/pull/122970,K,aten,122970,softmax,balanced,1,1,1,1,1,4,7 8 9 10,4,7 8 9 10,2,2 3,4,7 8 9 10,1.1361872056535347,0,0,4,0,0,0,0,0,0,0,0
+https://github.com/pytorch/pytorch/pull/144679,K,aten,144679,softmax,original,1,1,1,1,1,2,11 12,2,11 12,5,4 7 8 9 10,2,11 12,3.4681193502824854,0,0,2,0,0,0,0,0,0,0,0
+https://github.com/pytorch/pytorch/pull/144679,K,aten,144679,softmax,two_old,1,1,1,1,1,2,11 12,2,11 12,5,4 7 8 9 10,2,11 12,3.4545454431178237,0,0,2,0,0,0,0,0,0,0,0
+https://github.com/pytorch/pytorch/pull/144679,K,aten,144679,softmax,two_new,1,1,1,1,1,2,11 12,2,11 12,5,4 7 8 9 10,2,11 12,3.451768477397296,0,0,2,0,0,0,0,0,0,0,0
+https://github.com/pytorch/pytorch/pull/144679,K,aten,144679,softmax,pair,1,1,1,1,1,2,11 12,2,11 12,5,4 7 8 9 10,2,11 12,3.4611651107697483,0,,,0,0,0,0,0,0,0,0
+https://github.com/pytorch/pytorch/pull/144679,K,aten,144679,softmax,after_old,1,1,1,1,1,2,11 12,2,11 12,5,4 7 8 9 10,2,11 12,3.4484699464455026,0,0,2,0,0,0,0,0,0,0,0
+https://github.com/pytorch/pytorch/pull/144679,K,aten,144679,softmax,after_new,1,1,1,1,1,2,11 12,2,11 12,5,4 7 8 9 10,2,11 12,3.448995886094584,0,0,2,0,0,0,0,0,0,0,0
+https://github.com/pytorch/pytorch/pull/144679,K,aten,144679,softmax,self,1,1,1,1,1,2,11 12,2,11 12,5,4 7 8 9 10,2,11 12,3.449718386722687,0,0,2,0,0,0,0,0,0,0,0
+https://github.com/pytorch/pytorch/pull/144679,K,aten,144679,softmax,opposite,1,1,1,1,1,2,11 12,2,11 12,5,4 7 8 9 10,2,11 12,3.450885606610165,0,0,2,0,0,0,0,0,0,0,0
+https://github.com/pytorch/pytorch/pull/144679,K,aten,144679,softmax,balanced,1,1,1,1,1,2,11 12,2,11 12,5,4 7 8 9 10,2,11 12,3.449939474016398,0,0,2,0,0,0,0,0,0,0,0
+https://github.com/pytorch/pytorch/pull/43354,L,lanes,43354,repeat,original,1,1,1,1,1,3,5 7 13,3,5 7 13,12,1 2 3 4 6 8 10 11 12 14 15 16,3,5 7 13,25.472498984374997,0,0,3,0,0,0,0,0,0,0,0
+https://github.com/pytorch/pytorch/pull/43354,L,lanes,43354,repeat,two_old,1,1,1,1,1,3,5 7 13,3,5 7 13,12,1 2 3 4 6 8 10 11 12 14 15 16,3,5 7 13,25.138272762345675,0,0,3,0,0,0,0,0,0,0,0
+https://github.com/pytorch/pytorch/pull/43354,L,lanes,43354,repeat,two_new,1,1,1,1,1,3,5 7 13,3,5 7 13,12,1 2 3 4 6 8 10 11 12 14 15 16,3,5 7 13,25.205445544554454,0,0,3,0,0,0,0,0,0,0,0
+https://github.com/pytorch/pytorch/pull/43354,L,lanes,43354,repeat,pair,1,1,1,1,1,3,5 7 13,3,5 7 13,12,1 2 3 4 6 8 10 11 12 14 15 16,3,5 7 13,25.19306868811881,0,,,0,0,0,0,0,0,0,0
+https://github.com/pytorch/pytorch/pull/43354,L,lanes,43354,repeat,after_old,1,1,1,1,1,3,5 7 13,3,5 7 13,12,1 2 3 4 6 8 10 11 12 14 15 16,3,5 7 13,25.096058112684727,0,0,3,0,0,0,0,0,0,0,0
+https://github.com/pytorch/pytorch/pull/43354,L,lanes,43354,repeat,after_new,1,1,1,1,1,3,5 7 13,3,5 7 13,12,1 2 3 4 6 8 10 11 12 14 15 16,3,5 7 13,25.100985375615764,0,0,3,0,0,0,0,0,0,0,0
+https://github.com/pytorch/pytorch/pull/43354,L,lanes,43354,repeat,self,1,1,1,1,1,3,5 7 13,3,5 7 13,12,1 2 3 4 6 8 10 11 12 14 15 16,3,5 7 13,25.096058112684727,0,0,3,0,0,0,0,0,0,0,0
+https://github.com/pytorch/pytorch/pull/43354,L,lanes,43354,repeat,opposite,1,1,1,1,1,3,5 7 13,3,5 7 13,12,1 2 3 4 6 8 10 11 12 14 15 16,3,5 7 13,25.09359675184729,0,0,3,0,0,0,0,0,0,0,0
+https://github.com/pytorch/pytorch/pull/43354,L,lanes,43354,repeat,balanced,1,1,1,1,1,3,5 7 13,3,5 7 13,12,1 2 3 4 6 8 10 11 12 14 15 16,3,5 7 13,25.1257704608508,0,0,3,0,0,0,0,0,0,0,0
+https://github.com/pytorch/pytorch/pull/97090,L,lanes,97090,histc,original,1,1,1,1,1,4,4 6 8 13,4,4 6 8 13,9,1 3 5 7 9 10 11 12 14,4,4 6 8 13,1.2490887852782802,0,0,4,0,0,0,0,0,0,0,0
+https://github.com/pytorch/pytorch/pull/97090,L,lanes,97090,histc,two_old,1,1,1,1,1,4,4 6 8 13,4,4 6 8 13,9,1 3 5 7 9 10 11 12 14,4,4 6 8 13,1.2518426653930181,0,0,4,0,0,0,0,0,0,0,0
+https://github.com/pytorch/pytorch/pull/97090,L,lanes,97090,histc,two_new,1,1,1,1,1,4,4 6 8 13,4,4 6 8 13,9,1 3 5 7 9 10 11 12 14,4,4 6 8 13,1.2582619721542228,0,0,4,0,0,0,0,0,0,0,0
+https://github.com/pytorch/pytorch/pull/97090,L,lanes,97090,histc,pair,1,1,1,1,1,4,4 6 8 13,4,4 6 8 13,9,1 3 5 7 9 10 11 12 14,4,4 6 8 13,1.248774471507353,0,,,0,0,0,0,0,0,0,0
+https://github.com/pytorch/pytorch/pull/97090,L,lanes,97090,histc,after_old,1,1,1,1,1,4,4 6 8 13,4,4 6 8 13,9,1 3 5 7 9 10 11 12 14,4,4 6 8 13,1.2567237545843521,0,0,4,0,0,0,0,0,0,0,0
+https://github.com/pytorch/pytorch/pull/97090,L,lanes,97090,histc,after_new,1,1,1,1,1,4,4 6 8 13,4,4 6 8 13,9,1 3 5 7 9 10 11 12 14,4,4 6 8 13,1.2582619721542228,0,0,4,0,0,0,0,0,0,0,0
+https://github.com/pytorch/pytorch/pull/97090,L,lanes,97090,histc,self,1,1,1,1,1,4,4 6 8 13,4,4 6 8 13,9,1 3 5 7 9 10 11 12 14,4,4 6 8 13,1.2573529411764706,0,0,4,0,0,0,0,0,0,0,0
+https://github.com/pytorch/pytorch/pull/97090,L,lanes,97090,histc,opposite,1,1,1,1,1,4,4 6 8 13,4,4 6 8 13,9,1 3 5 7 9 10 11 12 14,4,4 6 8 13,1.2582619721542228,0,0,4,0,0,0,0,0,0,0,0
+https://github.com/pytorch/pytorch/pull/97090,L,lanes,97090,histc,balanced,1,1,1,1,1,4,4 6 8 13,4,4 6 8 13,9,1 3 5 7 9 10 11 12 14,4,4 6 8 13,1.2555147299233058,0,0,4,0,0,0,0,0,0,0,0
+https://github.com/pytorch/pytorch/pull/103314,L,lanes,103314,cumsum,original,1,1,1,1,1,0,,0,,13,4 5 6 7 8 9 10 11 12 13 14 15 16,0,,1.3121841727897188,0,0,0,0,0,0,0,0,0,0,0
+https://github.com/pytorch/pytorch/pull/103314,L,lanes,103314,cumsum,two_old,1,1,1,1,1,0,,0,,13,4 5 6 7 8 9 10 11 12 13 14 15 16,0,,1.3162055921126057,0,0,0,0,0,0,0,0,0,0,0
+https://github.com/pytorch/pytorch/pull/103314,L,lanes,103314,cumsum,two_new,1,1,1,1,1,0,,0,,12,5 6 7 8 9 10 11 12 13 14 15 16,0,,1.3154930105633804,0,0,0,0,0,0,1,0,0,0,0
+https://github.com/pytorch/pytorch/pull/103314,L,lanes,103314,cumsum,pair,1,1,1,1,1,0,,0,,12,5 6 7 8 9 10 11 12 13 14 15 16,0,,1.316647843141032,0,,,0,0,0,1,0,0,0,0
+https://github.com/pytorch/pytorch/pull/103314,L,lanes,103314,cumsum,after_old,1,1,1,1,1,0,,0,,13,4 5 6 7 8 9 10 11 12 13 14 15 16,0,,1.3169769282289905,0,0,0,0,0,0,0,0,0,0,0
+https://github.com/pytorch/pytorch/pull/103314,L,lanes,103314,cumsum,after_new,1,1,1,1,1,0,,0,,13,4 5 6 7 8 9 10 11 12 13 14 15 16,0,,1.318284477285553,0,0,0,0,0,0,0,0,0,0,0
+https://github.com/pytorch/pytorch/pull/103314,L,lanes,103314,cumsum,self,1,1,1,1,1,0,,0,,13,4 5 6 7 8 9 10 11 12 13 14 15 16,0,,1.3177201431997745,0,0,0,0,0,0,0,0,0,0,0
+https://github.com/pytorch/pytorch/pull/103314,L,lanes,103314,cumsum,opposite,1,1,1,1,1,0,,0,,13,4 5 6 7 8 9 10 11 12 13 14 15 16,0,,1.3175409440214327,0,0,0,0,0,0,0,0,0,0,0
+https://github.com/pytorch/pytorch/pull/103314,L,lanes,103314,cumsum,balanced,1,1,1,1,1,0,,0,,13,4 5 6 7 8 9 10 11 12 13 14 15 16,0,,1.3182844067437927,0,0,0,0,0,0,0,0,0,0,0
+https://github.com/pytorch/pytorch/pull/115013,L,lanes,115013,triangle,original,1,1,1,1,1,0,,0,,12,3 4 5 6 7 8 11 12 13 14 15 16,0,,3.7676418351979346,0,0,0,0,0,0,0,0,0,0,0
+https://github.com/pytorch/pytorch/pull/115013,L,lanes,115013,triangle,two_old,1,1,1,1,1,0,,0,,12,3 4 5 6 7 8 11 12 13 14 15 16,0,,3.7688355156026456,0,0,0,0,0,0,0,0,0,0,0
+https://github.com/pytorch/pytorch/pull/115013,L,lanes,115013,triangle,two_new,1,1,1,1,1,0,,0,,12,3 4 5 6 7 8 11 12 13 14 15 16,0,,3.7607203912757186,0,0,0,0,0,0,0,0,0,0,0
+https://github.com/pytorch/pytorch/pull/115013,L,lanes,115013,triangle,pair,1,1,1,1,1,0,,0,,12,3 4 5 6 7 8 11 12 13 14 15 16,0,,3.745315421244554,0,,,0,0,0,0,0,0,0,0
+https://github.com/pytorch/pytorch/pull/115013,L,lanes,115013,triangle,after_old,1,1,1,1,1,0,,0,,12,3 4 5 6 7 8 11 12 13 14 15 16,0,,3.747655630532173,0,0,0,0,0,0,0,0,0,0,0
+https://github.com/pytorch/pytorch/pull/115013,L,lanes,115013,triangle,after_new,1,1,1,1,1,0,,0,,12,3 4 5 6 7 8 11 12 13 14 15 16,0,,3.7581200191303425,0,0,0,0,0,0,0,0,0,0,0
+https://github.com/pytorch/pytorch/pull/115013,L,lanes,115013,triangle,self,1,1,1,1,1,0,,0,,12,3 4 5 6 7 8 11 12 13 14 15 16,0,,3.7564105906202236,0,0,0,0,0,0,0,0,0,0,0
+https://github.com/pytorch/pytorch/pull/115013,L,lanes,115013,triangle,opposite,1,1,1,1,1,0,,0,,12,3 4 5 6 7 8 11 12 13 14 15 16,0,,3.7519184450106158,0,0,0,0,0,0,0,0,0,0,0
+https://github.com/pytorch/pytorch/pull/115013,L,lanes,115013,triangle,balanced,1,1,1,1,1,0,,0,,12,3 4 5 6 7 8 11 12 13 14 15 16,0,,3.7445812924989386,0,0,0,0,0,0,0,0,0,0,0
+https://github.com/pytorch/pytorch/pull/125362,L,lanes,125362,depthwise,original,1,1,1,1,1,0,,0,,12,2 4 5 6 7 8 10 12 13 14 15 16,0,,1.8811367331913198,0,0,0,0,0,0,0,0,0,0,0
+https://github.com/pytorch/pytorch/pull/125362,L,lanes,125362,depthwise,two_old,1,1,1,1,1,0,,0,,12,2 4 5 6 7 8 10 12 13 14 15 16,0,,1.8812643711593624,0,0,0,0,0,0,0,0,0,0,0
+https://github.com/pytorch/pytorch/pull/125362,L,lanes,125362,depthwise,two_new,1,1,1,1,1,0,,0,,12,2 4 5 6 7 8 10 12 13 14 15 16,0,,1.8811391151627277,0,0,0,0,0,0,0,0,0,0,0
+https://github.com/pytorch/pytorch/pull/125362,L,lanes,125362,depthwise,pair,1,1,1,1,1,0,,0,,12,2 4 5 6 7 8 10 12 13 14 15 16,0,,1.8811837054002765,0,,,0,0,0,0,0,0,0,0
+https://github.com/pytorch/pytorch/pull/125362,L,lanes,125362,depthwise,after_old,1,1,1,1,1,0,,0,,12,2 4 5 6 7 8 10 12 13 14 15 16,0,,1.8812070104008665,0,0,0,0,0,0,0,0,0,0,0
+https://github.com/pytorch/pytorch/pull/125362,L,lanes,125362,depthwise,after_new,1,1,1,1,1,0,,0,,12,2 4 5 6 7 8 10 12 13 14 15 16,0,,1.881169914021482,0,0,0,0,0,0,0,0,0,0,0
+https://github.com/pytorch/pytorch/pull/125362,L,lanes,125362,depthwise,self,1,1,1,1,1,0,,0,,12,2 4 5 6 7 8 10 12 13 14 15 16,0,,1.8812742487654455,0,0,0,0,0,0,0,0,0,0,0
+https://github.com/pytorch/pytorch/pull/125362,L,lanes,125362,depthwise,opposite,1,1,1,1,1,0,,0,,12,2 4 5 6 7 8 10 12 13 14 15 16,0,,1.8811779185284458,0,0,0,0,0,0,0,0,0,0,0
+https://github.com/pytorch/pytorch/pull/125362,L,lanes,125362,depthwise,balanced,1,1,1,1,1,0,,0,,12,2 4 5 6 7 8 10 12 13 14 15 16,0,,1.881211192059585,0,0,0,0,0,0,0,0,0,0,0
+https://github.com/pytorch/pytorch/pull/151917,L,lanes,151917,gather,original,1,1,1,1,1,2,1 5,2,1 5,1,13,2,1 5,1.5827338129496402,0,0,2,0,0,0,0,0,0,0,0
+https://github.com/pytorch/pytorch/pull/151917,L,lanes,151917,gather,two_old,1,1,1,1,1,2,1 5,2,1 5,1,13,2,1 5,1.5636042402826857,0,0,2,0,0,0,0,0,0,0,0
+https://github.com/pytorch/pytorch/pull/151917,L,lanes,151917,gather,two_new,1,1,1,1,1,2,1 5,2,1 5,1,13,2,1 5,1.5689045936395762,0,0,2,0,0,0,0,0,0,0,0
+https://github.com/pytorch/pytorch/pull/151917,L,lanes,151917,gather,pair,1,1,1,1,1,2,1 5,2,1 5,1,13,2,1 5,1.56460171460177,0,,,0,0,0,0,0,0,0,0
+https://github.com/pytorch/pytorch/pull/151917,L,lanes,151917,gather,after_old,1,1,1,1,1,2,1 5,2,1 5,1,13,2,1 5,1.574955908289242,0,0,2,0,0,0,0,0,0,0,0
+https://github.com/pytorch/pytorch/pull/151917,L,lanes,151917,gather,after_new,1,1,1,1,1,2,1 5,2,1 5,1,13,2,1 5,1.5833333333333335,0,0,2,0,0,0,0,0,0,0,0
+https://github.com/pytorch/pytorch/pull/151917,L,lanes,151917,gather,self,1,1,1,1,1,2,1 5,2,1 5,1,13,2,1 5,1.5777385159010602,0,0,2,0,0,0,0,0,0,0,0
+https://github.com/pytorch/pytorch/pull/151917,L,lanes,151917,gather,opposite,1,1,1,1,1,2,1 5,2,1 5,1,13,2,1 5,1.575704138660644,0,0,2,0,0,0,0,0,0,0,0
+https://github.com/pytorch/pytorch/pull/151917,L,lanes,151917,gather,balanced,1,1,1,1,1,2,1 5,2,1 5,1,13,2,1 5,1.5743544356634018,0,0,2,0,0,0,0,0,0,0,0
+https://github.com/pytorch/pytorch/pull/152380,L,lanes,152380,select,original,1,1,1,1,1,0,,0,,2,7 13,0,,2.7427336239834994,0,0,0,0,0,0,0,0,0,0,0
+https://github.com/pytorch/pytorch/pull/152380,L,lanes,152380,select,two_old,1,1,1,1,1,0,,0,,2,7 13,0,,2.7402907480130763,0,0,0,0,0,0,0,0,0,0,0
+https://github.com/pytorch/pytorch/pull/152380,L,lanes,152380,select,two_new,1,1,1,1,1,0,,0,,2,7 13,0,,2.741616343582336,0,0,0,0,0,0,0,0,0,0,0
+https://github.com/pytorch/pytorch/pull/152380,L,lanes,152380,select,pair,1,1,1,1,1,0,,0,,2,7 13,0,,2.7421632431529797,0,,,0,0,0,0,0,0,0,0
+https://github.com/pytorch/pytorch/pull/152380,L,lanes,152380,select,after_old,1,1,1,1,1,0,,0,,2,7 13,0,,2.7411301093710696,0,0,0,0,0,0,0,0,0,0,0
+https://github.com/pytorch/pytorch/pull/152380,L,lanes,152380,select,after_new,1,1,1,1,1,0,,0,,2,7 13,0,,2.7425672837075616,0,0,0,0,0,0,0,0,0,0,0
+https://github.com/pytorch/pytorch/pull/152380,L,lanes,152380,select,self,1,1,1,1,1,0,,0,,2,7 13,0,,2.741890050466298,0,0,0,0,0,0,0,0,0,0,0
+https://github.com/pytorch/pytorch/pull/152380,L,lanes,152380,select,opposite,1,1,1,1,1,0,,0,,2,7 13,0,,2.741622020124043,0,0,0,0,0,0,0,0,0,0,0
+https://github.com/pytorch/pytorch/pull/152380,L,lanes,152380,select,balanced,1,1,1,1,1,0,,0,,2,7 13,0,,2.7415942814915097,0,0,0,0,0,0,0,0,0,0,0
+https://github.com/InternLM/lmdeploy/pull/3356,M,lm,3356,expert,original,1,1,1,1,1,0,,0,,16,1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16,0,,8.775568204012785,0,0,0,0,0,0,0,0,0,0,0
+https://github.com/InternLM/lmdeploy/pull/3356,M,lm,3356,expert,two_old,1,1,1,1,1,0,,0,,16,1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16,0,,8.60028327426729,0,0,0,0,0,0,0,0,0,0,0
+https://github.com/InternLM/lmdeploy/pull/3356,M,lm,3356,expert,two_new,1,1,1,1,1,0,,0,,16,1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16,0,,8.593990426144096,0,0,0,0,0,0,0,0,0,0,0
+https://github.com/InternLM/lmdeploy/pull/3356,M,lm,3356,expert,pair,1,1,1,1,1,0,,0,,16,1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16,0,,8.58538308151792,0,,,0,0,0,0,0,0,0,0
+https://github.com/InternLM/lmdeploy/pull/3356,M,lm,3356,expert,after_old,1,1,1,1,1,0,,0,,16,1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16,0,,8.590395956708951,0,0,0,0,0,0,0,0,0,0,0
+https://github.com/InternLM/lmdeploy/pull/3356,M,lm,3356,expert,after_new,1,1,1,1,1,0,,0,,16,1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16,0,,8.629110604919935,0,0,0,0,0,0,0,0,0,0,0
+https://github.com/InternLM/lmdeploy/pull/3356,M,lm,3356,expert,self,1,1,1,1,1,0,,0,,16,1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16,0,,8.618613841908072,0,0,0,0,0,0,0,0,0,0,0
+https://github.com/InternLM/lmdeploy/pull/3356,M,lm,3356,expert,opposite,1,1,1,1,1,0,,0,,16,1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16,0,,8.606510367723356,0,0,0,0,0,0,0,0,0,0,0
+https://github.com/InternLM/lmdeploy/pull/3356,M,lm,3356,expert,balanced,1,1,1,1,1,0,,0,,16,1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16,0,,8.60609244360658,0,0,0,0,0,0,0,0,0,0,0
+https://github.com/InternLM/lmdeploy/pull/3465,M,lm,3465,prefill,original,1,1,0,0,0,4,1 2 3 7,4,1 2 3 7,0,,4,1 2 3 7,1.017099298543242,0,0,4,0,0,0,0,0,0,0,0
+https://github.com/InternLM/lmdeploy/pull/3465,M,lm,3465,prefill,two_old,1,1,0,0,0,4,1 2 3 7,4,1 2 3 7,0,,4,1 2 3 7,1.0197162335660888,0,0,4,0,0,0,0,0,0,0,0
+https://github.com/InternLM/lmdeploy/pull/3465,M,lm,3465,prefill,two_new,1,1,0,0,0,4,1 2 3 7,4,1 2 3 7,0,,4,1 2 3 7,1.0187832096670222,0,0,4,0,0,0,0,0,0,0,0
+https://github.com/InternLM/lmdeploy/pull/3465,M,lm,3465,prefill,pair,1,1,0,0,0,4,1 2 3 7,4,1 2 3 7,0,,4,1 2 3 7,1.0191807019852572,0,,,0,0,0,0,0,0,0,0
+https://github.com/InternLM/lmdeploy/pull/3465,M,lm,3465,prefill,after_old,1,1,0,0,0,4,1 2 3 7,4,1 2 3 7,0,,4,1 2 3 7,1.0168381504343182,0,0,4,0,0,0,0,0,0,0,0
+https://github.com/InternLM/lmdeploy/pull/3465,M,lm,3465,prefill,after_new,1,1,0,0,0,4,1 2 3 7,4,1 2 3 7,0,,4,1 2 3 7,1.0177939807635668,0,0,4,0,0,0,0,0,0,0,0
+https://github.com/InternLM/lmdeploy/pull/3465,M,lm,3465,prefill,self,1,1,0,0,0,4,1 2 3 7,4,1 2 3 7,0,,4,1 2 3 7,1.0177157010472466,0,0,4,0,0,0,0,0,0,0,0
+https://github.com/InternLM/lmdeploy/pull/3465,M,lm,3465,prefill,opposite,1,1,0,0,0,4,1 2 3 7,4,1 2 3 7,0,,4,1 2 3 7,1.017173248280249,0,0,4,0,0,0,0,0,0,0,0
+https://github.com/InternLM/lmdeploy/pull/3465,M,lm,3465,prefill,balanced,1,1,0,0,0,4,1 2 3 7,4,1 2 3 7,0,,4,1 2 3 7,1.0179194566411471,0,0,4,0,0,0,0,0,0,0,0
+https://github.com/InternLM/lmdeploy/pull/3510,M,lm,3510,decode,original,1,1,1,1,1,0,,0,,9,5 6 7 8 9 10 11 12 13,0,,8.764663709413167,0,0,0,0,0,0,0,0,0,0,0
+https://github.com/InternLM/lmdeploy/pull/3510,M,lm,3510,decode,two_old,1,1,1,1,1,0,,0,,9,5 6 7 8 9 10 11 12 13,0,,8.765708646406042,0,0,0,0,0,0,0,0,0,0,0
+https://github.com/InternLM/lmdeploy/pull/3510,M,lm,3510,decode,two_new,1,1,1,1,1,0,,0,,9,5 6 7 8 9 10 11 12 13,0,,8.757138635739791,0,0,0,0,0,0,0,0,0,0,0
+https://github.com/InternLM/lmdeploy/pull/3510,M,lm,3510,decode,pair,1,1,1,1,1,0,,0,,9,5 6 7 8 9 10 11 12 13,0,,8.74182630479535,0,,,0,0,0,0,0,0,0,0
+https://github.com/InternLM/lmdeploy/pull/3510,M,lm,3510,decode,after_old,1,1,1,1,1,0,,0,,9,5 6 7 8 9 10 11 12 13,0,,8.731961857776431,0,0,0,0,0,0,0,0,0,0,0
+https://github.com/InternLM/lmdeploy/pull/3510,M,lm,3510,decode,after_new,1,1,1,1,1,0,,0,,9,5 6 7 8 9 10 11 12 13,0,,8.742787687445361,0,0,0,0,0,0,0,0,0,0,0
+https://github.com/InternLM/lmdeploy/pull/3510,M,lm,3510,decode,self,1,1,1,1,1,0,,0,,9,5 6 7 8 9 10 11 12 13,0,,8.740426236192866,0,0,0,0,0,0,0,0,0,0,0
+https://github.com/InternLM/lmdeploy/pull/3510,M,lm,3510,decode,opposite,1,1,1,1,1,0,,0,,9,5 6 7 8 9 10 11 12 13,0,,8.714286122881377,0,0,0,0,0,0,0,0,0,0,0
+https://github.com/InternLM/lmdeploy/pull/3510,M,lm,3510,decode,balanced,1,1,1,1,1,0,,0,,9,5 6 7 8 9 10 11 12 13,0,,8.727349847837935,0,0,0,0,0,0,0,0,0,0,0
+https://github.com/InternLM/lmdeploy/pull/3814,M,lm,3814,rms,original,1,1,0,0,0,0,,0,,2,15 16,0,,0.9903225806451613,0,0,0,0,0,0,0,0,0,0,0
+https://github.com/InternLM/lmdeploy/pull/3814,M,lm,3814,rms,two_old,1,1,0,0,0,0,,0,,2,15 16,0,,0.9628378378378377,0,0,0,0,0,0,0,0,0,0,0
+https://github.com/InternLM/lmdeploy/pull/3814,M,lm,3814,rms,two_new,1,1,0,0,0,0,,0,,2,15 16,0,,0.9595959595959594,0,0,0,0,0,0,0,0,0,0,0
+https://github.com/InternLM/lmdeploy/pull/3814,M,lm,3814,rms,pair,1,1,0,0,0,0,,0,,2,15 16,0,,0.9625850340136054,0,,,0,0,0,0,0,0,0,0
+https://github.com/InternLM/lmdeploy/pull/3814,M,lm,3814,rms,after_old,1,1,0,0,0,0,,0,,2,15 16,0,,0.9591836734693877,0,0,0,0,0,0,0,0,0,0,0
+https://github.com/InternLM/lmdeploy/pull/3814,M,lm,3814,rms,after_new,1,1,0,0,0,0,,0,,2,15 16,0,,0.9530201342281878,0,0,0,0,0,0,0,0,0,0,0
+https://github.com/InternLM/lmdeploy/pull/3814,M,lm,3814,rms,self,1,1,0,0,0,0,,0,,2,15 16,0,,0.9577464788732396,0,0,0,0,0,0,0,0,0,0,0
+https://github.com/InternLM/lmdeploy/pull/3814,M,lm,3814,rms,opposite,1,1,0,0,0,0,,0,,2,15 16,0,,0.9530201342281878,0,0,0,0,0,0,0,0,0,0,0
+https://github.com/InternLM/lmdeploy/pull/3814,M,lm,3814,rms,balanced,1,1,0,0,0,0,,0,,2,15 16,0,,0.9657534246575343,0,0,0,0,0,0,0,0,0,0,0
+https://github.com/InternLM/lmdeploy/pull/4056,M,lm,4056,sample,original,1,1,1,1,1,0,,0,,12,1 2 4 8 9 10 11 12 13 14 15 16,0,,13.953412818255686,0,0,0,0,0,0,0,0,0,0,0
+https://github.com/InternLM/lmdeploy/pull/4056,M,lm,4056,sample,two_old,1,1,1,1,1,0,,0,,12,1 2 4 8 9 10 11 12 13 14 15 16,0,,14.086338903221957,0,0,0,0,0,0,0,0,0,0,0
+https://github.com/InternLM/lmdeploy/pull/4056,M,lm,4056,sample,two_new,1,1,1,1,1,0,,0,,12,1 2 4 8 9 10 11 12 13 14 15 16,0,,14.196252142924896,0,0,0,0,0,0,0,0,0,0,0
+https://github.com/InternLM/lmdeploy/pull/4056,M,lm,4056,sample,pair,1,1,1,1,1,0,,0,,12,1 2 4 8 9 10 11 12 13 14 15 16,0,,14.210817267205341,0,,,0,0,0,0,0,0,0,0
+https://github.com/InternLM/lmdeploy/pull/4056,M,lm,4056,sample,after_old,1,1,1,1,1,0,,0,,12,1 2 4 8 9 10 11 12 13 14 15 16,0,,14.210584454609442,0,0,0,0,0,0,0,0,0,0,0
+https://github.com/InternLM/lmdeploy/pull/4056,M,lm,4056,sample,after_new,1,1,1,1,1,0,,0,,12,1 2 4 8 9 10 11 12 13 14 15 16,0,,14.209482676732453,0,0,0,0,0,0,0,0,0,0,0
+https://github.com/InternLM/lmdeploy/pull/4056,M,lm,4056,sample,self,1,1,1,1,1,0,,0,,12,1 2 4 8 9 10 11 12 13 14 15 16,0,,14.209713272961963,0,0,0,0,0,0,0,0,0,0,0
+https://github.com/InternLM/lmdeploy/pull/4056,M,lm,4056,sample,opposite,1,1,1,1,1,0,,0,,12,1 2 4 8 9 10 11 12 13 14 15 16,0,,14.198456732306255,0,0,0,0,0,0,0,0,0,0,0
+https://github.com/InternLM/lmdeploy/pull/4056,M,lm,4056,sample,balanced,1,1,1,1,1,0,,0,,12,1 2 4 8 9 10 11 12 13 14 15 16,0,,14.136437959992499,0,0,0,0,0,0,0,0,0,0,0
+https://github.com/InternLM/lmdeploy/pull/4140,M,lm,4140,fill,original,1,1,1,1,1,0,,0,,12,3 4 5 6 7 8 9 10 11 14 15 16,0,,1.6769944724537922,0,0,0,0,0,0,0,0,0,0,0
+https://github.com/InternLM/lmdeploy/pull/4140,M,lm,4140,fill,two_old,1,1,1,1,1,0,,0,,12,3 4 5 6 7 8 9 10 11 14 15 16,0,,1.7268331807304298,0,0,0,0,0,0,0,0,0,0,0
+https://github.com/InternLM/lmdeploy/pull/4140,M,lm,4140,fill,two_new,1,1,1,1,1,0,,0,,12,3 4 5 6 7 8 9 10 11 14 15 16,0,,1.7054139703071762,0,0,0,0,0,0,0,0,0,0,0
+https://github.com/InternLM/lmdeploy/pull/4140,M,lm,4140,fill,pair,1,1,1,1,1,0,,0,,12,3 4 5 6 7 8 9 10 11 14 15 16,0,,1.7112341700760028,0,,,0,0,0,0,0,0,0,0
+https://github.com/InternLM/lmdeploy/pull/4140,M,lm,4140,fill,after_old,1,1,1,1,1,0,,0,,12,3 4 5 6 7 8 9 10 11 14 15 16,0,,1.711093400837989,0,0,0,0,0,0,0,0,0,0,0
+https://github.com/InternLM/lmdeploy/pull/4140,M,lm,4140,fill,after_new,1,1,1,1,1,0,,0,,12,3 4 5 6 7 8 9 10 11 14 15 16,0,,1.7299679169162638,0,0,0,0,0,0,0,0,0,0,0
+https://github.com/InternLM/lmdeploy/pull/4140,M,lm,4140,fill,self,1,1,1,1,1,0,,0,,12,3 4 5 6 7 8 9 10 11 14 15 16,0,,1.7309237082869626,0,0,0,0,0,0,0,0,0,0,0
+https://github.com/InternLM/lmdeploy/pull/4140,M,lm,4140,fill,opposite,1,1,1,1,1,0,,0,,12,3 4 5 6 7 8 9 10 11 14 15 16,0,,1.7170110116004818,0,0,0,0,0,0,0,0,0,0,0
+https://github.com/InternLM/lmdeploy/pull/4140,M,lm,4140,fill,balanced,1,1,1,1,1,0,,0,,12,3 4 5 6 7 8 9 10 11 14 15 16,0,,1.7195703863258347,0,0,0,0,0,0,0,0,0,0,0
+https://github.com/InternLM/lmdeploy/pull/4153,M,lm,4153,rms,original,1,1,1,1,1,1,15,1,15,3,13 14 16,1,15,2.092526778943882,0,0,1,0,0,0,0,0,0,0,0
+https://github.com/InternLM/lmdeploy/pull/4153,M,lm,4153,rms,two_old,1,1,1,1,1,1,15,1,15,3,13 14 16,1,15,2.1084229390681,0,0,1,0,0,0,0,0,0,0,0
+https://github.com/InternLM/lmdeploy/pull/4153,M,lm,4153,rms,two_new,1,1,1,1,1,1,15,1,15,3,13 14 16,1,15,2.1069518686789253,0,0,1,0,0,0,0,0,0,0,0
+https://github.com/InternLM/lmdeploy/pull/4153,M,lm,4153,rms,pair,1,1,1,1,1,1,15,0,,3,13 14 16,0,,2.112410103203971,0,,,0,1,0,0,0,0,0,1
+https://github.com/InternLM/lmdeploy/pull/4153,M,lm,4153,rms,after_old,1,1,1,1,1,1,15,1,15,3,13 14 16,1,15,2.108325872873769,0,0,1,0,0,0,0,0,0,0,0
+https://github.com/InternLM/lmdeploy/pull/4153,M,lm,4153,rms,after_new,1,1,1,1,1,1,15,1,15,3,13 14 16,1,15,2.103942596326165,0,0,1,0,0,0,0,0,0,0,0
+https://github.com/InternLM/lmdeploy/pull/4153,M,lm,4153,rms,self,1,1,1,1,1,1,15,1,15,3,13 14 16,1,15,2.1084229390681,0,0,1,0,0,0,0,0,0,0,0
+https://github.com/InternLM/lmdeploy/pull/4153,M,lm,4153,rms,opposite,1,1,1,1,1,1,15,1,15,3,13 14 16,1,15,2.1112107623318384,0,0,1,0,0,0,0,0,0,0,0
+https://github.com/InternLM/lmdeploy/pull/4153,M,lm,4153,rms,balanced,1,1,1,1,1,1,15,1,15,3,13 14 16,1,15,2.1094661142889186,0,0,1,0,0,0,0,0,0,0,0
+https://github.com/InternLM/lmdeploy/pull/4529,M,lm,4529,expert,original,1,1,1,1,1,1,1,1,1,6,11 12 13 14 15 16,1,1,3.1230366492146597,0,0,1,0,0,0,0,0,0,0,0
+https://github.com/InternLM/lmdeploy/pull/4529,M,lm,4529,expert,two_old,1,1,1,1,1,1,1,1,1,8,9 10 11 12 13 14 15 16,1,1,3.154255489645819,0,0,1,0,0,2,0,0,0,0,0
+https://github.com/InternLM/lmdeploy/pull/4529,M,lm,4529,expert,two_new,1,1,1,1,1,1,1,1,1,8,9 10 11 12 13 14 15 16,1,1,3.160826683536239,0,0,1,0,0,2,0,0,0,0,0
+https://github.com/InternLM/lmdeploy/pull/4529,M,lm,4529,expert,pair,1,1,1,1,1,1,1,1,1,8,9 10 11 12 13 14 15 16,1,1,3.153983941360788,0,,,0,0,2,0,0,0,0,0
+https://github.com/InternLM/lmdeploy/pull/4529,M,lm,4529,expert,after_old,1,1,1,1,1,1,1,1,1,8,9 10 11 12 13 14 15 16,1,1,3.1537101921378095,0,0,1,0,0,2,0,0,0,0,0
+https://github.com/InternLM/lmdeploy/pull/4529,M,lm,4529,expert,after_new,1,1,1,1,1,1,1,1,1,8,9 10 11 12 13 14 15 16,1,1,3.1816547094664656,0,0,1,0,0,2,0,0,0,0,0
+https://github.com/InternLM/lmdeploy/pull/4529,M,lm,4529,expert,self,1,1,1,1,1,1,1,1,1,8,9 10 11 12 13 14 15 16,1,1,3.1687613938723462,0,0,1,0,0,2,0,0,0,0,0
+https://github.com/InternLM/lmdeploy/pull/4529,M,lm,4529,expert,opposite,1,1,1,1,1,1,1,1,1,8,9 10 11 12 13 14 15 16,1,1,3.1575649899283795,0,0,1,0,0,2,0,0,0,0,0
+https://github.com/InternLM/lmdeploy/pull/4529,M,lm,4529,expert,balanced,1,1,1,1,1,1,1,1,1,8,9 10 11 12 13 14 15 16,1,1,3.1700044364708497,0,0,1,0,0,2,0,0,0,0,0
+https://github.com/ggml-org/llama.cpp/pull/10441,I,ggml,10441,argmax,original,1,1,1,1,1,0,,0,,13,2 4 6 7 8 9 10 11 12 13 14 15 16,0,,2.0289256198347108,0,0,0,0,0,0,0,0,0,0,0
+https://github.com/ggml-org/llama.cpp/pull/10441,I,ggml,10441,argmax,two_old,1,1,1,1,1,0,,0,,13,2 4 6 7 8 9 10 11 12 13 14 15 16,0,,1.9880951140873016,0,0,0,0,0,0,0,0,0,0,0
+https://github.com/ggml-org/llama.cpp/pull/10441,I,ggml,10441,argmax,two_new,1,1,1,1,1,0,,0,,13,2 4 6 7 8 9 10 11 12 13 14 15 16,0,,1.976284708498024,0,0,0,0,0,0,0,0,0,0,0
+https://github.com/ggml-org/llama.cpp/pull/10441,I,ggml,10441,argmax,pair,1,1,1,1,1,0,,0,,13,2 4 6 7 8 9 10 11 12 13 14 15 16,0,,2.0242916244939275,0,,,0,0,0,0,0,0,0,0
+https://github.com/ggml-org/llama.cpp/pull/10441,I,ggml,10441,argmax,after_old,1,1,1,1,1,0,,0,,13,2 4 6 7 8 9 10 11 12 13 14 15 16,0,,1.9283018867924526,0,0,0,0,0,0,0,0,0,0,0
+https://github.com/ggml-org/llama.cpp/pull/10441,I,ggml,10441,argmax,after_new,1,1,1,1,1,0,,0,,13,2 4 6 7 8 9 10 11 12 13 14 15 16,0,,1.9396226415094338,0,0,0,0,0,0,0,0,0,0,0
+https://github.com/ggml-org/llama.cpp/pull/10441,I,ggml,10441,argmax,self,1,1,1,1,1,0,,0,,13,2 4 6 7 8 9 10 11 12 13 14 15 16,0,,1.9503816793893132,0,0,0,0,0,0,0,0,0,0,0
+https://github.com/ggml-org/llama.cpp/pull/10441,I,ggml,10441,argmax,opposite,1,1,1,1,1,0,,0,,13,2 4 6 7 8 9 10 11 12 13 14 15 16,0,,1.901140803231939,0,0,0,0,0,0,0,0,0,0,0
+https://github.com/ggml-org/llama.cpp/pull/10441,I,ggml,10441,argmax,balanced,1,1,1,1,1,0,,0,,13,2 4 6 7 8 9 10 11 12 13 14 15 16,0,,1.9319471290170134,0,0,0,0,0,0,0,0,0,0,0
+https://github.com/ggml-org/llama.cpp/pull/15132,I,ggml,15132,sumrows,original,1,1,1,1,1,0,,0,,12,5 6 7 8 9 10 11 12 13 14 15 16,0,,9.993197385204082,0,0,0,0,0,0,0,0,0,0,0
+https://github.com/ggml-org/llama.cpp/pull/15132,I,ggml,15132,sumrows,two_old,1,1,1,1,1,0,,0,,12,5 6 7 8 9 10 11 12 13 14 15 16,0,,10.304964539007093,0,0,0,0,0,0,0,0,0,0,0
+https://github.com/ggml-org/llama.cpp/pull/15132,I,ggml,15132,sumrows,two_new,1,1,1,1,1,0,,0,,12,5 6 7 8 9 10 11 12 13 14 15 16,0,,9.965870733788396,0,0,0,0,0,0,0,0,0,0,0
+https://github.com/ggml-org/llama.cpp/pull/15132,I,ggml,15132,sumrows,pair,1,1,1,1,1,0,,0,,12,5 6 7 8 9 10 11 12 13 14 15 16,0,,10.419354950716844,0,,,0,0,0,0,0,0,0,0
+https://github.com/ggml-org/llama.cpp/pull/15132,I,ggml,15132,sumrows,after_old,1,1,1,1,1,0,,0,,12,5 6 7 8 9 10 11 12 13 14 15 16,0,,10.430107638888888,0,0,0,0,0,0,0,0,0,0,0
+https://github.com/ggml-org/llama.cpp/pull/15132,I,ggml,15132,sumrows,after_new,1,1,1,1,1,0,,0,,12,5 6 7 8 9 10 11 12 13 14 15 16,0,,10.478417491007194,0,0,0,0,0,0,0,0,0,0,0
+https://github.com/ggml-org/llama.cpp/pull/15132,I,ggml,15132,sumrows,self,1,1,1,1,1,0,,0,,12,5 6 7 8 9 10 11 12 13 14 15 16,0,,10.454873420577616,0,0,0,0,0,0,0,0,0,0,0
+https://github.com/ggml-org/llama.cpp/pull/15132,I,ggml,15132,sumrows,opposite,1,1,1,1,1,0,,0,,12,5 6 7 8 9 10 11 12 13 14 15 16,0,,10.426523409498207,0,0,0,0,0,0,0,0,0,0,0
+https://github.com/ggml-org/llama.cpp/pull/15132,I,ggml,15132,sumrows,balanced,1,1,1,1,1,0,,0,,12,5 6 7 8 9 10 11 12 13 14 15 16,0,,10.499095784358046,0,0,0,0,0,0,0,0,0,0,0
+https://github.com/ggml-org/llama.cpp/pull/15715,I,ggml,15715,norm,original,1,1,1,1,1,1,3,1,3,7,2 5 6 7 8 12 16,1,3,1.1240694789081886,0,0,1,0,0,0,0,0,0,0,0
+https://github.com/ggml-org/llama.cpp/pull/15715,I,ggml,15715,norm,two_old,1,1,1,1,1,1,3,1,3,8,2 5 6 7 8 10 12 16,1,3,1.1198044009779953,0,0,1,0,0,1,0,0,0,0,0
+https://github.com/ggml-org/llama.cpp/pull/15715,I,ggml,15715,norm,two_new,1,1,1,1,1,1,3,1,3,8,2 5 6 7 8 10 12 16,1,3,1.1170731707317074,0,0,1,0,0,1,0,0,0,0,0
+https://github.com/ggml-org/llama.cpp/pull/15715,I,ggml,15715,norm,pair,1,1,1,1,1,1,3,1,3,8,2 5 6 7 8 10 12 16,1,3,1.1200980392156863,0,,,0,0,1,0,0,0,0,0
+https://github.com/ggml-org/llama.cpp/pull/15715,I,ggml,15715,norm,after_old,1,1,1,1,1,1,3,1,3,8,2 5 6 7 8 10 12 16,1,3,1.1195121951219513,0,0,1,0,0,1,0,0,0,0,0
+https://github.com/ggml-org/llama.cpp/pull/15715,I,ggml,15715,norm,after_new,1,1,1,1,1,1,3,1,3,7,2 5 6 7 8 12 16,1,3,1.121359223300971,0,0,1,0,0,0,0,0,0,0,0
+https://github.com/ggml-org/llama.cpp/pull/15715,I,ggml,15715,norm,self,1,1,1,1,1,1,3,1,3,9,2 5 6 7 8 10 12 14 16,1,3,1.1146341463414635,0,0,1,0,0,2,0,0,0,0,0
+https://github.com/ggml-org/llama.cpp/pull/15715,I,ggml,15715,norm,opposite,1,1,1,1,1,1,3,1,3,7,2 5 6 7 8 12 16,1,3,1.121359223300971,0,0,1,0,0,0,0,0,0,0,0
+https://github.com/ggml-org/llama.cpp/pull/15715,I,ggml,15715,norm,balanced,1,1,1,1,1,1,3,1,3,9,2 5 6 7 8 10 12 14 16,1,3,1.120584652862363,0,0,1,0,0,2,0,0,0,0,0
+https://github.com/ggml-org/llama.cpp/pull/18343,I,ggml,18343,cumsum,original,1,1,0,0,0,0,,0,,0,,0,,0.9985243852918684,0,0,0,0,0,0,0,0,0,0,0
+https://github.com/ggml-org/llama.cpp/pull/18343,I,ggml,18343,cumsum,two_old,1,1,0,0,0,0,,0,,0,,0,,1.0009193722992553,0,0,0,0,0,0,0,0,0,0,0
+https://github.com/ggml-org/llama.cpp/pull/18343,I,ggml,18343,cumsum,two_new,1,1,0,0,0,0,,0,,0,,0,,1.0010786237403826,0,0,0,0,0,0,0,0,0,0,0
+https://github.com/ggml-org/llama.cpp/pull/18343,I,ggml,18343,cumsum,pair,1,1,0,0,0,0,,0,,0,,0,,1.0001598051898162,0,,,0,0,0,0,0,0,0,0
+https://github.com/ggml-org/llama.cpp/pull/18343,I,ggml,18343,cumsum,after_old,1,1,0,0,0,0,,0,,0,,0,,1.0012407940958132,0,0,0,0,0,0,0,0,0,0,0
+https://github.com/ggml-org/llama.cpp/pull/18343,I,ggml,18343,cumsum,after_new,1,1,0,0,0,0,,0,,0,,0,,1.0,0,0,0,0,0,0,0,0,0,0,0
+https://github.com/ggml-org/llama.cpp/pull/18343,I,ggml,18343,cumsum,self,1,1,0,0,0,0,,0,,0,,0,,0.9997205886738123,0,0,0,0,0,0,0,0,0,0,0
+https://github.com/ggml-org/llama.cpp/pull/18343,I,ggml,18343,cumsum,opposite,1,1,0,0,0,0,,0,,0,,0,,1.0012395537265708,0,0,0,0,0,0,0,0,0,0,0
+https://github.com/ggml-org/llama.cpp/pull/18343,I,ggml,18343,cumsum,balanced,1,1,0,0,0,0,,0,,0,,0,,1.000440568751587,0,0,0,0,0,0,0,0,0,0,0
+https://github.com/ggml-org/llama.cpp/pull/25929,I,ggml,25929,getrows,original,1,1,1,1,1,0,,0,,1,6,0,,2.4770491290983605,0,0,0,0,0,0,0,0,0,0,0
+https://github.com/ggml-org/llama.cpp/pull/25929,I,ggml,25929,getrows,two_old,1,1,1,1,1,0,,0,,2,6 8,0,,2.4449761263955345,0,0,0,0,0,1,0,0,0,0,0
+https://github.com/ggml-org/llama.cpp/pull/25929,I,ggml,25929,getrows,two_new,1,1,1,1,1,0,,0,,0,,0,,2.4796746199352326,0,0,0,0,0,0,1,0,0,0,0
+https://github.com/ggml-org/llama.cpp/pull/25929,I,ggml,25929,getrows,pair,1,1,1,1,1,0,,0,,1,8,0,,2.4453375982045014,0,,,0,0,1,1,0,0,0,0
+https://github.com/ggml-org/llama.cpp/pull/25929,I,ggml,25929,getrows,after_old,1,1,1,1,1,0,,0,,2,6 8,0,,2.4256652692520184,0,0,0,0,0,1,0,0,0,0,0
+https://github.com/ggml-org/llama.cpp/pull/25929,I,ggml,25929,getrows,after_new,1,1,1,1,1,0,,0,,1,6,0,,2.4191521085580794,0,0,0,0,0,0,0,0,0,0,0
+https://github.com/ggml-org/llama.cpp/pull/25929,I,ggml,25929,getrows,self,1,1,1,1,1,0,,0,,2,6 8,0,,2.4274447456624606,0,0,0,0,0,1,0,0,0,0,0
+https://github.com/ggml-org/llama.cpp/pull/25929,I,ggml,25929,getrows,opposite,1,1,1,1,1,0,,0,,2,6 8,0,,2.423137996391541,0,0,0,0,0,1,0,0,0,0,0
+https://github.com/ggml-org/llama.cpp/pull/25929,I,ggml,25929,getrows,balanced,1,1,1,1,1,0,,0,,2,6 8,0,,2.423046542028414,0,0,0,0,0,1,0,0,0,0,0
+https://github.com/ggml-org/llama.cpp/pull/28713,I,ggml,28713,top-k,original,1,1,1,1,1,3,14 15 16,3,14 15 16,2,5 9,3,14 15 16,1.3614080338638845,0,0,3,0,0,0,0,0,0,0,0
+https://github.com/ggml-org/llama.cpp/pull/28713,I,ggml,28713,top-k,two_old,1,1,1,1,1,3,14 15 16,3,14 15 16,2,5 9,3,14 15 16,1.3616697350365785,0,0,3,0,0,0,0,0,0,0,0
+https://github.com/ggml-org/llama.cpp/pull/28713,I,ggml,28713,top-k,two_new,1,1,1,1,1,3,14 15 16,3,14 15 16,2,5 9,3,14 15 16,1.3634528733149183,0,0,3,0,0,0,0,0,0,0,0
+https://github.com/ggml-org/llama.cpp/pull/28713,I,ggml,28713,top-k,pair,1,1,1,1,1,3,14 15 16,3,14 15 16,2,5 9,3,14 15 16,1.3618051637907131,0,,,0,0,0,0,0,0,0,0
+https://github.com/ggml-org/llama.cpp/pull/28713,I,ggml,28713,top-k,after_old,1,1,1,1,1,3,14 15 16,3,14 15 16,2,5 9,3,14 15 16,1.3595363744235145,0,0,3,0,0,0,0,0,0,0,0
+https://github.com/ggml-org/llama.cpp/pull/28713,I,ggml,28713,top-k,after_new,1,1,1,1,1,3,14 15 16,3,14 15 16,2,5 9,3,14 15 16,1.3644979246365576,0,0,3,0,0,0,0,0,0,0,0
+https://github.com/ggml-org/llama.cpp/pull/28713,I,ggml,28713,top-k,self,1,1,1,1,1,3,14 15 16,3,14 15 16,2,5 9,3,14 15 16,1.3608508217202864,0,0,3,0,0,0,0,0,0,0,0
+https://github.com/ggml-org/llama.cpp/pull/28713,I,ggml,28713,top-k,opposite,1,1,1,1,1,3,14 15 16,3,14 15 16,2,5 9,3,14 15 16,1.3599192806644202,0,0,3,0,0,0,0,0,0,0,0
+https://github.com/ggml-org/llama.cpp/pull/28713,I,ggml,28713,top-k,balanced,1,1,1,1,1,3,14 15 16,3,14 15 16,2,5 9,3,14 15 16,1.3599391965965666,0,0,3,0,0,0,0,0,0,0,0
+https://github.com/ggml-org/llama.cpp/pull/33137,I,ggml,33137,norm,original,1,1,0,0,0,0,,0,,2,8 10,0,,1.051470588235294,0,0,0,0,0,0,0,0,0,0,0
+https://github.com/ggml-org/llama.cpp/pull/33137,I,ggml,33137,norm,two_old,1,1,0,0,0,0,,0,,2,8 10,0,,1.0815602836879434,0,0,0,0,0,0,0,0,0,0,0
+https://github.com/ggml-org/llama.cpp/pull/33137,I,ggml,33137,norm,two_new,1,1,0,0,0,0,,0,,2,8 10,0,,1.0735294117647056,0,0,0,0,0,0,0,0,0,0,0
+https://github.com/ggml-org/llama.cpp/pull/33137,I,ggml,33137,norm,pair,1,1,0,0,0,0,,0,,2,8 10,0,,1.0930232558139534,0,,,0,0,0,0,0,0,0,0
+https://github.com/ggml-org/llama.cpp/pull/33137,I,ggml,33137,norm,after_old,1,1,0,0,0,0,,0,,2,8 10,0,,1.063973063973064,0,0,0,0,0,0,0,0,0,0,0
+https://github.com/ggml-org/llama.cpp/pull/33137,I,ggml,33137,norm,after_new,1,1,0,0,0,0,,0,,2,8 10,0,,1.095744680851064,0,0,0,0,0,0,0,0,0,0,0
+https://github.com/ggml-org/llama.cpp/pull/33137,I,ggml,33137,norm,self,1,1,0,0,0,0,,0,,2,8 10,0,,1.0536912751677854,0,0,0,0,0,0,0,0,0,0,0
+https://github.com/ggml-org/llama.cpp/pull/33137,I,ggml,33137,norm,opposite,1,1,0,0,0,0,,0,,2,8 10,0,,1.087719298245614,0,0,0,0,0,0,0,0,0,0,0
+https://github.com/ggml-org/llama.cpp/pull/33137,I,ggml,33137,norm,balanced,1,1,0,0,0,0,,0,,2,8 10,0,,1.0771929824561404,0,0,0,0,0,0,0,0,0,0,0
+https://github.com/microsoft/onnxruntime/pull/2624,J,ort,2624,expand,original,1,1,1,1,1,0,,0,,14,1 2 4 6 7 8 9 10 11 12 13 14 15 16,0,,2.0943394401922504,0,0,0,0,0,0,0,0,0,0,0
+https://github.com/microsoft/onnxruntime/pull/2624,J,ort,2624,expand,two_old,1,1,1,1,1,0,,0,,14,2 3 4 6 7 8 9 10 11 12 13 14 15 16,0,,2.089552297108209,0,0,0,0,0,1,1,0,0,0,0
+https://github.com/microsoft/onnxruntime/pull/2624,J,ort,2624,expand,two_new,1,1,1,1,1,0,,0,,14,2 3 4 6 7 8 9 10 11 12 13 14 15 16,0,,2.089552297108209,0,0,0,0,0,1,1,0,0,0,0
+https://github.com/microsoft/onnxruntime/pull/2624,J,ort,2624,expand,pair,1,1,1,1,1,0,,0,,14,2 3 4 6 7 8 9 10 11 12 13 14 15 16,0,,2.089552297108209,0,,,0,0,1,1,0,0,0,0
+https://github.com/microsoft/onnxruntime/pull/2624,J,ort,2624,expand,after_old,1,1,1,1,1,0,,0,,14,2 3 4 6 7 8 9 10 11 12 13 14 15 16,0,,2.0819366852886407,0,0,0,0,0,1,1,0,0,0,0
+https://github.com/microsoft/onnxruntime/pull/2624,J,ort,2624,expand,after_new,1,1,1,1,1,0,,0,,14,2 3 4 6 7 8 9 10 11 12 13 14 15 16,0,,2.0837989408752327,0,0,0,0,0,1,1,0,0,0,0
+https://github.com/microsoft/onnxruntime/pull/2624,J,ort,2624,expand,self,1,1,1,1,1,0,,0,,14,2 3 4 6 7 8 9 10 11 12 13 14 15 16,0,,2.0837989408752327,0,0,0,0,0,1,1,0,0,0,0
+https://github.com/microsoft/onnxruntime/pull/2624,J,ort,2624,expand,opposite,1,1,1,1,1,0,,0,,14,2 3 4 6 7 8 9 10 11 12 13 14 15 16,0,,2.0797775440501822,0,0,0,0,0,1,1,0,0,0,0
+https://github.com/microsoft/onnxruntime/pull/2624,J,ort,2624,expand,balanced,1,1,1,1,1,0,,0,,14,2 3 4 6 7 8 9 10 11 12 13 14 15 16,0,,2.0807800023212626,0,0,0,0,0,1,1,0,0,0,0
+https://github.com/microsoft/onnxruntime/pull/2626,J,ort,2626,resize,original,1,1,1,1,1,1,5,1,5,11,4 6 8 9 10 11 12 13 14 15 16,1,5,2.233746286462185,0,0,1,0,0,0,0,0,0,0,0
+https://github.com/microsoft/onnxruntime/pull/2626,J,ort,2626,resize,two_old,1,1,1,1,1,1,5,1,5,11,4 6 8 9 10 11 12 13 14 15 16,1,5,2.2430341158588485,0,0,1,0,0,0,0,0,0,0,0
+https://github.com/microsoft/onnxruntime/pull/2626,J,ort,2626,resize,two_new,1,1,1,1,1,1,5,1,5,11,4 6 8 9 10 11 12 13 14 15 16,1,5,2.246130139615429,0,0,1,0,0,0,0,0,0,0,0
+https://github.com/microsoft/onnxruntime/pull/2626,J,ort,2626,resize,pair,1,1,1,1,1,1,5,1,5,11,4 6 8 9 10 11 12 13 14 15 16,1,5,2.2430341158588485,0,,,0,0,0,0,0,0,0,0
+https://github.com/microsoft/onnxruntime/pull/2626,J,ort,2626,resize,after_old,1,1,1,1,1,1,5,1,5,11,4 6 8 9 10 11 12 13 14 15 16,1,5,2.2430341158588485,0,0,1,0,0,0,0,0,0,0,0
+https://github.com/microsoft/onnxruntime/pull/2626,J,ort,2626,resize,after_new,1,1,1,1,1,1,5,1,5,11,4 6 8 9 10 11 12 13 14 15 16,1,5,2.246130139615429,0,0,1,0,0,0,0,0,0,0,0
+https://github.com/microsoft/onnxruntime/pull/2626,J,ort,2626,resize,self,1,1,1,1,1,1,5,1,5,11,4 6 8 9 10 11 12 13 14 15 16,1,5,2.2531055900621118,0,0,1,0,0,0,0,0,0,0,0
+https://github.com/microsoft/onnxruntime/pull/2626,J,ort,2626,resize,opposite,1,1,1,1,1,1,5,1,5,11,4 6 8 9 10 11 12 13 14 15 16,1,5,2.246511470614754,0,0,1,0,0,0,0,0,0,0,0
+https://github.com/microsoft/onnxruntime/pull/2626,J,ort,2626,resize,balanced,1,1,1,1,1,1,5,1,5,11,4 6 8 9 10 11 12 13 14 15 16,1,5,2.251361837272329,0,0,1,0,0,0,0,0,0,0,0
+https://github.com/microsoft/onnxruntime/pull/2628,J,ort,2628,scatter_elements,original,1,1,1,1,0,0,,0,,6,1 2 5 7 8 13,0,,1.1104895590248933,0,0,0,0,0,0,0,0,0,0,0
+https://github.com/microsoft/onnxruntime/pull/2628,J,ort,2628,scatter_elements,two_old,1,1,1,0,0,0,,0,,4,3 5 7 8,0,,1.096264367816092,1,0,0,0,0,1,3,0,0,0,0
+https://github.com/microsoft/onnxruntime/pull/2628,J,ort,2628,scatter_elements,two_new,1,1,1,1,0,0,,0,,6,2 3 5 7 8 11,0,,1.1106321839080462,0,0,0,0,0,2,2,0,0,0,0
+https://github.com/microsoft/onnxruntime/pull/2628,J,ort,2628,scatter_elements,pair,1,1,1,0,0,0,,0,,7,1 2 3 5 7 8 11,0,,1.0974576314202698,1,,,0,0,2,1,0,0,0,0
+https://github.com/microsoft/onnxruntime/pull/2628,J,ort,2628,scatter_elements,after_old,1,1,1,0,0,0,,0,,4,3 5 7 8,0,,1.0995732574679944,1,0,0,0,0,1,3,0,0,0,0
+https://github.com/microsoft/onnxruntime/pull/2628,J,ort,2628,scatter_elements,after_new,1,1,1,1,1,0,,0,,6,1 2 3 5 7 8,0,,1.1031517683044516,0,0,0,0,0,1,1,0,0,0,0
+https://github.com/microsoft/onnxruntime/pull/2628,J,ort,2628,scatter_elements,self,1,1,1,0,0,0,,0,,5,1 3 5 7 8,0,,1.0998552776838244,1,0,0,0,0,1,2,0,0,0,0
+https://github.com/microsoft/onnxruntime/pull/2628,J,ort,2628,scatter_elements,opposite,1,1,1,1,1,0,,0,,5,2 3 5 7 8,0,,1.1025641025641026,0,0,0,0,0,1,2,0,0,0,0
+https://github.com/microsoft/onnxruntime/pull/2628,J,ort,2628,scatter_elements,balanced,1,1,1,1,1,0,,0,,6,1 2 3 5 7 8,0,,1.1012203853818112,0,0,0,0,0,1,1,0,0,0,0
+https://github.com/microsoft/onnxruntime/pull/3799,J,ort,3799,where,original,1,1,1,1,1,0,,0,,5,4 6 12 14 15,0,,2.0165402739490004,0,0,0,0,0,0,0,0,0,0,0
+https://github.com/microsoft/onnxruntime/pull/3799,J,ort,3799,where,two_old,1,1,1,1,1,0,,0,,7,1 4 8 9 11 12 15,0,,2.0068399881762993,0,0,0,0,0,4,2,0,0,0,0
+https://github.com/microsoft/onnxruntime/pull/3799,J,ort,3799,where,two_new,1,1,1,1,1,0,,0,,6,1 4 8 9 12 15,0,,2.009621885532176,0,0,0,0,0,3,2,0,0,0,0
+https://github.com/microsoft/onnxruntime/pull/3799,J,ort,3799,where,pair,1,1,1,1,1,0,,0,,6,1 4 8 9 12 15,0,,2.0075341392322716,0,,,0,0,3,2,0,0,0,0
+https://github.com/microsoft/onnxruntime/pull/3799,J,ort,3799,where,after_old,1,1,1,1,1,0,,0,,7,1 4 8 9 11 12 15,0,,2.008922357392709,0,0,0,0,0,4,2,0,0,0,0
+https://github.com/microsoft/onnxruntime/pull/3799,J,ort,3799,where,after_new,1,1,1,1,1,0,,0,,5,1 4 8 9 15,0,,2.011643749501552,0,0,0,0,0,3,3,0,0,0,0
+https://github.com/microsoft/onnxruntime/pull/3799,J,ort,3799,where,self,1,1,1,1,1,0,,0,,6,1 4 8 9 12 15,0,,2.008922357392709,0,0,0,0,0,3,2,0,0,0,0
+https://github.com/microsoft/onnxruntime/pull/3799,J,ort,3799,where,opposite,1,1,1,1,1,0,,0,,7,1 4 8 9 11 12 15,0,,2.011635973290382,0,0,0,0,0,4,2,0,0,0,0
+https://github.com/microsoft/onnxruntime/pull/3799,J,ort,3799,where,balanced,1,1,1,1,1,0,,0,,7,1 4 8 9 11 12 15,0,,2.0085763079821644,0,0,0,0,0,4,2,0,0,0,0
+https://github.com/microsoft/onnxruntime/pull/4012,J,ort,4012,onehot,original,1,1,1,1,1,2,2 3,2,2 3,4,5 13 14 15,1,2,3.6933798767778216,0,0,2,0,0,0,0,0,0,0,0
+https://github.com/microsoft/onnxruntime/pull/4012,J,ort,4012,onehot,two_old,1,1,1,1,1,2,2 3,1,2,4,5 13 14 15,0,,3.65992251399053,0,0,1,0,1,0,0,0,0,0,1
+https://github.com/microsoft/onnxruntime/pull/4012,J,ort,4012,onehot,two_new,1,1,1,1,1,2,2 3,2,2 3,4,5 13 14 15,0,,3.660198572393793,0,0,2,0,0,0,0,0,0,0,1
+https://github.com/microsoft/onnxruntime/pull/4012,J,ort,4012,onehot,pair,1,1,1,1,1,2,2 3,1,2,4,5 13 14 15,0,,3.6590714523448056,0,,,0,1,0,0,0,0,0,1
+https://github.com/microsoft/onnxruntime/pull/4012,J,ort,4012,onehot,after_old,1,1,1,1,1,2,2 3,1,2,4,5 13 14 15,0,,3.6582333791211035,0,0,1,0,1,0,0,0,0,0,1
+https://github.com/microsoft/onnxruntime/pull/4012,J,ort,4012,onehot,after_new,1,1,1,1,1,2,2 3,2,2 3,4,5 13 14 15,0,,3.663789346778953,0,0,2,0,0,0,0,0,0,0,1
+https://github.com/microsoft/onnxruntime/pull/4012,J,ort,4012,onehot,self,1,1,1,1,1,2,2 3,1,2,4,5 13 14 15,0,,3.6612069189278955,0,0,1,0,1,0,0,0,0,0,1
+https://github.com/microsoft/onnxruntime/pull/4012,J,ort,4012,onehot,opposite,1,1,1,1,1,2,2 3,2,2 3,4,5 13 14 15,0,,3.6576342204301073,0,0,2,0,0,0,0,0,0,0,1
+https://github.com/microsoft/onnxruntime/pull/4012,J,ort,4012,onehot,balanced,1,1,1,1,1,2,2 3,2,2 3,4,5 13 14 15,0,,3.662069001374851,0,0,2,0,0,0,0,0,0,0,1
+https://github.com/microsoft/onnxruntime/pull/4233,J,ort,4233,transpose,original,1,1,1,1,1,0,,0,,4,6 7 13 15,0,,1.363820358202908,0,0,0,0,0,0,0,0,0,0,0
+https://github.com/microsoft/onnxruntime/pull/4233,J,ort,4233,transpose,two_old,1,1,1,1,1,0,,0,,4,6 7 13 15,0,,1.3594507396001616,0,0,0,0,0,0,0,0,0,0,0
+https://github.com/microsoft/onnxruntime/pull/4233,J,ort,4233,transpose,two_new,1,1,1,1,1,0,,0,,4,6 7 13 15,0,,1.354929555962536,0,0,0,0,0,0,0,0,0,0,0
+https://github.com/microsoft/onnxruntime/pull/4233,J,ort,4233,transpose,pair,1,1,1,1,1,0,,0,,4,6 7 13 15,0,,1.3568548216122127,0,,,0,0,0,0,0,0,0,0
+https://github.com/microsoft/onnxruntime/pull/4233,J,ort,4233,transpose,after_old,1,1,1,1,1,0,,0,,4,6 7 13 15,0,,1.360695528718858,0,0,0,0,0,0,0,0,0,0,0
+https://github.com/microsoft/onnxruntime/pull/4233,J,ort,4233,transpose,after_new,1,1,1,1,1,0,,0,,4,6 7 13 15,0,,1.359564177259887,0,0,0,0,0,0,0,0,0,0,0
+https://github.com/microsoft/onnxruntime/pull/4233,J,ort,4233,transpose,self,1,1,1,1,1,0,,0,,4,6 7 13 15,0,,1.3589329193478794,0,0,0,0,0,0,0,0,0,0,0
+https://github.com/microsoft/onnxruntime/pull/4233,J,ort,4233,transpose,opposite,1,1,1,1,1,0,,0,,4,6 7 13 15,0,,1.3599677411218722,0,0,0,0,0,0,0,0,0,0,0
+https://github.com/microsoft/onnxruntime/pull/4233,J,ort,4233,transpose,balanced,1,1,1,1,1,0,,0,,4,6 7 13 15,0,,1.35975734782302,0,0,0,0,0,0,0,0,0,0,0
+https://github.com/microsoft/onnxruntime/pull/4753,J,ort,4753,slice,original,1,1,1,1,1,0,,0,,12,2 3 5 8 9 10 11 12 13 14 15 16,0,,11.655627903052496,0,0,0,0,0,0,0,0,0,0,0
+https://github.com/microsoft/onnxruntime/pull/4753,J,ort,4753,slice,two_old,1,1,1,1,1,0,,0,,12,2 3 5 8 9 10 11 12 13 14 15 16,0,,11.659405130819424,0,0,0,0,0,0,0,0,0,0,0
+https://github.com/microsoft/onnxruntime/pull/4753,J,ort,4753,slice,two_new,1,1,1,1,1,0,,0,,12,2 3 5 8 9 10 11 12 13 14 15 16,0,,11.65433132376107,0,0,0,0,0,0,0,0,0,0,0
+https://github.com/microsoft/onnxruntime/pull/4753,J,ort,4753,slice,pair,1,1,1,1,1,0,,0,,12,2 3 5 8 9 10 11 12 13 14 15 16,0,,11.655515909564373,0,,,0,0,0,0,0,0,0,0
+https://github.com/microsoft/onnxruntime/pull/4753,J,ort,4753,slice,after_old,1,1,1,1,1,0,,0,,12,2 3 5 8 9 10 11 12 13 14 15 16,0,,11.670591968367384,0,0,0,0,0,0,0,0,0,0,0
+https://github.com/microsoft/onnxruntime/pull/4753,J,ort,4753,slice,after_new,1,1,1,1,1,0,,0,,12,2 3 5 8 9 10 11 12 13 14 15 16,0,,11.645417043452241,0,0,0,0,0,0,0,0,0,0,0
+https://github.com/microsoft/onnxruntime/pull/4753,J,ort,4753,slice,self,1,1,1,1,1,0,,0,,12,2 3 5 8 9 10 11 12 13 14 15 16,0,,11.653439315964153,0,0,0,0,0,0,0,0,0,0,0
+https://github.com/microsoft/onnxruntime/pull/4753,J,ort,4753,slice,opposite,1,1,1,1,1,0,,0,,12,2 3 5 8 9 10 11 12 13 14 15 16,0,,11.657654823728057,0,0,0,0,0,0,0,0,0,0,0
+https://github.com/microsoft/onnxruntime/pull/4753,J,ort,4753,slice,balanced,1,1,1,1,1,0,,0,,12,2 3 5 8 9 10 11 12 13 14 15 16,0,,11.658431944864287,0,0,0,0,0,0,0,0,0,0,0
+https://github.com/microsoft/onnxruntime/pull/4989,J,ort,4989,gather_elements,original,1,1,1,1,1,1,2,1,2,13,4 5 6 7 8 9 10 11 12 13 14 15 16,1,2,2.992826399013038,0,0,1,0,0,0,0,0,0,0,0
+https://github.com/microsoft/onnxruntime/pull/4989,J,ort,4989,gather_elements,two_old,1,1,1,1,1,1,2,1,2,13,4 5 6 7 8 9 10 11 12 13 14 15 16,1,2,2.987359331386953,0,0,1,0,0,0,0,0,0,0,0
+https://github.com/microsoft/onnxruntime/pull/4989,J,ort,4989,gather_elements,two_new,1,1,1,1,1,1,2,1,2,13,4 5 6 7 8 9 10 11 12 13 14 15 16,1,2,2.9843303949503737,0,0,1,0,0,0,0,0,0,0,0
+https://github.com/microsoft/onnxruntime/pull/4989,J,ort,4989,gather_elements,pair,1,1,1,1,1,1,2,1,2,13,4 5 6 7 8 9 10 11 12 13 14 15 16,1,2,2.9878830182618277,0,,,0,0,0,0,0,0,0,0
+https://github.com/microsoft/onnxruntime/pull/4989,J,ort,4989,gather_elements,after_old,1,1,1,1,1,1,2,1,2,13,4 5 6 7 8 9 10 11 12 13 14 15 16,1,2,2.9978340251730162,0,0,1,0,0,0,0,0,0,0,0
+https://github.com/microsoft/onnxruntime/pull/4989,J,ort,4989,gather_elements,after_new,1,1,1,1,1,1,2,1,2,13,4 5 6 7 8 9 10 11 12 13 14 15 16,1,2,2.997167138872894,0,0,1,0,0,0,0,0,0,0,0
+https://github.com/microsoft/onnxruntime/pull/4989,J,ort,4989,gather_elements,self,1,1,1,1,1,1,2,1,2,13,4 5 6 7 8 9 10 11 12 13 14 15 16,1,2,2.9893163503676186,0,0,1,0,0,0,0,0,0,0,0
+https://github.com/microsoft/onnxruntime/pull/4989,J,ort,4989,gather_elements,opposite,1,1,1,1,1,1,2,1,2,13,4 5 6 7 8 9 10 11 12 13 14 15 16,1,2,3.004294895215308,0,0,1,0,0,0,0,0,0,0,0
+https://github.com/microsoft/onnxruntime/pull/4989,J,ort,4989,gather_elements,balanced,1,1,1,1,1,1,2,1,2,13,4 5 6 7 8 9 10 11 12 13 14 15 16,1,2,2.991829440497336,0,0,1,0,0,0,0,0,0,0,0
+https://github.com/microsoft/onnxruntime/pull/6376,J,ort,6376,tile,original,1,1,1,1,1,0,,0,,6,1 4 10 11 12 16,0,,22.73429941626409,0,0,0,0,0,0,0,0,0,0,0
+https://github.com/microsoft/onnxruntime/pull/6376,J,ort,6376,tile,two_old,1,1,1,1,1,0,,0,,6,1 4 10 11 12 16,0,,22.323855055292256,0,0,0,0,0,0,0,0,0,0,0
+https://github.com/microsoft/onnxruntime/pull/6376,J,ort,6376,tile,two_new,1,1,1,1,1,0,,0,,6,1 4 10 11 12 16,0,,22.336493384676146,0,0,0,0,0,0,0,0,0,0,0
+https://github.com/microsoft/onnxruntime/pull/6376,J,ort,6376,tile,pair,1,1,1,1,1,0,,0,,6,1 4 10 11 12 16,0,,22.321766117902207,0,,,0,0,0,0,0,0,0,0
+https://github.com/microsoft/onnxruntime/pull/6376,J,ort,6376,tile,after_old,1,1,1,1,1,0,,0,,6,1 4 10 11 12 16,0,,22.61958183087972,0,0,0,0,0,0,0,0,0,0,0
+https://github.com/microsoft/onnxruntime/pull/6376,J,ort,6376,tile,after_new,1,1,1,1,1,0,,0,,6,1 4 10 11 12 16,0,,22.535258239946828,0,0,0,0,0,0,0,0,0,0,0
+https://github.com/microsoft/onnxruntime/pull/6376,J,ort,6376,tile,self,1,1,1,1,1,0,,0,,6,1 4 10 11 12 16,0,,22.4976003,0,0,0,0,0,0,0,0,0,0,0
+https://github.com/microsoft/onnxruntime/pull/6376,J,ort,6376,tile,opposite,1,1,1,1,1,0,,0,,6,1 4 10 11 12 16,0,,22.629032560483875,0,0,0,0,0,0,0,0,0,0,0
+https://github.com/microsoft/onnxruntime/pull/6376,J,ort,6376,tile,balanced,1,1,1,1,1,0,,0,,6,1 4 10 11 12 16,0,,22.49085169279166,0,0,0,0,0,0,0,0,0,0,0
+https://github.com/microsoft/onnxruntime/pull/6561,J,ort,6561,tile,original,1,1,1,1,1,0,,0,,6,2 3 5 13 14 15,0,,17.583199781246662,0,0,0,0,0,0,0,0,0,0,0
+https://github.com/microsoft/onnxruntime/pull/6561,J,ort,6561,tile,two_old,1,1,1,1,1,0,,0,,6,2 3 5 13 14 15,0,,17.58492607840821,0,0,0,0,0,0,0,0,0,0,0
+https://github.com/microsoft/onnxruntime/pull/6561,J,ort,6561,tile,two_new,1,1,1,1,1,0,,0,,6,2 3 5 13 14 15,0,,17.555142049399677,0,0,0,0,0,0,0,0,0,0,0
+https://github.com/microsoft/onnxruntime/pull/6561,J,ort,6561,tile,pair,1,1,1,1,1,0,,0,,6,2 3 5 13 14 15,0,,17.54593887771254,0,,,0,0,0,0,0,0,0,0
+https://github.com/microsoft/onnxruntime/pull/6561,J,ort,6561,tile,after_old,1,1,1,1,1,0,,0,,6,2 3 5 13 14 15,0,,17.58845420158287,0,0,0,0,0,0,0,0,0,0,0
+https://github.com/microsoft/onnxruntime/pull/6561,J,ort,6561,tile,after_new,1,1,1,1,1,0,,0,,6,2 3 5 13 14 15,0,,17.516893746674647,0,0,0,0,0,0,0,0,0,0,0
+https://github.com/microsoft/onnxruntime/pull/6561,J,ort,6561,tile,self,1,1,1,1,1,0,,0,,6,2 3 5 13 14 15,0,,17.586673077161258,0,0,0,0,0,0,0,0,0,0,0
+https://github.com/microsoft/onnxruntime/pull/6561,J,ort,6561,tile,opposite,1,1,1,1,1,0,,0,,6,2 3 5 13 14 15,0,,17.518617528257977,0,0,0,0,0,0,0,0,0,0,0
+https://github.com/microsoft/onnxruntime/pull/6561,J,ort,6561,tile,balanced,1,1,1,1,1,0,,0,,6,2 3 5 13 14 15,0,,17.554197269551185,0,0,0,0,0,0,0,0,0,0,0
+https://github.com/microsoft/onnxruntime/pull/7592,J,ort,7592,upsample,original,1,1,1,1,1,0,,0,,16,1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16,0,,15.844460005326702,0,0,0,0,0,0,0,0,0,0,0
+https://github.com/microsoft/onnxruntime/pull/7592,J,ort,7592,upsample,two_old,1,1,1,1,1,0,,0,,16,1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16,0,,15.697119334153198,0,0,0,0,0,0,0,0,0,0,0
+https://github.com/microsoft/onnxruntime/pull/7592,J,ort,7592,upsample,two_new,1,1,1,1,1,0,,0,,16,1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16,0,,15.671830633802818,0,0,0,0,0,0,0,0,0,0,0
+https://github.com/microsoft/onnxruntime/pull/7592,J,ort,7592,upsample,pair,1,1,1,1,1,0,,0,,16,1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16,0,,15.671357758620688,0,,,0,0,0,0,0,0,0,0
+https://github.com/microsoft/onnxruntime/pull/7592,J,ort,7592,upsample,after_old,1,1,1,1,1,0,,0,,16,1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16,0,,15.69350264154093,0,0,0,0,0,0,0,0,0,0,0
+https://github.com/microsoft/onnxruntime/pull/7592,J,ort,7592,upsample,after_new,1,1,1,1,1,0,,0,,16,1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16,0,,15.674173359429979,0,0,0,0,0,0,0,0,0,0,0
+https://github.com/microsoft/onnxruntime/pull/7592,J,ort,7592,upsample,self,1,1,1,1,1,0,,0,,16,1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16,0,,15.691983737693391,0,0,0,0,0,0,0,0,0,0,0
+https://github.com/microsoft/onnxruntime/pull/7592,J,ort,7592,upsample,opposite,1,1,1,1,1,0,,0,,16,1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16,0,,15.673928562016865,0,0,0,0,0,0,0,0,0,0,0
+https://github.com/microsoft/onnxruntime/pull/7592,J,ort,7592,upsample,balanced,1,1,1,1,1,0,,0,,16,1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16,0,,15.688708923232499,0,0,0,0,0,0,0,0,0,0,0
+https://github.com/microsoft/onnxruntime/pull/8154,J,ort,8154,gather_elements,original,1,1,1,1,1,0,,0,,9,1 3 4 5 6 8 12 13 14,0,,1.5374787005121495,0,0,0,0,0,0,0,0,0,0,0
+https://github.com/microsoft/onnxruntime/pull/8154,J,ort,8154,gather_elements,two_old,1,1,1,1,1,0,,0,,9,1 3 4 5 6 8 12 13 14,0,,1.5294942802977278,0,0,0,0,0,0,0,0,0,0,0
+https://github.com/microsoft/onnxruntime/pull/8154,J,ort,8154,gather_elements,two_new,1,1,1,1,1,0,,0,,9,1 4 5 6 7 8 12 13 14,0,,1.5290811623064462,0,0,0,0,0,1,1,0,0,0,0
+https://github.com/microsoft/onnxruntime/pull/8154,J,ort,8154,gather_elements,pair,1,1,1,1,1,0,,0,,10,1 3 4 5 6 7 8 12 13 14,0,,1.5346562674678592,0,,,0,0,1,0,0,0,0,0
+https://github.com/microsoft/onnxruntime/pull/8154,J,ort,8154,gather_elements,after_old,1,1,1,1,1,0,,0,,8,1 4 5 6 8 12 13 14,0,,1.52985702787331,0,0,0,0,0,0,1,0,0,0,0
+https://github.com/microsoft/onnxruntime/pull/8154,J,ort,8154,gather_elements,after_new,1,1,1,1,1,0,,0,,11,1 2 3 4 5 6 7 8 12 13 14,0,,1.5358447597019127,0,0,0,0,0,2,0,0,0,0,0
+https://github.com/microsoft/onnxruntime/pull/8154,J,ort,8154,gather_elements,self,1,1,1,1,1,0,,0,,11,1 2 3 4 5 6 7 8 12 13 14,0,,1.5311622409754968,0,0,0,0,0,2,0,0,0,0,0
+https://github.com/microsoft/onnxruntime/pull/8154,J,ort,8154,gather_elements,opposite,1,1,1,1,1,0,,0,,9,1 3 4 5 6 8 12 13 14,0,,1.5269779581353091,0,0,0,0,0,0,0,0,0,0,0
+https://github.com/microsoft/onnxruntime/pull/8154,J,ort,8154,gather_elements,balanced,1,1,1,1,1,0,,0,,10,1 3 4 5 6 7 8 12 13 14,0,,1.5324237240192666,0,0,0,0,0,1,0,0,0,0,0
+https://github.com/microsoft/onnxruntime/pull/8408,J,ort,8408,pad,original,1,1,1,1,1,0,,0,,10,1 2 3 7 8 9 10 11 12 13,0,,16.37626743938467,0,0,0,0,0,0,0,0,0,0,0
+https://github.com/microsoft/onnxruntime/pull/8408,J,ort,8408,pad,two_old,1,1,1,1,1,0,,0,,10,1 2 3 7 8 9 10 11 12 13,0,,16.047714216193903,0,0,0,0,0,0,0,0,0,0,0
+https://github.com/microsoft/onnxruntime/pull/8408,J,ort,8408,pad,two_new,1,1,1,1,1,0,,0,,10,1 2 3 7 8 9 10 11 12 13,0,,16.024777409563924,0,0,0,0,0,0,0,0,0,0,0
+https://github.com/microsoft/onnxruntime/pull/8408,J,ort,8408,pad,pair,1,1,1,1,1,0,,0,,10,1 2 3 7 8 9 10 11 12 13,0,,16.045679865938432,0,,,0,0,0,0,0,0,0,0
+https://github.com/microsoft/onnxruntime/pull/8408,J,ort,8408,pad,after_old,1,1,1,1,1,0,,0,,10,1 2 3 7 8 9 10 11 12 13,0,,16.064548628351538,0,0,0,0,0,0,0,0,0,0,0
+https://github.com/microsoft/onnxruntime/pull/8408,J,ort,8408,pad,after_new,1,1,1,1,1,0,,0,,10,1 2 3 7 8 9 10 11 12 13,0,,16.04166731770833,0,0,0,0,0,0,0,0,0,0,0
+https://github.com/microsoft/onnxruntime/pull/8408,J,ort,8408,pad,self,1,1,1,1,1,0,,0,,10,1 2 3 7 8 9 10 11 12 13,0,,16.11066837333837,0,0,0,0,0,0,0,0,0,0,0
+https://github.com/microsoft/onnxruntime/pull/8408,J,ort,8408,pad,opposite,1,1,1,1,1,0,,0,,10,1 2 3 7 8 9 10 11 12 13,0,,16.029761532738096,0,0,0,0,0,0,0,0,0,0,0
+https://github.com/microsoft/onnxruntime/pull/8408,J,ort,8408,pad,balanced,1,1,1,1,1,0,,0,,10,1 2 3 7 8 9 10 11 12 13,0,,16.067331015160054,0,0,0,0,0,0,0,0,0,0,0
+https://github.com/microsoft/onnxruntime/pull/8928,J,ort,8928,transpose,original,1,1,0,0,0,6,2 8 10 12 14 16,6,2 8 10 12 14 16,0,,6,2 8 10 12 14 16,0.08954225803177851,0,0,6,0,0,0,0,0,0,0,0
+https://github.com/microsoft/onnxruntime/pull/8928,J,ort,8928,transpose,two_old,1,1,0,0,0,6,2 8 10 12 14 16,6,2 8 10 12 14 16,0,,6,2 8 10 12 14 16,0.08997691701619648,0,0,6,0,0,0,0,0,0,0,0
+https://github.com/microsoft/onnxruntime/pull/8928,J,ort,8928,transpose,two_new,1,1,0,0,0,6,2 8 10 12 14 16,6,2 8 10 12 14 16,0,,6,2 8 10 12 14 16,0.08983159698250864,0,0,6,0,0,0,0,0,0,0,0
+https://github.com/microsoft/onnxruntime/pull/8928,J,ort,8928,transpose,pair,1,1,0,0,0,6,2 8 10 12 14 16,6,2 8 10 12 14 16,0,,6,2 8 10 12 14 16,0.08989245650833397,0,,,0,0,0,0,0,0,0,0
+https://github.com/microsoft/onnxruntime/pull/8928,J,ort,8928,transpose,after_old,1,1,0,0,0,6,2 8 10 12 14 16,6,2 8 10 12 14 16,0,,6,2 8 10 12 14 16,0.08995854948073084,0,0,6,0,0,0,0,0,0,0,0
+https://github.com/microsoft/onnxruntime/pull/8928,J,ort,8928,transpose,after_new,1,1,0,0,0,6,2 8 10 12 14 16,6,2 8 10 12 14 16,0,,6,2 8 10 12 14 16,0.08993972055188115,0,0,6,0,0,0,0,0,0,0,0
+https://github.com/microsoft/onnxruntime/pull/8928,J,ort,8928,transpose,self,1,1,0,0,0,6,2 8 10 12 14 16,6,2 8 10 12 14 16,0,,6,2 8 10 12 14 16,0.08993972055188115,0,0,6,0,0,0,0,0,0,0,0
+https://github.com/microsoft/onnxruntime/pull/8928,J,ort,8928,transpose,opposite,1,1,0,0,0,6,2 8 10 12 14 16,6,2 8 10 12 14 16,0,,6,2 8 10 12 14 16,0.08987229405624848,0,0,6,0,0,0,0,0,0,0,0
+https://github.com/microsoft/onnxruntime/pull/8928,J,ort,8928,transpose,balanced,1,1,0,0,0,6,2 8 10 12 14 16,6,2 8 10 12 14 16,0,,6,2 8 10 12 14 16,0.089864309982896,0,0,6,0,0,0,0,0,0,0,0
+https://github.com/microsoft/onnxruntime/pull/9648,J,ort,9648,tile,original,1,1,1,1,1,0,,0,,4,6 7 8 9,0,,10.435986453070202,0,0,0,0,0,0,0,0,0,0,0
+https://github.com/microsoft/onnxruntime/pull/9648,J,ort,9648,tile,two_old,1,1,1,1,1,0,,0,,4,6 7 8 9,0,,10.459930476916377,0,0,0,0,0,0,0,0,0,0,0
+https://github.com/microsoft/onnxruntime/pull/9648,J,ort,9648,tile,two_new,1,1,1,1,1,0,,0,,4,6 7 8 9,0,,10.411149608013938,0,0,0,0,0,0,0,0,0,0,0
+https://github.com/microsoft/onnxruntime/pull/9648,J,ort,9648,tile,pair,1,1,1,1,1,0,,0,,4,6 7 8 9,0,,10.442508710801395,0,,,0,0,0,0,0,0,0,0
+https://github.com/microsoft/onnxruntime/pull/9648,J,ort,9648,tile,after_old,1,1,1,1,1,0,,0,,4,6 7 8 9,0,,10.467713841623038,0,0,0,0,0,0,0,0,0,0,0
+https://github.com/microsoft/onnxruntime/pull/9648,J,ort,9648,tile,after_new,1,1,1,1,1,0,,0,,4,6 7 8 9,0,,10.437499704996762,0,0,0,0,0,0,0,0,0,0,0
+https://github.com/microsoft/onnxruntime/pull/9648,J,ort,9648,tile,self,1,1,1,1,1,0,,0,,4,6 7 8 9,0,,10.446771269633508,0,0,0,0,0,0,0,0,0,0,0
+https://github.com/microsoft/onnxruntime/pull/9648,J,ort,9648,tile,opposite,1,1,1,1,1,0,,0,,4,6 7 8 9,0,,10.492146869546248,0,0,0,0,0,0,0,0,0,0,0
+https://github.com/microsoft/onnxruntime/pull/9648,J,ort,9648,tile,balanced,1,1,1,1,1,0,,0,,4,6 7 8 9,0,,10.477175104359796,0,0,0,0,0,0,0,0,0,0,0
+https://github.com/microsoft/onnxruntime/pull/10891,J,ort,10891,transpose,original,1,1,1,1,1,0,,0,,6,10 11 12 13 14 15,0,,2.4528177686473938,0,0,0,0,0,0,0,0,0,0,0
+https://github.com/microsoft/onnxruntime/pull/10891,J,ort,10891,transpose,two_old,1,1,1,1,1,0,,0,,6,10 11 12 13 14 15,0,,2.4411026563391447,0,0,0,0,0,0,0,0,0,0,0
+https://github.com/microsoft/onnxruntime/pull/10891,J,ort,10891,transpose,two_new,1,1,1,1,1,0,,0,,6,10 11 12 13 14 15,0,,2.4461068588769947,0,0,0,0,0,0,0,0,0,0,0
+https://github.com/microsoft/onnxruntime/pull/10891,J,ort,10891,transpose,pair,1,1,1,1,1,0,,0,,6,10 11 12 13 14 15,0,,2.436513965120573,0,,,0,0,0,0,0,0,0,0
+https://github.com/microsoft/onnxruntime/pull/10891,J,ort,10891,transpose,after_old,1,1,1,1,1,0,,0,,6,10 11 12 13 14 15,0,,2.439895363813132,0,0,0,0,0,0,0,0,0,0,0
+https://github.com/microsoft/onnxruntime/pull/10891,J,ort,10891,transpose,after_new,1,1,1,1,1,0,,0,,6,10 11 12 13 14 15,0,,2.445293599522857,0,0,0,0,0,0,0,0,0,0,0
+https://github.com/microsoft/onnxruntime/pull/10891,J,ort,10891,transpose,self,1,1,1,1,1,0,,0,,6,10 11 12 13 14 15,0,,2.4452691717119523,0,0,0,0,0,0,0,0,0,0,0
+https://github.com/microsoft/onnxruntime/pull/10891,J,ort,10891,transpose,opposite,1,1,1,1,1,0,,0,,6,10 11 12 13 14 15,0,,2.439834562503991,0,0,0,0,0,0,0,0,0,0,0
+https://github.com/microsoft/onnxruntime/pull/10891,J,ort,10891,transpose,balanced,1,1,1,1,1,0,,0,,6,10 11 12 13 14 15,0,,2.442911725468429,0,0,0,0,0,0,0,0,0,0,0
+https://github.com/microsoft/onnxruntime/pull/11053,J,ort,11053,tile,original,1,1,1,1,1,4,10 11 12 16,4,10 11 12 16,4,5 13 14 15,4,10 11 12 16,1.1171836227351242,0,0,4,0,0,0,0,0,0,0,0
+https://github.com/microsoft/onnxruntime/pull/11053,J,ort,11053,tile,two_old,1,1,1,1,1,4,10 11 12 16,4,10 11 12 16,4,5 13 14 15,4,10 11 12 16,1.117227387629633,0,0,4,0,0,0,0,0,0,0,0
+https://github.com/microsoft/onnxruntime/pull/11053,J,ort,11053,tile,two_new,1,1,1,1,1,4,10 11 12 16,4,10 11 12 16,4,5 13 14 15,4,10 11 12 16,1.1171116700064938,0,0,4,0,0,0,0,0,0,0,0
+https://github.com/microsoft/onnxruntime/pull/11053,J,ort,11053,tile,pair,1,1,1,1,1,4,10 11 12 16,4,10 11 12 16,4,5 13 14 15,4,10 11 12 16,1.116995820886571,0,,,0,0,0,0,0,0,0,0
+https://github.com/microsoft/onnxruntime/pull/11053,J,ort,11053,tile,after_old,1,1,1,1,1,4,10 11 12 16,4,10 11 12 16,4,5 13 14 15,4,10 11 12 16,1.1171804029216454,0,0,4,0,0,0,0,0,0,0,0
+https://github.com/microsoft/onnxruntime/pull/11053,J,ort,11053,tile,after_new,1,1,1,1,1,4,10 11 12 16,4,10 11 12 16,4,5 13 14 15,4,10 11 12 16,1.1170755406086932,0,0,4,0,0,0,0,0,0,0,0
+https://github.com/microsoft/onnxruntime/pull/11053,J,ort,11053,tile,self,1,1,1,1,1,4,10 11 12 16,4,10 11 12 16,4,5 13 14 15,4,10 11 12 16,1.1172345998758075,0,0,4,0,0,0,0,0,0,0,0
+https://github.com/microsoft/onnxruntime/pull/11053,J,ort,11053,tile,opposite,1,1,1,1,1,4,10 11 12 16,4,10 11 12 16,4,5 13 14 15,4,10 11 12 16,1.1171043500021893,0,0,4,0,0,0,0,0,0,0,0
+https://github.com/microsoft/onnxruntime/pull/11053,J,ort,11053,tile,balanced,1,1,1,1,1,4,10 11 12 16,4,10 11 12 16,4,5 13 14 15,4,10 11 12 16,1.1171531788877658,0,0,4,0,0,0,0,0,0,0,0
+https://github.com/microsoft/onnxruntime/pull/11374,J,ort,11374,gather_elements,original,1,1,1,1,1,0,,0,,15,1 2 3 4 6 7 8 9 10 11 12 13 14 15 16,0,,1.229048449129009,0,0,0,0,0,0,0,0,0,0,0
+https://github.com/microsoft/onnxruntime/pull/11374,J,ort,11374,gather_elements,two_old,1,1,1,1,1,0,,0,,15,1 2 3 4 6 7 8 9 10 11 12 13 14 15 16,0,,1.2412974958436205,0,0,0,0,0,0,0,0,0,0,0
+https://github.com/microsoft/onnxruntime/pull/11374,J,ort,11374,gather_elements,two_new,1,1,1,1,1,0,,0,,15,1 2 3 4 6 7 8 9 10 11 12 13 14 15 16,0,,1.210153321481426,0,0,0,0,0,0,0,0,0,0,0
+https://github.com/microsoft/onnxruntime/pull/11374,J,ort,11374,gather_elements,pair,1,1,1,1,1,0,,0,,15,1 2 3 4 6 7 8 9 10 11 12 13 14 15 16,0,,1.222860479788017,0,,,0,0,0,0,0,0,0,0
+https://github.com/microsoft/onnxruntime/pull/11374,J,ort,11374,gather_elements,after_old,1,1,1,1,1,0,,0,,15,1 2 3 4 6 7 8 9 10 11 12 13 14 15 16,0,,1.2412714389457886,0,0,0,0,0,0,0,0,0,0,0
+https://github.com/microsoft/onnxruntime/pull/11374,J,ort,11374,gather_elements,after_new,1,1,1,1,1,0,,0,,15,1 2 3 4 6 7 8 9 10 11 12 13 14 15 16,0,,1.1936295778573034,0,0,0,0,0,0,0,0,0,0,0
+https://github.com/microsoft/onnxruntime/pull/11374,J,ort,11374,gather_elements,self,1,1,1,1,1,0,,0,,15,1 2 3 4 6 7 8 9 10 11 12 13 14 15 16,0,,1.1942434147385186,0,0,0,0,0,0,0,0,0,0,0
+https://github.com/microsoft/onnxruntime/pull/11374,J,ort,11374,gather_elements,opposite,1,1,1,1,1,0,,0,,15,1 2 3 4 6 7 8 9 10 11 12 13 14 15 16,0,,1.2411868798112342,0,0,0,0,0,0,0,0,0,0,0
+https://github.com/microsoft/onnxruntime/pull/11374,J,ort,11374,gather_elements,balanced,1,1,1,1,1,0,,0,,15,1 2 3 4 6 7 8 9 10 11 12 13 14 15 16,0,,1.215012419787934,0,0,0,0,0,0,0,0,0,0,0
+https://github.com/microsoft/onnxruntime/pull/12175,J,ort,12175,split,original,1,1,1,1,1,0,,0,,6,5 9 13 14 15 16,0,,1.2725751985785954,0,0,0,0,0,0,0,0,0,0,0
+https://github.com/microsoft/onnxruntime/pull/12175,J,ort,12175,split,two_old,1,1,1,1,1,0,,0,,6,5 9 13 14 15 16,0,,1.267326718887855,0,0,0,0,0,0,0,0,0,0,0
+https://github.com/microsoft/onnxruntime/pull/12175,J,ort,12175,split,two_new,1,1,1,1,1,0,,0,,6,5 9 13 14 15 16,0,,1.2660099171803119,0,0,0,0,0,0,0,0,0,0,0
+https://github.com/microsoft/onnxruntime/pull/12175,J,ort,12175,split,pair,1,1,1,1,1,0,,0,,6,5 9 13 14 15 16,0,,1.2672131147540984,0,,,0,0,0,0,0,0,0,0
+https://github.com/microsoft/onnxruntime/pull/12175,J,ort,12175,split,after_old,1,1,1,1,1,0,,0,,6,5 9 13 14 15 16,0,,1.2743801652892561,0,0,0,0,0,0,0,0,0,0,0
+https://github.com/microsoft/onnxruntime/pull/12175,J,ort,12175,split,after_new,1,1,1,1,1,0,,0,,6,5 9 13 14 15 16,0,,1.2679738051470588,0,0,0,0,0,0,0,0,0,0,0
+https://github.com/microsoft/onnxruntime/pull/12175,J,ort,12175,split,self,1,1,1,1,1,0,,0,,6,5 9 13 14 15 16,0,,1.270491854508197,0,0,0,0,0,0,0,0,0,0,0
+https://github.com/microsoft/onnxruntime/pull/12175,J,ort,12175,split,opposite,1,1,1,1,1,0,,0,,6,5 9 13 14 15 16,0,,1.2745424955564943,0,0,0,0,0,0,0,0,0,0,0
+https://github.com/microsoft/onnxruntime/pull/12175,J,ort,12175,split,balanced,1,1,1,1,1,0,,0,,6,5 9 13 14 15 16,0,,1.271004916598023,0,0,0,0,0,0,0,0,0,0,0
+https://github.com/microsoft/onnxruntime/pull/13641,J,ort,13641,slice,original,1,1,1,1,1,0,,0,,15,2 3 4 5 6 7 8 9 10 11 12 13 14 15 16,0,,1.3575870932824423,0,0,0,0,0,0,0,0,0,0,0
+https://github.com/microsoft/onnxruntime/pull/13641,J,ort,13641,slice,two_old,1,1,1,1,1,0,,0,,15,2 3 4 5 6 7 8 9 10 11 12 13 14 15 16,0,,1.3578852353294388,0,0,0,0,0,0,0,0,0,0,0
+https://github.com/microsoft/onnxruntime/pull/13641,J,ort,13641,slice,two_new,1,1,1,1,1,0,,0,,15,2 3 4 5 6 7 8 9 10 11 12 13 14 15 16,0,,1.3561010942916711,0,0,0,0,0,0,0,0,0,0,0
+https://github.com/microsoft/onnxruntime/pull/13641,J,ort,13641,slice,pair,1,1,1,1,1,0,,0,,15,2 3 4 5 6 7 8 9 10 11 12 13 14 15 16,0,,1.3573885353232114,0,,,0,0,0,0,0,0,0,0
+https://github.com/microsoft/onnxruntime/pull/13641,J,ort,13641,slice,after_old,1,1,1,1,1,0,,0,,15,2 3 4 5 6 7 8 9 10 11 12 13 14 15 16,0,,1.358063744497442,0,0,0,0,0,0,0,0,0,0,0
+https://github.com/microsoft/onnxruntime/pull/13641,J,ort,13641,slice,after_new,1,1,1,1,1,0,,0,,15,2 3 4 5 6 7 8 9 10 11 12 13 14 15 16,0,,1.3532937641649314,0,0,0,0,0,0,0,0,0,0,0
+https://github.com/microsoft/onnxruntime/pull/13641,J,ort,13641,slice,self,1,1,1,1,1,0,,0,,15,2 3 4 5 6 7 8 9 10 11 12 13 14 15 16,0,,1.3533363499573061,0,0,0,0,0,0,0,0,0,0,0
+https://github.com/microsoft/onnxruntime/pull/13641,J,ort,13641,slice,opposite,1,1,1,1,1,0,,0,,15,2 3 4 5 6 7 8 9 10 11 12 13 14 15 16,0,,1.358136350738379,0,0,0,0,0,0,0,0,0,0,0
+https://github.com/microsoft/onnxruntime/pull/13641,J,ort,13641,slice,balanced,1,1,1,1,1,0,,0,,15,2 3 4 5 6 7 8 9 10 11 12 13 14 15 16,0,,1.3557245190044367,0,0,0,0,0,0,0,0,0,0,0

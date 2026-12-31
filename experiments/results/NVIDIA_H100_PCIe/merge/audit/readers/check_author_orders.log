@@ -1,0 +1,4 @@
+python -I -S experiments/merge/check_author_orders.py
+d53a6ebc3470416daed32caaee71bf73b8dc3077637d596336fe2514c1e32788  experiments/merge/check_author_orders.py
+Checked simultaneous bounds for both panels
+Checked 408 separate jobs, 9,792 decisions and 384 summary rows

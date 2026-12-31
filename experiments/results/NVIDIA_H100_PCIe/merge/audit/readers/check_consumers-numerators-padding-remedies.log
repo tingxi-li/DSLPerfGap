@@ -1,0 +1,7 @@
+python -I -S experiments/merge/check_consumers.py --only numerators padding remedies
+ab1ad638441774fc44f9cdb0f0c5d9675dedbdf6c83c7fbc3ff7c87d15e2fcc8  experiments/merge/check_consumers.py
+soft_round_effects 1140 reproduced
+soft_pad_effects 490 reproduced
+soft_scope_sites 2016 reproduced
+soft_scope_models 56 reproduced
+soft_scope_predictions 112 reproduced

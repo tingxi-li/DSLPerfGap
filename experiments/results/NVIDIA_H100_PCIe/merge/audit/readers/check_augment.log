@@ -1,0 +1,4 @@
+python -I -S experiments/merge/check_augment.py
+9489daf67cb77b9ad645968384fc41aa1389e3fb1ab882f0cc95e24cacfc2a58  experiments/merge/check_augment.py
+Adjacent extensions and first-transition counts verified for 18 panels and 2 scores
+18 original panels and 18 x 65,535 nonempty augmentations reproduced from 457 local inputs

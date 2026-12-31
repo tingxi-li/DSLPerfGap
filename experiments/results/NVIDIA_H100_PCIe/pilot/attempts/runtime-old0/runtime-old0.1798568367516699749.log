@@ -1,0 +1,76 @@
+log_softmax 40600
+log_softmax reference 0.0 [{'max_abs': 0.0, 'rel_l2': 0.0, 'strict': True, 'exact': True, 'finite': True, 'values_strict': True, 'loose': True, 'wrong': 0, 'tol': 0.001, 'dtype': 'torch.float16', 'reference_dtype': 'torch.float16', 'same_type': True}]
+log_softmax before 0.07 [{'max_abs': 0.0078125, 'rel_l2': 3.9014826143102255e-06, 'strict': True, 'exact': False, 'finite': True, 'values_strict': True, 'loose': True, 'wrong': 0, 'tol': 0.001, 'dtype': 'torch.float16', 'reference_dtype': 'torch.float16', 'same_type': True}]
+log_softmax after 0.04 [{'max_abs': 0.0078125, 'rel_l2': 3.874622507282766e-06, 'strict': True, 'exact': False, 'finite': True, 'values_strict': True, 'loose': True, 'wrong': 0, 'tol': 0.001, 'dtype': 'torch.float16', 'reference_dtype': 'torch.float16', 'same_type': True}]
+2026-12-29 18:19:30  [TileLang:tilelang.jit.kernel:INFO]: TileLang begins to compile kernel `func` with `out_idx=None`
+2026-12-29 18:19:43  [TileLang:tilelang.jit.kernel:INFO]: TileLang completes to compile kernel `func`
+log_softmax reuse_tile 13.16 [{'max_abs': 0.0078125, 'rel_l2': 3.874622507282766e-06, 'strict': True, 'exact': False, 'finite': True, 'values_strict': True, 'loose': True, 'wrong': 0, 'tol': 0.001, 'dtype': 'torch.float16', 'reference_dtype': 'torch.float16', 'same_type': True}]
+log_softmax graph {'after': 12573.12, 'before': 2262.816, 'reference': 442.4, 'reuse_tile': 460.864}
+log_softmax direct {'reference': 443.456, 'before': 2268.096, 'after': 12577.312, 'reuse_tile': 460.864}
+softmax 40601
+softmax reference 0.0 [{'max_abs': 0.0, 'rel_l2': 0.0, 'strict': True, 'exact': True, 'finite': True, 'values_strict': True, 'loose': True, 'wrong': 0, 'tol': 0.001, 'dtype': 'torch.float16', 'reference_dtype': 'torch.float16', 'same_type': True}]
+softmax before 0.0 [{'max_abs': 2.384185791015625e-07, 'rel_l2': 5.185831469134428e-06, 'strict': True, 'exact': False, 'finite': True, 'values_strict': True, 'loose': True, 'wrong': 0, 'tol': 0.001, 'dtype': 'torch.float16', 'reference_dtype': 'torch.float16', 'same_type': True}]
+softmax after 0.09 [{'max_abs': 4.76837158203125e-07, 'rel_l2': 8.600335604569409e-06, 'strict': True, 'exact': False, 'finite': True, 'values_strict': True, 'loose': True, 'wrong': 0, 'tol': 0.001, 'dtype': 'torch.float16', 'reference_dtype': 'torch.float16', 'same_type': True}]
+2026-12-29 18:19:44  [TileLang:tilelang.jit.kernel:INFO]: TileLang begins to compile kernel `func` with `out_idx=None`
+2026-12-29 18:19:58  [TileLang:tilelang.jit.kernel:INFO]: TileLang completes to compile kernel `func`
+softmax reuse_tile 13.31 [{'max_abs': 4.76837158203125e-07, 'rel_l2': 8.600335604569409e-06, 'strict': True, 'exact': False, 'finite': True, 'values_strict': True, 'loose': True, 'wrong': 0, 'tol': 0.001, 'dtype': 'torch.float16', 'reference_dtype': 'torch.float16', 'same_type': True}]
+softmax graph {'after': 60459.202, 'reuse_tile': 643.04, 'before': 2323.008, 'reference': 826.784}
+softmax direct {'reference': 826.528, 'before': 2328.768, 'after': 60462.208, 'reuse_tile': 643.648}
+logsumexp 40602
+logsumexp reference 0.0 [{'max_abs': 0.0, 'rel_l2': 0.0, 'strict': True, 'exact': True, 'finite': True, 'values_strict': True, 'loose': True, 'wrong': 0, 'tol': 1e-05, 'dtype': 'torch.float32', 'reference_dtype': 'torch.float32', 'same_type': True}]
+logsumexp before 0.02 [{'max_abs': 9.5367431640625e-07, 'rel_l2': 5.633073740796135e-08, 'strict': True, 'exact': False, 'finite': True, 'values_strict': True, 'loose': True, 'wrong': 0, 'tol': 1e-05, 'dtype': 'torch.float32', 'reference_dtype': 'torch.float32', 'same_type': True}]
+logsumexp after 0.03 [{'max_abs': 1.9073486328125e-06, 'rel_l2': 5.741808806192239e-08, 'strict': True, 'exact': False, 'finite': True, 'values_strict': True, 'loose': True, 'wrong': 0, 'tol': 1e-05, 'dtype': 'torch.float32', 'reference_dtype': 'torch.float32', 'same_type': True}]
+2026-12-29 18:20:02  [TileLang:tilelang.jit.kernel:INFO]: TileLang begins to compile kernel `func` with `out_idx=[1]`
+2026-12-29 18:20:15  [TileLang:tilelang.jit.kernel:INFO]: TileLang completes to compile kernel `func`
+logsumexp annotated 13.46 [{'max_abs': 1.9073486328125e-06, 'rel_l2': 5.741808806192239e-08, 'strict': True, 'exact': False, 'finite': True, 'values_strict': True, 'loose': True, 'wrong': 0, 'tol': 1e-05, 'dtype': 'torch.float32', 'reference_dtype': 'torch.float32', 'same_type': True}]
+logsumexp graph {'before': 365.6, 'after': 288.448, 'reference': 2044.32, 'annotated': 287.84}
+logsumexp direct {'reference': 2067.808, 'before': 367.744, 'after': 287.296, 'annotated': 287.456}
+max_reduction 40603
+max_reduction reference 0.0 [{'max_abs': 0.0, 'rel_l2': 0.0, 'strict': True, 'exact': True, 'finite': True, 'values_strict': True, 'loose': True, 'wrong': 0, 'tol': 0.001, 'dtype': 'torch.float16', 'reference_dtype': 'torch.float16', 'same_type': True}, {'strict': True, 'loose': True, 'exact': True, 'wrong': 0, 'finite': True, 'tol': 0, 'dtype': 'torch.int64', 'reference_dtype': 'torch.int64', 'same_type': True}]
+2026-12-29 18:20:15  [TileLang:tilelang.jit.kernel:INFO]: TileLang begins to compile kernel `func` with `out_idx=None`
+2026-12-29 18:20:28  [TileLang:tilelang.jit.kernel:INFO]: TileLang completes to compile kernel `func`
+max_reduction before 13.06 [{'max_abs': 0.0, 'rel_l2': 0.0, 'strict': True, 'exact': True, 'finite': True, 'values_strict': True, 'loose': True, 'wrong': 0, 'tol': 0.001, 'dtype': 'torch.float16', 'reference_dtype': 'torch.float16', 'same_type': True}, {'strict': True, 'loose': True, 'exact': True, 'wrong': 0, 'finite': True, 'tol': 0, 'dtype': 'torch.int64', 'reference_dtype': 'torch.int64', 'same_type': True}]
+2026-12-29 18:20:28  [TileLang:tilelang.jit.kernel:INFO]: TileLang begins to compile kernel `func` with `out_idx=None`
+2026-12-29 18:20:42  [TileLang:tilelang.jit.kernel:INFO]: TileLang completes to compile kernel `func`
+2026-12-29 18:20:42  [TileLang:tilelang.jit.kernel:INFO]: TileLang begins to compile kernel `func` with `out_idx=None`
+2026-12-29 18:20:55  [TileLang:tilelang.jit.kernel:INFO]: TileLang completes to compile kernel `func`
+max_reduction after 26.4 [{'max_abs': 0.0, 'rel_l2': 0.0, 'strict': True, 'exact': True, 'finite': True, 'values_strict': True, 'loose': True, 'wrong': 0, 'tol': 0.001, 'dtype': 'torch.float16', 'reference_dtype': 'torch.float16', 'same_type': True}, {'strict': True, 'loose': True, 'exact': True, 'wrong': 0, 'finite': True, 'tol': 0, 'dtype': 'torch.int64', 'reference_dtype': 'torch.int64', 'same_type': True}]
+max_reduction graph {'after': 605.952, 'before': 14426.176, 'reference': 636.352}
+max_reduction direct {'reference': 636.544, 'before': 14436.16, 'after': 612.48}
+mean_reduction 40604
+mean_reduction reference 0.0 [{'max_abs': 0.0, 'rel_l2': 0.0, 'strict': True, 'exact': True, 'finite': True, 'values_strict': True, 'loose': True, 'wrong': 0, 'tol': 1e-05, 'dtype': 'torch.float32', 'reference_dtype': 'torch.float32', 'same_type': True}]
+2026-12-29 18:20:56  [TileLang:tilelang.jit.kernel:INFO]: TileLang begins to compile kernel `func` with `out_idx=None`
+2026-12-29 18:21:09  [TileLang:tilelang.jit.kernel:INFO]: TileLang completes to compile kernel `func`
+mean_reduction before 13.17 [{'max_abs': 1.1920928955078125e-07, 'rel_l2': 3.1471438433072763e-06, 'strict': True, 'exact': False, 'finite': True, 'values_strict': True, 'loose': True, 'wrong': 0, 'tol': 1e-05, 'dtype': 'torch.float32', 'reference_dtype': 'torch.float32', 'same_type': True}]
+2026-12-29 18:21:09  [TileLang:tilelang.jit.kernel:INFO]: TileLang begins to compile kernel `func` with `out_idx=None`
+2026-12-29 18:21:22  [TileLang:tilelang.jit.kernel:INFO]: TileLang completes to compile kernel `func`
+mean_reduction after 13.12 [{'max_abs': 3.725290298461914e-09, 'rel_l2': 1.711777599666675e-07, 'strict': True, 'exact': False, 'finite': True, 'values_strict': True, 'loose': True, 'wrong': 0, 'tol': 1e-05, 'dtype': 'torch.float32', 'reference_dtype': 'torch.float32', 'same_type': True}]
+mean_reduction graph {'after': 548.128, 'reference': 574.24, 'before': 15325.248}
+mean_reduction direct {'reference': 574.976, 'before': 15327.232, 'after': 548.704}
+argmax 40605
+argmax reference 0.0 [{'strict': True, 'loose': True, 'exact': True, 'wrong': 0, 'finite': True, 'tol': 0, 'dtype': 'torch.int64', 'reference_dtype': 'torch.int64', 'same_type': True}]
+2026-12-29 18:21:23  [TileLang:tilelang.jit.kernel:INFO]: TileLang begins to compile kernel `func` with `out_idx=None`
+2026-12-29 18:21:35  [TileLang:tilelang.jit.kernel:INFO]: TileLang completes to compile kernel `func`
+argmax before 11.82 [{'strict': True, 'loose': True, 'exact': True, 'wrong': 0, 'finite': True, 'tol': 0, 'dtype': 'torch.int64', 'reference_dtype': 'torch.int64', 'same_type': True}]
+2026-12-29 18:21:35  [TileLang:tilelang.jit.kernel:INFO]: TileLang begins to compile kernel `func` with `out_idx=None`
+2026-12-29 18:21:48  [TileLang:tilelang.jit.kernel:INFO]: TileLang completes to compile kernel `func`
+argmax after 13.33 [{'strict': True, 'loose': True, 'exact': True, 'wrong': 0, 'finite': True, 'tol': 0, 'dtype': 'torch.int64', 'reference_dtype': 'torch.int64', 'same_type': True}]
+argmax graph {'after': 3122.496, 'before': 14418.848, 'reference': 796.608}
+argmax direct {'reference': 796.864, 'before': 14422.816, 'after': 3124.224}
+batched_matmul 40606
+batched_matmul reference 0.0 [{'max_abs': 0.0, 'rel_l2': 0.0, 'strict': True, 'exact': True, 'finite': True, 'values_strict': True, 'loose': True, 'wrong': 0, 'tol': 0.001, 'dtype': 'torch.float16', 'reference_dtype': 'torch.float16', 'same_type': True}]
+2026-12-29 18:21:50  [TileLang:tilelang.jit.kernel:INFO]: TileLang begins to compile kernel `func` with `out_idx=None`
+2026-12-29 18:22:03  [TileLang:tilelang.jit.kernel:INFO]: TileLang completes to compile kernel `func`
+batched_matmul before 13.3 [{'max_abs': 0.125, 'rel_l2': 3.7847239582333714e-05, 'strict': True, 'exact': False, 'finite': True, 'values_strict': True, 'loose': True, 'wrong': 0, 'tol': 0.001, 'dtype': 'torch.float16', 'reference_dtype': 'torch.float16', 'same_type': True}]
+2026-12-29 18:22:03  [TileLang:tilelang.jit.kernel:INFO]: TileLang begins to compile kernel `func` with `out_idx=None`
+2026-12-29 18:22:16  [TileLang:tilelang.jit.kernel:INFO]: TileLang completes to compile kernel `func`
+batched_matmul after 13.43 [{'max_abs': 0.125, 'rel_l2': 3.8441627111751586e-05, 'strict': True, 'exact': False, 'finite': True, 'values_strict': True, 'loose': True, 'wrong': 0, 'tol': 0.001, 'dtype': 'torch.float16', 'reference_dtype': 'torch.float16', 'same_type': True}]
+batched_matmul graph {'reference': 581.024, 'before': 27056.0, 'after': 1088.256}
+batched_matmul direct {'reference': 581.12, 'before': 27064.768, 'after': 1087.584}
+conv2d 40607
+conv2d reference 0.0 [{'max_abs': 0.0, 'rel_l2': 0.0, 'strict': True, 'exact': True, 'finite': True, 'values_strict': True, 'loose': True, 'wrong': 0, 'tol': 0.001, 'dtype': 'torch.float16', 'reference_dtype': 'torch.float16', 'same_type': True}]
+2026-12-29 18:22:18  [TileLang:tilelang.jit.kernel:INFO]: TileLang begins to compile kernel `func` with `out_idx=None`
+2026-12-29 18:22:40  [TileLang:tilelang.jit.kernel:INFO]: TileLang completes to compile kernel `func`
+conv2d before 21.79 [{'max_abs': 0.109344482421875, 'rel_l2': 0.00020689450320787728, 'strict': False, 'exact': False, 'finite': True, 'values_strict': True, 'loose': False, 'wrong': 0, 'tol': 0.001, 'dtype': 'torch.float32', 'reference_dtype': 'torch.float16', 'same_type': False}]
+2026-12-29 18:22:40  [TileLang:tilelang.jit.kernel:INFO]: TileLang begins to compile kernel `func` with `out_idx=None`
+2026-12-29 18:22:57  [TileLang:tilelang.jit.kernel:INFO]: TileLang completes to compile kernel `func`

@@ -1,0 +1,3 @@
+python -I -S experiments/merge/check_segments.py
+5e7ee8bd08916a98950373c4698eb61803d5a5f045c20b724f35425e42e50d08  experiments/merge/check_segments.py
+Checked #6998, 459 inputs, 1145 timings, 906 pairs and 7695 effects from four raw logs

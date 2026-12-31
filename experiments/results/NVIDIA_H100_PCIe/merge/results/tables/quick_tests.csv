@@ -1,0 +1,9 @@
+subset,rule,n,passed,testable,outside,confirmed,hits,in_gate,missed
+new,gate0,35,29,28,236,0,0,0,
+new,stable,35,29,28,236,0,0,0,
+short,gate0,8,8,8,17,0,0,0,
+short,stable,8,8,8,17,0,0,0,
+pilot,gate0,17,11,11,87,0,0,0,
+pilot,stable,17,11,11,87,0,0,0,
+released,gate0,60,48,47,340,0,0,0,
+released,stable,60,48,47,340,0,0,0,

@@ -1,0 +1,24 @@
+correctness /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u ViperBench/run_all.py
+fp32_gemm /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u exp_fp32_gemm.py
+correctness_edge /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u exp_correctness_edge.py
+conv_filters_smoke /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u exp_conv_filters.py --smoke
+conv_mitigation_smoke /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u exp_conv_filters.py --smoke --mitigation
+conv_filters_small /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u exp_conv_filters.py --shape small
+conv_mitigation_small /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u exp_conv_filters.py --shape small --mitigation
+conv_filters_large /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u exp_conv_filters.py --shape large
+conv_mitigation_large /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u exp_conv_filters.py --shape large --mitigation
+fused_baselines /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u exp_fused_baselines.py
+winograd_isolation /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u exp_winograd_isolation.py
+autotune_matmul /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u exp_autotune_matmul.py
+significance /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u exp_significance.py --lock-gr-mhz 825 --lock-mem-mhz 1593 --lock-tolerance-pct 0
+passes_but_slow /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u exp_passes_but_slow.py
+cliff_roofline /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -c 'import exp_cliff_roofline as c c.PEAKS = {"H100_PCIE": dict(memory=2.00e12,compute_fp16=756e12,     note="H100 PCIe 80 GB, rated 2 TB/s and 756 TFLOP/s dense FP16 Tensor Core. Measurements at 825 MHz."),     **c.PEAKS} c.main() '
+softmax_authoring /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u exp_softmax_authoring.py
+torch_triton /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u benchmark.py
+tilelang /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u benchmark_tilelang.py
+elib /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u compute_elib.py /home/ubuntu/DSLPerfGap/work/h100-825/legacy/ViperBench/results/profile.H100-PCIe.csv --out /home/ubuntu/DSLPerfGap/work/h100-825/legacy/ViperBench/results/elib.H100-PCIe.csv
+mitigation_retime /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u repro/retime_mitigation.py
+sweep /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m tuning.sweep --all
+tuned /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u benchmark_tuned.py
+tuning_shape_tradeoff /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u exp_tuning_shape_tradeoff.py
+triton_correctness /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u run_all.py

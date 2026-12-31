@@ -1,0 +1,36 @@
+{
+  "kernel": "cross_entropy_tilelang",
+  "overall": "PASS",
+  "test_cases": [
+    {
+      "name": "no_smooth_no_split_1blk",
+      "status": "PASS",
+      "max_err": 4.76837158203125e-07,
+      "time_ms": 13243.515739999566
+    },
+    {
+      "name": "smooth_no_split_1blk",
+      "status": "PASS",
+      "max_err": 4.76837158203125e-07,
+      "time_ms": 13761.895573999936
+    },
+    {
+      "name": "smooth_split_1blk",
+      "status": "PASS",
+      "max_err": 2.384185791015625e-07,
+      "time_ms": 13237.516508997942
+    },
+    {
+      "name": "no_smooth_no_split_2blk",
+      "status": "PASS",
+      "max_err": 2.384185791015625e-07,
+      "time_ms": 14844.38234800109
+    },
+    {
+      "name": "logit_scale_2blk",
+      "status": "PASS",
+      "max_err": 1.1920928955078125e-07,
+      "time_ms": 0.5309090010996442
+    }
+  ]
+}

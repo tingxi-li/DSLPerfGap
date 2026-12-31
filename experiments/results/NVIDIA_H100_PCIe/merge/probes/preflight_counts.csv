@@ -1,0 +1,6 @@
+study,changes,tried,ok,load,execution,numeric,pair_only_miss,exact_pair_miss,any_valid,all_valid,all_dev_valid
+history,33,429,399,13,0,17,10,10,32,27,29
+dispatch,6,78,78,0,0,0,0,0,6,6,6
+lineage,14,182,182,0,0,0,0,0,14,14,14
+native,6,100,100,0,0,0,0,0,6,6,6
+replication,3,39,39,0,0,0,0,0,3,3,3

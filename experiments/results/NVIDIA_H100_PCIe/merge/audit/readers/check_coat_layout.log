@@ -1,0 +1,4 @@
+python -I -S experiments/merge/check_coat_layout.py
+27ef6499548d8d584eb53348cd0244e9be8a8ecc5ca27457feba4007b737e52f  experiments/merge/check_coat_layout.py
+Verified 540 matched batches and 24 layout selection summaries
+Speedup-based choices Counter({'faster': 9, 'slower': 6, 'unstable': 5})

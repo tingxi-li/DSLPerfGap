@@ -1,0 +1,9 @@
+run,arm,silu_inputs,silu_wrong,random_inputs,random_wrong
+0,inc,63488,0,952320,0
+0,fused,63488,2,952320,131484
+0,rounded,63488,2,952320,30
+0,precise,63488,0,952320,0
+1,inc,63488,0,952320,0
+1,fused,63488,2,952320,131127
+1,rounded,63488,2,952320,29
+1,precise,63488,0,952320,0

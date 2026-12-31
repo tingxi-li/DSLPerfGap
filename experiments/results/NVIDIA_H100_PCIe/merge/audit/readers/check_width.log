@@ -1,0 +1,6 @@
+python -I -S experiments/merge/check_width.py
+a9f96ee9a78ab222b8f4241cd8e5ecdca057e96ab7f74967db6763cda478a138  experiments/merge/check_width.py
+k 2 mean misses 6.533333333333333 visible 0.5583333333333333 guarded misses 5.966666666666667
+k 8 mean misses 7.243978243978244 visible 4.445532245532245 guarded misses 2.7702408702408703
+k 16 mean misses 8.0 visible 8.0 guarded misses 0.0
+Verified 44 × 65,535 nonempty subsets and all 48 ordinary threshold bounds.

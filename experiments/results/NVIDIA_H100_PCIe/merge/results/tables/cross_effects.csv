@@ -1,0 +1,11 @@
+dataset,pr,study,cells,novel,scalar,flips,both_original,one_novel,both_novel,faces,interactions,opposite,new_faces,new_interactions
+cohort_106,13321,cohort,12,10,20,6,0,2,4,11,2,2,5,1
+cohort_111,16828,cohort,48,41,72,0,0,0,0,36,13,2,17,6
+cohort_116,20331,cohort,4,2,4,1,0,1,0,1,0,0,0,0
+cohort_41,2752,cohort,4,2,4,1,0,1,0,1,0,0,0,0
+cohort_56,1112,cohort,6,4,7,2,0,2,0,2,1,0,0,0
+cohort_8,6818,cohort,12,7,16,0,0,0,0,7,0,0,0,0
+history_12859,12859,history,20,15,32,8,0,5,3,17,7,1,0,0
+history_952,952,history,12,9,20,3,0,1,2,11,7,0,0,0
+native_19233,19233,native,6,2,7,0,0,0,0,2,0,0,0,0
+native_20331,20331,native,6,1,5,1,1,0,0,1,0,0,0,0

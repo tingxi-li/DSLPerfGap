@@ -1,0 +1,13 @@
+python -I -S experiments/merge/check_consumers.py --only vision tails choices ranks penalties
+ab1ad638441774fc44f9cdb0f0c5d9675dedbdf6c83c7fbc3ff7c87d15e2fcc8  experiments/merge/check_consumers.py
+vtrace_pair_estimates 14976 reproduced
+vtrace_cases 31456 reproduced
+tail_order_variants 4576 reproduced
+tail_order_order 3432 reproduced
+topk_switch_versions 1344 reproduced
+topk_switch_contrasts 1026 reproduced
+pd_rank_cases 414 reproduced
+shift_shapes 1920 reproduced
+shift_policy 50 reproduced
+shift_cases 7192 reproduced
+shift_changes 14112 reproduced

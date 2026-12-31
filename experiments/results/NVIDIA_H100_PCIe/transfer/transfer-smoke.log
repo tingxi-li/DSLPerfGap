@@ -1,0 +1,35 @@
+2026-12-29T01:10:22+00:00 NVIDIA H100 PCIe, GPU-75b115fe-6b88-87ea-95ac-e576283d07b6, 825, 825, 1593, 350.00 processes=[]
+ferrum 3 preflight
+ferrum 3 checked 20 cases
+ferrum 3 done
+luminal 3 preflight
+luminal 3 checked 20 cases
+luminal 3 done
+locus 3 preflight
+locus 3 checked 20 cases
+locus 3 done
+scx 3 preflight
+scx 3 checked 20 cases
+scx 3 done
+ggml 3 preflight
+ggml 3 checked 20 cases
+ggml 3 done
+goai 3 preflight
+goai 3 checked 19 cases
+goai 3 done
+flash 3 preflight
+flash 3 checked 12 cases
+flash 3 done
+sgl 3 preflight
+sgl 3 checked 12 cases
+sgl 3 done
+ort 3 preflight
+ort 3 checked 12 cases
+ort 3 done
+tona 3 preflight
+tona 3 checked 8 cases
+tona 3 done
+foundry 3 preflight
+foundry 3 checked 8 cases
+foundry 3 done
+2026-12-29T01:11:17+00:00 NVIDIA H100 PCIe, GPU-75b115fe-6b88-87ea-95ac-e576283d07b6, 825, 825, 1593, 350.00 processes=[]

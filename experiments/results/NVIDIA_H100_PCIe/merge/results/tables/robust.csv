@@ -1,0 +1,13 @@
+subset,n,all_pairs_exact,all_exact_harm,harmful,adjusted,both_order,exact_harm,plus0,plus2,plus5,plus10,plus20
+new,31,14,1,2,2,2,1,2,2,2,1,0
+new_table,11,6,0,0,0,0,0,0,0,0,0,0
+new_documented,23,10,1,2,2,2,1,2,2,2,1,0
+pilot,13,7,1,1,1,1,1,1,1,1,1,1
+short,7,4,0,0,0,0,0,0,0,0,0,0
+released,51,25,2,3,3,3,2,3,3,3,2,1
+dispatch,2,1,0,0,0,0,0,0,0,0,0,0
+lineage,8,3,1,1,1,1,1,1,1,1,1,0
+lineage_dims,3,2,1,1,1,1,1,1,1,1,1,0
+history,21,17,2,2,2,2,2,2,2,2,2,2
+history_direct,20,16,2,2,2,2,2,2,2,2,2,2
+history_dims,15,12,1,1,1,1,1,1,1,1,1,1

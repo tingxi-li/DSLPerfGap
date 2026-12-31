@@ -1,0 +1,22 @@
+dataset,study,pr,id,loss,gain,eligible,excluded,valid,n_factors,loss_index,gain_index,loss_ratio,gain_ratio,loss_state,gain_state,replicated,edges,flips,scalar_flips,factors,scalar,restoring,any_scalar,restored,minimum,minimal,adjusted_loss_state,adjusted_gain_state,adjusted_replicated,adjusted_edges,adjusted_flips,adjusted_scalar_flips,adjusted_factors,adjusted_scalar,adjusted_restoring,adjusted_any_scalar,adjusted_restored,adjusted_minimum,adjusted_minimal
+cohort_8,cohort,6818,8,0,5,8,0,8,3,0,7,0.6447563074573628,0.32232027418346965,unresolved,gain,0,12,0,0,,,,0,0,,,unresolved,gain,0,12,0,0,,,,0,0,,
+cohort_8,cohort,6818,8,1,5,4,0,4,2,8,7,0.6644144144144144,0.32232027418346965,unresolved,gain,0,4,0,0,,,,0,0,,,unresolved,gain,0,4,0,0,,,,0,0,,
+cohort_8,cohort,6818,8,6,10,2,0,2,1,10,11,0.7027535083993081,0.5687150904180062,unresolved,gain,0,1,0,0,,,,0,0,,,unresolved,gain,0,1,0,0,,,,0,0,,
+cohort_41,cohort,2752,41,9,8,4,0,4,2,0,3,1.4968575584680979,0.8195084456526569,loss,gain,1,4,2,2,batch_size,batch_size,batch_size,1,1,1,batch_size,loss,gain,1,4,1,1,batch_size,batch_size,,1,0,2,batch_size top_p
+cohort_56,cohort,1112,56,8,6,6,2,6,3,0,5,4.071073894192061,0.3130064850149073,loss,gain,1,7,2,2,hidden_size num_groups,hidden_size num_groups,hidden_size num_groups,1,1,1,num_groups / hidden_size,loss,gain,1,7,2,2,hidden_size num_groups,hidden_size num_groups,hidden_size num_groups,1,1,1,num_groups / hidden_size
+cohort_106,cohort,13321,106,0,3,12,4,12,4,0,11,1.5466102356991527,0.41207790503610714,loss,gain,1,20,6,6,k m n,k m n,k,1,1,1,k,loss,gain,1,20,6,6,k m n,k m n,k,1,1,1,k
+cohort_111,cohort,16828,111,5,1,16,0,16,4,0,15,1.2895718722319154,0.8028692052421289,loss,gain,1,32,0,0,,,,0,0,2,num_query_heads query_2,loss,gain,1,32,0,0,,,,0,0,2,num_query_heads query_2
+cohort_111,cohort,16828,111,6,2,16,0,16,4,16,31,2.230789454223235,1.303946900366841,loss,loss,0,32,0,0,,,,0,0,,,loss,loss,0,32,0,0,,,,0,0,,
+cohort_111,cohort,16828,111,7,2,16,0,16,4,32,31,1.920754609744107,1.303946900366841,loss,loss,0,32,0,0,,,,0,0,,,loss,loss,0,32,0,0,,,,0,0,,
+cohort_111,cohort,16828,111,8,4,8,0,8,3,40,47,1.159565415413337,0.7523517187288703,unresolved,gain,0,12,0,0,,,,0,0,,,unresolved,gain,0,12,0,0,,,,0,0,,
+cohort_116,cohort,20331,116,8,0,4,0,4,2,0,3,1.298898093147383,0.895312546272279,loss,gain,1,4,1,1,dtype,dtype,,1,0,2,dtype hidden_size,loss,gain,1,4,1,1,dtype,dtype,,1,0,2,dtype hidden_size
+history_952,history,952,952,8,0,8,0,8,3,0,7,7.143835759132419,0.8248826654144364,loss,gain,1,12,2,2,axis,axis,,1,0,2,axis extent_0,loss,gain,1,12,2,2,axis,axis,,1,0,2,axis extent_0
+history_952,history,952,952,9,0,8,0,8,3,8,7,10.959016392276196,0.8248826654144364,loss,gain,1,12,3,3,axis,axis,,1,0,2,axis extent_1 / axis extent_0,loss,gain,1,12,3,3,axis,axis,,1,0,2,axis extent_1 / axis extent_0
+history_12859,history,12859,12859,8,0,8,0,8,3,0,7,7.202830114976415,0.2482724426742213,loss,gain,1,12,4,4,axis,axis,axis,1,1,1,axis,loss,gain,1,12,4,4,axis,axis,axis,1,1,1,axis
+history_12859,history,12859,12859,9,0,8,0,8,3,8,7,15.825549690385694,0.2482724426742213,loss,gain,1,12,4,4,axis,axis,axis,1,1,1,axis,loss,gain,1,12,4,4,axis,axis,axis,1,1,1,axis
+history_12859,history,12859,12859,11,10,8,0,8,3,12,19,1.388814242326423,0.8037399026545402,loss,gain,1,12,2,2,extent_0,extent_0,extent_0,1,1,1,extent_0,loss,gain,1,12,2,2,extent_0,extent_0,extent_0,1,1,1,extent_0
+native_19233,native,19233,19233,1,9,4,0,4,2,0,3,1.6836461126005362,0.564966770093314,loss,gain,1,4,0,0,,,,0,0,2,d n,loss,gain,1,4,0,0,,,,0,0,2,d n
+native_19233,native,19233,19233,2,9,4,0,4,2,4,3,1.696,0.564966770093314,loss,gain,1,4,1,1,n,n,,1,0,2,d n,loss,gain,1,4,0,0,,,,0,0,2,d n
+native_20331,native,20331,20331,4,7,2,0,2,1,0,1,1.2937542833357436,0.9277865009863987,loss,unresolved,0,1,0,0,,,,0,0,,,loss,unresolved,0,1,0,0,,,,0,0,,
+native_20331,native,20331,20331,5,7,4,0,4,2,2,1,1.2649252708153516,0.9277865009863987,loss,unresolved,0,4,0,0,,,,0,0,,,loss,unresolved,0,4,0,0,,,,0,0,,
+native_20331,native,20331,20331,6,8,2,0,2,1,4,5,1.4921003067451655,0.8944894082252316,loss,gain,1,1,1,1,dtype,dtype,dtype,1,1,1,dtype,loss,gain,1,1,1,1,dtype,dtype,dtype,1,1,1,dtype

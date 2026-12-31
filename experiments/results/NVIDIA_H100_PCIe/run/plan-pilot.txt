@@ -1,0 +1,87 @@
+embedding_check /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.pilot.embedding_check /home/ubuntu/DSLPerfGap/work/h100-825/early/experiments/pilot/results/embedding.json
+embedding_check_new /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.pilot.embedding_check /home/ubuntu/DSLPerfGap/work/h100-825/early/experiments/pilot/results/embedding_new.json
+embedding_viper /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -c 'import os,runpy,sys from pathlib import Path sys.path.insert(0, "ViperBench") import test_utils test_utils.RESULTS_DIR = Path(os.environ["PILOT_OUT"]) runpy.run_path("ViperBench/embedding/test.py",run_name="__main__") '
+reductions-run-0 /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.pilot.reductions --run 0 --out /home/ubuntu/DSLPerfGap/work/h100-825/early/experiments/pilot/results
+reductions-run-1 /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.pilot.reductions --run 1 --out /home/ubuntu/DSLPerfGap/work/h100-825/early/experiments/pilot/results
+model-model-qwen-run-0 /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.pilot.model --model qwen --run 0 --out /home/ubuntu/DSLPerfGap/work/h100-825/early/experiments/pilot/results
+model-model-tiny-run-0 /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.pilot.model --model tiny --run 0 --out /home/ubuntu/DSLPerfGap/work/h100-825/early/experiments/pilot/results
+model-model-qwen-run-1 /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.pilot.model --model qwen --run 1 --out /home/ubuntu/DSLPerfGap/work/h100-825/early/experiments/pilot/results
+model-model-tiny-run-1 /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.pilot.model --model tiny --run 1 --out /home/ubuntu/DSLPerfGap/work/h100-825/early/experiments/pilot/results
+version_test-run-0 /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.pilot.version_test --run 0 --out /home/ubuntu/DSLPerfGap/work/h100-825/early/experiments/pilot/results
+version_test-run-1 /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.pilot.version_test --run 1 --out /home/ubuntu/DSLPerfGap/work/h100-825/early/experiments/pilot/results
+release_test-run-0 /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.pilot.release_test --run 0 --out /home/ubuntu/DSLPerfGap/work/h100-825/early/experiments/pilot/results
+release_test-run-1 /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.pilot.release_test --run 1 --out /home/ubuntu/DSLPerfGap/work/h100-825/early/experiments/pilot/results
+linear-run-0 /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.pilot.linear --run 0 --out /home/ubuntu/DSLPerfGap/work/h100-825/early/experiments/pilot/results
+linear-run-1 /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.pilot.linear --run 1 --out /home/ubuntu/DSLPerfGap/work/h100-825/early/experiments/pilot/results
+legacy-run-0 /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.pilot.legacy --run 0 --out /home/ubuntu/DSLPerfGap/work/h100-825/early/experiments/pilot/results
+legacy-run-1 /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.pilot.legacy --run 1 --out /home/ubuntu/DSLPerfGap/work/h100-825/early/experiments/pilot/results
+ln_probe-run-0 /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.pilot.ln_probe --run 0 --out /home/ubuntu/DSLPerfGap/work/h100-825/early/experiments/pilot/results
+ln_probe-run-1 /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.pilot.ln_probe --run 1 --out /home/ubuntu/DSLPerfGap/work/h100-825/early/experiments/pilot/results
+store_probe-run-0 /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.pilot.store_probe --run 0 --out /home/ubuntu/DSLPerfGap/work/h100-825/early/experiments/pilot/results
+store_probe-run-1 /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.pilot.store_probe --run 1 --out /home/ubuntu/DSLPerfGap/work/h100-825/early/experiments/pilot/results
+locality-run-0 /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.pilot.locality --run 0 --out /home/ubuntu/DSLPerfGap/work/h100-825/early/experiments/pilot/results
+locality-run-1 /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.pilot.locality --run 1 --out /home/ubuntu/DSLPerfGap/work/h100-825/early/experiments/pilot/results
+linear_scaled-run-0 /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.pilot.linear_scaled --run 0 --out /home/ubuntu/DSLPerfGap/work/h100-825/early/experiments/pilot/results
+linear_scaled-run-1 /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.pilot.linear_scaled --run 1 --out /home/ubuntu/DSLPerfGap/work/h100-825/early/experiments/pilot/results
+training-run-0 /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.pilot.training --run 0 --out /home/ubuntu/DSLPerfGap/work/h100-825/early/experiments/pilot/results
+training-run-1 /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.pilot.training --run 1 --out /home/ubuntu/DSLPerfGap/work/h100-825/early/experiments/pilot/results
+rounding-run-0 /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.pilot.rounding --run 0 --out /home/ubuntu/DSLPerfGap/work/h100-825/early/experiments/pilot/results
+rounding-run-1 /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.pilot.rounding --run 1 --out /home/ubuntu/DSLPerfGap/work/h100-825/early/experiments/pilot/results
+gradient-run-0 /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.pilot.gradient --run 0 --out /home/ubuntu/DSLPerfGap/work/h100-825/early/experiments/pilot/results
+gradient-run-1 /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.pilot.gradient --run 1 --out /home/ubuntu/DSLPerfGap/work/h100-825/early/experiments/pilot/results
+fp16-run-0 /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.pilot.fp16 --run 0 --out /home/ubuntu/DSLPerfGap/work/h100-825/early/experiments/pilot/results
+fp16-run-1 /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.pilot.fp16 --run 1 --out /home/ubuntu/DSLPerfGap/work/h100-825/early/experiments/pilot/results
+edges-run-0 /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.pilot.edges --run 0 --out /home/ubuntu/DSLPerfGap/work/h100-825/early/experiments/pilot/results
+edges-run-1 /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.pilot.edges --run 1 --out /home/ubuntu/DSLPerfGap/work/h100-825/early/experiments/pilot/results
+scoring-run-0 /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.pilot.scoring --run 0 --out /home/ubuntu/DSLPerfGap/work/h100-825/early/experiments/pilot/results
+scoring-run-1 /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.pilot.scoring --run 1 --out /home/ubuntu/DSLPerfGap/work/h100-825/early/experiments/pilot/results
+attention_check-run-0 /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.pilot.attention_check --run 0 --out /home/ubuntu/DSLPerfGap/work/h100-825/early/experiments/pilot/results
+attention_check-run-1 /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.pilot.attention_check --run 1 --out /home/ubuntu/DSLPerfGap/work/h100-825/early/experiments/pilot/results
+runtime-old0 /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.pilot.runtime --run 0 --out /home/ubuntu/DSLPerfGap/work/h100-825/early/experiments/pilot/results
+runtime-new0 /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.pilot.runtime --run 0 --out /home/ubuntu/DSLPerfGap/work/h100-825/early/experiments/pilot/results
+runtime-new1 /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.pilot.runtime --run 1 --out /home/ubuntu/DSLPerfGap/work/h100-825/early/experiments/pilot/results
+runtime-old1 /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.pilot.runtime --run 1 --out /home/ubuntu/DSLPerfGap/work/h100-825/early/experiments/pilot/results
+external-run-0 /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.pilot.external --run 0 --out /home/ubuntu/DSLPerfGap/work/h100-825/early/experiments/pilot/results/external
+external-run-1 /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.pilot.external --run 1 --out /home/ubuntu/DSLPerfGap/work/h100-825/early/experiments/pilot/results/external
+external-run-2 /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.pilot.external --run 2 --out /home/ubuntu/DSLPerfGap/work/h100-825/early/experiments/pilot/results/external
+group_norm-run-0 /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.pilot.group_norm --run 0 --out /home/ubuntu/DSLPerfGap/work/h100-825/early/experiments/pilot/results
+group_norm-run-1 /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.pilot.group_norm --run 1 --out /home/ubuntu/DSLPerfGap/work/h100-825/early/experiments/pilot/results
+vision-run-0 /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.pilot.vision --run 0 --out /home/ubuntu/DSLPerfGap/work/h100-825/early/experiments/pilot/results
+vision-run-1 /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.pilot.vision --run 1 --out /home/ubuntu/DSLPerfGap/work/h100-825/early/experiments/pilot/results
+paged-run-0 /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.pilot.paged --run 0 --out /home/ubuntu/DSLPerfGap/work/h100-825/early/experiments/pilot/results
+paged-run-1 /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.pilot.paged --run 1 --out /home/ubuntu/DSLPerfGap/work/h100-825/early/experiments/pilot/results
+decode-run-0 /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.pilot.decode --run 0 --out /home/ubuntu/DSLPerfGap/work/h100-825/early/experiments/pilot/results
+decode-run-1 /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.pilot.decode --run 1 --out /home/ubuntu/DSLPerfGap/work/h100-825/early/experiments/pilot/results
+diagnose-run-0 /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.pilot.diagnose --run 0 --out /home/ubuntu/DSLPerfGap/work/h100-825/early/experiments/pilot/results
+diagnose-run-1 /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.pilot.diagnose --run 1 --out /home/ubuntu/DSLPerfGap/work/h100-825/early/experiments/pilot/results
+shapes-run-0 /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.pilot.shapes --run 0 --out /home/ubuntu/DSLPerfGap/work/h100-825/early/experiments/pilot/results
+shapes-run-1 /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.pilot.shapes --run 1 --out /home/ubuntu/DSLPerfGap/work/h100-825/early/experiments/pilot/results
+kv-run-0 /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.pilot.kv --run 0 --out /home/ubuntu/DSLPerfGap/work/h100-825/early/experiments/pilot/results
+kv-run-1 /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.pilot.kv --run 1 --out /home/ubuntu/DSLPerfGap/work/h100-825/early/experiments/pilot/results
+extension-run-0 /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.pilot.extension --run 0 --out /home/ubuntu/DSLPerfGap/work/h100-825/early/experiments/pilot/results/extension
+extension-run-1 /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.pilot.extension --run 1 --out /home/ubuntu/DSLPerfGap/work/h100-825/early/experiments/pilot/results/extension
+extension-run-2 /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.pilot.extension --run 2 --out /home/ubuntu/DSLPerfGap/work/h100-825/early/experiments/pilot/results/extension
+pad_probe-run-0 /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.pilot.pad_probe --run 0 --out /home/ubuntu/DSLPerfGap/work/h100-825/early/experiments/pilot/results
+pad_probe-run-1 /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.pilot.pad_probe --run 1 --out /home/ubuntu/DSLPerfGap/work/h100-825/early/experiments/pilot/results
+pad_probe-run-2 /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.pilot.pad_probe --run 2 --out /home/ubuntu/DSLPerfGap/work/h100-825/early/experiments/pilot/results
+awq-run-0 /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.pilot.awq --run 0 --out /home/ubuntu/DSLPerfGap/work/h100-825/early/experiments/pilot/results
+awq-run-1 /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.pilot.awq --run 1 --out /home/ubuntu/DSLPerfGap/work/h100-825/early/experiments/pilot/results
+awq-run-2 /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.pilot.awq --run 2 --out /home/ubuntu/DSLPerfGap/work/h100-825/early/experiments/pilot/results
+specialize-run-0 /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.pilot.specialize --run 0 --out /home/ubuntu/DSLPerfGap/work/h100-825/early/experiments/pilot/results
+specialize-run-1 /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.pilot.specialize --run 1 --out /home/ubuntu/DSLPerfGap/work/h100-825/early/experiments/pilot/results
+fixed-run-0 /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.pilot.fixed --run 0 --out /home/ubuntu/DSLPerfGap/work/h100-825/early/experiments/pilot/results/fixed
+fixed-run-1 /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.pilot.fixed --run 1 --out /home/ubuntu/DSLPerfGap/work/h100-825/early/experiments/pilot/results/fixed
+fixed-run-2 /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.pilot.fixed --run 2 --out /home/ubuntu/DSLPerfGap/work/h100-825/early/experiments/pilot/results/fixed
+literals-collect /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.pilot.literals --collect --out /home/ubuntu/DSLPerfGap/work/h100-825/early/experiments/pilot/results
+repeated-run-0-mode-repeat /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.pilot.repeated --run 0 --mode repeat --out /home/ubuntu/DSLPerfGap/work/h100-825/early/experiments/pilot/results
+repeated-run-0-mode-vary /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.pilot.repeated --run 0 --mode vary --out /home/ubuntu/DSLPerfGap/work/h100-825/early/experiments/pilot/results
+repeated-run-1-mode-vary /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.pilot.repeated --run 1 --mode vary --out /home/ubuntu/DSLPerfGap/work/h100-825/early/experiments/pilot/results
+repeated-run-1-mode-repeat /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.pilot.repeated --run 1 --mode repeat --out /home/ubuntu/DSLPerfGap/work/h100-825/early/experiments/pilot/results
+repeated-run-2-mode-repeat /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.pilot.repeated --run 2 --mode repeat --out /home/ubuntu/DSLPerfGap/work/h100-825/early/experiments/pilot/results
+repeated-run-2-mode-vary /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.pilot.repeated --run 2 --mode vary --out /home/ubuntu/DSLPerfGap/work/h100-825/early/experiments/pilot/results
+budget /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.pilot.budget --out /home/ubuntu/DSLPerfGap/work/h100-825/early/experiments/pilot/results/budget
+alarm-run-0 /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.pilot.alarm --run 0 --out /home/ubuntu/DSLPerfGap/work/h100-825/early/experiments/pilot/results
+alarm-run-1 /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.pilot.alarm --run 1 --out /home/ubuntu/DSLPerfGap/work/h100-825/early/experiments/pilot/results
+alarm-run-2 /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.pilot.alarm --run 2 --out /home/ubuntu/DSLPerfGap/work/h100-825/early/experiments/pilot/results
+verify-write-recompute /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.pilot.verify --write --recompute --out /home/ubuntu/DSLPerfGap/work/h100-825/early/experiments/pilot/results
+figures /home/ubuntu/DSLPerfGap/work/h100-825/env/bin/python -u -m experiments.pilot.figures --out /home/ubuntu/DSLPerfGap/work/h100-825/early/experiments/pilot/results

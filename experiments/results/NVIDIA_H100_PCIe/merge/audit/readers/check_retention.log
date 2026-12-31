@@ -1,0 +1,11 @@
+python -I -S experiments/merge/check_retention.py
+e1eb6ba7337c43a938ceda544c3667949eb0001baefe5fbe93ea86181cc50ace  experiments/merge/check_retention.py
+Rechecked PR summaries 310
+mean 117 with confirmed losses 12
+sum 119 with confirmed losses 12
+maximum 112 with confirmed losses 0
+mean_guard 105 with confirmed losses 0
+sum_guard 107 with confirmed losses 0
+every 38 with confirmed losses 0
+joint 133 with simultaneous aggregate gain and loss 10
+both 44 with simultaneous aggregate gain and loss 7

@@ -1,0 +1,48 @@
+{
+  "kernel": "logsumexp_tilelang",
+  "overall": "PASS",
+  "test_cases": [
+    {
+      "name": "small_2d",
+      "status": "PASS",
+      "max_err": 4.76837158203125e-07,
+      "time_ms": 13169.736294999893
+    },
+    {
+      "name": "medium_2d",
+      "status": "PASS",
+      "max_err": 4.76837158203125e-07,
+      "time_ms": 13283.081176999985
+    },
+    {
+      "name": "large_2d",
+      "status": "PASS",
+      "max_err": 9.5367431640625e-07,
+      "time_ms": 14974.956285001099
+    },
+    {
+      "name": "wide_2d",
+      "status": "PASS",
+      "max_err": 9.5367431640625e-07,
+      "time_ms": 13425.28750999918
+    },
+    {
+      "name": "3d_tensor",
+      "status": "PASS",
+      "max_err": 4.76837158203125e-07,
+      "time_ms": 12036.729446001118
+    },
+    {
+      "name": "4d_tensor",
+      "status": "PASS",
+      "max_err": 4.76837158203125e-07,
+      "time_ms": 13573.302442000568
+    },
+    {
+      "name": "1d_tensor",
+      "status": "PASS",
+      "max_err": 4.76837158203125e-07,
+      "time_ms": 15187.820391998684
+    }
+  ]
+}

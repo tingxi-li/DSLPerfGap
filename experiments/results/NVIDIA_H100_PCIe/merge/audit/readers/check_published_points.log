@@ -1,0 +1,3 @@
+python -I -S experiments/merge/check_published_points.py
+aa552cac70335ac0fb786fa30531a4511d1b5a881e06938c2c1809f3c8b488dd  experiments/merge/check_published_points.py
+Checked 552 local assignments, 128 three-run estimates, 103 eligible, max absolute screening-to-confirmation shift 0.8811752385965423 pp

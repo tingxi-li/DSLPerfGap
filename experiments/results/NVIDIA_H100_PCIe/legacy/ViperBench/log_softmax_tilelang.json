@@ -1,0 +1,36 @@
+{
+  "kernel": "log_softmax_tilelang",
+  "overall": "PASS",
+  "test_cases": [
+    {
+      "name": "small_fp32",
+      "status": "PASS",
+      "max_err": 4.76837158203125e-07,
+      "time_ms": 15507.336217000557
+    },
+    {
+      "name": "medium_fp32",
+      "status": "PASS",
+      "max_err": 9.5367431640625e-07,
+      "time_ms": 14785.693796002306
+    },
+    {
+      "name": "large_fp32",
+      "status": "PASS",
+      "max_err": 9.5367431640625e-07,
+      "time_ms": 13434.449569002027
+    },
+    {
+      "name": "4d_fp32",
+      "status": "PASS",
+      "max_err": 9.5367431640625e-07,
+      "time_ms": 13160.215233998315
+    },
+    {
+      "name": "small_fp16",
+      "status": "PASS",
+      "max_err": 0.0,
+      "time_ms": 13144.616663001216
+    }
+  ]
+}

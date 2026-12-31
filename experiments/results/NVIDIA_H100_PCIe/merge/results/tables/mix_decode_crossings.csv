@@ -1,0 +1,3 @@
+model,pr,criterion,p,below,above,at_lower,at_upper,confirmed,last_lower,first_higher,opposite,clean,n_lower,n_higher,n_inside,mean_gap,max_gap
+q3,3510,sign,0.7979797820707561,6,7,lower,lower,0,7,8,0,9,8,1,0,1.6398697046399153,2.0693267262307025
+q3,3510,material,0.7979797820707561,6,7,lower,inside,0,6,8,0,9,7,1,1,1.6398697046399153,2.0693267262307025

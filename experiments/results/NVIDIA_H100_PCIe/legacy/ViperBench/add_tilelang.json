@@ -1,0 +1,42 @@
+{
+  "kernel": "add_tilelang",
+  "overall": "PASS",
+  "test_cases": [
+    {
+      "name": "small_f32",
+      "status": "PASS",
+      "max_err": 0.0,
+      "time_ms": 14365.88849799955
+    },
+    {
+      "name": "medium_f32",
+      "status": "PASS",
+      "max_err": 0.0,
+      "time_ms": 0.3502790023048874
+    },
+    {
+      "name": "large_f32",
+      "status": "PASS",
+      "max_err": 0.0,
+      "time_ms": 14745.716462999553
+    },
+    {
+      "name": "2d_f32",
+      "status": "PASS",
+      "max_err": 0.0,
+      "time_ms": 13255.206275000091
+    },
+    {
+      "name": "small_f16",
+      "status": "PASS",
+      "max_err": 0.0,
+      "time_ms": 15373.232449997886
+    },
+    {
+      "name": "large_f16",
+      "status": "PASS",
+      "max_err": 0.0,
+      "time_ms": 15141.528246000235
+    }
+  ]
+}

@@ -1,0 +1,5 @@
+python -I -S experiments/merge/check_limits.py --operators
+f8ed0c56460960f0cddd8e3eb9c340f1e7d322c9c9f69ef52c069a696fd57044  experiments/merge/check_limits.py
+372 inputs, both schedules and source pairs, 4,464 decisions reproduced
+initial {(60314, 'gain'): 8, (63431, 'gain'): 8}
+field {(60314, 'loss'): 4, (63431, 'loss'): 4}

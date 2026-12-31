@@ -1,0 +1,48 @@
+{
+  "kernel": "index_select_tilelang",
+  "overall": "PASS",
+  "test_cases": [
+    {
+      "name": "small_fp32",
+      "status": "PASS",
+      "max_err": 0.0,
+      "time_ms": 14979.602064002393
+    },
+    {
+      "name": "medium_fp32",
+      "status": "PASS",
+      "max_err": 0.0,
+      "time_ms": 13397.191370997461
+    },
+    {
+      "name": "large_fp32",
+      "status": "PASS",
+      "max_err": 0.0,
+      "time_ms": 11970.032695000555
+    },
+    {
+      "name": "single_index_fp32",
+      "status": "PASS",
+      "max_err": 0.0,
+      "time_ms": 10876.013406999846
+    },
+    {
+      "name": "small_fp16",
+      "status": "PASS",
+      "max_err": 0.0,
+      "time_ms": 15173.09059299805
+    },
+    {
+      "name": "3d_source_fp32",
+      "status": "PASS",
+      "max_err": 0.0,
+      "time_ms": 15679.74143399988
+    },
+    {
+      "name": "odd_shape_fp32",
+      "status": "PASS",
+      "max_err": 0.0,
+      "time_ms": 14926.043548999587
+    }
+  ]
+}

@@ -1,0 +1,3 @@
+python -I -S experiments/merge/check_rq.py
+ff61b42cddacee043ae64c0dcf531257ee5bf34770a198bdb1c7503f183192f6  experiments/merge/check_rq.py
+Checked 1629 held inputs, 30 screening comparisons, 65,536 subsets, 103 single-parameter contrasts and the matched controls at both levels.

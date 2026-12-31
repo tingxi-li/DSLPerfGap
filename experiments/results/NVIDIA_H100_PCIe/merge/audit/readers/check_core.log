@@ -1,0 +1,8 @@
+python -I -S experiments/merge/check_core.py
+df1b07ccfe5926eaa862cf3063ca95ca25f3941e0a4c2e2a7bb323c9bc91fe55  experiments/merge/check_core.py
+GroupNorm 2520 effects at 60 shapes and two input preparations
+Combined BF16 checks above .002: 92
+Attention 768 mixed effects and 96 original reference checks
+29512 decode 1 1 -37.61% faster +0.28% inside -0.86% unresolved
+16828 2048 1 +71.08% slower +0.86% unresolved +40.57% slower
+16828 2048 2 +13.09% other +0.28% inside +8.70% slower

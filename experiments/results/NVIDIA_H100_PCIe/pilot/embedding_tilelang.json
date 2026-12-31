@@ -1,0 +1,30 @@
+{
+  "kernel": "embedding_tilelang",
+  "overall": "PASS",
+  "test_cases": [
+    {
+      "name": "small",
+      "status": "PASS",
+      "max_err": 0.0,
+      "time_ms": 80.84606700140284
+    },
+    {
+      "name": "medium",
+      "status": "PASS",
+      "max_err": 0.0,
+      "time_ms": 31.558373004372697
+    },
+    {
+      "name": "large",
+      "status": "PASS",
+      "max_err": 0.0,
+      "time_ms": 26.85683500021696
+    },
+    {
+      "name": "partial_vocab",
+      "status": "PASS",
+      "max_err": 0.0,
+      "time_ms": 27.418732999649365
+    }
+  ]
+}

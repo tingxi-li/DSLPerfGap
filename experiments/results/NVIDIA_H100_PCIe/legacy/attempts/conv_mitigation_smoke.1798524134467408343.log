@@ -1,0 +1,40 @@
+========================================================================
+  Experiment: Conv filter-size coverage sweep (RC3)
+  GPU: NVIDIA H100 PCIe  (sm_90, 114 SMs, 79.18 GB, L2=50.0 MB)
+  torch 2.8.0+cu126 / cuda 12.6 / driver 580.105.08
+========================================================================
+  Shape preset: smoke = (N=2, C=32, H=16, W=16)  dtype=float16
+  Timing: warmup=3, reps=5   Correctness tol: atol=0.05, rtol=0.05
+
+  + mitigation arm: AKO4ALL optimized conv2d_triton -- tests whether the
+    RQ3 conv recovery generalizes across filters (R1:68); groups==1 only.
+
+
+[1x1_s1] 2x32x16x16 -> out 2x32x16x16  groups=1  (est im2col ~0.00 GB, free ~78.7 GB)
+  pytorch (cuDNN): median 0.0358 ms  (mean 0.0384 +/- 0.0059)
+  triton  RC3: n_regs=64 n_spills=0 num_warps=4
+  triton  : median 0.0860 ms  (mean 0.0912 +/- 0.0107)  E_lib=41.63%  correct=True maxerr=0.00e+00
+  tilelang: SKIP (unsupported/failed: AcceleratorError: CUDA error: an illegal memory access was encountered
+CUDA kernel error)
+  mitigation: SKIP (unsupported/failed: AcceleratorError: CUDA error: an illegal memory access was encountered
+CUDA kernel error)
+Traceback (most recent call last):
+  File "/home/ubuntu/DSLPerfGap/work/h100-825/legacy/experiments/exp_conv_filters.py", line 543, in <module>
+    main()
+  File "/home/ubuntu/DSLPerfGap/work/h100-825/legacy/experiments/exp_conv_filters.py", line 520, in main
+    all_rows.extend(run_config(impls, N, C, H, W, cfg, dtype,
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ubuntu/DSLPerfGap/work/h100-825/legacy/experiments/exp_conv_filters.py", line 248, in run_config
+    free_gb = free_mem_bytes(idx) / 1024**3
+              ^^^^^^^^^^^^^^^^^^^
+  File "/home/ubuntu/DSLPerfGap/work/h100-825/legacy/experiments/exp_conv_filters.py", line 135, in free_mem_bytes
+    free, _total = torch.cuda.mem_get_info(idx)
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ubuntu/DSLPerfGap/work/h100-825/env/lib/python3.12/site-packages/torch/cuda/memory.py", line 838, in mem_get_info
+    return torch.cuda.cudart().cudaMemGetInfo(device)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+torch.AcceleratorError: CUDA error: an illegal memory access was encountered
+CUDA kernel errors might be asynchronously reported at some other API call, so the stacktrace below might be incorrect.
+For debugging consider passing CUDA_LAUNCH_BLOCKING=1
+Compile with `TORCH_USE_CUDA_DSA` to enable device-side assertions.
+

@@ -1,0 +1,3 @@
+python -I -S experiments/merge/check_consumers.py --only lm
+ab1ad638441774fc44f9cdb0f0c5d9675dedbdf6c83c7fbc3ff7c87d15e2fcc8  experiments/merge/check_consumers.py
+warper_decisions 1764 reproduced

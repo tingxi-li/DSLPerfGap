@@ -1,0 +1,7 @@
+mode,first,valid,speedup,admit,repeat,harmful,admitted_harm,second1,second2,third1,third2
+default,large,True,0.4853723,False,False,False,False,0.4657855,0.4657095,0.4697727,0.4698533
+default,medium,True,0.6343882,False,False,False,False,0.4585008,0.4584508,0.4705217,0.4695058
+static,large,True,0.4851866,False,False,True,False,1.5705155,1.577335,1.5471598,1.5563587
+static,medium,True,0.636142,False,False,True,False,2.0599415,2.0594988,1.549788,1.5450939
+dynamic,large,True,2.6448365,True,True,False,False,0.3865269,0.3867643,0.3899282,0.3904137
+dynamic,medium,True,2.585871,True,True,False,False,0.3781607,0.3780409,0.3898226,0.3894414

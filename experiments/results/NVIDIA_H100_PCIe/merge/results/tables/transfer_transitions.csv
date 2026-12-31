@@ -1,0 +1,1177 @@
+view,rule,source,span,start,end,settings,prs,changes
+all,base,local,all,faster,faster,49,6,https://github.com/flashinfer-ai/flashinfer/pull/5614 https://github.com/linkedin/Liger-Kernel/pull/1112 https://github.com/vllm-project/vllm/pull/16828 https://github.com/vllm-project/vllm/pull/27931 https://github.com/vllm-project/vllm/pull/29512 https://github.com/vllm-project/vllm/pull/63590
+all,base,local,all,faster,slower,0,0,
+all,base,local,all,faster,inside,31,4,https://github.com/flashinfer-ai/flashinfer/pull/5614 https://github.com/vllm-project/vllm/pull/26234 https://github.com/vllm-project/vllm/pull/27931 https://github.com/vllm-project/vllm/pull/29512
+all,base,local,all,faster,unresolved,12,4,https://github.com/flashinfer-ai/flashinfer/pull/2752 https://github.com/flashinfer-ai/flashinfer/pull/5614 https://github.com/vllm-project/vllm/pull/27931 https://github.com/vllm-project/vllm/pull/29512
+all,base,local,all,slower,faster,6,1,https://github.com/linkedin/Liger-Kernel/pull/1112
+all,base,local,all,slower,slower,38,3,https://github.com/flashinfer-ai/flashinfer/pull/2752 https://github.com/vllm-project/vllm/pull/16828 https://github.com/vllm-project/vllm/pull/20331
+all,base,local,all,slower,inside,10,2,https://github.com/flashinfer-ai/flashinfer/pull/2752 https://github.com/flashinfer-ai/flashinfer/pull/4733
+all,base,local,all,slower,unresolved,3,2,https://github.com/flashinfer-ai/flashinfer/pull/2752 https://github.com/flashinfer-ai/flashinfer/pull/4733
+all,base,local,all,other,faster,0,0,
+all,base,local,all,other,slower,9,2,https://github.com/vllm-project/vllm/pull/16828 https://github.com/vllm-project/vllm/pull/20331
+all,base,local,all,other,inside,90,11,https://github.com/flagos-ai/FlagGems/pull/1046 https://github.com/flagos-ai/FlagGems/pull/4579 https://github.com/flashinfer-ai/flashinfer/pull/2752 https://github.com/flashinfer-ai/flashinfer/pull/4733 https://github.com/flashinfer-ai/flashinfer/pull/5614 https://github.com/flashinfer-ai/flashinfer/pull/8935 https://github.com/vllm-project/vllm/pull/16828 https://github.com/vllm-project/vllm/pull/20331 https://github.com/vllm-project/vllm/pull/26234 https://github.com/vllm-project/vllm/pull/27931 https://github.com/vllm-project/vllm/pull/29512
+all,base,local,all,other,unresolved,8,4,https://github.com/flashinfer-ai/flashinfer/pull/2752 https://github.com/vllm-project/vllm/pull/20331 https://github.com/vllm-project/vllm/pull/26234 https://github.com/vllm-project/vllm/pull/27931
+all,base,local,multiple,faster,faster,49,6,https://github.com/flashinfer-ai/flashinfer/pull/5614 https://github.com/linkedin/Liger-Kernel/pull/1112 https://github.com/vllm-project/vllm/pull/16828 https://github.com/vllm-project/vllm/pull/27931 https://github.com/vllm-project/vllm/pull/29512 https://github.com/vllm-project/vllm/pull/63590
+all,base,local,multiple,faster,slower,0,0,
+all,base,local,multiple,faster,inside,31,4,https://github.com/flashinfer-ai/flashinfer/pull/5614 https://github.com/vllm-project/vllm/pull/26234 https://github.com/vllm-project/vllm/pull/27931 https://github.com/vllm-project/vllm/pull/29512
+all,base,local,multiple,faster,unresolved,11,3,https://github.com/flashinfer-ai/flashinfer/pull/5614 https://github.com/vllm-project/vllm/pull/27931 https://github.com/vllm-project/vllm/pull/29512
+all,base,local,multiple,slower,faster,6,1,https://github.com/linkedin/Liger-Kernel/pull/1112
+all,base,local,multiple,slower,slower,27,2,https://github.com/vllm-project/vllm/pull/16828 https://github.com/vllm-project/vllm/pull/20331
+all,base,local,multiple,slower,inside,7,1,https://github.com/flashinfer-ai/flashinfer/pull/4733
+all,base,local,multiple,slower,unresolved,2,1,https://github.com/flashinfer-ai/flashinfer/pull/4733
+all,base,local,multiple,other,faster,0,0,
+all,base,local,multiple,other,slower,9,2,https://github.com/vllm-project/vllm/pull/16828 https://github.com/vllm-project/vllm/pull/20331
+all,base,local,multiple,other,inside,73,8,https://github.com/flashinfer-ai/flashinfer/pull/4733 https://github.com/flashinfer-ai/flashinfer/pull/5614 https://github.com/flashinfer-ai/flashinfer/pull/8935 https://github.com/vllm-project/vllm/pull/16828 https://github.com/vllm-project/vllm/pull/20331 https://github.com/vllm-project/vllm/pull/26234 https://github.com/vllm-project/vllm/pull/27931 https://github.com/vllm-project/vllm/pull/29512
+all,base,local,multiple,other,unresolved,5,3,https://github.com/vllm-project/vllm/pull/20331 https://github.com/vllm-project/vllm/pull/26234 https://github.com/vllm-project/vllm/pull/27931
+all,base,one,all,faster,faster,0,0,
+all,base,one,all,faster,slower,0,0,
+all,base,one,all,faster,inside,0,0,
+all,base,one,all,faster,unresolved,0,0,
+all,base,one,all,slower,faster,4,1,https://github.com/linkedin/Liger-Kernel/pull/1112
+all,base,one,all,slower,slower,21,2,https://github.com/flashinfer-ai/flashinfer/pull/2752 https://github.com/vllm-project/vllm/pull/16828
+all,base,one,all,slower,inside,0,0,
+all,base,one,all,slower,unresolved,0,0,
+all,base,one,all,inside,faster,51,6,https://github.com/flashinfer-ai/flashinfer/pull/5614 https://github.com/linkedin/Liger-Kernel/pull/1112 https://github.com/vllm-project/vllm/pull/16828 https://github.com/vllm-project/vllm/pull/27931 https://github.com/vllm-project/vllm/pull/29512 https://github.com/vllm-project/vllm/pull/63590
+all,base,one,all,inside,slower,17,2,https://github.com/vllm-project/vllm/pull/16828 https://github.com/vllm-project/vllm/pull/20331
+all,base,one,all,inside,inside,129,11,https://github.com/flagos-ai/FlagGems/pull/1046 https://github.com/flagos-ai/FlagGems/pull/4579 https://github.com/flashinfer-ai/flashinfer/pull/2752 https://github.com/flashinfer-ai/flashinfer/pull/4733 https://github.com/flashinfer-ai/flashinfer/pull/5614 https://github.com/flashinfer-ai/flashinfer/pull/8935 https://github.com/vllm-project/vllm/pull/16828 https://github.com/vllm-project/vllm/pull/20331 https://github.com/vllm-project/vllm/pull/26234 https://github.com/vllm-project/vllm/pull/27931 https://github.com/vllm-project/vllm/pull/29512
+all,base,one,all,inside,unresolved,15,6,https://github.com/flashinfer-ai/flashinfer/pull/4733 https://github.com/flashinfer-ai/flashinfer/pull/5614 https://github.com/vllm-project/vllm/pull/20331 https://github.com/vllm-project/vllm/pull/26234 https://github.com/vllm-project/vllm/pull/27931 https://github.com/vllm-project/vllm/pull/29512
+all,base,one,all,unresolved,faster,0,0,
+all,base,one,all,unresolved,slower,9,1,https://github.com/vllm-project/vllm/pull/16828
+all,base,one,all,unresolved,inside,2,2,https://github.com/flashinfer-ai/flashinfer/pull/4733 https://github.com/vllm-project/vllm/pull/27931
+all,base,one,all,unresolved,unresolved,8,4,https://github.com/flashinfer-ai/flashinfer/pull/2752 https://github.com/flashinfer-ai/flashinfer/pull/4733 https://github.com/flashinfer-ai/flashinfer/pull/5614 https://github.com/vllm-project/vllm/pull/27931
+all,base,one,multiple,faster,faster,0,0,
+all,base,one,multiple,faster,slower,0,0,
+all,base,one,multiple,faster,inside,0,0,
+all,base,one,multiple,faster,unresolved,0,0,
+all,base,one,multiple,slower,faster,4,1,https://github.com/linkedin/Liger-Kernel/pull/1112
+all,base,one,multiple,slower,slower,10,1,https://github.com/vllm-project/vllm/pull/16828
+all,base,one,multiple,slower,inside,0,0,
+all,base,one,multiple,slower,unresolved,0,0,
+all,base,one,multiple,inside,faster,51,6,https://github.com/flashinfer-ai/flashinfer/pull/5614 https://github.com/linkedin/Liger-Kernel/pull/1112 https://github.com/vllm-project/vllm/pull/16828 https://github.com/vllm-project/vllm/pull/27931 https://github.com/vllm-project/vllm/pull/29512 https://github.com/vllm-project/vllm/pull/63590
+all,base,one,multiple,inside,slower,17,2,https://github.com/vllm-project/vllm/pull/16828 https://github.com/vllm-project/vllm/pull/20331
+all,base,one,multiple,inside,inside,109,8,https://github.com/flashinfer-ai/flashinfer/pull/4733 https://github.com/flashinfer-ai/flashinfer/pull/5614 https://github.com/flashinfer-ai/flashinfer/pull/8935 https://github.com/vllm-project/vllm/pull/16828 https://github.com/vllm-project/vllm/pull/20331 https://github.com/vllm-project/vllm/pull/26234 https://github.com/vllm-project/vllm/pull/27931 https://github.com/vllm-project/vllm/pull/29512
+all,base,one,multiple,inside,unresolved,15,6,https://github.com/flashinfer-ai/flashinfer/pull/4733 https://github.com/flashinfer-ai/flashinfer/pull/5614 https://github.com/vllm-project/vllm/pull/20331 https://github.com/vllm-project/vllm/pull/26234 https://github.com/vllm-project/vllm/pull/27931 https://github.com/vllm-project/vllm/pull/29512
+all,base,one,multiple,unresolved,faster,0,0,
+all,base,one,multiple,unresolved,slower,9,1,https://github.com/vllm-project/vllm/pull/16828
+all,base,one,multiple,unresolved,inside,2,2,https://github.com/flashinfer-ai/flashinfer/pull/4733 https://github.com/vllm-project/vllm/pull/27931
+all,base,one,multiple,unresolved,unresolved,3,3,https://github.com/flashinfer-ai/flashinfer/pull/4733 https://github.com/flashinfer-ai/flashinfer/pull/5614 https://github.com/vllm-project/vllm/pull/27931
+all,floor,local,all,faster,faster,49,6,https://github.com/flashinfer-ai/flashinfer/pull/5614 https://github.com/linkedin/Liger-Kernel/pull/1112 https://github.com/vllm-project/vllm/pull/16828 https://github.com/vllm-project/vllm/pull/27931 https://github.com/vllm-project/vllm/pull/29512 https://github.com/vllm-project/vllm/pull/63590
+all,floor,local,all,faster,slower,0,0,
+all,floor,local,all,faster,inside,17,3,https://github.com/flashinfer-ai/flashinfer/pull/5614 https://github.com/vllm-project/vllm/pull/26234 https://github.com/vllm-project/vllm/pull/29512
+all,floor,local,all,faster,unresolved,7,3,https://github.com/flashinfer-ai/flashinfer/pull/2752 https://github.com/flashinfer-ai/flashinfer/pull/5614 https://github.com/vllm-project/vllm/pull/29512
+all,floor,local,all,slower,faster,6,1,https://github.com/linkedin/Liger-Kernel/pull/1112
+all,floor,local,all,slower,slower,38,3,https://github.com/flashinfer-ai/flashinfer/pull/2752 https://github.com/vllm-project/vllm/pull/16828 https://github.com/vllm-project/vllm/pull/20331
+all,floor,local,all,slower,inside,10,2,https://github.com/flashinfer-ai/flashinfer/pull/2752 https://github.com/flashinfer-ai/flashinfer/pull/4733
+all,floor,local,all,slower,unresolved,3,2,https://github.com/flashinfer-ai/flashinfer/pull/2752 https://github.com/flashinfer-ai/flashinfer/pull/4733
+all,floor,local,all,other,faster,0,0,
+all,floor,local,all,other,slower,9,2,https://github.com/vllm-project/vllm/pull/16828 https://github.com/vllm-project/vllm/pull/20331
+all,floor,local,all,other,inside,104,11,https://github.com/flagos-ai/FlagGems/pull/1046 https://github.com/flagos-ai/FlagGems/pull/4579 https://github.com/flashinfer-ai/flashinfer/pull/2752 https://github.com/flashinfer-ai/flashinfer/pull/4733 https://github.com/flashinfer-ai/flashinfer/pull/5614 https://github.com/flashinfer-ai/flashinfer/pull/8935 https://github.com/vllm-project/vllm/pull/16828 https://github.com/vllm-project/vllm/pull/20331 https://github.com/vllm-project/vllm/pull/26234 https://github.com/vllm-project/vllm/pull/27931 https://github.com/vllm-project/vllm/pull/29512
+all,floor,local,all,other,unresolved,13,5,https://github.com/flashinfer-ai/flashinfer/pull/2752 https://github.com/flashinfer-ai/flashinfer/pull/5614 https://github.com/vllm-project/vllm/pull/20331 https://github.com/vllm-project/vllm/pull/26234 https://github.com/vllm-project/vllm/pull/27931
+all,floor,local,multiple,faster,faster,49,6,https://github.com/flashinfer-ai/flashinfer/pull/5614 https://github.com/linkedin/Liger-Kernel/pull/1112 https://github.com/vllm-project/vllm/pull/16828 https://github.com/vllm-project/vllm/pull/27931 https://github.com/vllm-project/vllm/pull/29512 https://github.com/vllm-project/vllm/pull/63590
+all,floor,local,multiple,faster,slower,0,0,
+all,floor,local,multiple,faster,inside,17,3,https://github.com/flashinfer-ai/flashinfer/pull/5614 https://github.com/vllm-project/vllm/pull/26234 https://github.com/vllm-project/vllm/pull/29512
+all,floor,local,multiple,faster,unresolved,6,2,https://github.com/flashinfer-ai/flashinfer/pull/5614 https://github.com/vllm-project/vllm/pull/29512
+all,floor,local,multiple,slower,faster,6,1,https://github.com/linkedin/Liger-Kernel/pull/1112
+all,floor,local,multiple,slower,slower,27,2,https://github.com/vllm-project/vllm/pull/16828 https://github.com/vllm-project/vllm/pull/20331
+all,floor,local,multiple,slower,inside,7,1,https://github.com/flashinfer-ai/flashinfer/pull/4733
+all,floor,local,multiple,slower,unresolved,2,1,https://github.com/flashinfer-ai/flashinfer/pull/4733
+all,floor,local,multiple,other,faster,0,0,
+all,floor,local,multiple,other,slower,9,2,https://github.com/vllm-project/vllm/pull/16828 https://github.com/vllm-project/vllm/pull/20331
+all,floor,local,multiple,other,inside,87,8,https://github.com/flashinfer-ai/flashinfer/pull/4733 https://github.com/flashinfer-ai/flashinfer/pull/5614 https://github.com/flashinfer-ai/flashinfer/pull/8935 https://github.com/vllm-project/vllm/pull/16828 https://github.com/vllm-project/vllm/pull/20331 https://github.com/vllm-project/vllm/pull/26234 https://github.com/vllm-project/vllm/pull/27931 https://github.com/vllm-project/vllm/pull/29512
+all,floor,local,multiple,other,unresolved,10,4,https://github.com/flashinfer-ai/flashinfer/pull/5614 https://github.com/vllm-project/vllm/pull/20331 https://github.com/vllm-project/vllm/pull/26234 https://github.com/vllm-project/vllm/pull/27931
+all,floor,one,all,faster,faster,0,0,
+all,floor,one,all,faster,slower,0,0,
+all,floor,one,all,faster,inside,0,0,
+all,floor,one,all,faster,unresolved,0,0,
+all,floor,one,all,slower,faster,4,1,https://github.com/linkedin/Liger-Kernel/pull/1112
+all,floor,one,all,slower,slower,21,2,https://github.com/flashinfer-ai/flashinfer/pull/2752 https://github.com/vllm-project/vllm/pull/16828
+all,floor,one,all,slower,inside,0,0,
+all,floor,one,all,slower,unresolved,0,0,
+all,floor,one,all,inside,faster,51,6,https://github.com/flashinfer-ai/flashinfer/pull/5614 https://github.com/linkedin/Liger-Kernel/pull/1112 https://github.com/vllm-project/vllm/pull/16828 https://github.com/vllm-project/vllm/pull/27931 https://github.com/vllm-project/vllm/pull/29512 https://github.com/vllm-project/vllm/pull/63590
+all,floor,one,all,inside,slower,17,2,https://github.com/vllm-project/vllm/pull/16828 https://github.com/vllm-project/vllm/pull/20331
+all,floor,one,all,inside,inside,129,11,https://github.com/flagos-ai/FlagGems/pull/1046 https://github.com/flagos-ai/FlagGems/pull/4579 https://github.com/flashinfer-ai/flashinfer/pull/2752 https://github.com/flashinfer-ai/flashinfer/pull/4733 https://github.com/flashinfer-ai/flashinfer/pull/5614 https://github.com/flashinfer-ai/flashinfer/pull/8935 https://github.com/vllm-project/vllm/pull/16828 https://github.com/vllm-project/vllm/pull/20331 https://github.com/vllm-project/vllm/pull/26234 https://github.com/vllm-project/vllm/pull/27931 https://github.com/vllm-project/vllm/pull/29512
+all,floor,one,all,inside,unresolved,15,6,https://github.com/flashinfer-ai/flashinfer/pull/4733 https://github.com/flashinfer-ai/flashinfer/pull/5614 https://github.com/vllm-project/vllm/pull/20331 https://github.com/vllm-project/vllm/pull/26234 https://github.com/vllm-project/vllm/pull/27931 https://github.com/vllm-project/vllm/pull/29512
+all,floor,one,all,unresolved,faster,0,0,
+all,floor,one,all,unresolved,slower,9,1,https://github.com/vllm-project/vllm/pull/16828
+all,floor,one,all,unresolved,inside,2,2,https://github.com/flashinfer-ai/flashinfer/pull/4733 https://github.com/vllm-project/vllm/pull/27931
+all,floor,one,all,unresolved,unresolved,8,4,https://github.com/flashinfer-ai/flashinfer/pull/2752 https://github.com/flashinfer-ai/flashinfer/pull/4733 https://github.com/flashinfer-ai/flashinfer/pull/5614 https://github.com/vllm-project/vllm/pull/27931
+all,floor,one,multiple,faster,faster,0,0,
+all,floor,one,multiple,faster,slower,0,0,
+all,floor,one,multiple,faster,inside,0,0,
+all,floor,one,multiple,faster,unresolved,0,0,
+all,floor,one,multiple,slower,faster,4,1,https://github.com/linkedin/Liger-Kernel/pull/1112
+all,floor,one,multiple,slower,slower,10,1,https://github.com/vllm-project/vllm/pull/16828
+all,floor,one,multiple,slower,inside,0,0,
+all,floor,one,multiple,slower,unresolved,0,0,
+all,floor,one,multiple,inside,faster,51,6,https://github.com/flashinfer-ai/flashinfer/pull/5614 https://github.com/linkedin/Liger-Kernel/pull/1112 https://github.com/vllm-project/vllm/pull/16828 https://github.com/vllm-project/vllm/pull/27931 https://github.com/vllm-project/vllm/pull/29512 https://github.com/vllm-project/vllm/pull/63590
+all,floor,one,multiple,inside,slower,17,2,https://github.com/vllm-project/vllm/pull/16828 https://github.com/vllm-project/vllm/pull/20331
+all,floor,one,multiple,inside,inside,109,8,https://github.com/flashinfer-ai/flashinfer/pull/4733 https://github.com/flashinfer-ai/flashinfer/pull/5614 https://github.com/flashinfer-ai/flashinfer/pull/8935 https://github.com/vllm-project/vllm/pull/16828 https://github.com/vllm-project/vllm/pull/20331 https://github.com/vllm-project/vllm/pull/26234 https://github.com/vllm-project/vllm/pull/27931 https://github.com/vllm-project/vllm/pull/29512
+all,floor,one,multiple,inside,unresolved,15,6,https://github.com/flashinfer-ai/flashinfer/pull/4733 https://github.com/flashinfer-ai/flashinfer/pull/5614 https://github.com/vllm-project/vllm/pull/20331 https://github.com/vllm-project/vllm/pull/26234 https://github.com/vllm-project/vllm/pull/27931 https://github.com/vllm-project/vllm/pull/29512
+all,floor,one,multiple,unresolved,faster,0,0,
+all,floor,one,multiple,unresolved,slower,9,1,https://github.com/vllm-project/vllm/pull/16828
+all,floor,one,multiple,unresolved,inside,2,2,https://github.com/flashinfer-ai/flashinfer/pull/4733 https://github.com/vllm-project/vllm/pull/27931
+all,floor,one,multiple,unresolved,unresolved,3,3,https://github.com/flashinfer-ai/flashinfer/pull/4733 https://github.com/flashinfer-ai/flashinfer/pull/5614 https://github.com/vllm-project/vllm/pull/27931
+all,every,local,all,faster,faster,49,6,https://github.com/flashinfer-ai/flashinfer/pull/5614 https://github.com/linkedin/Liger-Kernel/pull/1112 https://github.com/vllm-project/vllm/pull/16828 https://github.com/vllm-project/vllm/pull/27931 https://github.com/vllm-project/vllm/pull/29512 https://github.com/vllm-project/vllm/pull/63590
+all,every,local,all,faster,slower,0,0,
+all,every,local,all,faster,inside,31,4,https://github.com/flashinfer-ai/flashinfer/pull/5614 https://github.com/vllm-project/vllm/pull/26234 https://github.com/vllm-project/vllm/pull/27931 https://github.com/vllm-project/vllm/pull/29512
+all,every,local,all,faster,unresolved,12,4,https://github.com/flashinfer-ai/flashinfer/pull/2752 https://github.com/flashinfer-ai/flashinfer/pull/5614 https://github.com/vllm-project/vllm/pull/27931 https://github.com/vllm-project/vllm/pull/29512
+all,every,local,all,slower,faster,6,1,https://github.com/linkedin/Liger-Kernel/pull/1112
+all,every,local,all,slower,slower,38,3,https://github.com/flashinfer-ai/flashinfer/pull/2752 https://github.com/vllm-project/vllm/pull/16828 https://github.com/vllm-project/vllm/pull/20331
+all,every,local,all,slower,inside,10,2,https://github.com/flashinfer-ai/flashinfer/pull/2752 https://github.com/flashinfer-ai/flashinfer/pull/4733
+all,every,local,all,slower,unresolved,3,2,https://github.com/flashinfer-ai/flashinfer/pull/2752 https://github.com/flashinfer-ai/flashinfer/pull/4733
+all,every,local,all,other,faster,0,0,
+all,every,local,all,other,slower,9,2,https://github.com/vllm-project/vllm/pull/16828 https://github.com/vllm-project/vllm/pull/20331
+all,every,local,all,other,inside,87,11,https://github.com/flagos-ai/FlagGems/pull/1046 https://github.com/flagos-ai/FlagGems/pull/4579 https://github.com/flashinfer-ai/flashinfer/pull/2752 https://github.com/flashinfer-ai/flashinfer/pull/4733 https://github.com/flashinfer-ai/flashinfer/pull/5614 https://github.com/flashinfer-ai/flashinfer/pull/8935 https://github.com/vllm-project/vllm/pull/16828 https://github.com/vllm-project/vllm/pull/20331 https://github.com/vllm-project/vllm/pull/26234 https://github.com/vllm-project/vllm/pull/27931 https://github.com/vllm-project/vllm/pull/29512
+all,every,local,all,other,unresolved,11,4,https://github.com/flashinfer-ai/flashinfer/pull/2752 https://github.com/vllm-project/vllm/pull/20331 https://github.com/vllm-project/vllm/pull/26234 https://github.com/vllm-project/vllm/pull/27931
+all,every,local,multiple,faster,faster,49,6,https://github.com/flashinfer-ai/flashinfer/pull/5614 https://github.com/linkedin/Liger-Kernel/pull/1112 https://github.com/vllm-project/vllm/pull/16828 https://github.com/vllm-project/vllm/pull/27931 https://github.com/vllm-project/vllm/pull/29512 https://github.com/vllm-project/vllm/pull/63590
+all,every,local,multiple,faster,slower,0,0,
+all,every,local,multiple,faster,inside,31,4,https://github.com/flashinfer-ai/flashinfer/pull/5614 https://github.com/vllm-project/vllm/pull/26234 https://github.com/vllm-project/vllm/pull/27931 https://github.com/vllm-project/vllm/pull/29512
+all,every,local,multiple,faster,unresolved,11,3,https://github.com/flashinfer-ai/flashinfer/pull/5614 https://github.com/vllm-project/vllm/pull/27931 https://github.com/vllm-project/vllm/pull/29512
+all,every,local,multiple,slower,faster,6,1,https://github.com/linkedin/Liger-Kernel/pull/1112
+all,every,local,multiple,slower,slower,27,2,https://github.com/vllm-project/vllm/pull/16828 https://github.com/vllm-project/vllm/pull/20331
+all,every,local,multiple,slower,inside,7,1,https://github.com/flashinfer-ai/flashinfer/pull/4733
+all,every,local,multiple,slower,unresolved,2,1,https://github.com/flashinfer-ai/flashinfer/pull/4733
+all,every,local,multiple,other,faster,0,0,
+all,every,local,multiple,other,slower,9,2,https://github.com/vllm-project/vllm/pull/16828 https://github.com/vllm-project/vllm/pull/20331
+all,every,local,multiple,other,inside,72,8,https://github.com/flashinfer-ai/flashinfer/pull/4733 https://github.com/flashinfer-ai/flashinfer/pull/5614 https://github.com/flashinfer-ai/flashinfer/pull/8935 https://github.com/vllm-project/vllm/pull/16828 https://github.com/vllm-project/vllm/pull/20331 https://github.com/vllm-project/vllm/pull/26234 https://github.com/vllm-project/vllm/pull/27931 https://github.com/vllm-project/vllm/pull/29512
+all,every,local,multiple,other,unresolved,6,3,https://github.com/vllm-project/vllm/pull/20331 https://github.com/vllm-project/vllm/pull/26234 https://github.com/vllm-project/vllm/pull/27931
+all,every,one,all,faster,faster,0,0,
+all,every,one,all,faster,slower,0,0,
+all,every,one,all,faster,inside,0,0,
+all,every,one,all,faster,unresolved,0,0,
+all,every,one,all,slower,faster,4,1,https://github.com/linkedin/Liger-Kernel/pull/1112
+all,every,one,all,slower,slower,21,2,https://github.com/flashinfer-ai/flashinfer/pull/2752 https://github.com/vllm-project/vllm/pull/16828
+all,every,one,all,slower,inside,0,0,
+all,every,one,all,slower,unresolved,0,0,
+all,every,one,all,inside,faster,51,6,https://github.com/flashinfer-ai/flashinfer/pull/5614 https://github.com/linkedin/Liger-Kernel/pull/1112 https://github.com/vllm-project/vllm/pull/16828 https://github.com/vllm-project/vllm/pull/27931 https://github.com/vllm-project/vllm/pull/29512 https://github.com/vllm-project/vllm/pull/63590
+all,every,one,all,inside,slower,15,2,https://github.com/vllm-project/vllm/pull/16828 https://github.com/vllm-project/vllm/pull/20331
+all,every,one,all,inside,inside,126,11,https://github.com/flagos-ai/FlagGems/pull/1046 https://github.com/flagos-ai/FlagGems/pull/4579 https://github.com/flashinfer-ai/flashinfer/pull/2752 https://github.com/flashinfer-ai/flashinfer/pull/4733 https://github.com/flashinfer-ai/flashinfer/pull/5614 https://github.com/flashinfer-ai/flashinfer/pull/8935 https://github.com/vllm-project/vllm/pull/16828 https://github.com/vllm-project/vllm/pull/20331 https://github.com/vllm-project/vllm/pull/26234 https://github.com/vllm-project/vllm/pull/27931 https://github.com/vllm-project/vllm/pull/29512
+all,every,one,all,inside,unresolved,16,6,https://github.com/flashinfer-ai/flashinfer/pull/4733 https://github.com/flashinfer-ai/flashinfer/pull/5614 https://github.com/vllm-project/vllm/pull/20331 https://github.com/vllm-project/vllm/pull/26234 https://github.com/vllm-project/vllm/pull/27931 https://github.com/vllm-project/vllm/pull/29512
+all,every,one,all,unresolved,faster,0,0,
+all,every,one,all,unresolved,slower,11,1,https://github.com/vllm-project/vllm/pull/16828
+all,every,one,all,unresolved,inside,2,2,https://github.com/flashinfer-ai/flashinfer/pull/4733 https://github.com/vllm-project/vllm/pull/27931
+all,every,one,all,unresolved,unresolved,10,4,https://github.com/flashinfer-ai/flashinfer/pull/2752 https://github.com/flashinfer-ai/flashinfer/pull/4733 https://github.com/flashinfer-ai/flashinfer/pull/5614 https://github.com/vllm-project/vllm/pull/27931
+all,every,one,multiple,faster,faster,0,0,
+all,every,one,multiple,faster,slower,0,0,
+all,every,one,multiple,faster,inside,0,0,
+all,every,one,multiple,faster,unresolved,0,0,
+all,every,one,multiple,slower,faster,4,1,https://github.com/linkedin/Liger-Kernel/pull/1112
+all,every,one,multiple,slower,slower,10,1,https://github.com/vllm-project/vllm/pull/16828
+all,every,one,multiple,slower,inside,0,0,
+all,every,one,multiple,slower,unresolved,0,0,
+all,every,one,multiple,inside,faster,51,6,https://github.com/flashinfer-ai/flashinfer/pull/5614 https://github.com/linkedin/Liger-Kernel/pull/1112 https://github.com/vllm-project/vllm/pull/16828 https://github.com/vllm-project/vllm/pull/27931 https://github.com/vllm-project/vllm/pull/29512 https://github.com/vllm-project/vllm/pull/63590
+all,every,one,multiple,inside,slower,15,2,https://github.com/vllm-project/vllm/pull/16828 https://github.com/vllm-project/vllm/pull/20331
+all,every,one,multiple,inside,inside,108,8,https://github.com/flashinfer-ai/flashinfer/pull/4733 https://github.com/flashinfer-ai/flashinfer/pull/5614 https://github.com/flashinfer-ai/flashinfer/pull/8935 https://github.com/vllm-project/vllm/pull/16828 https://github.com/vllm-project/vllm/pull/20331 https://github.com/vllm-project/vllm/pull/26234 https://github.com/vllm-project/vllm/pull/27931 https://github.com/vllm-project/vllm/pull/29512
+all,every,one,multiple,inside,unresolved,16,6,https://github.com/flashinfer-ai/flashinfer/pull/4733 https://github.com/flashinfer-ai/flashinfer/pull/5614 https://github.com/vllm-project/vllm/pull/20331 https://github.com/vllm-project/vllm/pull/26234 https://github.com/vllm-project/vllm/pull/27931 https://github.com/vllm-project/vllm/pull/29512
+all,every,one,multiple,unresolved,faster,0,0,
+all,every,one,multiple,unresolved,slower,11,1,https://github.com/vllm-project/vllm/pull/16828
+all,every,one,multiple,unresolved,inside,2,2,https://github.com/flashinfer-ai/flashinfer/pull/4733 https://github.com/vllm-project/vllm/pull/27931
+all,every,one,multiple,unresolved,unresolved,3,3,https://github.com/flashinfer-ai/flashinfer/pull/4733 https://github.com/flashinfer-ai/flashinfer/pull/5614 https://github.com/vllm-project/vllm/pull/27931
+distinct,base,local,all,faster,faster,45,6,https://github.com/flashinfer-ai/flashinfer/pull/5614 https://github.com/linkedin/Liger-Kernel/pull/1112 https://github.com/vllm-project/vllm/pull/16828 https://github.com/vllm-project/vllm/pull/27931 https://github.com/vllm-project/vllm/pull/29512 https://github.com/vllm-project/vllm/pull/63590
+distinct,base,local,all,faster,slower,0,0,
+distinct,base,local,all,faster,inside,31,4,https://github.com/flashinfer-ai/flashinfer/pull/5614 https://github.com/vllm-project/vllm/pull/26234 https://github.com/vllm-project/vllm/pull/27931 https://github.com/vllm-project/vllm/pull/29512
+distinct,base,local,all,faster,unresolved,12,4,https://github.com/flashinfer-ai/flashinfer/pull/2752 https://github.com/flashinfer-ai/flashinfer/pull/5614 https://github.com/vllm-project/vllm/pull/27931 https://github.com/vllm-project/vllm/pull/29512
+distinct,base,local,all,slower,faster,6,1,https://github.com/linkedin/Liger-Kernel/pull/1112
+distinct,base,local,all,slower,slower,26,3,https://github.com/flashinfer-ai/flashinfer/pull/2752 https://github.com/vllm-project/vllm/pull/16828 https://github.com/vllm-project/vllm/pull/20331
+distinct,base,local,all,slower,inside,3,1,https://github.com/flashinfer-ai/flashinfer/pull/2752
+distinct,base,local,all,slower,unresolved,1,1,https://github.com/flashinfer-ai/flashinfer/pull/2752
+distinct,base,local,all,other,faster,0,0,
+distinct,base,local,all,other,slower,6,2,https://github.com/vllm-project/vllm/pull/16828 https://github.com/vllm-project/vllm/pull/20331
+distinct,base,local,all,other,inside,70,10,https://github.com/flagos-ai/FlagGems/pull/1046 https://github.com/flagos-ai/FlagGems/pull/4579 https://github.com/flashinfer-ai/flashinfer/pull/2752 https://github.com/flashinfer-ai/flashinfer/pull/5614 https://github.com/flashinfer-ai/flashinfer/pull/8935 https://github.com/vllm-project/vllm/pull/16828 https://github.com/vllm-project/vllm/pull/20331 https://github.com/vllm-project/vllm/pull/26234 https://github.com/vllm-project/vllm/pull/27931 https://github.com/vllm-project/vllm/pull/29512
+distinct,base,local,all,other,unresolved,8,4,https://github.com/flashinfer-ai/flashinfer/pull/2752 https://github.com/vllm-project/vllm/pull/20331 https://github.com/vllm-project/vllm/pull/26234 https://github.com/vllm-project/vllm/pull/27931
+distinct,base,local,multiple,faster,faster,45,6,https://github.com/flashinfer-ai/flashinfer/pull/5614 https://github.com/linkedin/Liger-Kernel/pull/1112 https://github.com/vllm-project/vllm/pull/16828 https://github.com/vllm-project/vllm/pull/27931 https://github.com/vllm-project/vllm/pull/29512 https://github.com/vllm-project/vllm/pull/63590
+distinct,base,local,multiple,faster,slower,0,0,
+distinct,base,local,multiple,faster,inside,31,4,https://github.com/flashinfer-ai/flashinfer/pull/5614 https://github.com/vllm-project/vllm/pull/26234 https://github.com/vllm-project/vllm/pull/27931 https://github.com/vllm-project/vllm/pull/29512
+distinct,base,local,multiple,faster,unresolved,11,3,https://github.com/flashinfer-ai/flashinfer/pull/5614 https://github.com/vllm-project/vllm/pull/27931 https://github.com/vllm-project/vllm/pull/29512
+distinct,base,local,multiple,slower,faster,6,1,https://github.com/linkedin/Liger-Kernel/pull/1112
+distinct,base,local,multiple,slower,slower,15,2,https://github.com/vllm-project/vllm/pull/16828 https://github.com/vllm-project/vllm/pull/20331
+distinct,base,local,multiple,slower,inside,0,0,
+distinct,base,local,multiple,slower,unresolved,0,0,
+distinct,base,local,multiple,other,faster,0,0,
+distinct,base,local,multiple,other,slower,6,2,https://github.com/vllm-project/vllm/pull/16828 https://github.com/vllm-project/vllm/pull/20331
+distinct,base,local,multiple,other,inside,53,7,https://github.com/flashinfer-ai/flashinfer/pull/5614 https://github.com/flashinfer-ai/flashinfer/pull/8935 https://github.com/vllm-project/vllm/pull/16828 https://github.com/vllm-project/vllm/pull/20331 https://github.com/vllm-project/vllm/pull/26234 https://github.com/vllm-project/vllm/pull/27931 https://github.com/vllm-project/vllm/pull/29512
+distinct,base,local,multiple,other,unresolved,5,3,https://github.com/vllm-project/vllm/pull/20331 https://github.com/vllm-project/vllm/pull/26234 https://github.com/vllm-project/vllm/pull/27931
+distinct,base,one,all,faster,faster,0,0,
+distinct,base,one,all,faster,slower,0,0,
+distinct,base,one,all,faster,inside,0,0,
+distinct,base,one,all,faster,unresolved,0,0,
+distinct,base,one,all,slower,faster,4,1,https://github.com/linkedin/Liger-Kernel/pull/1112
+distinct,base,one,all,slower,slower,16,2,https://github.com/flashinfer-ai/flashinfer/pull/2752 https://github.com/vllm-project/vllm/pull/16828
+distinct,base,one,all,slower,inside,0,0,
+distinct,base,one,all,slower,unresolved,0,0,
+distinct,base,one,all,inside,faster,47,6,https://github.com/flashinfer-ai/flashinfer/pull/5614 https://github.com/linkedin/Liger-Kernel/pull/1112 https://github.com/vllm-project/vllm/pull/16828 https://github.com/vllm-project/vllm/pull/27931 https://github.com/vllm-project/vllm/pull/29512 https://github.com/vllm-project/vllm/pull/63590
+distinct,base,one,all,inside,slower,11,2,https://github.com/vllm-project/vllm/pull/16828 https://github.com/vllm-project/vllm/pull/20331
+distinct,base,one,all,inside,inside,103,10,https://github.com/flagos-ai/FlagGems/pull/1046 https://github.com/flagos-ai/FlagGems/pull/4579 https://github.com/flashinfer-ai/flashinfer/pull/2752 https://github.com/flashinfer-ai/flashinfer/pull/5614 https://github.com/flashinfer-ai/flashinfer/pull/8935 https://github.com/vllm-project/vllm/pull/16828 https://github.com/vllm-project/vllm/pull/20331 https://github.com/vllm-project/vllm/pull/26234 https://github.com/vllm-project/vllm/pull/27931 https://github.com/vllm-project/vllm/pull/29512
+distinct,base,one,all,inside,unresolved,14,5,https://github.com/flashinfer-ai/flashinfer/pull/5614 https://github.com/vllm-project/vllm/pull/20331 https://github.com/vllm-project/vllm/pull/26234 https://github.com/vllm-project/vllm/pull/27931 https://github.com/vllm-project/vllm/pull/29512
+distinct,base,one,all,unresolved,faster,0,0,
+distinct,base,one,all,unresolved,slower,5,1,https://github.com/vllm-project/vllm/pull/16828
+distinct,base,one,all,unresolved,inside,1,1,https://github.com/vllm-project/vllm/pull/27931
+distinct,base,one,all,unresolved,unresolved,7,3,https://github.com/flashinfer-ai/flashinfer/pull/2752 https://github.com/flashinfer-ai/flashinfer/pull/5614 https://github.com/vllm-project/vllm/pull/27931
+distinct,base,one,multiple,faster,faster,0,0,
+distinct,base,one,multiple,faster,slower,0,0,
+distinct,base,one,multiple,faster,inside,0,0,
+distinct,base,one,multiple,faster,unresolved,0,0,
+distinct,base,one,multiple,slower,faster,4,1,https://github.com/linkedin/Liger-Kernel/pull/1112
+distinct,base,one,multiple,slower,slower,5,1,https://github.com/vllm-project/vllm/pull/16828
+distinct,base,one,multiple,slower,inside,0,0,
+distinct,base,one,multiple,slower,unresolved,0,0,
+distinct,base,one,multiple,inside,faster,47,6,https://github.com/flashinfer-ai/flashinfer/pull/5614 https://github.com/linkedin/Liger-Kernel/pull/1112 https://github.com/vllm-project/vllm/pull/16828 https://github.com/vllm-project/vllm/pull/27931 https://github.com/vllm-project/vllm/pull/29512 https://github.com/vllm-project/vllm/pull/63590
+distinct,base,one,multiple,inside,slower,11,2,https://github.com/vllm-project/vllm/pull/16828 https://github.com/vllm-project/vllm/pull/20331
+distinct,base,one,multiple,inside,inside,83,7,https://github.com/flashinfer-ai/flashinfer/pull/5614 https://github.com/flashinfer-ai/flashinfer/pull/8935 https://github.com/vllm-project/vllm/pull/16828 https://github.com/vllm-project/vllm/pull/20331 https://github.com/vllm-project/vllm/pull/26234 https://github.com/vllm-project/vllm/pull/27931 https://github.com/vllm-project/vllm/pull/29512
+distinct,base,one,multiple,inside,unresolved,14,5,https://github.com/flashinfer-ai/flashinfer/pull/5614 https://github.com/vllm-project/vllm/pull/20331 https://github.com/vllm-project/vllm/pull/26234 https://github.com/vllm-project/vllm/pull/27931 https://github.com/vllm-project/vllm/pull/29512
+distinct,base,one,multiple,unresolved,faster,0,0,
+distinct,base,one,multiple,unresolved,slower,5,1,https://github.com/vllm-project/vllm/pull/16828
+distinct,base,one,multiple,unresolved,inside,1,1,https://github.com/vllm-project/vllm/pull/27931
+distinct,base,one,multiple,unresolved,unresolved,2,2,https://github.com/flashinfer-ai/flashinfer/pull/5614 https://github.com/vllm-project/vllm/pull/27931
+distinct,floor,local,all,faster,faster,45,6,https://github.com/flashinfer-ai/flashinfer/pull/5614 https://github.com/linkedin/Liger-Kernel/pull/1112 https://github.com/vllm-project/vllm/pull/16828 https://github.com/vllm-project/vllm/pull/27931 https://github.com/vllm-project/vllm/pull/29512 https://github.com/vllm-project/vllm/pull/63590
+distinct,floor,local,all,faster,slower,0,0,
+distinct,floor,local,all,faster,inside,17,3,https://github.com/flashinfer-ai/flashinfer/pull/5614 https://github.com/vllm-project/vllm/pull/26234 https://github.com/vllm-project/vllm/pull/29512
+distinct,floor,local,all,faster,unresolved,7,3,https://github.com/flashinfer-ai/flashinfer/pull/2752 https://github.com/flashinfer-ai/flashinfer/pull/5614 https://github.com/vllm-project/vllm/pull/29512
+distinct,floor,local,all,slower,faster,6,1,https://github.com/linkedin/Liger-Kernel/pull/1112
+distinct,floor,local,all,slower,slower,26,3,https://github.com/flashinfer-ai/flashinfer/pull/2752 https://github.com/vllm-project/vllm/pull/16828 https://github.com/vllm-project/vllm/pull/20331
+distinct,floor,local,all,slower,inside,3,1,https://github.com/flashinfer-ai/flashinfer/pull/2752
+distinct,floor,local,all,slower,unresolved,1,1,https://github.com/flashinfer-ai/flashinfer/pull/2752
+distinct,floor,local,all,other,faster,0,0,
+distinct,floor,local,all,other,slower,6,2,https://github.com/vllm-project/vllm/pull/16828 https://github.com/vllm-project/vllm/pull/20331
+distinct,floor,local,all,other,inside,84,10,https://github.com/flagos-ai/FlagGems/pull/1046 https://github.com/flagos-ai/FlagGems/pull/4579 https://github.com/flashinfer-ai/flashinfer/pull/2752 https://github.com/flashinfer-ai/flashinfer/pull/5614 https://github.com/flashinfer-ai/flashinfer/pull/8935 https://github.com/vllm-project/vllm/pull/16828 https://github.com/vllm-project/vllm/pull/20331 https://github.com/vllm-project/vllm/pull/26234 https://github.com/vllm-project/vllm/pull/27931 https://github.com/vllm-project/vllm/pull/29512
+distinct,floor,local,all,other,unresolved,13,5,https://github.com/flashinfer-ai/flashinfer/pull/2752 https://github.com/flashinfer-ai/flashinfer/pull/5614 https://github.com/vllm-project/vllm/pull/20331 https://github.com/vllm-project/vllm/pull/26234 https://github.com/vllm-project/vllm/pull/27931
+distinct,floor,local,multiple,faster,faster,45,6,https://github.com/flashinfer-ai/flashinfer/pull/5614 https://github.com/linkedin/Liger-Kernel/pull/1112 https://github.com/vllm-project/vllm/pull/16828 https://github.com/vllm-project/vllm/pull/27931 https://github.com/vllm-project/vllm/pull/29512 https://github.com/vllm-project/vllm/pull/63590
+distinct,floor,local,multiple,faster,slower,0,0,
+distinct,floor,local,multiple,faster,inside,17,3,https://github.com/flashinfer-ai/flashinfer/pull/5614 https://github.com/vllm-project/vllm/pull/26234 https://github.com/vllm-project/vllm/pull/29512
+distinct,floor,local,multiple,faster,unresolved,6,2,https://github.com/flashinfer-ai/flashinfer/pull/5614 https://github.com/vllm-project/vllm/pull/29512
+distinct,floor,local,multiple,slower,faster,6,1,https://github.com/linkedin/Liger-Kernel/pull/1112
+distinct,floor,local,multiple,slower,slower,15,2,https://github.com/vllm-project/vllm/pull/16828 https://github.com/vllm-project/vllm/pull/20331
+distinct,floor,local,multiple,slower,inside,0,0,
+distinct,floor,local,multiple,slower,unresolved,0,0,
+distinct,floor,local,multiple,other,faster,0,0,
+distinct,floor,local,multiple,other,slower,6,2,https://github.com/vllm-project/vllm/pull/16828 https://github.com/vllm-project/vllm/pull/20331
+distinct,floor,local,multiple,other,inside,67,7,https://github.com/flashinfer-ai/flashinfer/pull/5614 https://github.com/flashinfer-ai/flashinfer/pull/8935 https://github.com/vllm-project/vllm/pull/16828 https://github.com/vllm-project/vllm/pull/20331 https://github.com/vllm-project/vllm/pull/26234 https://github.com/vllm-project/vllm/pull/27931 https://github.com/vllm-project/vllm/pull/29512
+distinct,floor,local,multiple,other,unresolved,10,4,https://github.com/flashinfer-ai/flashinfer/pull/5614 https://github.com/vllm-project/vllm/pull/20331 https://github.com/vllm-project/vllm/pull/26234 https://github.com/vllm-project/vllm/pull/27931
+distinct,floor,one,all,faster,faster,0,0,
+distinct,floor,one,all,faster,slower,0,0,
+distinct,floor,one,all,faster,inside,0,0,
+distinct,floor,one,all,faster,unresolved,0,0,
+distinct,floor,one,all,slower,faster,4,1,https://github.com/linkedin/Liger-Kernel/pull/1112
+distinct,floor,one,all,slower,slower,16,2,https://github.com/flashinfer-ai/flashinfer/pull/2752 https://github.com/vllm-project/vllm/pull/16828
+distinct,floor,one,all,slower,inside,0,0,
+distinct,floor,one,all,slower,unresolved,0,0,
+distinct,floor,one,all,inside,faster,47,6,https://github.com/flashinfer-ai/flashinfer/pull/5614 https://github.com/linkedin/Liger-Kernel/pull/1112 https://github.com/vllm-project/vllm/pull/16828 https://github.com/vllm-project/vllm/pull/27931 https://github.com/vllm-project/vllm/pull/29512 https://github.com/vllm-project/vllm/pull/63590
+distinct,floor,one,all,inside,slower,11,2,https://github.com/vllm-project/vllm/pull/16828 https://github.com/vllm-project/vllm/pull/20331
+distinct,floor,one,all,inside,inside,103,10,https://github.com/flagos-ai/FlagGems/pull/1046 https://github.com/flagos-ai/FlagGems/pull/4579 https://github.com/flashinfer-ai/flashinfer/pull/2752 https://github.com/flashinfer-ai/flashinfer/pull/5614 https://github.com/flashinfer-ai/flashinfer/pull/8935 https://github.com/vllm-project/vllm/pull/16828 https://github.com/vllm-project/vllm/pull/20331 https://github.com/vllm-project/vllm/pull/26234 https://github.com/vllm-project/vllm/pull/27931 https://github.com/vllm-project/vllm/pull/29512
+distinct,floor,one,all,inside,unresolved,14,5,https://github.com/flashinfer-ai/flashinfer/pull/5614 https://github.com/vllm-project/vllm/pull/20331 https://github.com/vllm-project/vllm/pull/26234 https://github.com/vllm-project/vllm/pull/27931 https://github.com/vllm-project/vllm/pull/29512
+distinct,floor,one,all,unresolved,faster,0,0,
+distinct,floor,one,all,unresolved,slower,5,1,https://github.com/vllm-project/vllm/pull/16828
+distinct,floor,one,all,unresolved,inside,1,1,https://github.com/vllm-project/vllm/pull/27931
+distinct,floor,one,all,unresolved,unresolved,7,3,https://github.com/flashinfer-ai/flashinfer/pull/2752 https://github.com/flashinfer-ai/flashinfer/pull/5614 https://github.com/vllm-project/vllm/pull/27931
+distinct,floor,one,multiple,faster,faster,0,0,
+distinct,floor,one,multiple,faster,slower,0,0,
+distinct,floor,one,multiple,faster,inside,0,0,
+distinct,floor,one,multiple,faster,unresolved,0,0,
+distinct,floor,one,multiple,slower,faster,4,1,https://github.com/linkedin/Liger-Kernel/pull/1112
+distinct,floor,one,multiple,slower,slower,5,1,https://github.com/vllm-project/vllm/pull/16828
+distinct,floor,one,multiple,slower,inside,0,0,
+distinct,floor,one,multiple,slower,unresolved,0,0,
+distinct,floor,one,multiple,inside,faster,47,6,https://github.com/flashinfer-ai/flashinfer/pull/5614 https://github.com/linkedin/Liger-Kernel/pull/1112 https://github.com/vllm-project/vllm/pull/16828 https://github.com/vllm-project/vllm/pull/27931 https://github.com/vllm-project/vllm/pull/29512 https://github.com/vllm-project/vllm/pull/63590
+distinct,floor,one,multiple,inside,slower,11,2,https://github.com/vllm-project/vllm/pull/16828 https://github.com/vllm-project/vllm/pull/20331
+distinct,floor,one,multiple,inside,inside,83,7,https://github.com/flashinfer-ai/flashinfer/pull/5614 https://github.com/flashinfer-ai/flashinfer/pull/8935 https://github.com/vllm-project/vllm/pull/16828 https://github.com/vllm-project/vllm/pull/20331 https://github.com/vllm-project/vllm/pull/26234 https://github.com/vllm-project/vllm/pull/27931 https://github.com/vllm-project/vllm/pull/29512
+distinct,floor,one,multiple,inside,unresolved,14,5,https://github.com/flashinfer-ai/flashinfer/pull/5614 https://github.com/vllm-project/vllm/pull/20331 https://github.com/vllm-project/vllm/pull/26234 https://github.com/vllm-project/vllm/pull/27931 https://github.com/vllm-project/vllm/pull/29512
+distinct,floor,one,multiple,unresolved,faster,0,0,
+distinct,floor,one,multiple,unresolved,slower,5,1,https://github.com/vllm-project/vllm/pull/16828
+distinct,floor,one,multiple,unresolved,inside,1,1,https://github.com/vllm-project/vllm/pull/27931
+distinct,floor,one,multiple,unresolved,unresolved,2,2,https://github.com/flashinfer-ai/flashinfer/pull/5614 https://github.com/vllm-project/vllm/pull/27931
+distinct,every,local,all,faster,faster,45,6,https://github.com/flashinfer-ai/flashinfer/pull/5614 https://github.com/linkedin/Liger-Kernel/pull/1112 https://github.com/vllm-project/vllm/pull/16828 https://github.com/vllm-project/vllm/pull/27931 https://github.com/vllm-project/vllm/pull/29512 https://github.com/vllm-project/vllm/pull/63590
+distinct,every,local,all,faster,slower,0,0,
+distinct,every,local,all,faster,inside,31,4,https://github.com/flashinfer-ai/flashinfer/pull/5614 https://github.com/vllm-project/vllm/pull/26234 https://github.com/vllm-project/vllm/pull/27931 https://github.com/vllm-project/vllm/pull/29512
+distinct,every,local,all,faster,unresolved,12,4,https://github.com/flashinfer-ai/flashinfer/pull/2752 https://github.com/flashinfer-ai/flashinfer/pull/5614 https://github.com/vllm-project/vllm/pull/27931 https://github.com/vllm-project/vllm/pull/29512
+distinct,every,local,all,slower,faster,6,1,https://github.com/linkedin/Liger-Kernel/pull/1112
+distinct,every,local,all,slower,slower,26,3,https://github.com/flashinfer-ai/flashinfer/pull/2752 https://github.com/vllm-project/vllm/pull/16828 https://github.com/vllm-project/vllm/pull/20331
+distinct,every,local,all,slower,inside,3,1,https://github.com/flashinfer-ai/flashinfer/pull/2752
+distinct,every,local,all,slower,unresolved,1,1,https://github.com/flashinfer-ai/flashinfer/pull/2752
+distinct,every,local,all,other,faster,0,0,
+distinct,every,local,all,other,slower,6,2,https://github.com/vllm-project/vllm/pull/16828 https://github.com/vllm-project/vllm/pull/20331
+distinct,every,local,all,other,inside,67,10,https://github.com/flagos-ai/FlagGems/pull/1046 https://github.com/flagos-ai/FlagGems/pull/4579 https://github.com/flashinfer-ai/flashinfer/pull/2752 https://github.com/flashinfer-ai/flashinfer/pull/5614 https://github.com/flashinfer-ai/flashinfer/pull/8935 https://github.com/vllm-project/vllm/pull/16828 https://github.com/vllm-project/vllm/pull/20331 https://github.com/vllm-project/vllm/pull/26234 https://github.com/vllm-project/vllm/pull/27931 https://github.com/vllm-project/vllm/pull/29512
+distinct,every,local,all,other,unresolved,11,4,https://github.com/flashinfer-ai/flashinfer/pull/2752 https://github.com/vllm-project/vllm/pull/20331 https://github.com/vllm-project/vllm/pull/26234 https://github.com/vllm-project/vllm/pull/27931
+distinct,every,local,multiple,faster,faster,45,6,https://github.com/flashinfer-ai/flashinfer/pull/5614 https://github.com/linkedin/Liger-Kernel/pull/1112 https://github.com/vllm-project/vllm/pull/16828 https://github.com/vllm-project/vllm/pull/27931 https://github.com/vllm-project/vllm/pull/29512 https://github.com/vllm-project/vllm/pull/63590
+distinct,every,local,multiple,faster,slower,0,0,
+distinct,every,local,multiple,faster,inside,31,4,https://github.com/flashinfer-ai/flashinfer/pull/5614 https://github.com/vllm-project/vllm/pull/26234 https://github.com/vllm-project/vllm/pull/27931 https://github.com/vllm-project/vllm/pull/29512
+distinct,every,local,multiple,faster,unresolved,11,3,https://github.com/flashinfer-ai/flashinfer/pull/5614 https://github.com/vllm-project/vllm/pull/27931 https://github.com/vllm-project/vllm/pull/29512
+distinct,every,local,multiple,slower,faster,6,1,https://github.com/linkedin/Liger-Kernel/pull/1112
+distinct,every,local,multiple,slower,slower,15,2,https://github.com/vllm-project/vllm/pull/16828 https://github.com/vllm-project/vllm/pull/20331
+distinct,every,local,multiple,slower,inside,0,0,
+distinct,every,local,multiple,slower,unresolved,0,0,
+distinct,every,local,multiple,other,faster,0,0,
+distinct,every,local,multiple,other,slower,6,2,https://github.com/vllm-project/vllm/pull/16828 https://github.com/vllm-project/vllm/pull/20331
+distinct,every,local,multiple,other,inside,52,7,https://github.com/flashinfer-ai/flashinfer/pull/5614 https://github.com/flashinfer-ai/flashinfer/pull/8935 https://github.com/vllm-project/vllm/pull/16828 https://github.com/vllm-project/vllm/pull/20331 https://github.com/vllm-project/vllm/pull/26234 https://github.com/vllm-project/vllm/pull/27931 https://github.com/vllm-project/vllm/pull/29512
+distinct,every,local,multiple,other,unresolved,6,3,https://github.com/vllm-project/vllm/pull/20331 https://github.com/vllm-project/vllm/pull/26234 https://github.com/vllm-project/vllm/pull/27931
+distinct,every,one,all,faster,faster,0,0,
+distinct,every,one,all,faster,slower,0,0,
+distinct,every,one,all,faster,inside,0,0,
+distinct,every,one,all,faster,unresolved,0,0,
+distinct,every,one,all,slower,faster,4,1,https://github.com/linkedin/Liger-Kernel/pull/1112
+distinct,every,one,all,slower,slower,16,2,https://github.com/flashinfer-ai/flashinfer/pull/2752 https://github.com/vllm-project/vllm/pull/16828
+distinct,every,one,all,slower,inside,0,0,
+distinct,every,one,all,slower,unresolved,0,0,
+distinct,every,one,all,inside,faster,47,6,https://github.com/flashinfer-ai/flashinfer/pull/5614 https://github.com/linkedin/Liger-Kernel/pull/1112 https://github.com/vllm-project/vllm/pull/16828 https://github.com/vllm-project/vllm/pull/27931 https://github.com/vllm-project/vllm/pull/29512 https://github.com/vllm-project/vllm/pull/63590
+distinct,every,one,all,inside,slower,10,2,https://github.com/vllm-project/vllm/pull/16828 https://github.com/vllm-project/vllm/pull/20331
+distinct,every,one,all,inside,inside,100,10,https://github.com/flagos-ai/FlagGems/pull/1046 https://github.com/flagos-ai/FlagGems/pull/4579 https://github.com/flashinfer-ai/flashinfer/pull/2752 https://github.com/flashinfer-ai/flashinfer/pull/5614 https://github.com/flashinfer-ai/flashinfer/pull/8935 https://github.com/vllm-project/vllm/pull/16828 https://github.com/vllm-project/vllm/pull/20331 https://github.com/vllm-project/vllm/pull/26234 https://github.com/vllm-project/vllm/pull/27931 https://github.com/vllm-project/vllm/pull/29512
+distinct,every,one,all,inside,unresolved,15,5,https://github.com/flashinfer-ai/flashinfer/pull/5614 https://github.com/vllm-project/vllm/pull/20331 https://github.com/vllm-project/vllm/pull/26234 https://github.com/vllm-project/vllm/pull/27931 https://github.com/vllm-project/vllm/pull/29512
+distinct,every,one,all,unresolved,faster,0,0,
+distinct,every,one,all,unresolved,slower,6,1,https://github.com/vllm-project/vllm/pull/16828
+distinct,every,one,all,unresolved,inside,1,1,https://github.com/vllm-project/vllm/pull/27931
+distinct,every,one,all,unresolved,unresolved,9,3,https://github.com/flashinfer-ai/flashinfer/pull/2752 https://github.com/flashinfer-ai/flashinfer/pull/5614 https://github.com/vllm-project/vllm/pull/27931
+distinct,every,one,multiple,faster,faster,0,0,
+distinct,every,one,multiple,faster,slower,0,0,
+distinct,every,one,multiple,faster,inside,0,0,
+distinct,every,one,multiple,faster,unresolved,0,0,
+distinct,every,one,multiple,slower,faster,4,1,https://github.com/linkedin/Liger-Kernel/pull/1112
+distinct,every,one,multiple,slower,slower,5,1,https://github.com/vllm-project/vllm/pull/16828
+distinct,every,one,multiple,slower,inside,0,0,
+distinct,every,one,multiple,slower,unresolved,0,0,
+distinct,every,one,multiple,inside,faster,47,6,https://github.com/flashinfer-ai/flashinfer/pull/5614 https://github.com/linkedin/Liger-Kernel/pull/1112 https://github.com/vllm-project/vllm/pull/16828 https://github.com/vllm-project/vllm/pull/27931 https://github.com/vllm-project/vllm/pull/29512 https://github.com/vllm-project/vllm/pull/63590
+distinct,every,one,multiple,inside,slower,10,2,https://github.com/vllm-project/vllm/pull/16828 https://github.com/vllm-project/vllm/pull/20331
+distinct,every,one,multiple,inside,inside,82,7,https://github.com/flashinfer-ai/flashinfer/pull/5614 https://github.com/flashinfer-ai/flashinfer/pull/8935 https://github.com/vllm-project/vllm/pull/16828 https://github.com/vllm-project/vllm/pull/20331 https://github.com/vllm-project/vllm/pull/26234 https://github.com/vllm-project/vllm/pull/27931 https://github.com/vllm-project/vllm/pull/29512
+distinct,every,one,multiple,inside,unresolved,15,5,https://github.com/flashinfer-ai/flashinfer/pull/5614 https://github.com/vllm-project/vllm/pull/20331 https://github.com/vllm-project/vllm/pull/26234 https://github.com/vllm-project/vllm/pull/27931 https://github.com/vllm-project/vllm/pull/29512
+distinct,every,one,multiple,unresolved,faster,0,0,
+distinct,every,one,multiple,unresolved,slower,6,1,https://github.com/vllm-project/vllm/pull/16828
+distinct,every,one,multiple,unresolved,inside,1,1,https://github.com/vllm-project/vllm/pull/27931
+distinct,every,one,multiple,unresolved,unresolved,2,2,https://github.com/flashinfer-ai/flashinfer/pull/5614 https://github.com/vllm-project/vllm/pull/27931
+admitted,base,local,all,faster,faster,33,4,https://github.com/flashinfer-ai/flashinfer/pull/5614 https://github.com/linkedin/Liger-Kernel/pull/1112 https://github.com/vllm-project/vllm/pull/27931 https://github.com/vllm-project/vllm/pull/63590
+admitted,base,local,all,faster,slower,0,0,
+admitted,base,local,all,faster,inside,18,3,https://github.com/flashinfer-ai/flashinfer/pull/5614 https://github.com/vllm-project/vllm/pull/26234 https://github.com/vllm-project/vllm/pull/27931
+admitted,base,local,all,faster,unresolved,6,2,https://github.com/flashinfer-ai/flashinfer/pull/5614 https://github.com/vllm-project/vllm/pull/27931
+admitted,base,local,all,slower,faster,6,1,https://github.com/linkedin/Liger-Kernel/pull/1112
+admitted,base,local,all,slower,slower,2,1,https://github.com/vllm-project/vllm/pull/20331
+admitted,base,local,all,slower,inside,0,0,
+admitted,base,local,all,slower,unresolved,0,0,
+admitted,base,local,all,other,faster,0,0,
+admitted,base,local,all,other,slower,3,1,https://github.com/vllm-project/vllm/pull/20331
+admitted,base,local,all,other,inside,59,6,https://github.com/flagos-ai/FlagGems/pull/1046 https://github.com/flagos-ai/FlagGems/pull/4579 https://github.com/flashinfer-ai/flashinfer/pull/5614 https://github.com/vllm-project/vllm/pull/20331 https://github.com/vllm-project/vllm/pull/26234 https://github.com/vllm-project/vllm/pull/27931
+admitted,base,local,all,other,unresolved,5,3,https://github.com/vllm-project/vllm/pull/20331 https://github.com/vllm-project/vllm/pull/26234 https://github.com/vllm-project/vllm/pull/27931
+admitted,base,local,multiple,faster,faster,33,4,https://github.com/flashinfer-ai/flashinfer/pull/5614 https://github.com/linkedin/Liger-Kernel/pull/1112 https://github.com/vllm-project/vllm/pull/27931 https://github.com/vllm-project/vllm/pull/63590
+admitted,base,local,multiple,faster,slower,0,0,
+admitted,base,local,multiple,faster,inside,18,3,https://github.com/flashinfer-ai/flashinfer/pull/5614 https://github.com/vllm-project/vllm/pull/26234 https://github.com/vllm-project/vllm/pull/27931
+admitted,base,local,multiple,faster,unresolved,6,2,https://github.com/flashinfer-ai/flashinfer/pull/5614 https://github.com/vllm-project/vllm/pull/27931
+admitted,base,local,multiple,slower,faster,6,1,https://github.com/linkedin/Liger-Kernel/pull/1112
+admitted,base,local,multiple,slower,slower,2,1,https://github.com/vllm-project/vllm/pull/20331
+admitted,base,local,multiple,slower,inside,0,0,
+admitted,base,local,multiple,slower,unresolved,0,0,
+admitted,base,local,multiple,other,faster,0,0,
+admitted,base,local,multiple,other,slower,3,1,https://github.com/vllm-project/vllm/pull/20331
+admitted,base,local,multiple,other,inside,47,4,https://github.com/flashinfer-ai/flashinfer/pull/5614 https://github.com/vllm-project/vllm/pull/20331 https://github.com/vllm-project/vllm/pull/26234 https://github.com/vllm-project/vllm/pull/27931
+admitted,base,local,multiple,other,unresolved,5,3,https://github.com/vllm-project/vllm/pull/20331 https://github.com/vllm-project/vllm/pull/26234 https://github.com/vllm-project/vllm/pull/27931
+admitted,base,one,all,faster,faster,0,0,
+admitted,base,one,all,faster,slower,0,0,
+admitted,base,one,all,faster,inside,0,0,
+admitted,base,one,all,faster,unresolved,0,0,
+admitted,base,one,all,slower,faster,4,1,https://github.com/linkedin/Liger-Kernel/pull/1112
+admitted,base,one,all,slower,slower,0,0,
+admitted,base,one,all,slower,inside,0,0,
+admitted,base,one,all,slower,unresolved,0,0,
+admitted,base,one,all,inside,faster,35,4,https://github.com/flashinfer-ai/flashinfer/pull/5614 https://github.com/linkedin/Liger-Kernel/pull/1112 https://github.com/vllm-project/vllm/pull/27931 https://github.com/vllm-project/vllm/pull/63590
+admitted,base,one,all,inside,slower,5,1,https://github.com/vllm-project/vllm/pull/20331
+admitted,base,one,all,inside,inside,76,6,https://github.com/flagos-ai/FlagGems/pull/1046 https://github.com/flagos-ai/FlagGems/pull/4579 https://github.com/flashinfer-ai/flashinfer/pull/5614 https://github.com/vllm-project/vllm/pull/20331 https://github.com/vllm-project/vllm/pull/26234 https://github.com/vllm-project/vllm/pull/27931
+admitted,base,one,all,inside,unresolved,9,4,https://github.com/flashinfer-ai/flashinfer/pull/5614 https://github.com/vllm-project/vllm/pull/20331 https://github.com/vllm-project/vllm/pull/26234 https://github.com/vllm-project/vllm/pull/27931
+admitted,base,one,all,unresolved,faster,0,0,
+admitted,base,one,all,unresolved,slower,0,0,
+admitted,base,one,all,unresolved,inside,1,1,https://github.com/vllm-project/vllm/pull/27931
+admitted,base,one,all,unresolved,unresolved,2,2,https://github.com/flashinfer-ai/flashinfer/pull/5614 https://github.com/vllm-project/vllm/pull/27931
+admitted,base,one,multiple,faster,faster,0,0,
+admitted,base,one,multiple,faster,slower,0,0,
+admitted,base,one,multiple,faster,inside,0,0,
+admitted,base,one,multiple,faster,unresolved,0,0,
+admitted,base,one,multiple,slower,faster,4,1,https://github.com/linkedin/Liger-Kernel/pull/1112
+admitted,base,one,multiple,slower,slower,0,0,
+admitted,base,one,multiple,slower,inside,0,0,
+admitted,base,one,multiple,slower,unresolved,0,0,
+admitted,base,one,multiple,inside,faster,35,4,https://github.com/flashinfer-ai/flashinfer/pull/5614 https://github.com/linkedin/Liger-Kernel/pull/1112 https://github.com/vllm-project/vllm/pull/27931 https://github.com/vllm-project/vllm/pull/63590
+admitted,base,one,multiple,inside,slower,5,1,https://github.com/vllm-project/vllm/pull/20331
+admitted,base,one,multiple,inside,inside,64,4,https://github.com/flashinfer-ai/flashinfer/pull/5614 https://github.com/vllm-project/vllm/pull/20331 https://github.com/vllm-project/vllm/pull/26234 https://github.com/vllm-project/vllm/pull/27931
+admitted,base,one,multiple,inside,unresolved,9,4,https://github.com/flashinfer-ai/flashinfer/pull/5614 https://github.com/vllm-project/vllm/pull/20331 https://github.com/vllm-project/vllm/pull/26234 https://github.com/vllm-project/vllm/pull/27931
+admitted,base,one,multiple,unresolved,faster,0,0,
+admitted,base,one,multiple,unresolved,slower,0,0,
+admitted,base,one,multiple,unresolved,inside,1,1,https://github.com/vllm-project/vllm/pull/27931
+admitted,base,one,multiple,unresolved,unresolved,2,2,https://github.com/flashinfer-ai/flashinfer/pull/5614 https://github.com/vllm-project/vllm/pull/27931
+admitted,floor,local,all,faster,faster,33,4,https://github.com/flashinfer-ai/flashinfer/pull/5614 https://github.com/linkedin/Liger-Kernel/pull/1112 https://github.com/vllm-project/vllm/pull/27931 https://github.com/vllm-project/vllm/pull/63590
+admitted,floor,local,all,faster,slower,0,0,
+admitted,floor,local,all,faster,inside,7,2,https://github.com/flashinfer-ai/flashinfer/pull/5614 https://github.com/vllm-project/vllm/pull/26234
+admitted,floor,local,all,faster,unresolved,1,1,https://github.com/flashinfer-ai/flashinfer/pull/5614
+admitted,floor,local,all,slower,faster,6,1,https://github.com/linkedin/Liger-Kernel/pull/1112
+admitted,floor,local,all,slower,slower,2,1,https://github.com/vllm-project/vllm/pull/20331
+admitted,floor,local,all,slower,inside,0,0,
+admitted,floor,local,all,slower,unresolved,0,0,
+admitted,floor,local,all,other,faster,0,0,
+admitted,floor,local,all,other,slower,3,1,https://github.com/vllm-project/vllm/pull/20331
+admitted,floor,local,all,other,inside,70,6,https://github.com/flagos-ai/FlagGems/pull/1046 https://github.com/flagos-ai/FlagGems/pull/4579 https://github.com/flashinfer-ai/flashinfer/pull/5614 https://github.com/vllm-project/vllm/pull/20331 https://github.com/vllm-project/vllm/pull/26234 https://github.com/vllm-project/vllm/pull/27931
+admitted,floor,local,all,other,unresolved,10,4,https://github.com/flashinfer-ai/flashinfer/pull/5614 https://github.com/vllm-project/vllm/pull/20331 https://github.com/vllm-project/vllm/pull/26234 https://github.com/vllm-project/vllm/pull/27931
+admitted,floor,local,multiple,faster,faster,33,4,https://github.com/flashinfer-ai/flashinfer/pull/5614 https://github.com/linkedin/Liger-Kernel/pull/1112 https://github.com/vllm-project/vllm/pull/27931 https://github.com/vllm-project/vllm/pull/63590
+admitted,floor,local,multiple,faster,slower,0,0,
+admitted,floor,local,multiple,faster,inside,7,2,https://github.com/flashinfer-ai/flashinfer/pull/5614 https://github.com/vllm-project/vllm/pull/26234
+admitted,floor,local,multiple,faster,unresolved,1,1,https://github.com/flashinfer-ai/flashinfer/pull/5614
+admitted,floor,local,multiple,slower,faster,6,1,https://github.com/linkedin/Liger-Kernel/pull/1112
+admitted,floor,local,multiple,slower,slower,2,1,https://github.com/vllm-project/vllm/pull/20331
+admitted,floor,local,multiple,slower,inside,0,0,
+admitted,floor,local,multiple,slower,unresolved,0,0,
+admitted,floor,local,multiple,other,faster,0,0,
+admitted,floor,local,multiple,other,slower,3,1,https://github.com/vllm-project/vllm/pull/20331
+admitted,floor,local,multiple,other,inside,58,4,https://github.com/flashinfer-ai/flashinfer/pull/5614 https://github.com/vllm-project/vllm/pull/20331 https://github.com/vllm-project/vllm/pull/26234 https://github.com/vllm-project/vllm/pull/27931
+admitted,floor,local,multiple,other,unresolved,10,4,https://github.com/flashinfer-ai/flashinfer/pull/5614 https://github.com/vllm-project/vllm/pull/20331 https://github.com/vllm-project/vllm/pull/26234 https://github.com/vllm-project/vllm/pull/27931
+admitted,floor,one,all,faster,faster,0,0,
+admitted,floor,one,all,faster,slower,0,0,
+admitted,floor,one,all,faster,inside,0,0,
+admitted,floor,one,all,faster,unresolved,0,0,
+admitted,floor,one,all,slower,faster,4,1,https://github.com/linkedin/Liger-Kernel/pull/1112
+admitted,floor,one,all,slower,slower,0,0,
+admitted,floor,one,all,slower,inside,0,0,
+admitted,floor,one,all,slower,unresolved,0,0,
+admitted,floor,one,all,inside,faster,35,4,https://github.com/flashinfer-ai/flashinfer/pull/5614 https://github.com/linkedin/Liger-Kernel/pull/1112 https://github.com/vllm-project/vllm/pull/27931 https://github.com/vllm-project/vllm/pull/63590
+admitted,floor,one,all,inside,slower,5,1,https://github.com/vllm-project/vllm/pull/20331
+admitted,floor,one,all,inside,inside,76,6,https://github.com/flagos-ai/FlagGems/pull/1046 https://github.com/flagos-ai/FlagGems/pull/4579 https://github.com/flashinfer-ai/flashinfer/pull/5614 https://github.com/vllm-project/vllm/pull/20331 https://github.com/vllm-project/vllm/pull/26234 https://github.com/vllm-project/vllm/pull/27931
+admitted,floor,one,all,inside,unresolved,9,4,https://github.com/flashinfer-ai/flashinfer/pull/5614 https://github.com/vllm-project/vllm/pull/20331 https://github.com/vllm-project/vllm/pull/26234 https://github.com/vllm-project/vllm/pull/27931
+admitted,floor,one,all,unresolved,faster,0,0,
+admitted,floor,one,all,unresolved,slower,0,0,
+admitted,floor,one,all,unresolved,inside,1,1,https://github.com/vllm-project/vllm/pull/27931
+admitted,floor,one,all,unresolved,unresolved,2,2,https://github.com/flashinfer-ai/flashinfer/pull/5614 https://github.com/vllm-project/vllm/pull/27931
+admitted,floor,one,multiple,faster,faster,0,0,
+admitted,floor,one,multiple,faster,slower,0,0,
+admitted,floor,one,multiple,faster,inside,0,0,
+admitted,floor,one,multiple,faster,unresolved,0,0,
+admitted,floor,one,multiple,slower,faster,4,1,https://github.com/linkedin/Liger-Kernel/pull/1112
+admitted,floor,one,multiple,slower,slower,0,0,
+admitted,floor,one,multiple,slower,inside,0,0,
+admitted,floor,one,multiple,slower,unresolved,0,0,
+admitted,floor,one,multiple,inside,faster,35,4,https://github.com/flashinfer-ai/flashinfer/pull/5614 https://github.com/linkedin/Liger-Kernel/pull/1112 https://github.com/vllm-project/vllm/pull/27931 https://github.com/vllm-project/vllm/pull/63590
+admitted,floor,one,multiple,inside,slower,5,1,https://github.com/vllm-project/vllm/pull/20331
+admitted,floor,one,multiple,inside,inside,64,4,https://github.com/flashinfer-ai/flashinfer/pull/5614 https://github.com/vllm-project/vllm/pull/20331 https://github.com/vllm-project/vllm/pull/26234 https://github.com/vllm-project/vllm/pull/27931
+admitted,floor,one,multiple,inside,unresolved,9,4,https://github.com/flashinfer-ai/flashinfer/pull/5614 https://github.com/vllm-project/vllm/pull/20331 https://github.com/vllm-project/vllm/pull/26234 https://github.com/vllm-project/vllm/pull/27931
+admitted,floor,one,multiple,unresolved,faster,0,0,
+admitted,floor,one,multiple,unresolved,slower,0,0,
+admitted,floor,one,multiple,unresolved,inside,1,1,https://github.com/vllm-project/vllm/pull/27931
+admitted,floor,one,multiple,unresolved,unresolved,2,2,https://github.com/flashinfer-ai/flashinfer/pull/5614 https://github.com/vllm-project/vllm/pull/27931
+admitted,every,local,all,faster,faster,33,4,https://github.com/flashinfer-ai/flashinfer/pull/5614 https://github.com/linkedin/Liger-Kernel/pull/1112 https://github.com/vllm-project/vllm/pull/27931 https://github.com/vllm-project/vllm/pull/63590
+admitted,every,local,all,faster,slower,0,0,
+admitted,every,local,all,faster,inside,18,3,https://github.com/flashinfer-ai/flashinfer/pull/5614 https://github.com/vllm-project/vllm/pull/26234 https://github.com/vllm-project/vllm/pull/27931
+admitted,every,local,all,faster,unresolved,6,2,https://github.com/flashinfer-ai/flashinfer/pull/5614 https://github.com/vllm-project/vllm/pull/27931
+admitted,every,local,all,slower,faster,6,1,https://github.com/linkedin/Liger-Kernel/pull/1112
+admitted,every,local,all,slower,slower,2,1,https://github.com/vllm-project/vllm/pull/20331
+admitted,every,local,all,slower,inside,0,0,
+admitted,every,local,all,slower,unresolved,0,0,
+admitted,every,local,all,other,faster,0,0,
+admitted,every,local,all,other,slower,3,1,https://github.com/vllm-project/vllm/pull/20331
+admitted,every,local,all,other,inside,58,6,https://github.com/flagos-ai/FlagGems/pull/1046 https://github.com/flagos-ai/FlagGems/pull/4579 https://github.com/flashinfer-ai/flashinfer/pull/5614 https://github.com/vllm-project/vllm/pull/20331 https://github.com/vllm-project/vllm/pull/26234 https://github.com/vllm-project/vllm/pull/27931
+admitted,every,local,all,other,unresolved,6,3,https://github.com/vllm-project/vllm/pull/20331 https://github.com/vllm-project/vllm/pull/26234 https://github.com/vllm-project/vllm/pull/27931
+admitted,every,local,multiple,faster,faster,33,4,https://github.com/flashinfer-ai/flashinfer/pull/5614 https://github.com/linkedin/Liger-Kernel/pull/1112 https://github.com/vllm-project/vllm/pull/27931 https://github.com/vllm-project/vllm/pull/63590
+admitted,every,local,multiple,faster,slower,0,0,
+admitted,every,local,multiple,faster,inside,18,3,https://github.com/flashinfer-ai/flashinfer/pull/5614 https://github.com/vllm-project/vllm/pull/26234 https://github.com/vllm-project/vllm/pull/27931
+admitted,every,local,multiple,faster,unresolved,6,2,https://github.com/flashinfer-ai/flashinfer/pull/5614 https://github.com/vllm-project/vllm/pull/27931
+admitted,every,local,multiple,slower,faster,6,1,https://github.com/linkedin/Liger-Kernel/pull/1112
+admitted,every,local,multiple,slower,slower,2,1,https://github.com/vllm-project/vllm/pull/20331
+admitted,every,local,multiple,slower,inside,0,0,
+admitted,every,local,multiple,slower,unresolved,0,0,
+admitted,every,local,multiple,other,faster,0,0,
+admitted,every,local,multiple,other,slower,3,1,https://github.com/vllm-project/vllm/pull/20331
+admitted,every,local,multiple,other,inside,46,4,https://github.com/flashinfer-ai/flashinfer/pull/5614 https://github.com/vllm-project/vllm/pull/20331 https://github.com/vllm-project/vllm/pull/26234 https://github.com/vllm-project/vllm/pull/27931
+admitted,every,local,multiple,other,unresolved,6,3,https://github.com/vllm-project/vllm/pull/20331 https://github.com/vllm-project/vllm/pull/26234 https://github.com/vllm-project/vllm/pull/27931
+admitted,every,one,all,faster,faster,0,0,
+admitted,every,one,all,faster,slower,0,0,
+admitted,every,one,all,faster,inside,0,0,
+admitted,every,one,all,faster,unresolved,0,0,
+admitted,every,one,all,slower,faster,4,1,https://github.com/linkedin/Liger-Kernel/pull/1112
+admitted,every,one,all,slower,slower,0,0,
+admitted,every,one,all,slower,inside,0,0,
+admitted,every,one,all,slower,unresolved,0,0,
+admitted,every,one,all,inside,faster,35,4,https://github.com/flashinfer-ai/flashinfer/pull/5614 https://github.com/linkedin/Liger-Kernel/pull/1112 https://github.com/vllm-project/vllm/pull/27931 https://github.com/vllm-project/vllm/pull/63590
+admitted,every,one,all,inside,slower,5,1,https://github.com/vllm-project/vllm/pull/20331
+admitted,every,one,all,inside,inside,75,6,https://github.com/flagos-ai/FlagGems/pull/1046 https://github.com/flagos-ai/FlagGems/pull/4579 https://github.com/flashinfer-ai/flashinfer/pull/5614 https://github.com/vllm-project/vllm/pull/20331 https://github.com/vllm-project/vllm/pull/26234 https://github.com/vllm-project/vllm/pull/27931
+admitted,every,one,all,inside,unresolved,10,4,https://github.com/flashinfer-ai/flashinfer/pull/5614 https://github.com/vllm-project/vllm/pull/20331 https://github.com/vllm-project/vllm/pull/26234 https://github.com/vllm-project/vllm/pull/27931
+admitted,every,one,all,unresolved,faster,0,0,
+admitted,every,one,all,unresolved,slower,0,0,
+admitted,every,one,all,unresolved,inside,1,1,https://github.com/vllm-project/vllm/pull/27931
+admitted,every,one,all,unresolved,unresolved,2,2,https://github.com/flashinfer-ai/flashinfer/pull/5614 https://github.com/vllm-project/vllm/pull/27931
+admitted,every,one,multiple,faster,faster,0,0,
+admitted,every,one,multiple,faster,slower,0,0,
+admitted,every,one,multiple,faster,inside,0,0,
+admitted,every,one,multiple,faster,unresolved,0,0,
+admitted,every,one,multiple,slower,faster,4,1,https://github.com/linkedin/Liger-Kernel/pull/1112
+admitted,every,one,multiple,slower,slower,0,0,
+admitted,every,one,multiple,slower,inside,0,0,
+admitted,every,one,multiple,slower,unresolved,0,0,
+admitted,every,one,multiple,inside,faster,35,4,https://github.com/flashinfer-ai/flashinfer/pull/5614 https://github.com/linkedin/Liger-Kernel/pull/1112 https://github.com/vllm-project/vllm/pull/27931 https://github.com/vllm-project/vllm/pull/63590
+admitted,every,one,multiple,inside,slower,5,1,https://github.com/vllm-project/vllm/pull/20331
+admitted,every,one,multiple,inside,inside,63,4,https://github.com/flashinfer-ai/flashinfer/pull/5614 https://github.com/vllm-project/vllm/pull/20331 https://github.com/vllm-project/vllm/pull/26234 https://github.com/vllm-project/vllm/pull/27931
+admitted,every,one,multiple,inside,unresolved,10,4,https://github.com/flashinfer-ai/flashinfer/pull/5614 https://github.com/vllm-project/vllm/pull/20331 https://github.com/vllm-project/vllm/pull/26234 https://github.com/vllm-project/vllm/pull/27931
+admitted,every,one,multiple,unresolved,faster,0,0,
+admitted,every,one,multiple,unresolved,slower,0,0,
+admitted,every,one,multiple,unresolved,inside,1,1,https://github.com/vllm-project/vllm/pull/27931
+admitted,every,one,multiple,unresolved,unresolved,2,2,https://github.com/flashinfer-ai/flashinfer/pull/5614 https://github.com/vllm-project/vllm/pull/27931
+admitted_loss,base,local,all,faster,faster,2,1,https://github.com/linkedin/Liger-Kernel/pull/1112
+admitted_loss,base,local,all,faster,slower,0,0,
+admitted_loss,base,local,all,faster,inside,0,0,
+admitted_loss,base,local,all,faster,unresolved,0,0,
+admitted_loss,base,local,all,slower,faster,6,1,https://github.com/linkedin/Liger-Kernel/pull/1112
+admitted_loss,base,local,all,slower,slower,2,1,https://github.com/vllm-project/vllm/pull/20331
+admitted_loss,base,local,all,slower,inside,0,0,
+admitted_loss,base,local,all,slower,unresolved,0,0,
+admitted_loss,base,local,all,other,faster,0,0,
+admitted_loss,base,local,all,other,slower,3,1,https://github.com/vllm-project/vllm/pull/20331
+admitted_loss,base,local,all,other,inside,1,1,https://github.com/vllm-project/vllm/pull/20331
+admitted_loss,base,local,all,other,unresolved,1,1,https://github.com/vllm-project/vllm/pull/20331
+admitted_loss,base,local,multiple,faster,faster,2,1,https://github.com/linkedin/Liger-Kernel/pull/1112
+admitted_loss,base,local,multiple,faster,slower,0,0,
+admitted_loss,base,local,multiple,faster,inside,0,0,
+admitted_loss,base,local,multiple,faster,unresolved,0,0,
+admitted_loss,base,local,multiple,slower,faster,6,1,https://github.com/linkedin/Liger-Kernel/pull/1112
+admitted_loss,base,local,multiple,slower,slower,2,1,https://github.com/vllm-project/vllm/pull/20331
+admitted_loss,base,local,multiple,slower,inside,0,0,
+admitted_loss,base,local,multiple,slower,unresolved,0,0,
+admitted_loss,base,local,multiple,other,faster,0,0,
+admitted_loss,base,local,multiple,other,slower,3,1,https://github.com/vllm-project/vllm/pull/20331
+admitted_loss,base,local,multiple,other,inside,1,1,https://github.com/vllm-project/vllm/pull/20331
+admitted_loss,base,local,multiple,other,unresolved,1,1,https://github.com/vllm-project/vllm/pull/20331
+admitted_loss,base,one,all,faster,faster,0,0,
+admitted_loss,base,one,all,faster,slower,0,0,
+admitted_loss,base,one,all,faster,inside,0,0,
+admitted_loss,base,one,all,faster,unresolved,0,0,
+admitted_loss,base,one,all,slower,faster,4,1,https://github.com/linkedin/Liger-Kernel/pull/1112
+admitted_loss,base,one,all,slower,slower,0,0,
+admitted_loss,base,one,all,slower,inside,0,0,
+admitted_loss,base,one,all,slower,unresolved,0,0,
+admitted_loss,base,one,all,inside,faster,4,1,https://github.com/linkedin/Liger-Kernel/pull/1112
+admitted_loss,base,one,all,inside,slower,5,1,https://github.com/vllm-project/vllm/pull/20331
+admitted_loss,base,one,all,inside,inside,1,1,https://github.com/vllm-project/vllm/pull/20331
+admitted_loss,base,one,all,inside,unresolved,1,1,https://github.com/vllm-project/vllm/pull/20331
+admitted_loss,base,one,all,unresolved,faster,0,0,
+admitted_loss,base,one,all,unresolved,slower,0,0,
+admitted_loss,base,one,all,unresolved,inside,0,0,
+admitted_loss,base,one,all,unresolved,unresolved,0,0,
+admitted_loss,base,one,multiple,faster,faster,0,0,
+admitted_loss,base,one,multiple,faster,slower,0,0,
+admitted_loss,base,one,multiple,faster,inside,0,0,
+admitted_loss,base,one,multiple,faster,unresolved,0,0,
+admitted_loss,base,one,multiple,slower,faster,4,1,https://github.com/linkedin/Liger-Kernel/pull/1112
+admitted_loss,base,one,multiple,slower,slower,0,0,
+admitted_loss,base,one,multiple,slower,inside,0,0,
+admitted_loss,base,one,multiple,slower,unresolved,0,0,
+admitted_loss,base,one,multiple,inside,faster,4,1,https://github.com/linkedin/Liger-Kernel/pull/1112
+admitted_loss,base,one,multiple,inside,slower,5,1,https://github.com/vllm-project/vllm/pull/20331
+admitted_loss,base,one,multiple,inside,inside,1,1,https://github.com/vllm-project/vllm/pull/20331
+admitted_loss,base,one,multiple,inside,unresolved,1,1,https://github.com/vllm-project/vllm/pull/20331
+admitted_loss,base,one,multiple,unresolved,faster,0,0,
+admitted_loss,base,one,multiple,unresolved,slower,0,0,
+admitted_loss,base,one,multiple,unresolved,inside,0,0,
+admitted_loss,base,one,multiple,unresolved,unresolved,0,0,
+admitted_loss,floor,local,all,faster,faster,2,1,https://github.com/linkedin/Liger-Kernel/pull/1112
+admitted_loss,floor,local,all,faster,slower,0,0,
+admitted_loss,floor,local,all,faster,inside,0,0,
+admitted_loss,floor,local,all,faster,unresolved,0,0,
+admitted_loss,floor,local,all,slower,faster,6,1,https://github.com/linkedin/Liger-Kernel/pull/1112
+admitted_loss,floor,local,all,slower,slower,2,1,https://github.com/vllm-project/vllm/pull/20331
+admitted_loss,floor,local,all,slower,inside,0,0,
+admitted_loss,floor,local,all,slower,unresolved,0,0,
+admitted_loss,floor,local,all,other,faster,0,0,
+admitted_loss,floor,local,all,other,slower,3,1,https://github.com/vllm-project/vllm/pull/20331
+admitted_loss,floor,local,all,other,inside,1,1,https://github.com/vllm-project/vllm/pull/20331
+admitted_loss,floor,local,all,other,unresolved,1,1,https://github.com/vllm-project/vllm/pull/20331
+admitted_loss,floor,local,multiple,faster,faster,2,1,https://github.com/linkedin/Liger-Kernel/pull/1112
+admitted_loss,floor,local,multiple,faster,slower,0,0,
+admitted_loss,floor,local,multiple,faster,inside,0,0,
+admitted_loss,floor,local,multiple,faster,unresolved,0,0,
+admitted_loss,floor,local,multiple,slower,faster,6,1,https://github.com/linkedin/Liger-Kernel/pull/1112
+admitted_loss,floor,local,multiple,slower,slower,2,1,https://github.com/vllm-project/vllm/pull/20331
+admitted_loss,floor,local,multiple,slower,inside,0,0,
+admitted_loss,floor,local,multiple,slower,unresolved,0,0,
+admitted_loss,floor,local,multiple,other,faster,0,0,
+admitted_loss,floor,local,multiple,other,slower,3,1,https://github.com/vllm-project/vllm/pull/20331
+admitted_loss,floor,local,multiple,other,inside,1,1,https://github.com/vllm-project/vllm/pull/20331
+admitted_loss,floor,local,multiple,other,unresolved,1,1,https://github.com/vllm-project/vllm/pull/20331
+admitted_loss,floor,one,all,faster,faster,0,0,
+admitted_loss,floor,one,all,faster,slower,0,0,
+admitted_loss,floor,one,all,faster,inside,0,0,
+admitted_loss,floor,one,all,faster,unresolved,0,0,
+admitted_loss,floor,one,all,slower,faster,4,1,https://github.com/linkedin/Liger-Kernel/pull/1112
+admitted_loss,floor,one,all,slower,slower,0,0,
+admitted_loss,floor,one,all,slower,inside,0,0,
+admitted_loss,floor,one,all,slower,unresolved,0,0,
+admitted_loss,floor,one,all,inside,faster,4,1,https://github.com/linkedin/Liger-Kernel/pull/1112
+admitted_loss,floor,one,all,inside,slower,5,1,https://github.com/vllm-project/vllm/pull/20331
+admitted_loss,floor,one,all,inside,inside,1,1,https://github.com/vllm-project/vllm/pull/20331
+admitted_loss,floor,one,all,inside,unresolved,1,1,https://github.com/vllm-project/vllm/pull/20331
+admitted_loss,floor,one,all,unresolved,faster,0,0,
+admitted_loss,floor,one,all,unresolved,slower,0,0,
+admitted_loss,floor,one,all,unresolved,inside,0,0,
+admitted_loss,floor,one,all,unresolved,unresolved,0,0,
+admitted_loss,floor,one,multiple,faster,faster,0,0,
+admitted_loss,floor,one,multiple,faster,slower,0,0,
+admitted_loss,floor,one,multiple,faster,inside,0,0,
+admitted_loss,floor,one,multiple,faster,unresolved,0,0,
+admitted_loss,floor,one,multiple,slower,faster,4,1,https://github.com/linkedin/Liger-Kernel/pull/1112
+admitted_loss,floor,one,multiple,slower,slower,0,0,
+admitted_loss,floor,one,multiple,slower,inside,0,0,
+admitted_loss,floor,one,multiple,slower,unresolved,0,0,
+admitted_loss,floor,one,multiple,inside,faster,4,1,https://github.com/linkedin/Liger-Kernel/pull/1112
+admitted_loss,floor,one,multiple,inside,slower,5,1,https://github.com/vllm-project/vllm/pull/20331
+admitted_loss,floor,one,multiple,inside,inside,1,1,https://github.com/vllm-project/vllm/pull/20331
+admitted_loss,floor,one,multiple,inside,unresolved,1,1,https://github.com/vllm-project/vllm/pull/20331
+admitted_loss,floor,one,multiple,unresolved,faster,0,0,
+admitted_loss,floor,one,multiple,unresolved,slower,0,0,
+admitted_loss,floor,one,multiple,unresolved,inside,0,0,
+admitted_loss,floor,one,multiple,unresolved,unresolved,0,0,
+admitted_loss,every,local,all,faster,faster,2,1,https://github.com/linkedin/Liger-Kernel/pull/1112
+admitted_loss,every,local,all,faster,slower,0,0,
+admitted_loss,every,local,all,faster,inside,0,0,
+admitted_loss,every,local,all,faster,unresolved,0,0,
+admitted_loss,every,local,all,slower,faster,6,1,https://github.com/linkedin/Liger-Kernel/pull/1112
+admitted_loss,every,local,all,slower,slower,2,1,https://github.com/vllm-project/vllm/pull/20331
+admitted_loss,every,local,all,slower,inside,0,0,
+admitted_loss,every,local,all,slower,unresolved,0,0,
+admitted_loss,every,local,all,other,faster,0,0,
+admitted_loss,every,local,all,other,slower,3,1,https://github.com/vllm-project/vllm/pull/20331
+admitted_loss,every,local,all,other,inside,1,1,https://github.com/vllm-project/vllm/pull/20331
+admitted_loss,every,local,all,other,unresolved,1,1,https://github.com/vllm-project/vllm/pull/20331
+admitted_loss,every,local,multiple,faster,faster,2,1,https://github.com/linkedin/Liger-Kernel/pull/1112
+admitted_loss,every,local,multiple,faster,slower,0,0,
+admitted_loss,every,local,multiple,faster,inside,0,0,
+admitted_loss,every,local,multiple,faster,unresolved,0,0,
+admitted_loss,every,local,multiple,slower,faster,6,1,https://github.com/linkedin/Liger-Kernel/pull/1112
+admitted_loss,every,local,multiple,slower,slower,2,1,https://github.com/vllm-project/vllm/pull/20331
+admitted_loss,every,local,multiple,slower,inside,0,0,
+admitted_loss,every,local,multiple,slower,unresolved,0,0,
+admitted_loss,every,local,multiple,other,faster,0,0,
+admitted_loss,every,local,multiple,other,slower,3,1,https://github.com/vllm-project/vllm/pull/20331
+admitted_loss,every,local,multiple,other,inside,1,1,https://github.com/vllm-project/vllm/pull/20331
+admitted_loss,every,local,multiple,other,unresolved,1,1,https://github.com/vllm-project/vllm/pull/20331
+admitted_loss,every,one,all,faster,faster,0,0,
+admitted_loss,every,one,all,faster,slower,0,0,
+admitted_loss,every,one,all,faster,inside,0,0,
+admitted_loss,every,one,all,faster,unresolved,0,0,
+admitted_loss,every,one,all,slower,faster,4,1,https://github.com/linkedin/Liger-Kernel/pull/1112
+admitted_loss,every,one,all,slower,slower,0,0,
+admitted_loss,every,one,all,slower,inside,0,0,
+admitted_loss,every,one,all,slower,unresolved,0,0,
+admitted_loss,every,one,all,inside,faster,4,1,https://github.com/linkedin/Liger-Kernel/pull/1112
+admitted_loss,every,one,all,inside,slower,5,1,https://github.com/vllm-project/vllm/pull/20331
+admitted_loss,every,one,all,inside,inside,1,1,https://github.com/vllm-project/vllm/pull/20331
+admitted_loss,every,one,all,inside,unresolved,1,1,https://github.com/vllm-project/vllm/pull/20331
+admitted_loss,every,one,all,unresolved,faster,0,0,
+admitted_loss,every,one,all,unresolved,slower,0,0,
+admitted_loss,every,one,all,unresolved,inside,0,0,
+admitted_loss,every,one,all,unresolved,unresolved,0,0,
+admitted_loss,every,one,multiple,faster,faster,0,0,
+admitted_loss,every,one,multiple,faster,slower,0,0,
+admitted_loss,every,one,multiple,faster,inside,0,0,
+admitted_loss,every,one,multiple,faster,unresolved,0,0,
+admitted_loss,every,one,multiple,slower,faster,4,1,https://github.com/linkedin/Liger-Kernel/pull/1112
+admitted_loss,every,one,multiple,slower,slower,0,0,
+admitted_loss,every,one,multiple,slower,inside,0,0,
+admitted_loss,every,one,multiple,slower,unresolved,0,0,
+admitted_loss,every,one,multiple,inside,faster,4,1,https://github.com/linkedin/Liger-Kernel/pull/1112
+admitted_loss,every,one,multiple,inside,slower,5,1,https://github.com/vllm-project/vllm/pull/20331
+admitted_loss,every,one,multiple,inside,inside,1,1,https://github.com/vllm-project/vllm/pull/20331
+admitted_loss,every,one,multiple,inside,unresolved,1,1,https://github.com/vllm-project/vllm/pull/20331
+admitted_loss,every,one,multiple,unresolved,faster,0,0,
+admitted_loss,every,one,multiple,unresolved,slower,0,0,
+admitted_loss,every,one,multiple,unresolved,inside,0,0,
+admitted_loss,every,one,multiple,unresolved,unresolved,0,0,
+admitted_no_loss,base,local,all,faster,faster,31,3,https://github.com/flashinfer-ai/flashinfer/pull/5614 https://github.com/vllm-project/vllm/pull/27931 https://github.com/vllm-project/vllm/pull/63590
+admitted_no_loss,base,local,all,faster,slower,0,0,
+admitted_no_loss,base,local,all,faster,inside,18,3,https://github.com/flashinfer-ai/flashinfer/pull/5614 https://github.com/vllm-project/vllm/pull/26234 https://github.com/vllm-project/vllm/pull/27931
+admitted_no_loss,base,local,all,faster,unresolved,6,2,https://github.com/flashinfer-ai/flashinfer/pull/5614 https://github.com/vllm-project/vllm/pull/27931
+admitted_no_loss,base,local,all,slower,faster,0,0,
+admitted_no_loss,base,local,all,slower,slower,0,0,
+admitted_no_loss,base,local,all,slower,inside,0,0,
+admitted_no_loss,base,local,all,slower,unresolved,0,0,
+admitted_no_loss,base,local,all,other,faster,0,0,
+admitted_no_loss,base,local,all,other,slower,0,0,
+admitted_no_loss,base,local,all,other,inside,58,5,https://github.com/flagos-ai/FlagGems/pull/1046 https://github.com/flagos-ai/FlagGems/pull/4579 https://github.com/flashinfer-ai/flashinfer/pull/5614 https://github.com/vllm-project/vllm/pull/26234 https://github.com/vllm-project/vllm/pull/27931
+admitted_no_loss,base,local,all,other,unresolved,4,2,https://github.com/vllm-project/vllm/pull/26234 https://github.com/vllm-project/vllm/pull/27931
+admitted_no_loss,base,local,multiple,faster,faster,31,3,https://github.com/flashinfer-ai/flashinfer/pull/5614 https://github.com/vllm-project/vllm/pull/27931 https://github.com/vllm-project/vllm/pull/63590
+admitted_no_loss,base,local,multiple,faster,slower,0,0,
+admitted_no_loss,base,local,multiple,faster,inside,18,3,https://github.com/flashinfer-ai/flashinfer/pull/5614 https://github.com/vllm-project/vllm/pull/26234 https://github.com/vllm-project/vllm/pull/27931
+admitted_no_loss,base,local,multiple,faster,unresolved,6,2,https://github.com/flashinfer-ai/flashinfer/pull/5614 https://github.com/vllm-project/vllm/pull/27931
+admitted_no_loss,base,local,multiple,slower,faster,0,0,
+admitted_no_loss,base,local,multiple,slower,slower,0,0,
+admitted_no_loss,base,local,multiple,slower,inside,0,0,
+admitted_no_loss,base,local,multiple,slower,unresolved,0,0,
+admitted_no_loss,base,local,multiple,other,faster,0,0,
+admitted_no_loss,base,local,multiple,other,slower,0,0,
+admitted_no_loss,base,local,multiple,other,inside,46,3,https://github.com/flashinfer-ai/flashinfer/pull/5614 https://github.com/vllm-project/vllm/pull/26234 https://github.com/vllm-project/vllm/pull/27931
+admitted_no_loss,base,local,multiple,other,unresolved,4,2,https://github.com/vllm-project/vllm/pull/26234 https://github.com/vllm-project/vllm/pull/27931
+admitted_no_loss,base,one,all,faster,faster,0,0,
+admitted_no_loss,base,one,all,faster,slower,0,0,
+admitted_no_loss,base,one,all,faster,inside,0,0,
+admitted_no_loss,base,one,all,faster,unresolved,0,0,
+admitted_no_loss,base,one,all,slower,faster,0,0,
+admitted_no_loss,base,one,all,slower,slower,0,0,
+admitted_no_loss,base,one,all,slower,inside,0,0,
+admitted_no_loss,base,one,all,slower,unresolved,0,0,
+admitted_no_loss,base,one,all,inside,faster,31,3,https://github.com/flashinfer-ai/flashinfer/pull/5614 https://github.com/vllm-project/vllm/pull/27931 https://github.com/vllm-project/vllm/pull/63590
+admitted_no_loss,base,one,all,inside,slower,0,0,
+admitted_no_loss,base,one,all,inside,inside,75,5,https://github.com/flagos-ai/FlagGems/pull/1046 https://github.com/flagos-ai/FlagGems/pull/4579 https://github.com/flashinfer-ai/flashinfer/pull/5614 https://github.com/vllm-project/vllm/pull/26234 https://github.com/vllm-project/vllm/pull/27931
+admitted_no_loss,base,one,all,inside,unresolved,8,3,https://github.com/flashinfer-ai/flashinfer/pull/5614 https://github.com/vllm-project/vllm/pull/26234 https://github.com/vllm-project/vllm/pull/27931
+admitted_no_loss,base,one,all,unresolved,faster,0,0,
+admitted_no_loss,base,one,all,unresolved,slower,0,0,
+admitted_no_loss,base,one,all,unresolved,inside,1,1,https://github.com/vllm-project/vllm/pull/27931
+admitted_no_loss,base,one,all,unresolved,unresolved,2,2,https://github.com/flashinfer-ai/flashinfer/pull/5614 https://github.com/vllm-project/vllm/pull/27931
+admitted_no_loss,base,one,multiple,faster,faster,0,0,
+admitted_no_loss,base,one,multiple,faster,slower,0,0,
+admitted_no_loss,base,one,multiple,faster,inside,0,0,
+admitted_no_loss,base,one,multiple,faster,unresolved,0,0,
+admitted_no_loss,base,one,multiple,slower,faster,0,0,
+admitted_no_loss,base,one,multiple,slower,slower,0,0,
+admitted_no_loss,base,one,multiple,slower,inside,0,0,
+admitted_no_loss,base,one,multiple,slower,unresolved,0,0,
+admitted_no_loss,base,one,multiple,inside,faster,31,3,https://github.com/flashinfer-ai/flashinfer/pull/5614 https://github.com/vllm-project/vllm/pull/27931 https://github.com/vllm-project/vllm/pull/63590
+admitted_no_loss,base,one,multiple,inside,slower,0,0,
+admitted_no_loss,base,one,multiple,inside,inside,63,3,https://github.com/flashinfer-ai/flashinfer/pull/5614 https://github.com/vllm-project/vllm/pull/26234 https://github.com/vllm-project/vllm/pull/27931
+admitted_no_loss,base,one,multiple,inside,unresolved,8,3,https://github.com/flashinfer-ai/flashinfer/pull/5614 https://github.com/vllm-project/vllm/pull/26234 https://github.com/vllm-project/vllm/pull/27931
+admitted_no_loss,base,one,multiple,unresolved,faster,0,0,
+admitted_no_loss,base,one,multiple,unresolved,slower,0,0,
+admitted_no_loss,base,one,multiple,unresolved,inside,1,1,https://github.com/vllm-project/vllm/pull/27931
+admitted_no_loss,base,one,multiple,unresolved,unresolved,2,2,https://github.com/flashinfer-ai/flashinfer/pull/5614 https://github.com/vllm-project/vllm/pull/27931
+admitted_no_loss,floor,local,all,faster,faster,31,3,https://github.com/flashinfer-ai/flashinfer/pull/5614 https://github.com/vllm-project/vllm/pull/27931 https://github.com/vllm-project/vllm/pull/63590
+admitted_no_loss,floor,local,all,faster,slower,0,0,
+admitted_no_loss,floor,local,all,faster,inside,7,2,https://github.com/flashinfer-ai/flashinfer/pull/5614 https://github.com/vllm-project/vllm/pull/26234
+admitted_no_loss,floor,local,all,faster,unresolved,1,1,https://github.com/flashinfer-ai/flashinfer/pull/5614
+admitted_no_loss,floor,local,all,slower,faster,0,0,
+admitted_no_loss,floor,local,all,slower,slower,0,0,
+admitted_no_loss,floor,local,all,slower,inside,0,0,
+admitted_no_loss,floor,local,all,slower,unresolved,0,0,
+admitted_no_loss,floor,local,all,other,faster,0,0,
+admitted_no_loss,floor,local,all,other,slower,0,0,
+admitted_no_loss,floor,local,all,other,inside,69,5,https://github.com/flagos-ai/FlagGems/pull/1046 https://github.com/flagos-ai/FlagGems/pull/4579 https://github.com/flashinfer-ai/flashinfer/pull/5614 https://github.com/vllm-project/vllm/pull/26234 https://github.com/vllm-project/vllm/pull/27931
+admitted_no_loss,floor,local,all,other,unresolved,9,3,https://github.com/flashinfer-ai/flashinfer/pull/5614 https://github.com/vllm-project/vllm/pull/26234 https://github.com/vllm-project/vllm/pull/27931
+admitted_no_loss,floor,local,multiple,faster,faster,31,3,https://github.com/flashinfer-ai/flashinfer/pull/5614 https://github.com/vllm-project/vllm/pull/27931 https://github.com/vllm-project/vllm/pull/63590
+admitted_no_loss,floor,local,multiple,faster,slower,0,0,
+admitted_no_loss,floor,local,multiple,faster,inside,7,2,https://github.com/flashinfer-ai/flashinfer/pull/5614 https://github.com/vllm-project/vllm/pull/26234
+admitted_no_loss,floor,local,multiple,faster,unresolved,1,1,https://github.com/flashinfer-ai/flashinfer/pull/5614
+admitted_no_loss,floor,local,multiple,slower,faster,0,0,
+admitted_no_loss,floor,local,multiple,slower,slower,0,0,
+admitted_no_loss,floor,local,multiple,slower,inside,0,0,
+admitted_no_loss,floor,local,multiple,slower,unresolved,0,0,
+admitted_no_loss,floor,local,multiple,other,faster,0,0,
+admitted_no_loss,floor,local,multiple,other,slower,0,0,
+admitted_no_loss,floor,local,multiple,other,inside,57,3,https://github.com/flashinfer-ai/flashinfer/pull/5614 https://github.com/vllm-project/vllm/pull/26234 https://github.com/vllm-project/vllm/pull/27931
+admitted_no_loss,floor,local,multiple,other,unresolved,9,3,https://github.com/flashinfer-ai/flashinfer/pull/5614 https://github.com/vllm-project/vllm/pull/26234 https://github.com/vllm-project/vllm/pull/27931
+admitted_no_loss,floor,one,all,faster,faster,0,0,
+admitted_no_loss,floor,one,all,faster,slower,0,0,
+admitted_no_loss,floor,one,all,faster,inside,0,0,
+admitted_no_loss,floor,one,all,faster,unresolved,0,0,
+admitted_no_loss,floor,one,all,slower,faster,0,0,
+admitted_no_loss,floor,one,all,slower,slower,0,0,
+admitted_no_loss,floor,one,all,slower,inside,0,0,
+admitted_no_loss,floor,one,all,slower,unresolved,0,0,
+admitted_no_loss,floor,one,all,inside,faster,31,3,https://github.com/flashinfer-ai/flashinfer/pull/5614 https://github.com/vllm-project/vllm/pull/27931 https://github.com/vllm-project/vllm/pull/63590
+admitted_no_loss,floor,one,all,inside,slower,0,0,
+admitted_no_loss,floor,one,all,inside,inside,75,5,https://github.com/flagos-ai/FlagGems/pull/1046 https://github.com/flagos-ai/FlagGems/pull/4579 https://github.com/flashinfer-ai/flashinfer/pull/5614 https://github.com/vllm-project/vllm/pull/26234 https://github.com/vllm-project/vllm/pull/27931
+admitted_no_loss,floor,one,all,inside,unresolved,8,3,https://github.com/flashinfer-ai/flashinfer/pull/5614 https://github.com/vllm-project/vllm/pull/26234 https://github.com/vllm-project/vllm/pull/27931
+admitted_no_loss,floor,one,all,unresolved,faster,0,0,
+admitted_no_loss,floor,one,all,unresolved,slower,0,0,
+admitted_no_loss,floor,one,all,unresolved,inside,1,1,https://github.com/vllm-project/vllm/pull/27931
+admitted_no_loss,floor,one,all,unresolved,unresolved,2,2,https://github.com/flashinfer-ai/flashinfer/pull/5614 https://github.com/vllm-project/vllm/pull/27931
+admitted_no_loss,floor,one,multiple,faster,faster,0,0,
+admitted_no_loss,floor,one,multiple,faster,slower,0,0,
+admitted_no_loss,floor,one,multiple,faster,inside,0,0,
+admitted_no_loss,floor,one,multiple,faster,unresolved,0,0,
+admitted_no_loss,floor,one,multiple,slower,faster,0,0,
+admitted_no_loss,floor,one,multiple,slower,slower,0,0,
+admitted_no_loss,floor,one,multiple,slower,inside,0,0,
+admitted_no_loss,floor,one,multiple,slower,unresolved,0,0,
+admitted_no_loss,floor,one,multiple,inside,faster,31,3,https://github.com/flashinfer-ai/flashinfer/pull/5614 https://github.com/vllm-project/vllm/pull/27931 https://github.com/vllm-project/vllm/pull/63590
+admitted_no_loss,floor,one,multiple,inside,slower,0,0,
+admitted_no_loss,floor,one,multiple,inside,inside,63,3,https://github.com/flashinfer-ai/flashinfer/pull/5614 https://github.com/vllm-project/vllm/pull/26234 https://github.com/vllm-project/vllm/pull/27931
+admitted_no_loss,floor,one,multiple,inside,unresolved,8,3,https://github.com/flashinfer-ai/flashinfer/pull/5614 https://github.com/vllm-project/vllm/pull/26234 https://github.com/vllm-project/vllm/pull/27931
+admitted_no_loss,floor,one,multiple,unresolved,faster,0,0,
+admitted_no_loss,floor,one,multiple,unresolved,slower,0,0,
+admitted_no_loss,floor,one,multiple,unresolved,inside,1,1,https://github.com/vllm-project/vllm/pull/27931
+admitted_no_loss,floor,one,multiple,unresolved,unresolved,2,2,https://github.com/flashinfer-ai/flashinfer/pull/5614 https://github.com/vllm-project/vllm/pull/27931
+admitted_no_loss,every,local,all,faster,faster,31,3,https://github.com/flashinfer-ai/flashinfer/pull/5614 https://github.com/vllm-project/vllm/pull/27931 https://github.com/vllm-project/vllm/pull/63590
+admitted_no_loss,every,local,all,faster,slower,0,0,
+admitted_no_loss,every,local,all,faster,inside,18,3,https://github.com/flashinfer-ai/flashinfer/pull/5614 https://github.com/vllm-project/vllm/pull/26234 https://github.com/vllm-project/vllm/pull/27931
+admitted_no_loss,every,local,all,faster,unresolved,6,2,https://github.com/flashinfer-ai/flashinfer/pull/5614 https://github.com/vllm-project/vllm/pull/27931
+admitted_no_loss,every,local,all,slower,faster,0,0,
+admitted_no_loss,every,local,all,slower,slower,0,0,
+admitted_no_loss,every,local,all,slower,inside,0,0,
+admitted_no_loss,every,local,all,slower,unresolved,0,0,
+admitted_no_loss,every,local,all,other,faster,0,0,
+admitted_no_loss,every,local,all,other,slower,0,0,
+admitted_no_loss,every,local,all,other,inside,57,5,https://github.com/flagos-ai/FlagGems/pull/1046 https://github.com/flagos-ai/FlagGems/pull/4579 https://github.com/flashinfer-ai/flashinfer/pull/5614 https://github.com/vllm-project/vllm/pull/26234 https://github.com/vllm-project/vllm/pull/27931
+admitted_no_loss,every,local,all,other,unresolved,5,2,https://github.com/vllm-project/vllm/pull/26234 https://github.com/vllm-project/vllm/pull/27931
+admitted_no_loss,every,local,multiple,faster,faster,31,3,https://github.com/flashinfer-ai/flashinfer/pull/5614 https://github.com/vllm-project/vllm/pull/27931 https://github.com/vllm-project/vllm/pull/63590
+admitted_no_loss,every,local,multiple,faster,slower,0,0,
+admitted_no_loss,every,local,multiple,faster,inside,18,3,https://github.com/flashinfer-ai/flashinfer/pull/5614 https://github.com/vllm-project/vllm/pull/26234 https://github.com/vllm-project/vllm/pull/27931
+admitted_no_loss,every,local,multiple,faster,unresolved,6,2,https://github.com/flashinfer-ai/flashinfer/pull/5614 https://github.com/vllm-project/vllm/pull/27931
+admitted_no_loss,every,local,multiple,slower,faster,0,0,
+admitted_no_loss,every,local,multiple,slower,slower,0,0,
+admitted_no_loss,every,local,multiple,slower,inside,0,0,
+admitted_no_loss,every,local,multiple,slower,unresolved,0,0,
+admitted_no_loss,every,local,multiple,other,faster,0,0,
+admitted_no_loss,every,local,multiple,other,slower,0,0,
+admitted_no_loss,every,local,multiple,other,inside,45,3,https://github.com/flashinfer-ai/flashinfer/pull/5614 https://github.com/vllm-project/vllm/pull/26234 https://github.com/vllm-project/vllm/pull/27931
+admitted_no_loss,every,local,multiple,other,unresolved,5,2,https://github.com/vllm-project/vllm/pull/26234 https://github.com/vllm-project/vllm/pull/27931
+admitted_no_loss,every,one,all,faster,faster,0,0,
+admitted_no_loss,every,one,all,faster,slower,0,0,
+admitted_no_loss,every,one,all,faster,inside,0,0,
+admitted_no_loss,every,one,all,faster,unresolved,0,0,
+admitted_no_loss,every,one,all,slower,faster,0,0,
+admitted_no_loss,every,one,all,slower,slower,0,0,
+admitted_no_loss,every,one,all,slower,inside,0,0,
+admitted_no_loss,every,one,all,slower,unresolved,0,0,
+admitted_no_loss,every,one,all,inside,faster,31,3,https://github.com/flashinfer-ai/flashinfer/pull/5614 https://github.com/vllm-project/vllm/pull/27931 https://github.com/vllm-project/vllm/pull/63590
+admitted_no_loss,every,one,all,inside,slower,0,0,
+admitted_no_loss,every,one,all,inside,inside,74,5,https://github.com/flagos-ai/FlagGems/pull/1046 https://github.com/flagos-ai/FlagGems/pull/4579 https://github.com/flashinfer-ai/flashinfer/pull/5614 https://github.com/vllm-project/vllm/pull/26234 https://github.com/vllm-project/vllm/pull/27931
+admitted_no_loss,every,one,all,inside,unresolved,9,3,https://github.com/flashinfer-ai/flashinfer/pull/5614 https://github.com/vllm-project/vllm/pull/26234 https://github.com/vllm-project/vllm/pull/27931
+admitted_no_loss,every,one,all,unresolved,faster,0,0,
+admitted_no_loss,every,one,all,unresolved,slower,0,0,
+admitted_no_loss,every,one,all,unresolved,inside,1,1,https://github.com/vllm-project/vllm/pull/27931
+admitted_no_loss,every,one,all,unresolved,unresolved,2,2,https://github.com/flashinfer-ai/flashinfer/pull/5614 https://github.com/vllm-project/vllm/pull/27931
+admitted_no_loss,every,one,multiple,faster,faster,0,0,
+admitted_no_loss,every,one,multiple,faster,slower,0,0,
+admitted_no_loss,every,one,multiple,faster,inside,0,0,
+admitted_no_loss,every,one,multiple,faster,unresolved,0,0,
+admitted_no_loss,every,one,multiple,slower,faster,0,0,
+admitted_no_loss,every,one,multiple,slower,slower,0,0,
+admitted_no_loss,every,one,multiple,slower,inside,0,0,
+admitted_no_loss,every,one,multiple,slower,unresolved,0,0,
+admitted_no_loss,every,one,multiple,inside,faster,31,3,https://github.com/flashinfer-ai/flashinfer/pull/5614 https://github.com/vllm-project/vllm/pull/27931 https://github.com/vllm-project/vllm/pull/63590
+admitted_no_loss,every,one,multiple,inside,slower,0,0,
+admitted_no_loss,every,one,multiple,inside,inside,62,3,https://github.com/flashinfer-ai/flashinfer/pull/5614 https://github.com/vllm-project/vllm/pull/26234 https://github.com/vllm-project/vllm/pull/27931
+admitted_no_loss,every,one,multiple,inside,unresolved,9,3,https://github.com/flashinfer-ai/flashinfer/pull/5614 https://github.com/vllm-project/vllm/pull/26234 https://github.com/vllm-project/vllm/pull/27931
+admitted_no_loss,every,one,multiple,unresolved,faster,0,0,
+admitted_no_loss,every,one,multiple,unresolved,slower,0,0,
+admitted_no_loss,every,one,multiple,unresolved,inside,1,1,https://github.com/vllm-project/vllm/pull/27931
+admitted_no_loss,every,one,multiple,unresolved,unresolved,2,2,https://github.com/flashinfer-ai/flashinfer/pull/5614 https://github.com/vllm-project/vllm/pull/27931
+not_admitted,base,local,all,faster,faster,12,2,https://github.com/vllm-project/vllm/pull/16828 https://github.com/vllm-project/vllm/pull/29512
+not_admitted,base,local,all,faster,slower,0,0,
+not_admitted,base,local,all,faster,inside,13,1,https://github.com/vllm-project/vllm/pull/29512
+not_admitted,base,local,all,faster,unresolved,6,2,https://github.com/flashinfer-ai/flashinfer/pull/2752 https://github.com/vllm-project/vllm/pull/29512
+not_admitted,base,local,all,slower,faster,0,0,
+not_admitted,base,local,all,slower,slower,24,2,https://github.com/flashinfer-ai/flashinfer/pull/2752 https://github.com/vllm-project/vllm/pull/16828
+not_admitted,base,local,all,slower,inside,3,1,https://github.com/flashinfer-ai/flashinfer/pull/2752
+not_admitted,base,local,all,slower,unresolved,1,1,https://github.com/flashinfer-ai/flashinfer/pull/2752
+not_admitted,base,local,all,other,faster,0,0,
+not_admitted,base,local,all,other,slower,3,1,https://github.com/vllm-project/vllm/pull/16828
+not_admitted,base,local,all,other,inside,11,4,https://github.com/flashinfer-ai/flashinfer/pull/2752 https://github.com/flashinfer-ai/flashinfer/pull/8935 https://github.com/vllm-project/vllm/pull/16828 https://github.com/vllm-project/vllm/pull/29512
+not_admitted,base,local,all,other,unresolved,3,1,https://github.com/flashinfer-ai/flashinfer/pull/2752
+not_admitted,base,local,multiple,faster,faster,12,2,https://github.com/vllm-project/vllm/pull/16828 https://github.com/vllm-project/vllm/pull/29512
+not_admitted,base,local,multiple,faster,slower,0,0,
+not_admitted,base,local,multiple,faster,inside,13,1,https://github.com/vllm-project/vllm/pull/29512
+not_admitted,base,local,multiple,faster,unresolved,5,1,https://github.com/vllm-project/vllm/pull/29512
+not_admitted,base,local,multiple,slower,faster,0,0,
+not_admitted,base,local,multiple,slower,slower,13,1,https://github.com/vllm-project/vllm/pull/16828
+not_admitted,base,local,multiple,slower,inside,0,0,
+not_admitted,base,local,multiple,slower,unresolved,0,0,
+not_admitted,base,local,multiple,other,faster,0,0,
+not_admitted,base,local,multiple,other,slower,3,1,https://github.com/vllm-project/vllm/pull/16828
+not_admitted,base,local,multiple,other,inside,6,3,https://github.com/flashinfer-ai/flashinfer/pull/8935 https://github.com/vllm-project/vllm/pull/16828 https://github.com/vllm-project/vllm/pull/29512
+not_admitted,base,local,multiple,other,unresolved,0,0,
+not_admitted,base,one,all,faster,faster,0,0,
+not_admitted,base,one,all,faster,slower,0,0,
+not_admitted,base,one,all,faster,inside,0,0,
+not_admitted,base,one,all,faster,unresolved,0,0,
+not_admitted,base,one,all,slower,faster,0,0,
+not_admitted,base,one,all,slower,slower,16,2,https://github.com/flashinfer-ai/flashinfer/pull/2752 https://github.com/vllm-project/vllm/pull/16828
+not_admitted,base,one,all,slower,inside,0,0,
+not_admitted,base,one,all,slower,unresolved,0,0,
+not_admitted,base,one,all,inside,faster,12,2,https://github.com/vllm-project/vllm/pull/16828 https://github.com/vllm-project/vllm/pull/29512
+not_admitted,base,one,all,inside,slower,6,1,https://github.com/vllm-project/vllm/pull/16828
+not_admitted,base,one,all,inside,inside,27,4,https://github.com/flashinfer-ai/flashinfer/pull/2752 https://github.com/flashinfer-ai/flashinfer/pull/8935 https://github.com/vllm-project/vllm/pull/16828 https://github.com/vllm-project/vllm/pull/29512
+not_admitted,base,one,all,inside,unresolved,5,1,https://github.com/vllm-project/vllm/pull/29512
+not_admitted,base,one,all,unresolved,faster,0,0,
+not_admitted,base,one,all,unresolved,slower,5,1,https://github.com/vllm-project/vllm/pull/16828
+not_admitted,base,one,all,unresolved,inside,0,0,
+not_admitted,base,one,all,unresolved,unresolved,5,1,https://github.com/flashinfer-ai/flashinfer/pull/2752
+not_admitted,base,one,multiple,faster,faster,0,0,
+not_admitted,base,one,multiple,faster,slower,0,0,
+not_admitted,base,one,multiple,faster,inside,0,0,
+not_admitted,base,one,multiple,faster,unresolved,0,0,
+not_admitted,base,one,multiple,slower,faster,0,0,
+not_admitted,base,one,multiple,slower,slower,5,1,https://github.com/vllm-project/vllm/pull/16828
+not_admitted,base,one,multiple,slower,inside,0,0,
+not_admitted,base,one,multiple,slower,unresolved,0,0,
+not_admitted,base,one,multiple,inside,faster,12,2,https://github.com/vllm-project/vllm/pull/16828 https://github.com/vllm-project/vllm/pull/29512
+not_admitted,base,one,multiple,inside,slower,6,1,https://github.com/vllm-project/vllm/pull/16828
+not_admitted,base,one,multiple,inside,inside,19,3,https://github.com/flashinfer-ai/flashinfer/pull/8935 https://github.com/vllm-project/vllm/pull/16828 https://github.com/vllm-project/vllm/pull/29512
+not_admitted,base,one,multiple,inside,unresolved,5,1,https://github.com/vllm-project/vllm/pull/29512
+not_admitted,base,one,multiple,unresolved,faster,0,0,
+not_admitted,base,one,multiple,unresolved,slower,5,1,https://github.com/vllm-project/vllm/pull/16828
+not_admitted,base,one,multiple,unresolved,inside,0,0,
+not_admitted,base,one,multiple,unresolved,unresolved,0,0,
+not_admitted,floor,local,all,faster,faster,12,2,https://github.com/vllm-project/vllm/pull/16828 https://github.com/vllm-project/vllm/pull/29512
+not_admitted,floor,local,all,faster,slower,0,0,
+not_admitted,floor,local,all,faster,inside,10,1,https://github.com/vllm-project/vllm/pull/29512
+not_admitted,floor,local,all,faster,unresolved,6,2,https://github.com/flashinfer-ai/flashinfer/pull/2752 https://github.com/vllm-project/vllm/pull/29512
+not_admitted,floor,local,all,slower,faster,0,0,
+not_admitted,floor,local,all,slower,slower,24,2,https://github.com/flashinfer-ai/flashinfer/pull/2752 https://github.com/vllm-project/vllm/pull/16828
+not_admitted,floor,local,all,slower,inside,3,1,https://github.com/flashinfer-ai/flashinfer/pull/2752
+not_admitted,floor,local,all,slower,unresolved,1,1,https://github.com/flashinfer-ai/flashinfer/pull/2752
+not_admitted,floor,local,all,other,faster,0,0,
+not_admitted,floor,local,all,other,slower,3,1,https://github.com/vllm-project/vllm/pull/16828
+not_admitted,floor,local,all,other,inside,14,4,https://github.com/flashinfer-ai/flashinfer/pull/2752 https://github.com/flashinfer-ai/flashinfer/pull/8935 https://github.com/vllm-project/vllm/pull/16828 https://github.com/vllm-project/vllm/pull/29512
+not_admitted,floor,local,all,other,unresolved,3,1,https://github.com/flashinfer-ai/flashinfer/pull/2752
+not_admitted,floor,local,multiple,faster,faster,12,2,https://github.com/vllm-project/vllm/pull/16828 https://github.com/vllm-project/vllm/pull/29512
+not_admitted,floor,local,multiple,faster,slower,0,0,
+not_admitted,floor,local,multiple,faster,inside,10,1,https://github.com/vllm-project/vllm/pull/29512
+not_admitted,floor,local,multiple,faster,unresolved,5,1,https://github.com/vllm-project/vllm/pull/29512
+not_admitted,floor,local,multiple,slower,faster,0,0,
+not_admitted,floor,local,multiple,slower,slower,13,1,https://github.com/vllm-project/vllm/pull/16828
+not_admitted,floor,local,multiple,slower,inside,0,0,
+not_admitted,floor,local,multiple,slower,unresolved,0,0,
+not_admitted,floor,local,multiple,other,faster,0,0,
+not_admitted,floor,local,multiple,other,slower,3,1,https://github.com/vllm-project/vllm/pull/16828
+not_admitted,floor,local,multiple,other,inside,9,3,https://github.com/flashinfer-ai/flashinfer/pull/8935 https://github.com/vllm-project/vllm/pull/16828 https://github.com/vllm-project/vllm/pull/29512
+not_admitted,floor,local,multiple,other,unresolved,0,0,
+not_admitted,floor,one,all,faster,faster,0,0,
+not_admitted,floor,one,all,faster,slower,0,0,
+not_admitted,floor,one,all,faster,inside,0,0,
+not_admitted,floor,one,all,faster,unresolved,0,0,
+not_admitted,floor,one,all,slower,faster,0,0,
+not_admitted,floor,one,all,slower,slower,16,2,https://github.com/flashinfer-ai/flashinfer/pull/2752 https://github.com/vllm-project/vllm/pull/16828
+not_admitted,floor,one,all,slower,inside,0,0,
+not_admitted,floor,one,all,slower,unresolved,0,0,
+not_admitted,floor,one,all,inside,faster,12,2,https://github.com/vllm-project/vllm/pull/16828 https://github.com/vllm-project/vllm/pull/29512
+not_admitted,floor,one,all,inside,slower,6,1,https://github.com/vllm-project/vllm/pull/16828
+not_admitted,floor,one,all,inside,inside,27,4,https://github.com/flashinfer-ai/flashinfer/pull/2752 https://github.com/flashinfer-ai/flashinfer/pull/8935 https://github.com/vllm-project/vllm/pull/16828 https://github.com/vllm-project/vllm/pull/29512
+not_admitted,floor,one,all,inside,unresolved,5,1,https://github.com/vllm-project/vllm/pull/29512
+not_admitted,floor,one,all,unresolved,faster,0,0,
+not_admitted,floor,one,all,unresolved,slower,5,1,https://github.com/vllm-project/vllm/pull/16828
+not_admitted,floor,one,all,unresolved,inside,0,0,
+not_admitted,floor,one,all,unresolved,unresolved,5,1,https://github.com/flashinfer-ai/flashinfer/pull/2752
+not_admitted,floor,one,multiple,faster,faster,0,0,
+not_admitted,floor,one,multiple,faster,slower,0,0,
+not_admitted,floor,one,multiple,faster,inside,0,0,
+not_admitted,floor,one,multiple,faster,unresolved,0,0,
+not_admitted,floor,one,multiple,slower,faster,0,0,
+not_admitted,floor,one,multiple,slower,slower,5,1,https://github.com/vllm-project/vllm/pull/16828
+not_admitted,floor,one,multiple,slower,inside,0,0,
+not_admitted,floor,one,multiple,slower,unresolved,0,0,
+not_admitted,floor,one,multiple,inside,faster,12,2,https://github.com/vllm-project/vllm/pull/16828 https://github.com/vllm-project/vllm/pull/29512
+not_admitted,floor,one,multiple,inside,slower,6,1,https://github.com/vllm-project/vllm/pull/16828
+not_admitted,floor,one,multiple,inside,inside,19,3,https://github.com/flashinfer-ai/flashinfer/pull/8935 https://github.com/vllm-project/vllm/pull/16828 https://github.com/vllm-project/vllm/pull/29512
+not_admitted,floor,one,multiple,inside,unresolved,5,1,https://github.com/vllm-project/vllm/pull/29512
+not_admitted,floor,one,multiple,unresolved,faster,0,0,
+not_admitted,floor,one,multiple,unresolved,slower,5,1,https://github.com/vllm-project/vllm/pull/16828
+not_admitted,floor,one,multiple,unresolved,inside,0,0,
+not_admitted,floor,one,multiple,unresolved,unresolved,0,0,
+not_admitted,every,local,all,faster,faster,12,2,https://github.com/vllm-project/vllm/pull/16828 https://github.com/vllm-project/vllm/pull/29512
+not_admitted,every,local,all,faster,slower,0,0,
+not_admitted,every,local,all,faster,inside,13,1,https://github.com/vllm-project/vllm/pull/29512
+not_admitted,every,local,all,faster,unresolved,6,2,https://github.com/flashinfer-ai/flashinfer/pull/2752 https://github.com/vllm-project/vllm/pull/29512
+not_admitted,every,local,all,slower,faster,0,0,
+not_admitted,every,local,all,slower,slower,24,2,https://github.com/flashinfer-ai/flashinfer/pull/2752 https://github.com/vllm-project/vllm/pull/16828
+not_admitted,every,local,all,slower,inside,3,1,https://github.com/flashinfer-ai/flashinfer/pull/2752
+not_admitted,every,local,all,slower,unresolved,1,1,https://github.com/flashinfer-ai/flashinfer/pull/2752
+not_admitted,every,local,all,other,faster,0,0,
+not_admitted,every,local,all,other,slower,3,1,https://github.com/vllm-project/vllm/pull/16828
+not_admitted,every,local,all,other,inside,9,4,https://github.com/flashinfer-ai/flashinfer/pull/2752 https://github.com/flashinfer-ai/flashinfer/pull/8935 https://github.com/vllm-project/vllm/pull/16828 https://github.com/vllm-project/vllm/pull/29512
+not_admitted,every,local,all,other,unresolved,5,1,https://github.com/flashinfer-ai/flashinfer/pull/2752
+not_admitted,every,local,multiple,faster,faster,12,2,https://github.com/vllm-project/vllm/pull/16828 https://github.com/vllm-project/vllm/pull/29512
+not_admitted,every,local,multiple,faster,slower,0,0,
+not_admitted,every,local,multiple,faster,inside,13,1,https://github.com/vllm-project/vllm/pull/29512
+not_admitted,every,local,multiple,faster,unresolved,5,1,https://github.com/vllm-project/vllm/pull/29512
+not_admitted,every,local,multiple,slower,faster,0,0,
+not_admitted,every,local,multiple,slower,slower,13,1,https://github.com/vllm-project/vllm/pull/16828
+not_admitted,every,local,multiple,slower,inside,0,0,
+not_admitted,every,local,multiple,slower,unresolved,0,0,
+not_admitted,every,local,multiple,other,faster,0,0,
+not_admitted,every,local,multiple,other,slower,3,1,https://github.com/vllm-project/vllm/pull/16828
+not_admitted,every,local,multiple,other,inside,6,3,https://github.com/flashinfer-ai/flashinfer/pull/8935 https://github.com/vllm-project/vllm/pull/16828 https://github.com/vllm-project/vllm/pull/29512
+not_admitted,every,local,multiple,other,unresolved,0,0,
+not_admitted,every,one,all,faster,faster,0,0,
+not_admitted,every,one,all,faster,slower,0,0,
+not_admitted,every,one,all,faster,inside,0,0,
+not_admitted,every,one,all,faster,unresolved,0,0,
+not_admitted,every,one,all,slower,faster,0,0,
+not_admitted,every,one,all,slower,slower,16,2,https://github.com/flashinfer-ai/flashinfer/pull/2752 https://github.com/vllm-project/vllm/pull/16828
+not_admitted,every,one,all,slower,inside,0,0,
+not_admitted,every,one,all,slower,unresolved,0,0,
+not_admitted,every,one,all,inside,faster,12,2,https://github.com/vllm-project/vllm/pull/16828 https://github.com/vllm-project/vllm/pull/29512
+not_admitted,every,one,all,inside,slower,5,1,https://github.com/vllm-project/vllm/pull/16828
+not_admitted,every,one,all,inside,inside,25,4,https://github.com/flashinfer-ai/flashinfer/pull/2752 https://github.com/flashinfer-ai/flashinfer/pull/8935 https://github.com/vllm-project/vllm/pull/16828 https://github.com/vllm-project/vllm/pull/29512
+not_admitted,every,one,all,inside,unresolved,5,1,https://github.com/vllm-project/vllm/pull/29512
+not_admitted,every,one,all,unresolved,faster,0,0,
+not_admitted,every,one,all,unresolved,slower,6,1,https://github.com/vllm-project/vllm/pull/16828
+not_admitted,every,one,all,unresolved,inside,0,0,
+not_admitted,every,one,all,unresolved,unresolved,7,1,https://github.com/flashinfer-ai/flashinfer/pull/2752
+not_admitted,every,one,multiple,faster,faster,0,0,
+not_admitted,every,one,multiple,faster,slower,0,0,
+not_admitted,every,one,multiple,faster,inside,0,0,
+not_admitted,every,one,multiple,faster,unresolved,0,0,
+not_admitted,every,one,multiple,slower,faster,0,0,
+not_admitted,every,one,multiple,slower,slower,5,1,https://github.com/vllm-project/vllm/pull/16828
+not_admitted,every,one,multiple,slower,inside,0,0,
+not_admitted,every,one,multiple,slower,unresolved,0,0,
+not_admitted,every,one,multiple,inside,faster,12,2,https://github.com/vllm-project/vllm/pull/16828 https://github.com/vllm-project/vllm/pull/29512
+not_admitted,every,one,multiple,inside,slower,5,1,https://github.com/vllm-project/vllm/pull/16828
+not_admitted,every,one,multiple,inside,inside,19,3,https://github.com/flashinfer-ai/flashinfer/pull/8935 https://github.com/vllm-project/vllm/pull/16828 https://github.com/vllm-project/vllm/pull/29512
+not_admitted,every,one,multiple,inside,unresolved,5,1,https://github.com/vllm-project/vllm/pull/29512
+not_admitted,every,one,multiple,unresolved,faster,0,0,
+not_admitted,every,one,multiple,unresolved,slower,6,1,https://github.com/vllm-project/vllm/pull/16828
+not_admitted,every,one,multiple,unresolved,inside,0,0,
+not_admitted,every,one,multiple,unresolved,unresolved,0,0,
+released_attention,base,local,all,faster,faster,45,6,https://github.com/flashinfer-ai/flashinfer/pull/5614 https://github.com/linkedin/Liger-Kernel/pull/1112 https://github.com/vllm-project/vllm/pull/16828 https://github.com/vllm-project/vllm/pull/27931 https://github.com/vllm-project/vllm/pull/29512 https://github.com/vllm-project/vllm/pull/63590
+released_attention,base,local,all,faster,slower,0,0,
+released_attention,base,local,all,faster,inside,31,4,https://github.com/flashinfer-ai/flashinfer/pull/5614 https://github.com/vllm-project/vllm/pull/26234 https://github.com/vllm-project/vllm/pull/27931 https://github.com/vllm-project/vllm/pull/29512
+released_attention,base,local,all,faster,unresolved,12,4,https://github.com/flashinfer-ai/flashinfer/pull/2752 https://github.com/flashinfer-ai/flashinfer/pull/5614 https://github.com/vllm-project/vllm/pull/27931 https://github.com/vllm-project/vllm/pull/29512
+released_attention,base,local,all,slower,faster,6,1,https://github.com/linkedin/Liger-Kernel/pull/1112
+released_attention,base,local,all,slower,slower,25,3,https://github.com/flashinfer-ai/flashinfer/pull/2752 https://github.com/vllm-project/vllm/pull/16828 https://github.com/vllm-project/vllm/pull/20331
+released_attention,base,local,all,slower,inside,3,1,https://github.com/flashinfer-ai/flashinfer/pull/2752
+released_attention,base,local,all,slower,unresolved,1,1,https://github.com/flashinfer-ai/flashinfer/pull/2752
+released_attention,base,local,all,other,faster,0,0,
+released_attention,base,local,all,other,slower,6,2,https://github.com/vllm-project/vllm/pull/16828 https://github.com/vllm-project/vllm/pull/20331
+released_attention,base,local,all,other,inside,70,10,https://github.com/flagos-ai/FlagGems/pull/1046 https://github.com/flagos-ai/FlagGems/pull/4579 https://github.com/flashinfer-ai/flashinfer/pull/2752 https://github.com/flashinfer-ai/flashinfer/pull/5614 https://github.com/flashinfer-ai/flashinfer/pull/8935 https://github.com/vllm-project/vllm/pull/16828 https://github.com/vllm-project/vllm/pull/20331 https://github.com/vllm-project/vllm/pull/26234 https://github.com/vllm-project/vllm/pull/27931 https://github.com/vllm-project/vllm/pull/29512
+released_attention,base,local,all,other,unresolved,8,4,https://github.com/flashinfer-ai/flashinfer/pull/2752 https://github.com/vllm-project/vllm/pull/20331 https://github.com/vllm-project/vllm/pull/26234 https://github.com/vllm-project/vllm/pull/27931
+released_attention,base,local,multiple,faster,faster,45,6,https://github.com/flashinfer-ai/flashinfer/pull/5614 https://github.com/linkedin/Liger-Kernel/pull/1112 https://github.com/vllm-project/vllm/pull/16828 https://github.com/vllm-project/vllm/pull/27931 https://github.com/vllm-project/vllm/pull/29512 https://github.com/vllm-project/vllm/pull/63590
+released_attention,base,local,multiple,faster,slower,0,0,
+released_attention,base,local,multiple,faster,inside,31,4,https://github.com/flashinfer-ai/flashinfer/pull/5614 https://github.com/vllm-project/vllm/pull/26234 https://github.com/vllm-project/vllm/pull/27931 https://github.com/vllm-project/vllm/pull/29512
+released_attention,base,local,multiple,faster,unresolved,11,3,https://github.com/flashinfer-ai/flashinfer/pull/5614 https://github.com/vllm-project/vllm/pull/27931 https://github.com/vllm-project/vllm/pull/29512
+released_attention,base,local,multiple,slower,faster,6,1,https://github.com/linkedin/Liger-Kernel/pull/1112
+released_attention,base,local,multiple,slower,slower,14,2,https://github.com/vllm-project/vllm/pull/16828 https://github.com/vllm-project/vllm/pull/20331
+released_attention,base,local,multiple,slower,inside,0,0,
+released_attention,base,local,multiple,slower,unresolved,0,0,
+released_attention,base,local,multiple,other,faster,0,0,
+released_attention,base,local,multiple,other,slower,6,2,https://github.com/vllm-project/vllm/pull/16828 https://github.com/vllm-project/vllm/pull/20331
+released_attention,base,local,multiple,other,inside,53,7,https://github.com/flashinfer-ai/flashinfer/pull/5614 https://github.com/flashinfer-ai/flashinfer/pull/8935 https://github.com/vllm-project/vllm/pull/16828 https://github.com/vllm-project/vllm/pull/20331 https://github.com/vllm-project/vllm/pull/26234 https://github.com/vllm-project/vllm/pull/27931 https://github.com/vllm-project/vllm/pull/29512
+released_attention,base,local,multiple,other,unresolved,5,3,https://github.com/vllm-project/vllm/pull/20331 https://github.com/vllm-project/vllm/pull/26234 https://github.com/vllm-project/vllm/pull/27931
+released_attention,base,one,all,faster,faster,0,0,
+released_attention,base,one,all,faster,slower,0,0,
+released_attention,base,one,all,faster,inside,0,0,
+released_attention,base,one,all,faster,unresolved,0,0,
+released_attention,base,one,all,slower,faster,4,1,https://github.com/linkedin/Liger-Kernel/pull/1112
+released_attention,base,one,all,slower,slower,16,2,https://github.com/flashinfer-ai/flashinfer/pull/2752 https://github.com/vllm-project/vllm/pull/16828
+released_attention,base,one,all,slower,inside,0,0,
+released_attention,base,one,all,slower,unresolved,0,0,
+released_attention,base,one,all,inside,faster,47,6,https://github.com/flashinfer-ai/flashinfer/pull/5614 https://github.com/linkedin/Liger-Kernel/pull/1112 https://github.com/vllm-project/vllm/pull/16828 https://github.com/vllm-project/vllm/pull/27931 https://github.com/vllm-project/vllm/pull/29512 https://github.com/vllm-project/vllm/pull/63590
+released_attention,base,one,all,inside,slower,11,2,https://github.com/vllm-project/vllm/pull/16828 https://github.com/vllm-project/vllm/pull/20331
+released_attention,base,one,all,inside,inside,103,10,https://github.com/flagos-ai/FlagGems/pull/1046 https://github.com/flagos-ai/FlagGems/pull/4579 https://github.com/flashinfer-ai/flashinfer/pull/2752 https://github.com/flashinfer-ai/flashinfer/pull/5614 https://github.com/flashinfer-ai/flashinfer/pull/8935 https://github.com/vllm-project/vllm/pull/16828 https://github.com/vllm-project/vllm/pull/20331 https://github.com/vllm-project/vllm/pull/26234 https://github.com/vllm-project/vllm/pull/27931 https://github.com/vllm-project/vllm/pull/29512
+released_attention,base,one,all,inside,unresolved,14,5,https://github.com/flashinfer-ai/flashinfer/pull/5614 https://github.com/vllm-project/vllm/pull/20331 https://github.com/vllm-project/vllm/pull/26234 https://github.com/vllm-project/vllm/pull/27931 https://github.com/vllm-project/vllm/pull/29512
+released_attention,base,one,all,unresolved,faster,0,0,
+released_attention,base,one,all,unresolved,slower,4,1,https://github.com/vllm-project/vllm/pull/16828
+released_attention,base,one,all,unresolved,inside,1,1,https://github.com/vllm-project/vllm/pull/27931
+released_attention,base,one,all,unresolved,unresolved,7,3,https://github.com/flashinfer-ai/flashinfer/pull/2752 https://github.com/flashinfer-ai/flashinfer/pull/5614 https://github.com/vllm-project/vllm/pull/27931
+released_attention,base,one,multiple,faster,faster,0,0,
+released_attention,base,one,multiple,faster,slower,0,0,
+released_attention,base,one,multiple,faster,inside,0,0,
+released_attention,base,one,multiple,faster,unresolved,0,0,
+released_attention,base,one,multiple,slower,faster,4,1,https://github.com/linkedin/Liger-Kernel/pull/1112
+released_attention,base,one,multiple,slower,slower,5,1,https://github.com/vllm-project/vllm/pull/16828
+released_attention,base,one,multiple,slower,inside,0,0,
+released_attention,base,one,multiple,slower,unresolved,0,0,
+released_attention,base,one,multiple,inside,faster,47,6,https://github.com/flashinfer-ai/flashinfer/pull/5614 https://github.com/linkedin/Liger-Kernel/pull/1112 https://github.com/vllm-project/vllm/pull/16828 https://github.com/vllm-project/vllm/pull/27931 https://github.com/vllm-project/vllm/pull/29512 https://github.com/vllm-project/vllm/pull/63590
+released_attention,base,one,multiple,inside,slower,11,2,https://github.com/vllm-project/vllm/pull/16828 https://github.com/vllm-project/vllm/pull/20331
+released_attention,base,one,multiple,inside,inside,83,7,https://github.com/flashinfer-ai/flashinfer/pull/5614 https://github.com/flashinfer-ai/flashinfer/pull/8935 https://github.com/vllm-project/vllm/pull/16828 https://github.com/vllm-project/vllm/pull/20331 https://github.com/vllm-project/vllm/pull/26234 https://github.com/vllm-project/vllm/pull/27931 https://github.com/vllm-project/vllm/pull/29512
+released_attention,base,one,multiple,inside,unresolved,14,5,https://github.com/flashinfer-ai/flashinfer/pull/5614 https://github.com/vllm-project/vllm/pull/20331 https://github.com/vllm-project/vllm/pull/26234 https://github.com/vllm-project/vllm/pull/27931 https://github.com/vllm-project/vllm/pull/29512
+released_attention,base,one,multiple,unresolved,faster,0,0,
+released_attention,base,one,multiple,unresolved,slower,4,1,https://github.com/vllm-project/vllm/pull/16828
+released_attention,base,one,multiple,unresolved,inside,1,1,https://github.com/vllm-project/vllm/pull/27931
+released_attention,base,one,multiple,unresolved,unresolved,2,2,https://github.com/flashinfer-ai/flashinfer/pull/5614 https://github.com/vllm-project/vllm/pull/27931
+released_attention,floor,local,all,faster,faster,45,6,https://github.com/flashinfer-ai/flashinfer/pull/5614 https://github.com/linkedin/Liger-Kernel/pull/1112 https://github.com/vllm-project/vllm/pull/16828 https://github.com/vllm-project/vllm/pull/27931 https://github.com/vllm-project/vllm/pull/29512 https://github.com/vllm-project/vllm/pull/63590
+released_attention,floor,local,all,faster,slower,0,0,
+released_attention,floor,local,all,faster,inside,17,3,https://github.com/flashinfer-ai/flashinfer/pull/5614 https://github.com/vllm-project/vllm/pull/26234 https://github.com/vllm-project/vllm/pull/29512
+released_attention,floor,local,all,faster,unresolved,7,3,https://github.com/flashinfer-ai/flashinfer/pull/2752 https://github.com/flashinfer-ai/flashinfer/pull/5614 https://github.com/vllm-project/vllm/pull/29512
+released_attention,floor,local,all,slower,faster,6,1,https://github.com/linkedin/Liger-Kernel/pull/1112
+released_attention,floor,local,all,slower,slower,25,3,https://github.com/flashinfer-ai/flashinfer/pull/2752 https://github.com/vllm-project/vllm/pull/16828 https://github.com/vllm-project/vllm/pull/20331
+released_attention,floor,local,all,slower,inside,3,1,https://github.com/flashinfer-ai/flashinfer/pull/2752
+released_attention,floor,local,all,slower,unresolved,1,1,https://github.com/flashinfer-ai/flashinfer/pull/2752
+released_attention,floor,local,all,other,faster,0,0,
+released_attention,floor,local,all,other,slower,6,2,https://github.com/vllm-project/vllm/pull/16828 https://github.com/vllm-project/vllm/pull/20331
+released_attention,floor,local,all,other,inside,84,10,https://github.com/flagos-ai/FlagGems/pull/1046 https://github.com/flagos-ai/FlagGems/pull/4579 https://github.com/flashinfer-ai/flashinfer/pull/2752 https://github.com/flashinfer-ai/flashinfer/pull/5614 https://github.com/flashinfer-ai/flashinfer/pull/8935 https://github.com/vllm-project/vllm/pull/16828 https://github.com/vllm-project/vllm/pull/20331 https://github.com/vllm-project/vllm/pull/26234 https://github.com/vllm-project/vllm/pull/27931 https://github.com/vllm-project/vllm/pull/29512
+released_attention,floor,local,all,other,unresolved,13,5,https://github.com/flashinfer-ai/flashinfer/pull/2752 https://github.com/flashinfer-ai/flashinfer/pull/5614 https://github.com/vllm-project/vllm/pull/20331 https://github.com/vllm-project/vllm/pull/26234 https://github.com/vllm-project/vllm/pull/27931
+released_attention,floor,local,multiple,faster,faster,45,6,https://github.com/flashinfer-ai/flashinfer/pull/5614 https://github.com/linkedin/Liger-Kernel/pull/1112 https://github.com/vllm-project/vllm/pull/16828 https://github.com/vllm-project/vllm/pull/27931 https://github.com/vllm-project/vllm/pull/29512 https://github.com/vllm-project/vllm/pull/63590
+released_attention,floor,local,multiple,faster,slower,0,0,
+released_attention,floor,local,multiple,faster,inside,17,3,https://github.com/flashinfer-ai/flashinfer/pull/5614 https://github.com/vllm-project/vllm/pull/26234 https://github.com/vllm-project/vllm/pull/29512
+released_attention,floor,local,multiple,faster,unresolved,6,2,https://github.com/flashinfer-ai/flashinfer/pull/5614 https://github.com/vllm-project/vllm/pull/29512
+released_attention,floor,local,multiple,slower,faster,6,1,https://github.com/linkedin/Liger-Kernel/pull/1112
+released_attention,floor,local,multiple,slower,slower,14,2,https://github.com/vllm-project/vllm/pull/16828 https://github.com/vllm-project/vllm/pull/20331
+released_attention,floor,local,multiple,slower,inside,0,0,
+released_attention,floor,local,multiple,slower,unresolved,0,0,
+released_attention,floor,local,multiple,other,faster,0,0,
+released_attention,floor,local,multiple,other,slower,6,2,https://github.com/vllm-project/vllm/pull/16828 https://github.com/vllm-project/vllm/pull/20331
+released_attention,floor,local,multiple,other,inside,67,7,https://github.com/flashinfer-ai/flashinfer/pull/5614 https://github.com/flashinfer-ai/flashinfer/pull/8935 https://github.com/vllm-project/vllm/pull/16828 https://github.com/vllm-project/vllm/pull/20331 https://github.com/vllm-project/vllm/pull/26234 https://github.com/vllm-project/vllm/pull/27931 https://github.com/vllm-project/vllm/pull/29512
+released_attention,floor,local,multiple,other,unresolved,10,4,https://github.com/flashinfer-ai/flashinfer/pull/5614 https://github.com/vllm-project/vllm/pull/20331 https://github.com/vllm-project/vllm/pull/26234 https://github.com/vllm-project/vllm/pull/27931
+released_attention,floor,one,all,faster,faster,0,0,
+released_attention,floor,one,all,faster,slower,0,0,
+released_attention,floor,one,all,faster,inside,0,0,
+released_attention,floor,one,all,faster,unresolved,0,0,
+released_attention,floor,one,all,slower,faster,4,1,https://github.com/linkedin/Liger-Kernel/pull/1112
+released_attention,floor,one,all,slower,slower,16,2,https://github.com/flashinfer-ai/flashinfer/pull/2752 https://github.com/vllm-project/vllm/pull/16828
+released_attention,floor,one,all,slower,inside,0,0,
+released_attention,floor,one,all,slower,unresolved,0,0,
+released_attention,floor,one,all,inside,faster,47,6,https://github.com/flashinfer-ai/flashinfer/pull/5614 https://github.com/linkedin/Liger-Kernel/pull/1112 https://github.com/vllm-project/vllm/pull/16828 https://github.com/vllm-project/vllm/pull/27931 https://github.com/vllm-project/vllm/pull/29512 https://github.com/vllm-project/vllm/pull/63590
+released_attention,floor,one,all,inside,slower,11,2,https://github.com/vllm-project/vllm/pull/16828 https://github.com/vllm-project/vllm/pull/20331
+released_attention,floor,one,all,inside,inside,103,10,https://github.com/flagos-ai/FlagGems/pull/1046 https://github.com/flagos-ai/FlagGems/pull/4579 https://github.com/flashinfer-ai/flashinfer/pull/2752 https://github.com/flashinfer-ai/flashinfer/pull/5614 https://github.com/flashinfer-ai/flashinfer/pull/8935 https://github.com/vllm-project/vllm/pull/16828 https://github.com/vllm-project/vllm/pull/20331 https://github.com/vllm-project/vllm/pull/26234 https://github.com/vllm-project/vllm/pull/27931 https://github.com/vllm-project/vllm/pull/29512
+released_attention,floor,one,all,inside,unresolved,14,5,https://github.com/flashinfer-ai/flashinfer/pull/5614 https://github.com/vllm-project/vllm/pull/20331 https://github.com/vllm-project/vllm/pull/26234 https://github.com/vllm-project/vllm/pull/27931 https://github.com/vllm-project/vllm/pull/29512
+released_attention,floor,one,all,unresolved,faster,0,0,
+released_attention,floor,one,all,unresolved,slower,4,1,https://github.com/vllm-project/vllm/pull/16828
+released_attention,floor,one,all,unresolved,inside,1,1,https://github.com/vllm-project/vllm/pull/27931
+released_attention,floor,one,all,unresolved,unresolved,7,3,https://github.com/flashinfer-ai/flashinfer/pull/2752 https://github.com/flashinfer-ai/flashinfer/pull/5614 https://github.com/vllm-project/vllm/pull/27931
+released_attention,floor,one,multiple,faster,faster,0,0,
+released_attention,floor,one,multiple,faster,slower,0,0,
+released_attention,floor,one,multiple,faster,inside,0,0,
+released_attention,floor,one,multiple,faster,unresolved,0,0,
+released_attention,floor,one,multiple,slower,faster,4,1,https://github.com/linkedin/Liger-Kernel/pull/1112
+released_attention,floor,one,multiple,slower,slower,5,1,https://github.com/vllm-project/vllm/pull/16828
+released_attention,floor,one,multiple,slower,inside,0,0,
+released_attention,floor,one,multiple,slower,unresolved,0,0,
+released_attention,floor,one,multiple,inside,faster,47,6,https://github.com/flashinfer-ai/flashinfer/pull/5614 https://github.com/linkedin/Liger-Kernel/pull/1112 https://github.com/vllm-project/vllm/pull/16828 https://github.com/vllm-project/vllm/pull/27931 https://github.com/vllm-project/vllm/pull/29512 https://github.com/vllm-project/vllm/pull/63590
+released_attention,floor,one,multiple,inside,slower,11,2,https://github.com/vllm-project/vllm/pull/16828 https://github.com/vllm-project/vllm/pull/20331
+released_attention,floor,one,multiple,inside,inside,83,7,https://github.com/flashinfer-ai/flashinfer/pull/5614 https://github.com/flashinfer-ai/flashinfer/pull/8935 https://github.com/vllm-project/vllm/pull/16828 https://github.com/vllm-project/vllm/pull/20331 https://github.com/vllm-project/vllm/pull/26234 https://github.com/vllm-project/vllm/pull/27931 https://github.com/vllm-project/vllm/pull/29512
+released_attention,floor,one,multiple,inside,unresolved,14,5,https://github.com/flashinfer-ai/flashinfer/pull/5614 https://github.com/vllm-project/vllm/pull/20331 https://github.com/vllm-project/vllm/pull/26234 https://github.com/vllm-project/vllm/pull/27931 https://github.com/vllm-project/vllm/pull/29512
+released_attention,floor,one,multiple,unresolved,faster,0,0,
+released_attention,floor,one,multiple,unresolved,slower,4,1,https://github.com/vllm-project/vllm/pull/16828
+released_attention,floor,one,multiple,unresolved,inside,1,1,https://github.com/vllm-project/vllm/pull/27931
+released_attention,floor,one,multiple,unresolved,unresolved,2,2,https://github.com/flashinfer-ai/flashinfer/pull/5614 https://github.com/vllm-project/vllm/pull/27931
+released_attention,every,local,all,faster,faster,45,6,https://github.com/flashinfer-ai/flashinfer/pull/5614 https://github.com/linkedin/Liger-Kernel/pull/1112 https://github.com/vllm-project/vllm/pull/16828 https://github.com/vllm-project/vllm/pull/27931 https://github.com/vllm-project/vllm/pull/29512 https://github.com/vllm-project/vllm/pull/63590
+released_attention,every,local,all,faster,slower,0,0,
+released_attention,every,local,all,faster,inside,31,4,https://github.com/flashinfer-ai/flashinfer/pull/5614 https://github.com/vllm-project/vllm/pull/26234 https://github.com/vllm-project/vllm/pull/27931 https://github.com/vllm-project/vllm/pull/29512
+released_attention,every,local,all,faster,unresolved,12,4,https://github.com/flashinfer-ai/flashinfer/pull/2752 https://github.com/flashinfer-ai/flashinfer/pull/5614 https://github.com/vllm-project/vllm/pull/27931 https://github.com/vllm-project/vllm/pull/29512
+released_attention,every,local,all,slower,faster,6,1,https://github.com/linkedin/Liger-Kernel/pull/1112
+released_attention,every,local,all,slower,slower,25,3,https://github.com/flashinfer-ai/flashinfer/pull/2752 https://github.com/vllm-project/vllm/pull/16828 https://github.com/vllm-project/vllm/pull/20331
+released_attention,every,local,all,slower,inside,3,1,https://github.com/flashinfer-ai/flashinfer/pull/2752
+released_attention,every,local,all,slower,unresolved,1,1,https://github.com/flashinfer-ai/flashinfer/pull/2752
+released_attention,every,local,all,other,faster,0,0,
+released_attention,every,local,all,other,slower,6,2,https://github.com/vllm-project/vllm/pull/16828 https://github.com/vllm-project/vllm/pull/20331
+released_attention,every,local,all,other,inside,67,10,https://github.com/flagos-ai/FlagGems/pull/1046 https://github.com/flagos-ai/FlagGems/pull/4579 https://github.com/flashinfer-ai/flashinfer/pull/2752 https://github.com/flashinfer-ai/flashinfer/pull/5614 https://github.com/flashinfer-ai/flashinfer/pull/8935 https://github.com/vllm-project/vllm/pull/16828 https://github.com/vllm-project/vllm/pull/20331 https://github.com/vllm-project/vllm/pull/26234 https://github.com/vllm-project/vllm/pull/27931 https://github.com/vllm-project/vllm/pull/29512
+released_attention,every,local,all,other,unresolved,11,4,https://github.com/flashinfer-ai/flashinfer/pull/2752 https://github.com/vllm-project/vllm/pull/20331 https://github.com/vllm-project/vllm/pull/26234 https://github.com/vllm-project/vllm/pull/27931
+released_attention,every,local,multiple,faster,faster,45,6,https://github.com/flashinfer-ai/flashinfer/pull/5614 https://github.com/linkedin/Liger-Kernel/pull/1112 https://github.com/vllm-project/vllm/pull/16828 https://github.com/vllm-project/vllm/pull/27931 https://github.com/vllm-project/vllm/pull/29512 https://github.com/vllm-project/vllm/pull/63590
+released_attention,every,local,multiple,faster,slower,0,0,
+released_attention,every,local,multiple,faster,inside,31,4,https://github.com/flashinfer-ai/flashinfer/pull/5614 https://github.com/vllm-project/vllm/pull/26234 https://github.com/vllm-project/vllm/pull/27931 https://github.com/vllm-project/vllm/pull/29512
+released_attention,every,local,multiple,faster,unresolved,11,3,https://github.com/flashinfer-ai/flashinfer/pull/5614 https://github.com/vllm-project/vllm/pull/27931 https://github.com/vllm-project/vllm/pull/29512
+released_attention,every,local,multiple,slower,faster,6,1,https://github.com/linkedin/Liger-Kernel/pull/1112
+released_attention,every,local,multiple,slower,slower,14,2,https://github.com/vllm-project/vllm/pull/16828 https://github.com/vllm-project/vllm/pull/20331
+released_attention,every,local,multiple,slower,inside,0,0,
+released_attention,every,local,multiple,slower,unresolved,0,0,
+released_attention,every,local,multiple,other,faster,0,0,
+released_attention,every,local,multiple,other,slower,6,2,https://github.com/vllm-project/vllm/pull/16828 https://github.com/vllm-project/vllm/pull/20331
+released_attention,every,local,multiple,other,inside,52,7,https://github.com/flashinfer-ai/flashinfer/pull/5614 https://github.com/flashinfer-ai/flashinfer/pull/8935 https://github.com/vllm-project/vllm/pull/16828 https://github.com/vllm-project/vllm/pull/20331 https://github.com/vllm-project/vllm/pull/26234 https://github.com/vllm-project/vllm/pull/27931 https://github.com/vllm-project/vllm/pull/29512
+released_attention,every,local,multiple,other,unresolved,6,3,https://github.com/vllm-project/vllm/pull/20331 https://github.com/vllm-project/vllm/pull/26234 https://github.com/vllm-project/vllm/pull/27931
+released_attention,every,one,all,faster,faster,0,0,
+released_attention,every,one,all,faster,slower,0,0,
+released_attention,every,one,all,faster,inside,0,0,
+released_attention,every,one,all,faster,unresolved,0,0,
+released_attention,every,one,all,slower,faster,4,1,https://github.com/linkedin/Liger-Kernel/pull/1112
+released_attention,every,one,all,slower,slower,16,2,https://github.com/flashinfer-ai/flashinfer/pull/2752 https://github.com/vllm-project/vllm/pull/16828
+released_attention,every,one,all,slower,inside,0,0,
+released_attention,every,one,all,slower,unresolved,0,0,
+released_attention,every,one,all,inside,faster,47,6,https://github.com/flashinfer-ai/flashinfer/pull/5614 https://github.com/linkedin/Liger-Kernel/pull/1112 https://github.com/vllm-project/vllm/pull/16828 https://github.com/vllm-project/vllm/pull/27931 https://github.com/vllm-project/vllm/pull/29512 https://github.com/vllm-project/vllm/pull/63590
+released_attention,every,one,all,inside,slower,10,2,https://github.com/vllm-project/vllm/pull/16828 https://github.com/vllm-project/vllm/pull/20331
+released_attention,every,one,all,inside,inside,100,10,https://github.com/flagos-ai/FlagGems/pull/1046 https://github.com/flagos-ai/FlagGems/pull/4579 https://github.com/flashinfer-ai/flashinfer/pull/2752 https://github.com/flashinfer-ai/flashinfer/pull/5614 https://github.com/flashinfer-ai/flashinfer/pull/8935 https://github.com/vllm-project/vllm/pull/16828 https://github.com/vllm-project/vllm/pull/20331 https://github.com/vllm-project/vllm/pull/26234 https://github.com/vllm-project/vllm/pull/27931 https://github.com/vllm-project/vllm/pull/29512
+released_attention,every,one,all,inside,unresolved,15,5,https://github.com/flashinfer-ai/flashinfer/pull/5614 https://github.com/vllm-project/vllm/pull/20331 https://github.com/vllm-project/vllm/pull/26234 https://github.com/vllm-project/vllm/pull/27931 https://github.com/vllm-project/vllm/pull/29512
+released_attention,every,one,all,unresolved,faster,0,0,
+released_attention,every,one,all,unresolved,slower,5,1,https://github.com/vllm-project/vllm/pull/16828
+released_attention,every,one,all,unresolved,inside,1,1,https://github.com/vllm-project/vllm/pull/27931
+released_attention,every,one,all,unresolved,unresolved,9,3,https://github.com/flashinfer-ai/flashinfer/pull/2752 https://github.com/flashinfer-ai/flashinfer/pull/5614 https://github.com/vllm-project/vllm/pull/27931
+released_attention,every,one,multiple,faster,faster,0,0,
+released_attention,every,one,multiple,faster,slower,0,0,
+released_attention,every,one,multiple,faster,inside,0,0,
+released_attention,every,one,multiple,faster,unresolved,0,0,
+released_attention,every,one,multiple,slower,faster,4,1,https://github.com/linkedin/Liger-Kernel/pull/1112
+released_attention,every,one,multiple,slower,slower,5,1,https://github.com/vllm-project/vllm/pull/16828
+released_attention,every,one,multiple,slower,inside,0,0,
+released_attention,every,one,multiple,slower,unresolved,0,0,
+released_attention,every,one,multiple,inside,faster,47,6,https://github.com/flashinfer-ai/flashinfer/pull/5614 https://github.com/linkedin/Liger-Kernel/pull/1112 https://github.com/vllm-project/vllm/pull/16828 https://github.com/vllm-project/vllm/pull/27931 https://github.com/vllm-project/vllm/pull/29512 https://github.com/vllm-project/vllm/pull/63590
+released_attention,every,one,multiple,inside,slower,10,2,https://github.com/vllm-project/vllm/pull/16828 https://github.com/vllm-project/vllm/pull/20331
+released_attention,every,one,multiple,inside,inside,82,7,https://github.com/flashinfer-ai/flashinfer/pull/5614 https://github.com/flashinfer-ai/flashinfer/pull/8935 https://github.com/vllm-project/vllm/pull/16828 https://github.com/vllm-project/vllm/pull/20331 https://github.com/vllm-project/vllm/pull/26234 https://github.com/vllm-project/vllm/pull/27931 https://github.com/vllm-project/vllm/pull/29512
+released_attention,every,one,multiple,inside,unresolved,15,5,https://github.com/flashinfer-ai/flashinfer/pull/5614 https://github.com/vllm-project/vllm/pull/20331 https://github.com/vllm-project/vllm/pull/26234 https://github.com/vllm-project/vllm/pull/27931 https://github.com/vllm-project/vllm/pull/29512
+released_attention,every,one,multiple,unresolved,faster,0,0,
+released_attention,every,one,multiple,unresolved,slower,5,1,https://github.com/vllm-project/vllm/pull/16828
+released_attention,every,one,multiple,unresolved,inside,1,1,https://github.com/vllm-project/vllm/pull/27931
+released_attention,every,one,multiple,unresolved,unresolved,2,2,https://github.com/flashinfer-ai/flashinfer/pull/5614 https://github.com/vllm-project/vllm/pull/27931

@@ -1,0 +1,30 @@
+{
+  "kernel": "linear_activation_tilelang",
+  "overall": "PASS",
+  "test_cases": [
+    {
+      "name": "2x4x64",
+      "status": "PASS",
+      "max_err": 0.125,
+      "time_ms": 15142.056516000594
+    },
+    {
+      "name": "3x4x64",
+      "status": "PASS",
+      "max_err": 0.25,
+      "time_ms": 0.878626000485383
+    },
+    {
+      "name": "2x8x64",
+      "status": "PASS",
+      "max_err": 0.25,
+      "time_ms": 0.7087529993441422
+    },
+    {
+      "name": "1x16x128",
+      "status": "PASS",
+      "max_err": 0.5,
+      "time_ms": 15472.475737002242
+    }
+  ]
+}

@@ -18,6 +18,8 @@ lock below max (e.g. for thermal headroom).
   # Per-arch reference recipes (replace with your own targets if needed):
   # RTX 4000 Ada (sm_89): sudo nvidia-smi -i 0 -lmc 9001 -lgc 1400
   # A100 SXM4-80GB (sm_80): sudo nvidia-smi -i 0 -lmc 1593 -lgc 1410
+  # H100 PCIe (350 W):      sudo nvidia-smi -i 0 -lgc 825,825  (memory readback only)
+  #   python experiments/exp_significance.py --lock-gr-mhz 825 --lock-mem-mhz 1593 --lock-tolerance-pct 0
   # H100 SXM5 (sm_90):      sudo nvidia-smi -i 0 -lmc 2619 -lgc 1980
   # GH200 480GB (sm_90):    sudo nvidia-smi -i 0 -lmc 2619 -lgc 1320   (1980 max power-caps; 1320 sustained -- run WITH --lock-gr-mhz 1320 --lock-mem-mhz 2619, else the max-clock default aborts)
   sudo nvidia-smi -i 0 -pm 1

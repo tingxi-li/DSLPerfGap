@@ -22,6 +22,9 @@
 # Per-arch sustained values we have verified (lock at these, NOT the max):
 #   RTX 4000 Ada (sm_89, 130 W):  -lgc 1400 -lmc 9001   (gr holds 1410; mem -> 8551 under load)
 #   A100-SXM4-40GB (sm_80, 400 W): -lgc 1215 -lmc 1215  (1410 power-caps; 1215 holds flat)
+#   H100 PCIe (sm_90, 350 W):     -lgc 825  (mem reads 1593, -lmc unsupported).
+#                                   840 passed 12 s but dropped under longer load. See
+#                                   experiments/results/NVIDIA_H100_PCIe/CLOCKS.md.
 #   H100-SXM5-80GB (sm_90, 700 W): query first -- 1980 MAY hold (more power headroom);
 #                                   if it caps under load, re-lock at the sustained value.
 #   GH200 480GB (sm_90, 900 W):    -lgc 1320 -lmc 2619  (1980 max power-caps under load; 1320 holds flat; mem at its 2619 max)

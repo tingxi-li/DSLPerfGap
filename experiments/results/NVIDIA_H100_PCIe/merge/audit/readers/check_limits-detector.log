@@ -1,0 +1,4 @@
+python -I -S -c 'import runpy; runpy.run_path('"'"'experiments/merge/check_limits.py'"'"')['"'"'detector'"'"']()'
+f8ed0c56460960f0cddd8e3eb9c340f1e7d322c9c9f69ef52c069a696fd57044  experiments/merge/check_limits.py
+648 detector requests, 2,808 TopK sites, 792 decisions reproduced
+{('detector', 'wall', 'bounded'): 3, ('detector', 'wall', 'loss'): 11, ('detector', 'wall', 'unresolved'): 4, ('level', 'cold', 'bounded'): 47, ('level', 'cold', 'loss'): 28, ('level', 'cold', 'unresolved'): 3, ('level', 'repeat', 'bounded'): 50, ('level', 'repeat', 'loss'): 27, ('level', 'repeat', 'unresolved'): 1, ('selector', 'cold', 'bounded'): 6, ('selector', 'cold', 'loss'): 12, ('selector', 'repeat', 'bounded'): 6, ('selector', 'repeat', 'loss'): 12}

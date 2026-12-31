@@ -1,0 +1,19 @@
+timestamp, name, clocks.current.graphics [MHz], clocks.current.sm [MHz], clocks.current.memory [MHz], power.limit [W], power.draw [W], temperature.gpu, clocks_event_reasons.active
+2026/12/29 00:52:45.818, NVIDIA H100 PCIe, 345 MHz, 345 MHz, 1593 MHz, 350.00 W, 55.58 W, 47, 0x0000000000000001
+GPU clocks set to "(gpuClkMin 825, gpuClkMax 825)" for GPU 00000000:06:00.0
+All done.
+{"second": 1, "throttle": 0, "util": 100, "sm": 825, "mem": 1593, "watts": 308.1, "temp": 55, "other": 0}
+{"second": 2, "throttle": 0, "util": 100, "sm": 825, "mem": 1593, "watts": 325.7, "temp": 55, "other": 0}
+{"second": 3, "throttle": 0, "util": 100, "sm": 825, "mem": 1593, "watts": 326.3, "temp": 56, "other": 0}
+{"second": 4, "throttle": 0, "util": 100, "sm": 825, "mem": 1593, "watts": 327.2, "temp": 56, "other": 0}
+{"second": 5, "throttle": 0, "util": 100, "sm": 825, "mem": 1593, "watts": 327.6, "temp": 57, "other": 0}
+{"second": 6, "throttle": 0, "util": 100, "sm": 825, "mem": 1593, "watts": 318.0, "temp": 57, "other": 0}
+{"second": 7, "throttle": 0, "util": 100, "sm": 825, "mem": 1593, "watts": 328.5, "temp": 58, "other": 0}
+{"second": 8, "throttle": 0, "util": 100, "sm": 825, "mem": 1593, "watts": 329.2, "temp": 58, "other": 0}
+{"second": 9, "throttle": 0, "util": 100, "sm": 825, "mem": 1593, "watts": 329.6, "temp": 59, "other": 0}
+{"second": 10, "throttle": 0, "util": 100, "sm": 825, "mem": 1593, "watts": 330.0, "temp": 59, "other": 0}
+{"second": 11, "throttle": 0, "util": 100, "sm": 825, "mem": 1593, "watts": 330.6, "temp": 59, "other": 0}
+{"second": 12, "throttle": 0, "util": 100, "sm": 825, "mem": 1593, "watts": 331.0, "temp": 60, "other": 0}
+  clock self-check: graphics=825 MHz (target=825 +/-0.0%, max=1755), memory=1593 MHz (target=1593, floor=1593, max=1593)  -> LOCKED ok
+timestamp, name, clocks.current.graphics [MHz], clocks.current.sm [MHz], clocks.current.memory [MHz], power.limit [W], power.draw [W], temperature.gpu, clocks_event_reasons.active
+2026/12/29 00:53:02.915, NVIDIA H100 PCIe, 825 MHz, 825 MHz, 1593 MHz, 350.00 W, 60.71 W, 52, 0x0000000000000001

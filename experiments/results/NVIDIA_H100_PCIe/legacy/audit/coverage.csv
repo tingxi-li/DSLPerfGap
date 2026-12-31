@@ -1,0 +1,5 @@
+experiment,a100,h100,matched,missing,extra
+conv_filters_small,18,18,18,[],[]
+conv_mitigation_small,24,24,24,[],[]
+correctness_edge,33,33,33,[],[]
+fp32_gemm,5,5,5,[],[]

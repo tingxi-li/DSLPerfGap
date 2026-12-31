@@ -1,0 +1,72 @@
+arm,series,filter,prs,complete,admitted,repeated,confirmed,confirmed_repeat,held,confirmed_inputs,confirmed_prs
+A,new,all,35,35,31,31,2,2,302,2,13321 20331
+A,new,numeric,22,22,18,18,2,2,180,2,13321 20331
+A,new,numeric_pair,20,20,16,16,2,2,149,2,13321 20331
+A,new,numeric_pair_table,14,14,10,10,0,0,107,0,
+A,new,operator_included,16,16,12,12,0,0,132,0,
+A,new,operator_included_pair,14,14,10,10,0,0,101,0,
+A,new,operator_included_pair_table,13,13,9,9,0,0,99,0,
+A,new,model_only,6,6,6,6,2,2,48,2,13321 20331
+A,new,model_only_pair,6,6,6,6,2,2,48,2,13321 20331
+A,new,model_only_pair_table,1,1,1,1,0,0,8,0,
+A,new,missing_comparator,13,13,13,13,0,0,122,0,
+A,new,exclude_release_pick,34,34,30,30,2,2,285,2,13321 20331
+A,new,exclude_either_copy,33,33,29,29,2,2,274,2,13321 20331
+A,new,exclude_routing_family,32,32,28,28,2,2,264,2,13321 20331
+A,new,exclude_model_proxies,30,30,26,26,0,0,266,0,
+A,pilot,all,17,17,13,13,1,1,148,1,1112
+A,pilot,numeric,12,12,10,10,1,1,126,1,1112
+A,pilot,numeric_pair,11,11,9,9,0,0,118,0,
+A,pilot,operator_included,7,7,5,5,1,1,80,1,1112
+A,pilot,operator_included_pair,6,6,4,4,0,0,72,0,
+A,pilot,model_only,5,5,5,5,0,0,46,0,
+A,pilot,model_only_pair,5,5,5,5,0,0,46,0,
+A,pilot,missing_comparator,5,5,3,3,0,0,22,0,
+A,short,all,8,8,7,7,0,0,19,0,
+A,short,numeric,6,6,6,6,0,0,15,0,
+A,short,numeric_pair,6,6,6,6,0,0,15,0,
+A,short,operator_included,3,3,3,3,0,0,6,0,
+A,short,operator_included_pair,3,3,3,3,0,0,6,0,
+A,short,model_only,3,3,3,3,0,0,9,0,
+A,short,model_only_pair,3,3,3,3,0,0,9,0,
+A,short,missing_comparator,2,2,1,1,0,0,4,0,
+B,all,all,34,27,21,20,2,2,252,6,952 12859
+B,all,numeric,13,11,11,11,0,0,132,0,
+B,all,numeric_pair,7,5,5,5,0,0,60,0,
+B,all,operator_included,13,11,11,11,0,0,132,0,
+B,all,operator_included_pair,7,5,5,5,0,0,60,0,
+B,all,model_only,0,0,0,0,0,0,0,0,
+B,all,model_only_pair,0,0,0,0,0,0,0,0,
+B,all,missing_comparator,21,16,10,9,2,2,120,6,952 12859
+C,all,all,6,6,2,2,0,0,24,0,
+C,all,numeric,5,5,2,2,0,0,24,0,
+C,all,numeric_pair,4,4,2,2,0,0,24,0,
+C,all,operator_included,5,5,2,2,0,0,24,0,
+C,all,operator_included_pair,4,4,2,2,0,0,24,0,
+C,all,model_only,0,0,0,0,0,0,0,0,
+C,all,model_only_pair,0,0,0,0,0,0,0,0,
+C,all,missing_comparator,1,1,0,0,0,0,0,0,
+D,all,all,14,14,8,8,1,1,96,1,47410
+D,all,numeric,12,12,6,6,1,1,72,1,47410
+D,all,numeric_pair,11,11,5,5,1,1,60,1,47410
+D,all,operator_included,7,7,3,3,1,1,36,1,47410
+D,all,operator_included_pair,7,7,3,3,1,1,36,1,47410
+D,all,model_only,5,5,3,3,0,0,36,0,
+D,all,model_only_pair,4,4,2,2,0,0,24,0,
+D,all,missing_comparator,2,2,2,2,0,0,24,0,
+E,extra,all,5,5,5,5,1,1,60,2,19233
+E,extra,numeric,5,5,5,5,1,1,60,2,19233
+E,extra,numeric_pair,5,5,5,5,1,1,60,2,19233
+E,extra,operator_included,5,5,5,5,1,1,60,2,19233
+E,extra,operator_included_pair,5,5,5,5,1,1,60,2,19233
+E,extra,model_only,0,0,0,0,0,0,0,0,
+E,extra,model_only_pair,0,0,0,0,0,0,0,0,
+E,extra,missing_comparator,0,0,0,0,0,0,0,0,
+E,fidelity,all,1,1,0,0,0,0,0,0,
+E,fidelity,numeric,1,1,0,0,0,0,0,0,
+E,fidelity,numeric_pair,1,1,0,0,0,0,0,0,
+E,fidelity,operator_included,0,0,0,0,0,0,0,0,
+E,fidelity,operator_included_pair,0,0,0,0,0,0,0,0,
+E,fidelity,model_only,1,1,0,0,0,0,0,0,
+E,fidelity,model_only_pair,1,1,0,0,0,0,0,0,
+E,fidelity,missing_comparator,0,0,0,0,0,0,0,0,

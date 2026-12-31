@@ -1,0 +1,36 @@
+{
+  "kernel": "max_reduction_tilelang",
+  "overall": "PASS",
+  "test_cases": [
+    {
+      "name": "2D_dim0",
+      "status": "PASS",
+      "max_err": 0.0,
+      "time_ms": 13248.897925001074
+    },
+    {
+      "name": "2D_dim1",
+      "status": "PASS",
+      "max_err": 0.0,
+      "time_ms": 26923.5117169992
+    },
+    {
+      "name": "3D_dim2",
+      "status": "PASS",
+      "max_err": 0.0,
+      "time_ms": 25898.660005997954
+    },
+    {
+      "name": "2D_dim1_keepdim",
+      "status": "PASS",
+      "max_err": 0.0,
+      "time_ms": 24290.407716001937
+    },
+    {
+      "name": "3D_neg_dim",
+      "status": "PASS",
+      "max_err": 0.0,
+      "time_ms": 26257.424185001582
+    }
+  ]
+}

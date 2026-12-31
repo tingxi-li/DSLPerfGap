@@ -1,0 +1,10 @@
+python -I -S experiments/merge/check_neighbors.py
+092326b4edf8e502affb018e0a30b0befef8e1a847e3c435dce3aa4609d1ce3e  experiments/merge/check_neighbors.py
+Checked 17 preflights and 51 timing logs {(825, 1593): 30094}
+later fixed unit reversal 1 / 9 simultaneous 1
+later replay unit reversal 0 / 8 simultaneous 0
+later repeat unit reversal 0 / 8 simultaneous 0
+framework fixed unit reversal 2 / 8 simultaneous 2
+framework replay unit reversal 2 / 7 simultaneous 2
+framework repeat unit reversal 2 / 7 simultaneous 2
+Checked 1,360 PR decisions and 160 aggregate budget rows

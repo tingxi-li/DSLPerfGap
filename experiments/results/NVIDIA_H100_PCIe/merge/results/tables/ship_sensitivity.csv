@@ -1,0 +1,31 @@
+rule,arm,series,criterion,changes,complete,admitted,confirmed,prs
+triple,A,all,original,60,60,51,3,1112 13321 20331
+triple,A,all,ancestor,58,58,49,3,1112 13321 20331
+triple,A,all,chronological,51,51,43,3,1112 13321 20331
+triple,A,all,chronological_any,38,38,32,3,1112 13321 20331
+triple,A,all,chronological_all,13,13,11,1,20331
+triple,A,new,original,35,35,31,2,13321 20331
+triple,A,new,ancestor,34,34,30,2,13321 20331
+triple,A,new,chronological,29,29,25,2,13321 20331
+triple,A,new,chronological_any,21,21,18,2,13321 20331
+triple,A,new,chronological_all,4,4,4,1,20331
+triple,B,all,original,34,27,21,2,952 12859
+triple,B,all,ancestor,26,20,17,1,952
+triple,B,all,chronological,26,20,17,1,952
+triple,B,all,chronological_any,13,10,8,1,952
+triple,B,all,chronological_all,7,5,4,0,
+project,A,all,original,60,60,51,3,1112 13321 20331
+project,A,all,ancestor,58,58,49,3,1112 13321 20331
+project,A,all,chronological,51,51,43,3,1112 13321 20331
+project,A,all,chronological_any,39,39,33,3,1112 13321 20331
+project,A,all,chronological_all,13,13,11,1,20331
+project,A,new,original,35,35,31,2,13321 20331
+project,A,new,ancestor,34,34,30,2,13321 20331
+project,A,new,chronological,29,29,25,2,13321 20331
+project,A,new,chronological_any,22,22,19,2,13321 20331
+project,A,new,chronological_all,4,4,4,1,20331
+project,B,all,original,34,27,21,2,952 12859
+project,B,all,ancestor,26,20,17,1,952
+project,B,all,chronological,26,20,17,1,952
+project,B,all,chronological_any,13,10,8,1,952
+project,B,all,chronological_all,7,5,4,0,

@@ -1,0 +1,26 @@
+Audited files 44 samples 250914
+Multiplicity {'method': 'joint', 'rank_low': 3, 'rank_high': 29, 'tails': 58840, 'records': 13092, 'one_tail': 2.314336597919464e-07, 'union_bound': 0.013617556542158127}
+Quality Counter({1: 1025, 0: 1})
+ferrum 0.258 7.239 28.069 support support support support support
+luminal 0.928 5.646 6.075 refute refute support support support
+locus 0.489 6.710 13.731 support support support support support
+scx 0.350 1.010 2.891 support refute support support support
+ggml 1.258 1.004 0.800 refute refute support support support
+goai 0.716 1.080 1.510 support refute - - -
+flash 1.000 0.432 0.433 support refute support - support
+sgl 1.004 0.602 0.602 support refute support - support
+ort 0.009 0.022 2.336 refute refute refute - support
+tona 1.005 0.643 0.639 support refute support - support
+foundry 0.845 0.227 0.268 support refute support - support
+Decompositions 2420 total one-sided tails 68520 union bound 0.015857834368944168
+All 21 archived tables match byte for byte.
+Identical device sections 96 host text 22 whole files 0 out of 22
+Independent check passed on 39276 intervals and 9576 decisions
+Reconciled 2420 supplementary effects and the primary exclusion summaries
+Reconciled all PR endpoint sets and study-wide alignment counts
+Reconciled the five original wide branches and 200 comparisons with actual paths
+.....
+----------------------------------------------------------------------
+Ran 5 tests in 0.090s
+
+OK

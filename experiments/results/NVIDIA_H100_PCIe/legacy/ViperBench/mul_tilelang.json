@@ -1,0 +1,30 @@
+{
+  "kernel": "mul_tilelang",
+  "overall": "PASS",
+  "test_cases": [
+    {
+      "name": "small_1d",
+      "status": "PASS",
+      "max_err": 0.0,
+      "time_ms": 12392.79003000047
+    },
+    {
+      "name": "medium_1d",
+      "status": "PASS",
+      "max_err": 0.0,
+      "time_ms": 12916.307028001029
+    },
+    {
+      "name": "2d",
+      "status": "PASS",
+      "max_err": 0.0,
+      "time_ms": 12309.847434000403
+    },
+    {
+      "name": "fp16",
+      "status": "PASS",
+      "max_err": 0.0,
+      "time_ms": 9552.921705999324
+    }
+  ]
+}

@@ -1,0 +1,520 @@
+diff --git a/experiments/pilot/budget_report.py b/experiments/pilot/budget_report.py
+index 4a1b4282..e3f72687 100644
+--- a/experiments/pilot/budget_report.py
++++ b/experiments/pilot/budget_report.py
+@@ -88,20 +88,42 @@ def trace(root, job, cache, confirmed, names):
+ 
+ def tables(root):
+     scheduled = read_rows(HERE / "schedule.csv")
+-    assert scheduled == [{k: str(v) for k, v in job.items()} for job in plan(root)]
++    assert scheduled == [{k: str(v) for k, v in job.items()} for job in plan(HERE / "reference/a100_orders")]
+     names = {(r["entry"], r["index"]): r["name"] for r in read_rows(HERE / "matrix.csv")}
+-    harmful = {r["entry"] for r in read_rows(root / "baseline_checks.csv")
+-               if r["mode"] == "preferred" and r["admit"] == r["harmful"] == "True"}
++    # Replay A100-selected orders, but use the new device's labels on the
++    # *scheduled* baseline. Local admission is reported independently.
++    measured = {(r["entry"], r["mode"]): r for r in read_rows(root / "baseline_checks.csv")}
++    eligible = {r["entry"] for r in read_rows(root / "external_coverage.csv") if r["eligible"] == "True"}
++    harmful = set()
++    for job in scheduled:
++        mode = "direct" if job["baseline"] == "direct" else "preferred"
++        if job["entry"] not in eligible:
++            assert (job["entry"], mode) not in measured
++            continue
++        current = measured[job["entry"], mode]
++        assert current["dev_baseline"] == job["baseline"], (job["entry"], "baseline unavailable")
++        if current["harmful"] == "True":
++            harmful.add(job["entry"])
+     truth = labels(root)
+     raw, outcomes, summary = [], [], []
+     for job in scheduled:
+         for cache in CACHES:
+             dev, *rest = list(trace(root, job, cache, truth, names))
+             raw.extend((dev, *rest))
+-            bad = job["entry"] in harmful
+-            assert any(r["confirmed"] for r in rest) == bad
++            known = job["entry"] in eligible
++            bad = job["entry"] in harmful if known else None
++            if known:
++                assert any(r["confirmed"] for r in rest) == bad
++            else:
++                for r in (dev, *rest):
++                    r["confirmed"] = None
+             for b in BUDGETS:
+                 outcome = limits(rest, b, bad)
++                if not known:
++                    # Keep the measured cost and stopping point. No decision is scored.
++                    for key in ("caught", "localized", "false_alarm", "eventual", "localized_final",
++                                "eventual_false", "missed"):
++                        outcome[key] = None
+                 outcomes.append(dict(**job, cache=cache, harmful=bad, dev_s=dev["elapsed_s"],
+                                      readmit=dev["valid"] and dev["relative"] <= 1/1.10, **outcome))
+     for policy in POLICIES:
+@@ -111,12 +133,16 @@ def tables(root):
+                 keys = ("harmful", "readmit", "dev_s", "started", "finished", "paid_s", "overrun", "extra_s",
+                         "invalid", "invalid_in_time", "caught", "localized", "false_alarm", "eventual",
+                         "localized_final", "eventual_false", "missed")
+-                totals = {k: sum(r[k] for r in selected) for k in keys}
+                 assert len(selected) == len({r["entry"] for r in selected}) == 24
++                scored = [r for r in selected if r["harmful"] is not None]
++                assert {r["entry"] for r in scored} == {r["entry"] for r in selected} & eligible
++                totals = {k: sum(r[k] for r in scored) for k in keys}
++                if len(scored) < len(selected):
++                    totals.update(scheduled=len(selected), unscored=len(selected)-len(scored))
+                 assert totals["caught"]+totals["missed"] == totals["harmful"]
+                 assert totals["localized"] <= totals["caught"] <= totals["eventual"]
+                 assert totals["started"] == totals["finished"] + totals["overrun"]
+-                summary.append(dict(policy=policy, cache=cache, budget=budget, prs=len(selected), **totals))
++                summary.append(dict(policy=policy, cache=cache, budget=budget, prs=len(scored), **totals))
+     save(root / "ordered_costs.csv", raw)
+     save(root / "deadline_prs.csv", outcomes)
+     save(root / "deadlines.csv", summary)
+diff --git a/experiments/pilot/edge_lower.py b/experiments/pilot/edge_lower.py
+index 7aad3f37..0ef51a8d 100644
+--- a/experiments/pilot/edge_lower.py
++++ b/experiments/pilot/edge_lower.py
+@@ -30,11 +30,11 @@ def inspect(out):
+         path = root / (name + ".py")
+         path.write_text(source)
+         kernel = load_py(f"edge_{name}", path)._logsumexp_kernel
+-        cuda, launch = lower(kernel, (128, cols, "float32", 2, 2048, 128, 4), "80")
++        cuda, launch = lower(kernel, (128, cols, "float32", 2, 2048, 128, 4), "90a")
+         assert launch["blocks"] == 64 and launch["threads"] == 128
+-        stem = root / f"{name}_80"
++        stem = root / f"{name}_90a"
+         stem.with_suffix(".cu").write_text(cuda)
+-        info = dict(version=tilelang.__version__, case=name, n=cols, sm="80", **launch,
++        info = dict(version=tilelang.__version__, case=name, n=cols, sm="90a", **launch,
+                     source_sha=hashlib.sha256(source.encode()).hexdigest(),
+                     cuda_sha=hashlib.sha256(cuda.encode()).hexdigest())
+         jobs.append((info, stem))
+diff --git a/experiments/pilot/edges.py b/experiments/pilot/edges.py
+index dec96515..cfc2db73 100644
+--- a/experiments/pilot/edges.py
++++ b/experiments/pilot/edges.py
+@@ -19,7 +19,7 @@ def probe(run, out):
+     with table.open() as f:
+         for row in csv.DictReader(f):
+             name, v = row["case"], row["version"]
+-            file = DATA / "edges" / v / f"{name}_80.cubin"
++            file = DATA / "edges" / v / f"{name}_90a.cubin"
+             kernel = Loaded(file, row)
+             assert int(row["n"]) == (51200 if name == "prepad" else n)
+ 
+diff --git a/experiments/pilot/extension_report.py b/experiments/pilot/extension_report.py
+index 50537354..b6d05d20 100644
+--- a/experiments/pilot/extension_report.py
++++ b/experiments/pilot/extension_report.py
+@@ -54,8 +54,8 @@ def decision(cases, data, prior, mode):
+     if group == "omitted":
+         assert prior["development"] == cases[0]["name"]
+         base = prior["dev_baseline"]
+-        admit = prior["admit"] == "True"
+-        prior_harm = prior["harmful"] == "True"
++        admit = prior["admit"] == "True" if prior["admit"] is not None else None
++        prior_harm = prior["harmful"] == "True" if prior["harmful"] is not None else None
+     else:
+         compiled = all(v.get("compile_valid") for v in data.values())
+         base = "compile" if mode == "preferred" and compiled else "direct"
+@@ -75,7 +75,7 @@ def decision(cases, data, prior, mode):
+                 values.update(flag=values["screen"] > 1.20, confirmed=values["min_lo"] > 1.20)
+         details.append(values)
+     dev, *rest = details
+-    eligible = group == "omitted" or direct
++    eligible = (admit is not None) if group == "omitted" else direct
+     renewal = repeat = None
+     if dev["valid"]:
+         renewal = 1/dev["screen"]
+@@ -91,11 +91,14 @@ def decision(cases, data, prior, mode):
+                confirmed=len(confirmed), alarms=len(alerts),
+                localized=sum(bool(r.get("flag")) for r in confirmed), worst=worst.get("effect"),
+                workload=worst.get("workload"), new_pr=bool(admit and confirmed and not prior_harm))
++    if group == "omitted" and not eligible:
++        out["new_pr"] = None
+     return out, details
+ 
+ 
+ def tables(root):
+     old = {(row["entry"], row["mode"]): row for row in records(root / "baseline_checks.csv")}
++    selected = {r["entry"]: r for r in records(HERE / "reference/a100_orders/baseline_checks.csv")}
+     matrix, costs, prs, cases = defaultdict(list), [], [], []
+     for r in records(HERE / "extension.csv"):
+         matrix[r["entry"]].append(r)
+@@ -103,7 +106,13 @@ def tables(root):
+         data = get_entry(root, rows)
+         costs.extend(data.values())
+         for mode in ("preferred", "direct"):
+-            item, details = decision(rows, data, old.get((entry, mode)), mode)
++            prior = old.get((entry, mode))
++            if rows[0]["group"] == "omitted" and prior is None:
++                # Keep the planned comparison, with no admission or harm label.
++                spec = selected[entry]
++                base = spec["dev_baseline"] if mode == "preferred" else "direct"
++                prior = dict(development=spec["development"], dev_baseline=base, admit=None, harmful=None)
++            item, details = decision(rows, data, prior, mode)
+             cases.extend(details)
+             prs.append(item)
+     save(root / "extension_costs.csv", costs)
+diff --git a/experiments/pilot/figures.py b/experiments/pilot/figures.py
+index 720fcaf5..97f2535c 100644
+--- a/experiments/pilot/figures.py
++++ b/experiments/pilot/figures.py
+@@ -228,7 +228,7 @@ def external(folder):
+                 textcoords="offset points", va="center", color=GOLD, fontsize=9)
+     ax.set_xlabel("Target latency / baseline latency (log scale)")
+     ax.legend(loc="upper center", bbox_to_anchor=(.5,-.09), ncol=3)
+-    ax.set_title("Development and worst workloads for admitted PRs on A100", pad=14)
++    ax.set_title("Development and worst workloads for admitted PRs on H100 PCIe", pad=14)
+     finish(fig, folder / "external.png")
+ 
+ 
+@@ -455,7 +455,7 @@ def releases(folder):
+     axes[1].axvspan(versions.index("0.1.8")-.5, versions.index("0.1.13")+.5, color=GOLD, alpha=.08)
+     axes[1].set_xticks(x, versions, rotation=32, ha="right", fontsize=9)
+     axes[1].set_xlabel("TileLang version   ·   two independent runs per point")
+-    fig.suptitle("Same A100 and NVCC, different generated kernels", fontsize=14, fontweight="bold")
++    fig.suptitle("Same H100 PCIe and NVCC, different generated kernels", fontsize=14, fontweight="bold")
+     finish(fig, folder / "releases.png")
+ 
+ 
+diff --git a/experiments/pilot/fixed_report.py b/experiments/pilot/fixed_report.py
+index bbba6b21..0e3af322 100644
+--- a/experiments/pilot/fixed_report.py
++++ b/experiments/pilot/fixed_report.py
+@@ -35,10 +35,11 @@ def tables(root):
+     for r in read_rows(HERE / "matrix.csv"):
+         tasks[r["entry"]].append(r)
+     old = {(r["entry"], r["mode"]): r for r in read_rows(root / "baseline_checks.csv")}
++    fixed = {r["entry"] for r in read_rows(HERE / "reference/a100_orders/baseline_checks.csv")}
+     timed = []
+     decisions = []
+     for entry, cases in tasks.items():
+-        if cases[0]["source"] != "pytorch" or (entry, "preferred") not in old:
++        if cases[0]["source"] != "pytorch" or entry not in fixed:
+             continue
+         rows = list(measure_entry(root, entry, cases))
+         timed.extend(rows)
+@@ -47,10 +48,10 @@ def tables(root):
+         eligible = all(r.get("target_valid", False) for r in rows)
+         for mode in ("preferred", "direct"):
+             base = "compile" if mode == "preferred" and count == 18 else "direct"
+-            prior = old[entry, mode]
++            prior = old.get((entry, mode), {})
+             fields = dict(entry=entry, mode=mode, baseline=base, compiled_ok=count, eligible=eligible,
+-                          prior_baseline=prior["dev_baseline"], prior_admit=prior["admit"],
+-                          prior_speedup=prior["speedup"], prior_harmful=prior["harmful"])
++                          prior_baseline=prior.get("dev_baseline"), prior_admit=prior.get("admit"),
++                          prior_speedup=prior.get("speedup"), prior_harmful=prior.get("harmful"))
+             if eligible:
+                 pairs = {(r["index"], r["run"]): dict(relative=r[base+"_ratio"], lo=r[base+"_lo"],
+                                                       wall_s=r["elapsed_s"]) for r in rows}
+diff --git a/experiments/pilot/ln_probe.py b/experiments/pilot/ln_probe.py
+index 28b0e60b..2522f21b 100644
+--- a/experiments/pilot/ln_probe.py
++++ b/experiments/pilot/ln_probe.py
+@@ -42,7 +42,7 @@ def _stable(m, n):
+ 
+ def load_same_image(run, kernel):
+     """Re-launch the original binary without changing nvcc flags or bounds."""
+-    assert torch.cuda.get_device_capability() == (8, 0)
++    assert torch.cuda.get_device_capability() == (9, 0)
+     source = kernel.adapter.get_kernel_source()
+     assert "threadIdx" not in source and "float row[8192]" in source
+     assert "(B, W, X, Y)" in source
+@@ -55,7 +55,7 @@ def load_same_image(run, kernel):
+     mod, fn = ct.c_void_p(), ct.c_void_p()
+     with tempfile.TemporaryDirectory() as d:
+         subprocess.run(["cuobjdump", "--extract-elf", "all", kernel.adapter.libpath], cwd=d, check=True)
+-        cubin = max(Path(d).glob("*.sm_80.cubin"), key=lambda p: p.stat().st_size)
++        cubin = max(Path(d).glob("*.sm_90*.cubin"), key=lambda p: p.stat().st_size)
+         check(driver.cuModuleLoad(ct.byref(mod), bytes(cubin)))
+         check(driver.cuModuleGetFunction(ct.byref(fn), mod, b"func_kernel"))
+         run.write("binary", sha=digest(cubin), thread_refs=source.count("threadIdx"),
+diff --git a/experiments/pilot/mechanisms.py b/experiments/pilot/mechanisms.py
+index 35d28ba8..392711b7 100644
+--- a/experiments/pilot/mechanisms.py
++++ b/experiments/pilot/mechanisms.py
+@@ -95,10 +95,18 @@ def scan(folder):
+         path = folder / f"scan{i}.jsonl.gz"
+         if not path.exists():
+             continue
++        # The release table contains both architectures. Match each measured
++        # image by version, case, target and digest before using its metadata.
++        rows = read(path)
++        arch = {"NVIDIA A100-SXM4-40GB": "80", "NVIDIA H100 PCIe": "90a"}[rows[0]["gpu"]]
+         with (folder / "releases.csv").open() as f:
+-            info = {(r["version"], r["case"]): r for r in csv.DictReader(f) if r["sm"] == "80"}
++            info = {(r["version"], r["case"]): r for r in csv.DictReader(f) if r["sm"] == arch}
++        images = [r for r in rows if r["kind"] == "image"]
++        measured = {(r["arm"].partition("_")[0], r["case"]): r["sha"] for r in images}
++        assert len(images) == len(info) == 60
++        assert measured == {k: v["cubin_sha"] for k, v in info.items()}
+         checks = {}
+-        for r in read(path):
++        for r in rows:
+             if r["kind"] == "check":
+                 checks[r["op"], r["arm"]] = r
+             if r["kind"] != "time":
+diff --git a/experiments/pilot/release_test.py b/experiments/pilot/release_test.py
+index 79b686c8..1f4bfe62 100644
+--- a/experiments/pilot/release_test.py
++++ b/experiments/pilot/release_test.py
+@@ -15,7 +15,7 @@ from .version_test import Loaded, collect
+ def measure(run, args):
+     run.write("table", sha=digest(args.out / "releases.csv"))
+     with (args.out / "releases.csv").open() as f:
+-        info = {(x["version"], x["case"]): x for x in csv.DictReader(f) if x["sm"] == "80"}
++        info = {(x["version"], x["case"]): x for x in csv.DictReader(f) if x["sm"] == "90a"}
+     assert len(info) == 4*len(VERSIONS)
+     cases = ("log_softmax", "softmax", "logsumexp")
+     for op in (cases if args.run == 0 else reversed(cases)):
+@@ -26,7 +26,7 @@ def measure(run, args):
+         funcs = {"library": lambda: getattr(torch, op)(x, -1)}
+         for version in VERSIONS:
+             for case in (("frag2048", "layout") if lse else (op,)):
+-                path = FOLDER / version / f"{case}_80.cubin"
++                path = FOLDER / version / f"{case}_90a.cubin"
+                 binary = Loaded(path, info[version, case])
+                 arm = f"{version}_layout" if case == "layout" else version
+                 funcs[arm] = lambda kernel=binary: kernel(
+diff --git a/experiments/pilot/releases.py b/experiments/pilot/releases.py
+index 1deab60f..d5d203ea 100644
+--- a/experiments/pilot/releases.py
++++ b/experiments/pilot/releases.py
+@@ -58,7 +58,7 @@ def inspect(output):
+                        cuda_sha=hashlib.sha256(src.encode()).hexdigest())
+             print(key, sm, row["serial_store"], row["distributed_store"], row["tile_floats"], flush=True)
+             results.append(row)
+-            if sm == "80":
++            if sm == "90a":
+                 jobs.append((row, stem))
+     with ThreadPoolExecutor(2) as pool:
+         list(pool.map(compile_one, jobs))
+diff --git a/experiments/pilot/runtime.py b/experiments/pilot/runtime.py
+index 78866716..ce374d49 100644
+--- a/experiments/pilot/runtime.py
++++ b/experiments/pilot/runtime.py
+@@ -143,6 +143,18 @@ def main(args):
+         # Keep seeds tied to the original list, reversing the other nine.
+         order = CASES if args.run == 0 else ("conv2d", *(op for op in reversed(CASES) if op != "conv2d"))
+         for op in order:
++            if op == "conv2d" and tag == "old" and torch.cuda.get_device_name(0) == "NVIDIA H100 PCIe":
++                # The 0.1.6.post1 direct kernel stalled on SM90a. Its two groups
++                # request 256 * (240 + 24) registers from a 65,536-register CTA.
++                # Retain the seeds and randomization of the other nine operators.
++                run.tags = {}
++                run.write("unsupported", op=op, seed=seed + CASES.index(op),
++                          reason="sm90a_register_allocation", required=67584, available=65536,
++                          sha=digest(ROOT / "experiments/cliff/opt/conv2d_tilelang.py"))
++                # One capture order and two 21-block schedules with two warmups each.
++                for _ in range(1 + 2 * (21 + 2)):
++                    run.order(("reference", "before", "after", "before_fp16"))
++                continue
+             measure(run, op, seed + CASES.index(op))
+             gc.collect()
+             torch.cuda.empty_cache()
+diff --git a/experiments/pilot/score_lower.py b/experiments/pilot/score_lower.py
+index 8660b296..414260be 100644
+--- a/experiments/pilot/score_lower.py
++++ b/experiments/pilot/score_lower.py
+@@ -41,11 +41,11 @@ def build(out):
+                 continue
+             key = f"{variant}_{m}_{n}"
+             start = time.perf_counter()
+-            cuda, launch = lower(kernel, (m, n, "float32", 2, 2048, 128, 4), "80")
++            cuda, launch = lower(kernel, (m, n, "float32", 2, 2048, 128, 4), "90a")
+             assert launch["blocks"] == m//2 and launch["threads"] == 128
+-            stem = root / f"{key}_80"
++            stem = root / f"{key}_90a"
+             stem.with_suffix(".cu").write_text(cuda)
+-            info = dict(case=key, sm="80", version=tilelang.__version__, m=m, n=n, variant=variant,
++            info = dict(case=key, sm="90a", version=tilelang.__version__, m=m, n=n, variant=variant,
+                         **launch, lower_s=round(time.perf_counter()-start, 4),
+                         cuda_sha=hashlib.sha256(cuda.encode()).hexdigest())
+             jobs.append((info, stem))
+diff --git a/experiments/pilot/scoring.py b/experiments/pilot/scoring.py
+index d249d870..9ab016db 100644
+--- a/experiments/pilot/scoring.py
++++ b/experiments/pilot/scoring.py
+@@ -21,7 +21,7 @@ def load(run, folder):
+         run.write("compiler", stack=tag, sha=digest(rows))
+         with rows.open() as f:
+             for row in csv.DictReader(f):
+-                stem = DATA / "scoring" / tag / (row["case"] + "_80.cubin")
++                stem = DATA / "scoring" / tag / (row["case"] + "_90a.cubin")
+                 ops[int(row["m"]), int(row["n"]), f"{tag}_{row['variant']}"] = Loaded(stem, row)
+     return ops
+ 
+diff --git a/experiments/pilot/store_probe.py b/experiments/pilot/store_probe.py
+index 706a52c7..a031bb8c 100644
+--- a/experiments/pilot/store_probe.py
++++ b/experiments/pilot/store_probe.py
+@@ -66,7 +66,7 @@ def probe(run, op, n):
+     if 'extern "C" int call(' not in source:
+         source = Path(fn.adapter.libpath).with_name("wrapped_kernel.cu").read_text()
+     assert "dim3(256, 1, 1)" in source
+-    assert torch.cuda.get_device_capability() == (8, 0)
++    assert torch.cuda.get_device_capability() == (9, 0)
+     x = torch.randn((m, n), device="cuda", dtype=torch.float16)
+     ref = getattr(torch, op)(x, -1)
+     original = torch.empty_like(x)
+diff --git a/experiments/pilot/verify.py b/experiments/pilot/verify.py
+index 8e8c89c1..b84049ec 100644
+--- a/experiments/pilot/verify.py
++++ b/experiments/pilot/verify.py
+@@ -40,7 +40,7 @@ def csv_rows(path):
+ 
+ 
+ def check_source(path, log):
+-    assert "A100" in log["gpu"], path
++    assert log["gpu"] == "NVIDIA H100 PCIe", path
+     assert log["packages"]["torch"] == "2.8.0+cu126"
+     assert log["packages"]["triton"] == "3.4.0"
+     new = path.name.startswith("runtime_new")
+@@ -72,15 +72,31 @@ def check_embedding(folder):
+ 
+ def check_runtime(data, times):
+     signatures = [r for r in data if r["kind"] == "kernel"]
+-    assert len(signatures) == 18
++    old_h100 = (data[0]["gpu"] == "NVIDIA H100 PCIe" and
++                data[0]["packages"]["tilelang"] == "0.1.6.post1")
++    missing = [r for r in data if r["kind"] == "unsupported"]
++    assert len(missing) == int(old_h100)
++    expected = {"log_softmax", "softmax", "logsumexp", "max_reduction", "mean_reduction",
++                "argmax", "batched_matmul", "conv2d", "rms_norm", "layer_norm"}
++    if old_h100:
++        r, = missing
++        assert (r["op"], r["reason"], r["required"], r["available"]) == (
++            "conv2d", "sm90a_register_allocation", 67584, 65536)
++        assert r["sha"] == digest(HERE.parent / "cliff/opt/conv2d_tilelang.py")
++        assert r["seed"] == data[0]["seed"] + 7
++        expected.remove("conv2d")
++    assert len(signatures) == 2 * (len(expected) - 1)
++    assert {(r["op"], r["variant"]) for r in signatures} == {
++        (op, v) for op in expected - {"logsumexp"} for v in ("naive", "opt")}
+     for r in signatures:
+         src = HERE.parent / "cliff" / r["variant"] / f'{r["op"]}_tilelang.py'
+         assert digest(src) == r["sha"], src
+     equals = [r for r in data if r["kind"] == "equivalence"]
+     assert len(equals) == 2
+     assert {r["op"] for r in equals} == {"softmax", "log_softmax"}
+-    assert len({r["op"] for r in times}) == 10
+-    assert len({(r["phase"], r["op"]) for r in times}) == 20
++    assert len(times) == 2 * len(expected)
++    assert {(r["phase"], r["op"]) for r in times} == {
++        (phase, op) for op in expected for phase in ("direct", "graph")}
+     assert all(len(r["order"]) == 21 for r in times)
+     checks = {(r["op"], r["arm"]) for r in data if r["kind"] == "check"}
+     for phase in ("direct", "graph"):
+@@ -250,7 +266,7 @@ def check_rows(folder):
+     assert len(set.union(*docs)) == sum(map(len, docs)) == 162
+     assert set.union(*docs).isdisjoint(lookup)
+     for task, n in {"reductions": 14, "linear": 6, "scaled": 6, "legacy": 24, "stores": 4, "ln": 1,
+-                    "versions": 3, "scan": 3, "edges": 1, "runtime_new": 20, "runtime_old": 20}.items():
++                    "versions": 3, "scan": 3, "edges": 1, "runtime_new": 20, "runtime_old": 18}.items():
+         for i in (0, 1):
+             assert records[f"{task}{i}.jsonl.gz"] == n, task
+     if (folder / "cost_by_stage.csv").exists():
+@@ -311,8 +327,22 @@ def check_schedule(folder):
+     assert len(raw) == 6*len(traces)
+     outcomes = csv_rows(folder / "deadline_prs.csv")
+     assert len(outcomes) == len(traces)*len(budget_report.BUDGETS)
+-    assert len(csv_rows(folder / "deadlines.csv")) == len(POLICIES)*len(CACHES)*len(budget_report.BUDGETS)
++    totals = csv_rows(folder / "deadlines.csv")
++    assert len(totals) == len(POLICIES)*len(CACHES)*len(budget_report.BUDGETS)
++    eligible = {r["entry"] for r in csv_rows(folder / "external_coverage.csv") if r["eligible"] == "True"}
++    missing = {j["entry"] for j in jobs} - eligible
++    for r in totals:
++        assert int(r["prs"]) == 24 - len(missing)
++        assert int(r.get("scheduled", 24)) == 24 and int(r.get("unscored", 0)) == len(missing)
++    for r in raw:
++        if r["entry"] in missing:
++            assert r["confirmed"] == ""
++    assert len([r for r in outcomes if not r["harmful"]]) == (
++        len(missing) * len(POLICIES) * len(CACHES) * len(budget_report.BUDGETS))
+     for r in outcomes:
++        for key in ("harmful", "caught", "localized", "false_alarm", "eventual", "localized_final",
++                    "eventual_false", "missed"):
++            assert (r[key] == "") == (r["entry"] in missing), (r["entry"], key)
+         if r["budget"] == "one":
+             assert r["started"] == r["finished"] == "1" and r["overrun"] == "False"
+         else:
+@@ -340,7 +370,9 @@ def check_matrix(folder):
+     coverage = csv_rows(folder / "external_coverage.csv")
+     assert len(coverage) == 34 and {r["entry"] for r in coverage} == entries
+     usable = {r["entry"] for r in coverage if r["eligible"] == "True"}
+-    check_extension(folder, cases, usable)
++    selection = {r["entry"] for r in csv_rows(HERE / "reference/a100_orders/baseline_checks.csv")}
++    assert selection == {e for e in entries if e.split("/")[1] not in ("12642", "14869")}
++    check_extension(folder, cases, selection)
+     check_schedule(folder)
+     assert all((int(r["direct_valid"]) == 18) == (r["entry"] in usable) for r in coverage)
+     checked = csv_rows(folder / "baseline_checks.csv")
+@@ -362,7 +394,14 @@ def check_matrix(folder):
+     fixed = csv_rows(folder / "fixed_prs.csv")
+     assert len(fixed) == 2*16
+     assert {r["entry"] for r in fixed} == {r["entry"] for r in coverage if
+-                                         r["source"] == "pytorch" and r["eligible"] == "True"}
++                                         r["source"] == "pytorch" and r["entry"] in selection}
++    for r in fixed:
++        for k in ("prior_baseline", "prior_admit", "prior_speedup", "prior_harmful"):
++            assert (r[k] != "") == (r["entry"] in usable)
++    for r in csv_rows(folder / "extension_prs.csv"):
++        if r["group"] == "omitted":
++            assert (r["eligible"] == "True") == (r["entry"] in usable)
++            assert all((r[k] != "") == (r["entry"] in usable) for k in ("admit", "prior_harm", "new_pr"))
+     assert len(csv_rows(folder / "fixed_tests.csv")) == 3*16*6
+     token_rows = csv_rows(folder / "token_constants.csv")
+     assert len(token_rows) == 72 and all(int(row["matched"]) == 768 for row in token_rows)
+@@ -390,7 +429,13 @@ def check_matrix(folder):
+                 assert math.isclose(mean, float(r[key]), abs_tol=1e-5)
+     assert len(csv_rows(folder / "model_arms.csv")) == 32*5
+     assert len(csv_rows(folder / "choices.csv")) == 16*(9+5)
+-    assert len(csv_rows(folder / "runtimes.csv")) == 4*2*(10*3+4)
++    jit = csv_rows(folder / "runtimes.csv")
++    h100 = read(folder / "runtime_old0.jsonl.gz")[0]["gpu"] == "NVIDIA H100 PCIe"
++    assert len(jit) == 4 * 2 * (10 * 3 + 4) - (2 * 2 * 4 if h100 else 0)
++    for version in ("0.1.6.post1", "0.1.11"):
++        conv = [r for r in jit if r["version"] == version and r["op"] == "conv2d"]
++        excluded = h100 and version == "0.1.6.post1"
++        assert len(conv) == (0 if excluded else 2 * 2 * 4)
+     assert len(csv_rows(folder / "training.csv")) == 2*2*3*5
+     assert len(csv_rows(folder / "gradients.csv")) == 2*2*3*6
+     assert len(csv_rows(folder / "attention.csv")) == 2*2*3*4
+diff --git a/experiments/pilot/version_test.py b/experiments/pilot/version_test.py
+index cfcb542f..1f3782b6 100644
+--- a/experiments/pilot/version_test.py
++++ b/experiments/pilot/version_test.py
+@@ -13,8 +13,8 @@ from .common import RESULTS, compare, session
+ 
+ class Loaded:
+     def __init__(self, file, info):
+-        assert torch.cuda.get_device_capability() == (8, 0)
+-        assert info["sm"] == "80" and file.stem.endswith("_80")
++        assert torch.cuda.get_device_capability() == (9, 0)
++        assert info["sm"] == "90a" and file.stem.endswith("_90a")
+         assert digest(file) == info["cubin_sha"] and digest(file.with_suffix(".cu")) == info["cuda_sha"]
+         self.driver = ct.CDLL("libcuda.so.1")
+         self.module, self.fn = ct.c_void_p(), ct.c_void_p()
+@@ -47,10 +47,10 @@ def load_table(run, folder):
+         for group in ("codegen", "layout"):
+             with (folder / f"{group}_{tag}.csv").open() as f:
+                 for info in csv.DictReader(f):
+-                    if info["sm"] != "80":
++                    if info["sm"] != "90a":
+                         continue
+                     kind = info["case"]
+-                    file = DATA / "codegen" / tag / f"{kind}_80.cubin"
++                    file = DATA / "codegen" / tag / f"{kind}_90a.cubin"
+                     kernels[tag, kind] = Loaded(file, info)
+                     run.write("binary", tag=tag, info=info)
+     return kernels
+@@ -79,7 +79,7 @@ def candidates(kernels, op, x):
+     if op == "logsumexp":
+         # The unannotated 0.1.11 image assigns whole rows by thread parity.
+         # Only threads 0 and 1 write. No inter-thread communication.
+-        source = (DATA / "codegen/new/frag2048_80.cu").read_text()
++        source = (DATA / "codegen/new/frag2048_90a.cu").read_text()
+         assert "AllReduce" not in source and "__syncthreads" not in source
+         assert source.count("threadIdx.x") == 3
+         assert source.count("threadIdx.x) & 1") == 2 and "threadIdx.x) >> 1) == 0" in source

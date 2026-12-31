@@ -1,0 +1,3 @@
+python -I -S experiments/merge/check_bags.py
+012e0039e7574fa7c3e7f828a86d0a1aedee87b9e5cdcb166a03dc1f9c436920  experiments/merge/check_bags.py
+FBGEMM, 8 logs, 438 inputs, 968 settings, 600 paired views, 36 negative controls, 8452 effects checked

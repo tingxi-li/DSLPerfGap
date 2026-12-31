@@ -1,0 +1,18 @@
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "/home/ubuntu/DSLPerfGap/work/h100-825/source/experiments/merge/residency.py", line 126, in <module>
+    main(a.group,a.run,a.smoke,a.out)
+  File "/home/ubuntu/DSLPerfGap/work/h100-825/env/lib/python3.12/site-packages/torch/utils/_contextlib.py", line 120, in decorate_context
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ubuntu/DSLPerfGap/work/h100-825/source/experiments/merge/residency.py", line 104, in main
+    d,meta=commission(base[:5],dict(m=5,k=32,ordered=0))
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ubuntu/DSLPerfGap/work/h100-825/source/experiments/merge/residency.py", line 39, in commission
+    limit=cutoff(function(p))
+          ^^^^^^^^^^^^^^^^^^^
+  File "/home/ubuntu/DSLPerfGap/work/h100-825/source/experiments/merge/residency_driver.py", line 90, in cutoff
+    assert capacity(f,512,a)==4 and capacity(f,512,b)<4,(attributes(f),capacity(f,512,a),capacity(f,512,b))
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: ({'max_threads': 1024, 'static_shared': 128, 'registers': 32, 'max_dynamic': 49024, 'preference': -1}, 4, 4)

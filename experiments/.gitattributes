@@ -1,0 +1,9 @@
+# Keep checksummed outputs byte-identical on checkout, including CSVs written with CRLF.
+results/NVIDIA_H100_PCIe/** -text
+results/NVIDIA_H100_PCIe/**/*.csv whitespace=cr-at-eol
+results/NVIDIA_H100_PCIe/**/*.gz binary
+
+# Preserve raw diagnostic output and the leading space on blank patch context lines.
+results/NVIDIA_H100_PCIe/legacy/attempts/*.log whitespace=-blank-at-eof
+results/NVIDIA_H100_PCIe/pilot/attempts/runtime-old0/** whitespace=-blank-at-eol,-blank-at-eof
+repro/h100/*.patch -text whitespace=-blank-at-eol
